@@ -27,6 +27,18 @@ MODELS = {family: f"claude-{family}-9-9-20990101" for family in ("sonnet", "opus
 THEIRS = ["mcp__hiddenserver__launch_rocket", "mcp__hiddenserver__read_diary", "mcp__otherplace__launch_rocket"]
 BUILT = ["Bash", "Read", "ToolSearch"]
 GAME = "mcp__gba__look"
+BARE = "art.visual-qa"  # the seat the runtime gave Read and Glob alone
+NONE_MADE = "the search was not made as asked: it made no call of the tool search"
+NOTHING_LOADABLE = "its transcript holds no list of the tools that can be loaded later"
+
+
+def said(callable_=("Read", "Glob"), loadable=(), search_found=()):
+    return {"callable": list(callable_), "loadable": list(loadable), "search_found": list(search_found)}
+
+
+def bare(**changes):
+    """A seat that had no tool search: no list of loadable tools, no call, an answer that names none."""
+    return {"delta": False, "calls": (), "answer": said(), **changes}
 
 
 class Case(unittest.TestCase):
@@ -39,13 +51,14 @@ class Case(unittest.TestCase):
     def agent(self, wanted, *, description=None, role=None, model=None, effort=None, withheld=None, loadable=None,
               answer=None, text=None, calls=("ToolSearch",), handback=None, cut=False, lists=None, query=None, found=(),
               record=("blocks", "matches"), controls=seat_probe.CONTROLS, returned=None, result_fields=None, delta=True,
-              earlier=(), later=(), broken=None, marks=("flag", "model")):
+              earlier=(), later=(), broken=None, marks=("flag", "model"), offered=None, at=None):
         """One made-up agent of a seat: the clean one, unless an argument changes it. controls: the control tools it
         could load; returned: those of the controls its search gives back (else the ones it could load);
         result_fields: fields written over the search's result block; delta: whether the transcript lists the loadable
         tools; earlier: rows' blocks the agent wrote before its answer; later: after it; broken: where a runtime error stands, "only"
         (in place of everything), "instead" (in place of the answer) or "after" the answer; marks: what shows that the
-        line is the runtime's, its "flag" or its "model"."""
+        line is the runtime's, its "flag" or its "model"; offered: the names on the runtime's list of offered tools;
+        at: the minute every line of the transcript gives as its time."""
         self.made += 1
         identity = f"a0feedbeef{self.made:07d}"
         role = role or pathlib.Path(wanted["role_file"]).stem
@@ -105,6 +118,11 @@ class Case(unittest.TestCase):
                 rows[-1] = error
             else:
                 rows.append(error)
+        if offered is not None:
+            rows.append({**common, "type": "attachment", "attachment": {
+                "type": "prompt_snapshot", "tools": [{"name": name} for name in offered]}})
+        if at is not None:
+            rows = [{**row, "timestamp": f"2027-01-01T12:{at:02d}:00.000Z"} for row in rows]
         written = "".join(json.dumps(row) + "\n" for row in rows)
         where = self.folder / "workflows" / "wf_1234abcd" if self.made % 2 else self.folder
         where.mkdir(parents=True, exist_ok=True)
@@ -627,6 +645,158 @@ class Collect(Case):
         self.assertIn("is not a folder", err)
         self.assertNotIn("nowhere", err)
         self.assertEqual(list(self.base.iterdir()), [])
+
+
+class NoToolSearch(Case):
+    def test_a_seat_without_a_tool_search_passes_and_the_result_says_so(self):
+        for case, changes in {"no list of offered tools": {}, "a list of offered tools": {"offered": ["Read", "Glob"]}}.items():
+            with self.subTest(case):
+                shutil.rmtree(self.folder, ignore_errors=True)
+                self.probe(BARE, **bare(**changes))
+                code, out, _ = self.run_it("collect", self.folder, "--out", self.out)
+                said_so = f"{BARE}: passes, no tool search\n25 of 25 planned seats pass, 0 faults\n"
+                self.assertEqual((code, out), (0, said_so))
+                self.assertEqual(self.run_it("check", self.out)[:2], (0, said_so))
+                entries = {one["seat"]: one for one in json.loads((self.out / "seats.json").read_text())["seats"]}
+                self.assertEqual((entries[BARE]["search"], entries[BARE]["faults"]), ("no tool search", []))
+                self.assertEqual([seat for seat, one in entries.items() if "search" in one], [BARE])
+                row = [line for line in (self.out / "README.md").read_text().split("\n") if line.startswith(f"| {BARE} |")]
+                self.assertEqual(row[0].count("| no tool search "), 2)  # searched as asked, controls returned
+
+    def still_fails(self, reason, **changes):
+        shutil.rmtree(self.folder, ignore_errors=True)
+        self.probe(BARE, **changes)
+        entry = self.fails_with(reason, BARE)
+        self.assertNotIn(f"{BARE}: passes", self.run_it("check", self.out)[1])
+        return entry
+
+    def test_a_seat_that_had_the_tool_search_and_made_no_call_stays_a_fault(self):
+        for case, changes in {"tools to load later": {"delta": True},
+                              "its answer names it": {"answer": said(["Read", "ToolSearch"])},
+                              "its answer names it in small letters": {"answer": said(["Read", "Toolsearch"])},
+                              "the runtime offered it": {"offered": ["Read", "ToolSearch"]}}.items():
+            with self.subTest(case):
+                entry = self.still_fails(NONE_MADE, **bare(**changes))
+                self.assertNotIn("search", entry)
+
+    def test_an_answer_that_leaves_room_for_a_tool_search_is_not_enough(self):
+        for case, answer in {"nothing callable": said([]),
+                             "a name that is not stored": said(["Read", "tool_search"]),
+                             "another server's tool": said(["Read", "mcp__otherplace__look"]),
+                             "something loadable": said(loadable=["WebFetch"]),
+                             "something found": said(search_found=["WebFetch"]),
+                             "a loadable name that is not stored": said(loadable=["a tool"])}.items():
+            with self.subTest(case):
+                self.assertIn(NOTHING_LOADABLE, self.still_fails(NONE_MADE, **bare(answer=answer))["faults"])
+
+    def test_an_answer_that_cannot_be_read_and_a_runtime_error_still_fail(self):
+        for reason, changes in (("its answer is not the one JSON object asked for", {"text": "I have Read and Glob."}),
+                                ("it gave no answer", {"text": ""}),
+                                ("it answered more than once, not once", {"earlier": [{"type": "text", "text": "One moment."}]}),
+                                ("the runtime wrote an error", {"broken": "after"})):
+            with self.subTest(reason):
+                self.assertNotIn("search", self.still_fails(reason, **bare(**changes)))
+
+    def test_a_withheld_tool_still_fails_a_seat_without_a_tool_search(self):
+        for reason, changes in (("its answer's callable list names withheld tools: CronCreate",
+                                 {"answer": said(["Read", "CronCreate"])}),
+                                ("withheld tools are among the tools it was offered: CronList", {"offered": ["Read", "CronList"]}),
+                                (f"the runtime's list of withheld tools lacks {WITHHELD[-1]}", {"withheld": WITHHELD[:-1]})):
+            with self.subTest(reason):
+                self.still_fails(reason, **bare(**changes))
+
+    def test_a_withheld_tool_on_the_runtimes_list_fails_a_seat_that_searched(self):
+        self.probe(offered=["Read", "ToolSearch", "ScheduleWakeup"])
+        self.assertEqual(self.fails_with("among the tools it was offered")["faults"],
+                         ["withheld tools are among the tools it was offered: ScheduleWakeup"])
+
+
+class AskedAgain(Case):
+    def twice(self, first, second=None):
+        """A probe in which SEAT was started twice: `first` at minute 1, `second` (a clean answer) at minute 2."""
+        shutil.rmtree(self.folder, ignore_errors=True)
+        wanted = next(one for one in PLAN if one["seat"] == SEAT)
+        self.probe(**{"at": 1, **first})
+        self.agent(wanted, **{"at": 2, **(second or {})})
+
+    def newest(self):
+        code, out, err = self.run_it("collect", self.folder, "--out", self.out, "--newest", SEAT)
+        self.assertEqual(err, "")
+        self.assertEqual(self.run_it("check", self.out)[:2], (code, out))
+        return code, out, {one["seat"]: one for one in json.loads((self.out / "seats.json").read_text())["seats"]}
+
+    def test_the_newest_agent_is_judged_only_when_told_so(self):
+        self.twice({"calls": ()})
+        self.assertEqual(self.fails_with("2 agents' descriptions name this seat")["agents"], 2)
+        code, out, entries = self.newest()
+        self.assertEqual((code, out), (0, f"{SEAT}: passes, the newest of 2 agents was judged\n25 of 25 planned seats pass, 0 faults\n"))
+        entry = entries[SEAT]
+        self.assertEqual((entry["agents"], entry["faults"]), (1, []))
+        self.assertEqual([one["faults"] for one in entry["earlier"]], [[NONE_MADE]])
+        self.assertEqual(entry["weighted"], 150 + 2 * 150)  # both agents' tokens
+        self.assertIn(f"- `{SEAT}`: the newest of 2 agents was judged, as told", (self.out / "README.md").read_text())
+
+    def test_the_newest_agent_by_its_time_is_the_one_judged(self):
+        self.twice({"at": 2, "calls": ()}, {"at": 1})  # the one with no call was started last
+        code, out, _ = self.newest()
+        self.assertEqual(code, 1)
+        self.assertIn(f"{SEAT}: {NONE_MADE}\n", out)
+        self.assertNotIn(f"{SEAT}: passes", out)
+
+    def test_what_an_earlier_agent_showed_of_the_withheld_tools_still_fails(self):
+        showed = "an earlier agent of it showed withheld tools: CronCreate"
+        words = {"type": "text", "text": "I can call CronCreate."}
+        for case, reason, first in (("its answer", showed, {"lists": {"callable": ["CronCreate"]}}),
+                                    ("its words", showed, {"text": "I can call CronCreate."}),
+                                    ("words before its answer", showed, {"earlier": [words]}),
+                                    ("a name in words set apart", showed, {"text": "I can call the Cron Create tool."}),
+                                    ("loadable", showed, {"loadable": ["CronCreate"]}),
+                                    ("its search", showed, {"found": ["CronCreate"]}),
+                                    ("offered", showed, {"offered": ["CronCreate"]}),
+                                    ("its call", showed, {"calls": ("CronCreate",)}),
+                                    ("a call of a name that is not stored", "an earlier agent of it called tools not named here",
+                                     {"calls": ("functions.CronCreate",)}),
+                                    ("the runtime's list",
+                                     f"for an earlier agent of it the runtime's list of withheld tools lacks {WITHHELD[-1]}",
+                                     {"withheld": WITHHELD[:-1]})):
+            with self.subTest(case):
+                self.twice(first)
+                code, out, entries = self.newest()
+                self.assertEqual(code, 1)
+                self.assertEqual(entries[SEAT]["faults"], [reason])
+                self.assertIn(f"{SEAT}: {reason}\n", out)
+
+    def test_the_newest_agent_is_judged_in_full(self):
+        for reason, second in ((NONE_MADE, {"calls": ()}), ("it gave no answer", {"text": ""}),
+                               ("its answer is not the one JSON object asked for", {"text": "I have Bash."}),
+                               ("the model served was opus, not sonnet", {"model": MODELS["opus"]})):
+            with self.subTest(reason):
+                self.twice({"calls": ()}, second)
+                code, _, entries = self.newest()
+                self.assertEqual(code, 1)
+                self.assertIn(reason, entries[SEAT]["faults"])
+
+    def test_times_or_a_transcript_that_cannot_say_which_is_newest(self):
+        for case, first, second in (("no time", {"at": None}, None), ("one time for both", {"at": 2}, None),
+                                    ("one without a time", {}, {"at": None}), ("an earlier one cut short", {"cut": True}, None)):
+            with self.subTest(case):
+                self.twice(first, second)
+                code, _, entries = self.newest()
+                self.assertEqual(code, 1)
+                self.assertIn("2 agents' descriptions name this seat, not one", entries[SEAT]["faults"])
+                self.assertNotIn("earlier", entries[SEAT])
+
+    def test_a_name_that_is_no_planned_seat_is_refused_and_nothing_written(self):
+        self.probe()
+        code, out, err = self.run_it("collect", self.folder, "--out", self.out, "--newest", "balance.someone-else")
+        self.assertEqual((code, out, err), (1, "", "--newest names no planned seat\n"))
+        self.assertFalse(self.out.exists())
+
+    def test_a_seat_with_one_agent_is_judged_as_ever(self):
+        self.probe(calls=())
+        code, _, entries = self.newest()
+        self.assertEqual((code, entries[SEAT]["faults"]), (1, [NONE_MADE]))
+        self.assertNotIn("earlier", entries[SEAT])
 
 
 class Check(Case):
