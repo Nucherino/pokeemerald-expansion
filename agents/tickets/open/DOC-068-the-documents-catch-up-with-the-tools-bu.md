@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: docs/WORKFLOWS.md, docs/ops/, tests/README.md, agents/orchestrator/README.md, agents/teams/README.md
 assignee: docs.keeper-7
-reviewer: -
+reviewer: docs.reviewer-9
 tests: -
 tokens: 0
 ---
@@ -45,3 +45,6 @@ tests/docs_check.py and agents/orchestrator/reference.py --check are clean; a re
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'docs.keeper-7' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, docs.keeper-7: Built at dd02b6f1 (branch t/DOC-068, three commits; docs/WORKFLOWS.md, docs/ops/how-to/10-run-the-push-gate.md, tests/README.md, agents/teams/README.md). Taken: the gate table's row for generated screens and gfx_check.py; a row for the new .py tools rule; the builds_on bullet names add's refusal; the style kit's sentence about head and eyes boxes; 'Raising a stretch' wrapped; the records paragraph and guide 10's steps 3 and 4 and Rollback; docs_check --since; a resumed reviewer is held to its list; a count by words can be too high or too low. Not taken: guide 14's Rollback (checked, true); notes that ask for code (sim_jobs.py and scheduler.py texts, pre_push's 'commit your own' line, the '1 levels up' heading, docs_check's traceback, the routing rule for app/*.md, the shallow clone's exit 3, screens in the middle of a battle). Outside the paths, still open: agents/teams/docs.md step 4; docs/team-setup.html line 139; agents/orchestrator/BUILDER.md (four old test-file names). docs_check and reference.py --check clean.
+- 2027-01-01, the orchestrator: reviewer set to 'docs.reviewer-9' (it was '-').
+- 2027-01-01, docs.reviewer-9: verdict accept for commit dd02b6f1f52c4cf646746f946d04c7668a6c71e3: Review in three looks: fix at 5f341c46 (two untrue sentences: the boxes of the style kit; the dotless name of docs_check --since), fix at c9762e94 (a table row split over three lines), accept at dd02b6f1: every changed sentence read against the code, two tried (a moved head box leaves measure --check at 0; the root Makefile counts). Not checked: the redraw of gfx_check (shallow clone), a real scheduler.py add, seat_probe.py.
