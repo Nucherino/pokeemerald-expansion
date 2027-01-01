@@ -94,6 +94,11 @@ the game still waits for the owner's yes.
 - **Four more retypes for Dragon** (the owner, Jan 1, 2027; BAL-040): Dondozo and Clauncher's line Water/Dragon, Ekans's
   line Poison/Dragon, Tynamo's line and Mega Eelektross Electric/Dragon. Each stage learns two Dragon attacks by level.
   Dragon's wild lists gain Clauncher after Badge 4 and Dondozo after Badge 6; Ekans and Tynamo need no slot.
+- **Six Water lines are Water/Ice** (the owner, Jan 1, 2027): Remoraid, Buizel, Krabby (its Gigantamax too),
+  Oshawott (Hisuian Samurott stays Water/Dark), Finizen (both Palafin forms) and Arrokuda, each stage with two Ice
+  attacks by level. In Ice's lists Remoraid and Arrokuda are wild from Badge 2, Finizen from Badge 3 (all three when
+  surfing or fishing), and Oshawott is a rare; Buizel and Krabby are in no Ice list (the exchange aides give them). The
+  advice before a Gym was not made again for it.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.

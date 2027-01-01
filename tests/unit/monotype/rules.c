@@ -219,6 +219,22 @@ static const struct
     {SPECIES_EELEKTRIK,       TYPE_ELECTRIC, TYPE_DRAGON},
     {SPECIES_EELEKTROSS,      TYPE_ELECTRIC, TYPE_DRAGON},
     {SPECIES_EELEKTROSS_MEGA, TYPE_ELECTRIC, TYPE_DRAGON},
+    // Ice (BAL-041)
+    {SPECIES_REMORAID,        TYPE_WATER,    TYPE_ICE},
+    {SPECIES_OCTILLERY,       TYPE_WATER,    TYPE_ICE},
+    {SPECIES_BUIZEL,          TYPE_WATER,    TYPE_ICE},
+    {SPECIES_FLOATZEL,        TYPE_WATER,    TYPE_ICE},
+    {SPECIES_KRABBY,          TYPE_WATER,    TYPE_ICE},
+    {SPECIES_KINGLER,         TYPE_WATER,    TYPE_ICE},
+    {SPECIES_KINGLER_GMAX,    TYPE_WATER,    TYPE_ICE},
+    {SPECIES_OSHAWOTT,        TYPE_WATER,    TYPE_ICE},
+    {SPECIES_DEWOTT,          TYPE_WATER,    TYPE_ICE},
+    {SPECIES_SAMUROTT,        TYPE_WATER,    TYPE_ICE}, // Hisuian Samurott stays Water/Dark: Hoenn can't reach it
+    {SPECIES_FINIZEN,         TYPE_WATER,    TYPE_ICE},
+    {SPECIES_PALAFIN_ZERO,    TYPE_WATER,    TYPE_ICE},
+    {SPECIES_PALAFIN_HERO,    TYPE_WATER,    TYPE_ICE},
+    {SPECIES_ARROKUDA,        TYPE_WATER,    TYPE_ICE},
+    {SPECIES_BARRASKEWDA,     TYPE_WATER,    TYPE_ICE},
 };
 
 TEST("Monotype: every second type holds on every stage, with two attacks of it")
@@ -234,6 +250,13 @@ TEST("Monotype: every second type holds on every stage, with two attacks of it")
     // Where an Electric player meets them in the wild
     EXPECT_EQ(gMonotypeEarlyWildMons[TYPE_ELECTRIC][2], SPECIES_KLINK);
     EXPECT_EQ(gMonotypeSegmentMons[TYPE_ELECTRIC][6][2].species, SPECIES_PORYGON);
+    EXPECT(HasType(SPECIES_SAMUROTT_HISUI, TYPE_DARK) && !HasType(SPECIES_SAMUROTT_HISUI, TYPE_ICE));
+    // An Ice player's Palafin may stay in the party as a Hero too.
+    VarSet(VAR_MONOTYPE, TYPE_ICE);
+    CreatePartyMon(0, SPECIES_PALAFIN_ZERO);
+    EXPECT(IsSpeciesAllowedInParty(SPECIES_PALAFIN_ZERO) && IsSpeciesAllowedInParty(SPECIES_PALAFIN_HERO));
+    EXPECT(!IsPartyFormChangeBlocked(&gParties[B_TRAINER_PLAYER][0].box, SPECIES_PALAFIN_HERO));
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
 // BAL-040: the two of them Dragon players are shown by a stretch's list (the others are in Hoenn's own grass and water).
@@ -252,6 +275,31 @@ TEST("Monotype: Dragon's wild lists hold Clauncher after Badge 4 and Dondozo aft
         }
         EXPECT(found);
     }
+}
+
+// Where Ice meets its new lines in the wild: Remoraid and Arrokuda from the second Badge, Finizen from the third,
+// Oshawott among the rares. Buizel and Krabby are in none of the Ice lists.
+TEST("Monotype: Ice's wild lists hold its Water lines")
+{
+    static const struct { u16 species; u8 stretch; } picks[] = {{SPECIES_REMORAID, 1}, {SPECIES_ARROKUDA, 1}, {SPECIES_FINIZEN, 2}};
+    bool32 rare = FALSE;
+
+    for (u32 i = 0; i < ARRAY_COUNT(picks); i++)
+    {
+        bool32 found = FALSE;
+
+        for (u32 j = 0; j < MONOTYPE_SEGMENT_PICKS; j++)
+        {
+            const struct MonotypeWildPick *pick = &gMonotypeSegmentMons[TYPE_ICE][picks[i].stretch][j];
+
+            found |= pick->species == picks[i].species && pick->waterOnly;
+        }
+        if (!found)
+            EXPECT_EQ(picks[i].species, SPECIES_NONE); // prints the species
+    }
+    for (u32 i = 0; i < MONOTYPE_RARE_PICKS; i++)
+        rare |= gMonotypeRareMons[TYPE_ICE][i] == SPECIES_OSHAWOTT;
+    EXPECT(rare);
 }
 
 TEST("No monotype starter is an early wild mon")
