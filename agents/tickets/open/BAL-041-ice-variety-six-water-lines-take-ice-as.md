@@ -3,7 +3,7 @@ id: BAL-041
 team: balance
 owner_team: balance
 title: Ice variety: six Water lines take Ice as a second type
-status: approved
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -50,3 +50,6 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-22' (it was '-').
 - 2027-01-01, balance.reviewer-22: verdict accept for commit 78fbc85ead5c285618ee559c4274f0ce957a8da5: The machine's reviewer: accept after 1 fix round (DESIGN.md and a test comment gave each new wild line one Badge too early, fixed). Not must-fix: DESIGN.md's 'from 30 (Ice and Dragon)' is untrue for Ice now, to set once at the join; gym_advice.h not regenerated.
 - 2027-01-01, qa-release: verdict ready for commit 137b041ae6c3cdeffec08292ae431332122e429a: QA of the joined batch (137b041a): ready. Types and moves read from the species files match the ticket on every stage and form; nothing changed that no ticket names; the shared test fails when one species' type is put back; generated tables match their scripts; whole make check 5849 of 6287 with skips unchanged; smoke 55 of 55. The ticket's simulator lines are not made yet.
+- 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: testing to review.

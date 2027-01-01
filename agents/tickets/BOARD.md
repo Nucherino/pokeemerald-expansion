@@ -2,13 +2,21 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (19)
+## Review (27)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-038](open/BAL-038-four-type-changes-to-dragon-aggron-lapra.md) | balance | balance | Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out | high | 1 | hard | **yes** 2027-01-01 | coder-42 | balance.reviewer-30 |
+| [BAL-039](open/BAL-039-thirteen-decided-additions-for-fighting.md) | balance | balance | Thirteen decided additions for Fighting, Steel, Ice, Dark and Fairy | high | 1 | hard | **yes** 2026-12-31 | senior-coder-3 | balance.reviewer-27 |
+| [BAL-040](open/BAL-040-dragon-variety-dondozo-ekans-clauncher-a.md) | balance | balance | Dragon variety: Dondozo, Ekans, Clauncher and Tynamo | high | 1 | normal | **yes** 2027-01-01 | coder-13 | balance.reviewer-21 |
+| [BAL-041](open/BAL-041-ice-variety-six-water-lines-take-ice-as.md) | balance | balance | Ice variety: six Water lines take Ice as a second type | high | 1 | normal | **yes** 2027-01-01 | coder-14 | balance.reviewer-22 |
 | [TLS-315](open/TLS-315-the-style-kit-a-script-measures-the-game.md) | tools | engineering | The style kit: a script measures the game's own people pictures, scores a new one against them and lays out its sheets | high | 1 | hard |  | senior-coder-6 | tools.reviewer-25 |
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 | coder-33 | tools.reviewer-17 |
+| [BAL-042](open/BAL-042-poison-variety-shelmet-and-tangela-as-se.md) | balance | balance | Poison variety: Shelmet and Tangela as second Poison types | normal | 1 | normal | **yes** 2027-01-01 | coder-37 | balance.reviewer-27 |
+| [BAL-043](open/BAL-043-bug-variety-fomantis-and-zangoose-as-sec.md) | balance | balance | Bug variety: Fomantis and Zangoose as second Bug types | normal | 1 | normal | **yes** 2027-01-01 | coder-17 | balance.reviewer-23 |
+| [BAL-044](open/BAL-044-steel-variety-sandshrew-mudbray-falinks.md) | balance | balance | Steel variety: Sandshrew, Mudbray, Falinks and Phanpy as second Steel types | normal | 1 | normal | **yes** 2027-01-01 | coder-39 | balance.reviewer-29 |
+| [BAL-045](open/BAL-045-fire-variety-cubone-and-snubbull-as-seco.md) | balance | balance | Fire variety: Cubone and Snubbull as second Fire types | normal | 1 | normal | **yes** 2027-01-01 | coder-19 | balance.reviewer-26 |
+| [BAL-046](open/BAL-046-electric-variety-porygon-klink-and-elgye.md) | balance | balance | Electric variety: Porygon, Klink and Elgyem as second Electric types | normal | 1 | normal | **yes** 2027-01-01 | coder-20 | balance.reviewer-24 |
 | [BAL-050](open/BAL-050-a-retyped-pokemon-learns-the-tms-and-hms.md) | balance | balance | A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it | normal | 1 | small | **yes** 2027-01-01 | coder-45 | balance.reviewer-31 |
 | [DOC-068](open/DOC-068-the-documents-catch-up-with-the-tools-bu.md) | docs | documentation | The documents catch up with the tools built on Jan 1: the reviews' open notes | normal | 1 | small |  | docs.keeper-7 | docs.reviewer-9 |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  | coder-26 | tools.reviewer-20 |
@@ -32,22 +40,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-319](open/TLS-319-the-seat-probe-passes-a-seat-that-has-no.md) | tools | engineering | The seat probe passes a seat that has no tool search, and says so | normal | 1 | small | **yes** 2027-01-01 | coder-47 |  |
 
-## Approved (35)
+## Approved (27)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-035](open/BAL-035-what-play-is-worth-four-levels-above-the.md) | balance | balance | What play is worth four levels above the League's aces: the one number the pick lacks that needs no build | high | 1 | small | **yes** 2026-12-31 | orchestrator |  |
-| [BAL-039](open/BAL-039-thirteen-decided-additions-for-fighting.md) | balance | balance | Thirteen decided additions for Fighting, Steel, Ice, Dark and Fairy | high | 1 | hard | **yes** 2026-12-31 | senior-coder-3 | balance.reviewer-27 |
-| [BAL-040](open/BAL-040-dragon-variety-dondozo-ekans-clauncher-a.md) | balance | balance | Dragon variety: Dondozo, Ekans, Clauncher and Tynamo | high | 1 | normal | **yes** 2027-01-01 | coder-13 | balance.reviewer-21 |
-| [BAL-041](open/BAL-041-ice-variety-six-water-lines-take-ice-as.md) | balance | balance | Ice variety: six Water lines take Ice as a second type | high | 1 | normal | **yes** 2027-01-01 | coder-14 | balance.reviewer-22 |
 | [TLS-316](open/TLS-316-a-style-reviewer-on-opus-sends-a-picture.md) | tools | engineering | A style reviewer on Opus sends a picture back before the owner sees it | high | 1 | normal | **yes** 2027-01-01 | coder-43 |  |
 | [TXT-044](open/TXT-044-after-an-in-game-trade-four-people-still.md) | text | player-experience | After an in-game trade four people still name Emerald's species, not the one the type received | normal | 2 | small |  |  |  |
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
-| [BAL-042](open/BAL-042-poison-variety-shelmet-and-tangela-as-se.md) | balance | balance | Poison variety: Shelmet and Tangela as second Poison types | normal | 1 | normal | **yes** 2027-01-01 | coder-37 | balance.reviewer-27 |
-| [BAL-043](open/BAL-043-bug-variety-fomantis-and-zangoose-as-sec.md) | balance | balance | Bug variety: Fomantis and Zangoose as second Bug types | normal | 1 | normal | **yes** 2027-01-01 | coder-17 | balance.reviewer-23 |
-| [BAL-044](open/BAL-044-steel-variety-sandshrew-mudbray-falinks.md) | balance | balance | Steel variety: Sandshrew, Mudbray, Falinks and Phanpy as second Steel types | normal | 1 | normal | **yes** 2027-01-01 | coder-39 | balance.reviewer-29 |
-| [BAL-045](open/BAL-045-fire-variety-cubone-and-snubbull-as-seco.md) | balance | balance | Fire variety: Cubone and Snubbull as second Fire types | normal | 1 | normal | **yes** 2027-01-01 | coder-19 | balance.reviewer-26 |
-| [BAL-046](open/BAL-046-electric-variety-porygon-klink-and-elgye.md) | balance | balance | Electric variety: Porygon, Klink and Elgyem as second Electric types | normal | 1 | normal | **yes** 2027-01-01 | coder-20 | balance.reviewer-24 |
 | [BAL-047](open/BAL-047-milcery-a-fairy-exchange-pick-cannot-evo.md) | balance | balance | Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had | normal | 1 | small | **yes** 2027-01-01 |  |  |
 | [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
 | [BUG-025](open/BUG-025-every-count-of-badges-reads-one-list-in.md) | bugs | engineering | Every count of Badges reads one list, in road order | normal | 1 | hard | **yes** 2027-01-01 |  |  |

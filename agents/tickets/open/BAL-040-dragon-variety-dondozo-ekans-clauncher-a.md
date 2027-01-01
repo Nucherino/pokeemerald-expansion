@@ -3,7 +3,7 @@ id: BAL-040
 team: balance
 owner_team: balance
 title: Dragon variety: Dondozo, Ekans, Clauncher and Tynamo
-status: approved
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -50,3 +50,6 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-21' (it was '-').
 - 2027-01-01, balance.reviewer-21: verdict accept for commit c284fa9c18f49ce9bd2fb26eb9a792b1c7f9626d: The machine's reviewer: accept after 1 fix round (a base test of Eelevate's switch AI failed on Mega Eelektross, fixed). Not must-fix: DESIGN.md line 66's counts, to recount once at the join.
 - 2027-01-01, qa-release: verdict ready for commit 137b041ae6c3cdeffec08292ae431332122e429a: QA of the joined batch (137b041a): ready. Types and moves read from the species files match the ticket on every stage and form; nothing changed that no ticket names; the shared test fails when one species' type is put back; generated tables match their scripts; whole make check 5849 of 6287 with skips unchanged; smoke 55 of 55. The ticket's simulator lines are not made yet.
+- 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: testing to review.

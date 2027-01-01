@@ -3,7 +3,7 @@ id: BAL-043
 team: balance
 owner_team: balance
 title: Bug variety: Fomantis and Zangoose as second Bug types
-status: approved
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -48,3 +48,6 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-23' (it was '-').
 - 2027-01-01, balance.reviewer-23: verdict accept for commit 88b7f440b9d1cdf35f4d6170140d95b7408f0e76: The machine's reviewer: accept after 0 fix rounds.
 - 2027-01-01, qa-release: verdict ready for commit 137b041ae6c3cdeffec08292ae431332122e429a: QA of the joined batch (137b041a): ready. Types and moves read from the species files match the ticket on every stage and form; nothing changed that no ticket names; the shared test fails when one species' type is put back; generated tables match their scripts; whole make check 5849 of 6287 with skips unchanged; smoke 55 of 55. The ticket's simulator lines are not made yet.
+- 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: testing to review.
