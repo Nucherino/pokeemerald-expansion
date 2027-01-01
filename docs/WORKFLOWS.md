@@ -247,8 +247,8 @@ and in `CHECKER.md`. For the scripts, and for what the orchestrator runs in thes
 made-up repositories; the brief's changed sentences have not been tried.
 
 **Builders on machines of their own.** The standard for building tickets (the owner's standing yes of Jan 1, 2027):
-each builder on a cloud machine of its own, five at once at most, in one pool of five with the check machines. The
-order, for one machine or five (`agents/orchestrator/build_parts.py`; the words TICKET, FROM, COMMIT, SLOT and BRANCH
+each builder on a cloud machine of its own, ten at once at most, in one pool of ten with the check machines. The
+order, for one machine or ten (`agents/orchestrator/build_parts.py`; the words TICKET, FROM, COMMIT, SLOT and BRANCH
 are those of `agents/orchestrator/BUILDER.md`; BRANCH is `claude/build-slot-SLOT`):
 
 1. The tickets are `approved`, no two of them share a path, each names its builder and is moved to `implementing`,
@@ -926,17 +926,18 @@ plans. The file starts nothing.
     and one that does not run here or has model sessions also unless the recorded spending approval covers it. The
     approval has three parts. `spending.covers` names kinds of job, a number of pool slots at once and a last moment,
     or the words `no end day`. Today it names `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`,
-    `story-check` and `gate-part` (one part of a check, through `pre_push.py`), on five slots with no end day. The
+    `story-check` and `gate-part` (one part of a check, through `pre_push.py`), on ten slots with no end day. The
     kinds are the script-only checks that the approval covered before it lost its end day (the owner's O16, and O66
     for any check of the push gate in parts); the split of long runs across up to five machines with no end day is
-    in the owner's words of Dec 30, 20:14 UTC (O83). `agents/results/audit-dec30/ledger.md`, section 4, holds each.
+    in the owner's words of Dec 30, 20:14 UTC (O83). `agents/results/audit-dec30/ledger.md`, section 4, holds each. The
+    number was five until Jan 1, 2027, when the owner allowed more machines (`spending.owner_words`).
     `no end day` may stand only beside a script-only check that is no simulator's kind (even one without emulators)
     and no idle work, starts no players, leaves no `detached` programs and has a command: beside any other kind it
     is a fault of the settings. Those seven pass, and so would `fleet-check` and `picture-sheets`, which `covers`
     does not name. `spending.builders` is the owner's standing yes of Jan 1, 2027 for builders' machines: the kind
-    `ticket-build` alone, five slots, no end day, with the owner's words ("Which checks for which change", "Builders on
+    `ticket-build` alone, ten slots, no end day, with the owner's words ("Which checks for which change", "Builders on
     machines of their own"). Its slots and those of `covers` are one pool: a job of either is held while the two
-    together hold five (the smaller of the two numbers, should they differ). That kind has model sessions and still
+    together hold ten (the smaller of the two numbers, should they differ). That kind has model sessions and still
     asks no yes of its own for each job, the one exception; its entry carries the day and the words of the standing
     yes. It runs on a slot alone, has no command, and an entry of `rounds` may not name it. Without `builders` such a
     job is held, and a `builders` that is not whole is a fault of the settings. `spending.rounds` is a list with one entry for each paid round the owner said yes to: `round`,
@@ -1165,8 +1166,8 @@ without the owner's approval (the brief of Dec 30, word for word)".
 - Running `agents/players/fleet.sh play`.
 - Starting a cloud job, a player job or a simulator job (for a simulator job on the orchestrator's own machine,
   the standing yes in "Balance" is that yes while it lasts; for a builder's machine, the owner's standing yes of
-  Jan 1, 2027, with no end day: five builders at once at most, each on a cloud machine of its own, counted in one
-  pool of five with the check machines; `agents/teams/README.md`, "A round", step 5).
+  Jan 1, 2027, with no end day, raised that day from five to ten: ten builders at once at most, each on a cloud
+  machine of its own, counted in one pool of ten with the check machines; `agents/teams/README.md`, "A round", step 5).
 - A paid trial run (the brief's "Phase 7 paid validation"): the seat probe, one real pool machine with a test job,
   one simulator job, and players only after those three passed, each on a yes of its own. A trial is a paid run
   like any other.

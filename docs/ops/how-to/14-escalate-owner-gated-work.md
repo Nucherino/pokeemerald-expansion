@@ -126,16 +126,16 @@ Step 3, on Jan 1, 2027:
   approved: true
   approved_on: "2026-12-30"
     kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part]   # ...
-    machines: 5                   # pool slots at once
+    machines: 10                  # pool slots at once
     until: "no end day"
     kinds: [ticket-build]         # ...
-    machines: 5                   # ...
+    machines: 10                  # ...
     until: "no end day"
 ```
 
 (A comment is cut at `...`.) The first `kinds`, `machines` and `until` are `spending.covers`: script-only
-checks alone, on five slots at once, with no end day. The second three are `spending.builders`, the owner's standing
-yes for builders' machines, which are sessions of a model and no check: counted in the same five slots, also with no
+checks alone, on ten slots at once, with no end day. The second three are `spending.builders`, the owner's standing
+yes for builders' machines, which are sessions of a model and no check: counted in the same ten slots, also with no
 end day. Neither covers players, a simulator job on a cloud machine or idle simulator work. A paid round the owner
 said yes to shows as an entry with a `round: NAME` line and its own kinds, machines and last moment (a `- ` stands before
 the entry's first key, whichever that is); none is recorded today. What the command prints is your checkout's copy;

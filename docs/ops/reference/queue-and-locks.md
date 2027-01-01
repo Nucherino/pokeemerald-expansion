@@ -89,14 +89,14 @@ One checkout holds a group for one job at a time.
 | Approved | yes |
 | Since | 2026-12-30 |
 | Kinds of job covered whatever their round (`covers`) | `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`, `story-check`, `gate-part` |
-| Pool slots at once | 5 |
+| Pool slots at once | 10 |
 | Until | no end day |
 | Marks, in weighted tokens | 150,000,000; 300,000,000; 450,000,000 |
 
 | Builders' machines (`builders`) | Value |
 | --- | --- |
 | Kinds of job | `ticket-build` |
-| Pool slots at once, the checks' counted in them | 5 |
+| Pool slots at once, the checks' counted in them | 10 |
 | Until | no end day |
 | The owner's yes of | 2027-01-01 |
 

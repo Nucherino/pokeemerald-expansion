@@ -140,7 +140,7 @@ the commit before it. Push by fast-forward; the hook judges the push.
 
 A check with `parts` (today `story`) can be shared over machines. Starting a cloud machine for a part needs the
 owner's dated approval ([guide 14](14-escalate-owner-gated-work.md)); the one recorded on Dec 30 (`spending` in
-[`resources.yaml`](../../../agents/config/resources.yaml)) covers script-only check jobs, on five slots at once.
+[`resources.yaml`](../../../agents/config/resources.yaml)) covers script-only check jobs, on ten slots at once.
 It does not replace a job's own yes: every queue entry that runs off this machine also needs the owner's dated yes
 in the entry itself (one yes can serve many script-only check jobs).
 

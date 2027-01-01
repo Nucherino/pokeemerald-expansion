@@ -1242,13 +1242,13 @@ class Settings(unittest.TestCase):
     def test_what_the_owner_set_and_what_must_agree(self) -> None:
         s = conf.load(REPO / "agents/config/resources.yaml")
         self.assertEqual((s["pool"]["slots"], s["pool"]["idle_simulator_slots"], s["pool"]["idle_simulator_allowed"]), (18, 2, False))
-        # the owner's approval of Dec 30: script-only checks on five slots, with no end day (20:14 UTC), and no paid round (TLS-216)
+        # the owner's approval of Dec 30: script-only checks, with no end day (20:14 UTC; ten slots since the owner allowed more on Jan 1, 2027), and no paid round (TLS-216)
         covers = s["spending"]["covers"]
         self.assertEqual((s["spending"]["approved"], s["spending"]["marks"]), (True, [150000000, 300000000, 450000000]))
         self.assertEqual(sorted(covers["kinds"]), ["build", "gate-part", "play-checks", "script-check", "smoke", "story-check", "unit-tests"])
         self.assertEqual(set(covers["kinds"]) & {"targeted-play", "fleet-share", "fleet-check", "sim-share", "idle-sim"}, set())  # no players kind and no simulator kind
-        self.assertEqual((covers["machines"], covers["until"], s["spending"].get("rounds")), (5, "no end day", None))
-        # the owner's standing yes of Jan 1, 2027: five builders at once, in the five machines of the checks (TLS-307)
+        self.assertEqual((covers["machines"], covers["until"], s["spending"].get("rounds")), (10, "no end day", None))
+        # the owner's standing yes of Jan 1, 2027 (TLS-307), raised that day to ten (TLS-310): ten builders at once, in the ten machines of the checks
         builders = s["spending"]["builders"]
         self.assertEqual((builders["kinds"], builders["machines"], builders["until"], builders["approved_on"]), (["ticket-build"], covers["machines"], "no end day", "2027-01-01"))
         # the owner, Dec 30: "no automatic second try for paid jobs; a failed start comes back to me" (TLS-198): the two players kinds
