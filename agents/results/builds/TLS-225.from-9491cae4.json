@@ -1,0 +1,37 @@
+{
+ "ticket": "TLS-225",
+ "slot": 5,
+ "from": "9491cae4a8b2cae981677e214e5a9e6709e33c70",
+ "commit": "2dedda510f098ed64c4cdd8a43ccb1b832a7b3b6",
+ "summary": "STOPPED: the ticket cannot be finished inside its paths. The change is built and committed: `add` now reads each builds_on file from the job's commit and refuses a missing file or another sha1 (scheduler.py, files_fault, with new tests in test_scheduler.py).\nOne test outside the paths expects the old behaviour and now fails: test_sim_jobs.TopUp.test_a_line_names_the_files_of_its_out_name_with_their_sha1 writes made-up result files that no commit holds, then runs `scheduler.py add` with --commit HEAD. The ticket says such a job is refused, so no change inside the paths passes it.\nTo finish: widen the paths to agents/orchestrator/tests/test_sim_jobs.py and change that last assertion (line 328, self.add()), by dropping it or giving the test a made-up repository that holds the files. With self.add passed over in memory, the three TopUp tests pass.\nChoices made: only `add` asks (not a plan, a start or run_job.py, whose messages and tests stay as they are); a Queue without ask_dev (replay, made-up queues, the in-memory check of sim_jobs.py) does not ask; a commit that is not in this repository refuses the job, since it cannot show the files.",
+ "checks": [
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_run_job test_sim_jobs",
+   "exit_code": 1,
+   "result": "Ran 214 tests; FAILED (failures=1): test_sim_jobs.TopUp.test_a_line_names_the_files_of_its_out_name_with_their_sha1, refused at add: which this repository does not show in the job's commit"
+  },
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_scheduler.TopUpFiles test_scheduler.TopUps",
+   "exit_code": 0,
+   "result": "Ran 9 tests, OK"
+  },
+  {
+   "command": "python3 -m unittest test_scheduler.TopUpFiles, with scheduler.py as it was before the change",
+   "exit_code": 1,
+   "result": "Ran 6 tests; FAILED (failures=4)"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "built"
+  }
+ ],
+ "review": {
+  "verdict": "not-reviewed",
+  "commit": null,
+  "fix_rounds": 0,
+  "findings": []
+ },
+ "not_done": "Stopped at step 5 (needs a file outside the paths), so no review (step 7). Not changed, outside the paths: test_sim_jobs.py (above); docs/WORKFLOWS.md, the bullet that begins 'a simulator job may name earlier result files to build on', should also say that `add` refuses a file that the job's commit, as this repository has it, does not hold with that sha1; agents/orchestrator/sim_jobs.py does not ask this while it writes a plan, so its docstring line 'It refuses what the queue of this checkout would not take' does not hold for uncommitted --builds-on files (`scheduler.py add` refuses them). A link stored in the commit is not told apart from a file at add; run_job.py still refuses it.",
+ "minutes": 8
+}
