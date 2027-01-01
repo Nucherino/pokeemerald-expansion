@@ -3,7 +3,7 @@ id: TLS-310
 team: tools
 owner_team: engineering
 title: The pool of check and builder machines holds ten at once, on the owner's word
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: yes
@@ -60,3 +60,5 @@ python3 agents/orchestrator/check_config.py reports 0 faults; the whole folder o
 - 2027-01-01, orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side: 'You have free rein to as manyVMs as you need'. The orchestrator then told the owner it would raise the pool from five to ten through a ticket."
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-15: Built on branch t/TLS-310 (88c3c4c4, after a merge of the session branch): both numbers of the settings are 10, the owner's new words stand beside the earlier ones, which are unchanged; CLAUDE.md, agents/teams/README.md, docs/WORKFLOWS.md, six pages of docs/ops and two of docs/learn say ten; test_build_parts.py and test_scheduler.py show ten held and the eleventh held, builders and checks together; test_locks.py's pinned number is ten. check_config 0 faults; docs_check clean; reference pages 0 differ; the whole folder of the orchestrator's tests: 1002 tests, OK.
+- 2027-01-01, the orchestrator: implementing to testing.
