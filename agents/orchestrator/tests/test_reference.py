@@ -158,6 +158,7 @@ for name in ("--from", "--to"):
 PINNED = [
     ("agents/tickets/ticket.py", "move", "MOVE_SHA256", "if state in NEEDS_WHY and not why:", 'if state in NEEDS_WHY and why == "-":'),
     ("agents/tickets/ticket.py", "set_field", "SET_FIELD_SHA256", "if field not in SETTABLE:", "if field == 0:"),
+    ("agents/tickets/ticket.py", "unyes", "UNYES_SHA256", 'if was == "approved" else ""', 'if was == "proposed" else ""'),
     ("agents/tickets/ticket.py", "tickets", "TICKETS_SHA256", "for folder in (HERE, *folders())", "for folder in folders()"),
     ("agents/orchestrator/pre_push.py", "needed", "NEEDED_SHA256", "unknown.append(path)", "pass"),
     ("agents/orchestrator/pre_push.py", "gate", "GATE_SHA256", "is not deleted from here", "is deleted"),
@@ -278,6 +279,7 @@ class Reference(unittest.TestCase):
             self.assertNotIn(str(self.root), text, name)
             self.assertNotIn("Words that stay", text, name)
         self.assertIn("| `approved` | step 1 | `complete`, `blocked` | no |", pages["ticket-states.md"])
+        self.assertIn("takes an `approved` one back to `proposed` in the same step.", pages["ticket-states.md"])
         self.assertIn("| `builder` | sonnet | high | `.claude/agents/coder.md` |", pages["seats-and-models.md"])
         self.assertIn("Builds a ticket \\| and reports.", pages["seats-and-models.md"])
         self.assertIn("| 1 | The first path | open | proposed | TLS-001, TLS-002 |", pages["unsafe-paths.md"])

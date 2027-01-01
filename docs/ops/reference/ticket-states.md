@@ -26,6 +26,8 @@ A move to `complete` that asks for QA's `ready` is also refused where the QA sea
 | `blocked` | held | `rejected` | yes |
 | `deferred` | held | `rejected` | yes |
 
+`unyes ID --why TEXT` is not a `move` and is not in the table: it takes the owner's yes back from a `proposed` or `approved` ticket, and takes an `approved` one back to `proposed` in the same step.
+
 ## Fields
 
 Under a recorded yes of the owner, `set` refuses `title` and `tests`, and takes `paths` only where every entry of the new list is an entry of the old one and the list is not empty; `unyes ID --why TEXT` takes the yes back.

@@ -1794,6 +1794,56 @@ class UnderAYes(History):
                 self.refuses(f"{early} is {state}: .*\\(`move {early} {after}`\\)", "unyes", early, "--why", "x")
             self.t.move(early, after)
 
+    def test_unyes_refuses_a_status_the_tool_does_not_know_in_one_line(self) -> None:
+        one = self.approved_by_the_owner()
+        path = self.t.find(one)[0]
+        text = path.read_text()
+        for status in ("aproved", "Approved", ""):
+            path.write_text(text.replace("\nstatus: proposed\n", f"\nstatus: {status}\n"))  # by hand: the tool writes no such one
+            with self.subTest(status=status):
+                self.refuses(f"{one}: its status '{status}' is not one the tool knows.*write one of discovered, analyzed, "
+                             f".* in open/{path.name} by hand", "unyes", one, "--why", "x")
+
+    def building(self, state: str) -> str:
+        """An approved ticket of the owner's yes, taken on to `state` with a builder and a reviewer."""
+        one = self.approved_by_the_owner(state="approved")
+        self.t.set_field(one, "assignee", "coder-1")
+        self.t.set_field(one, "reviewer", "code-reviewer")
+        for step in self.t.ORDER[self.t.ORDER.index("implementing"):self.t.ORDER.index(state) + 1]:
+            self.t.move(one, step)
+        return one
+
+    def test_unyes_names_the_ticket_that_holds_a_path_of_the_way_back(self) -> None:
+        ways = (("implementing", True, ("implementing", "approved")),
+                ("testing", True, ("testing", "implementing", "approved")),
+                ("review", True, ("review", "implementing", "approved")),
+                ("review", False, ("implementing", "approved")))
+        for state, held, steps in ways:
+            with self.subTest(state=state, held=held):
+                one = self.building(state)
+                if held:
+                    self.t.move(one, "blocked", why="later")
+                other = self.building("implementing")  # the same paths: nothing holds them for `one` now
+                was = "blocked" if held else state
+                way = ", then ".join(f"`move {one} {step}`" for step in steps)
+                self.refuses(f"{one} is {was}: its yes cannot be taken back while a path of it is being built by {other}, "
+                             f"which is implementing \\(app/src/ and app/src/\\)\\. Once no ticket builds there: {way}, "
+                             "then `unyes` again", "unyes", one, "--why", "x")
+                self.t.move(other, "testing")
+                self.refuses(f"by {other}, which is testing ", "unyes", one, "--why", "x")
+                self.t.move(other, "review")  # it has left: the way the line named leads on
+                for step in steps:
+                    self.accepted("move", one, step)
+                self.accepted("unyes", one, "--why", "x")
+
+    def test_unyes_in_implementing_is_not_held_up_by_a_shared_path(self) -> None:
+        one = self.building("implementing")
+        other = self.approved_by_the_owner(state="approved")
+        path, t = self.t.find(other)  # past the tool, which would not let two tickets build one path
+        self.t.write(path, {**t, "status": "implementing", "assignee": "coder-2"}, self.t.body_of(path))
+        self.refuses(f"{one} is implementing: move it back to `approved` first \\(`move {one} approved`\\)",
+                     "unyes", one, "--why", "x")
+
     def test_log_refuses_a_text_that_would_be_the_tools_line_for_a_yes_taken_back(self) -> None:
         one = self.new()
         for text in ('the owner\'s yes taken back: "2026-12-28: Yes.". Reason: x',

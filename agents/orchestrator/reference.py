@@ -393,6 +393,8 @@ def ticket_tables(text: str) -> dict:
 MOVE_SHA256 = "fce192a5a7039142adf73ee8b2e1c9d8a6fc1ad552bee0e6e7531be833f65c49"
 # What the page says of set_field(): the column "Changed with `ticket.py set`" and the sentence under "## Fields".
 SET_FIELD_SHA256 = "368fcd9fc1b8e1c168d24d43168dbcad4b5b7493cbbebae2e27f8c1b897859c6"
+# What the page says of unyes(): the sentence under the table of "## States".
+UNYES_SHA256 = "a6e0f2f0ff62f2e69d3cdf1e0a5b2cc56103e619ce412c4b9dd8cedbbafc9688"
 # What the page says of documents_only(): the sentences under "## States" on which tickets close without QA's `ready`.
 # One fingerprint for each name it reads (reads()). Read those sentences against the changed code before renewing one.
 DOCUMENTS_SHA256 = {
@@ -415,7 +417,7 @@ DOCUMENTS_SHA256 = {
 
 def ticket_states(root: Path) -> str:
     t = ticket_tables(read(root, TICKETS))
-    unchanged(root, TICKETS, ("move", "MOVE_SHA256"), ("set_field", "SET_FIELD_SHA256"))
+    unchanged(root, TICKETS, ("move", "MOVE_SHA256"), ("set_field", "SET_FIELD_SHA256"), ("unyes", "UNYES_SHA256"))
     unchanged_reads(root, TICKETS, "documents_only", "DOCUMENTS_SHA256")
 
     def kind(state: str) -> str:
@@ -441,6 +443,8 @@ def ticket_states(root: Path) -> str:
         "A move to `complete` that asks for QA's `ready` is also refused where the QA seat (`qa-release`, with or without "
         "a number) is the ticket's builder or reviewer, or was its builder as a line of its Log says.",
         states,
+        "`unyes ID --why TEXT` is not a `move` and is not in the table: it takes the owner's yes back from a `proposed` or "
+        "`approved` ticket, and takes an `approved` one back to `proposed` in the same step.",
         "## Fields",
         "Under a recorded yes of the owner, `set` refuses `title` and `tests`, and takes `paths` only where every entry "
         "of the new list is an entry of the old one and the list is not empty; `unyes ID --why TEXT` takes the yes back.",
