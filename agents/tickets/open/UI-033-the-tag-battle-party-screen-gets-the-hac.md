@@ -3,7 +3,7 @@ id: UI-033
 team: ui
 owner_team: art
 title: The tag-battle party screen gets the hack's cards
-status: approved
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,8 +14,8 @@ found_by: The art lead (ui, sprites, animation), round ideas-1
 evidence: agents/results/ideas-1/audit/ui-every-screen.md, finding 6 and "Does the look hold?"; agents/results/ideas-1/research/ui-2-look-and-comfort.md, part 1 and part 6, point 2; docs/DESIGN.md, "Look", "Still in Emerald's style"; app/src/monotype/party_grid.c, lines 18 to 22; tests/play/screens.py, its head; agents/results/ideas-1/review-art.md; agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
 paths: app/src/monotype/party_grid.c, app/src/party_menu.c, app/src/data/party_menu.h, app/dev_scripts/monotype_party_gfx.py, tests/unit/monotype.c, tests/play/screens.py, docs/DESIGN.md
-assignee: -
-reviewer: -
+assignee: coder-8
+reviewer: ui.reviewer
 tests: make -j4; make check -j4; uv run tests/play/smoke.py; sheets of tests/play/screens.py looked at
 tokens: 0
 ---
@@ -56,3 +56,11 @@ Pictures of the tag-battle party screen with the longest names, one fainted Pok√
 - 2026-12-31, the orchestrator: tests set to 'make -j4; make check -j4; uv run tests/play/smoke.py; sheets of tests/play/screens.py looked at' (it was '-').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2027-01-01, the orchestrator: assignee set to 'coder-8' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-8: built as extent A, commits e04f8afa and f92a2f4d on t/UI-033: the tag battle's two party screens have the six cards; the place mapping, cursor and slide-in moved from party_menu.c to src/monotype/party_grid.c, with its header app/include/monotype_party_grid.h (three declarations; the file is not in the ticket's paths and the moved functions need it). make ok; make check 5838 of 6276 passed, 0 failed; the 5 Party grid tests pass; smoke 55/55; screens.py choose in four types with no problem line. No link battle was run. Seen, not changed: the partner's Pokemon can change gender from one build to the next (the seed holds a ROM address).
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'ui.reviewer' (it was '-').
+- 2027-01-01, ui.reviewer: verdict accept for commit f92a2f4d1f9b3ec2d179cdb6489c7c323be03dde: accept, for e04f8afa and f92a2f4d. Monotype 156 of 156; three mutations each fail their test; screens.py choose reports a problem on the old layout. Every Accepted-when line is met; the type colour is written at run time for all 18 types (four looked at). For the orchestrator: the header outside the paths needs its line in the Log; agents/mcp/play/menus.py and agents/mcp/README.md still describe the old one-line screen and the cursor walk must press LEFT on a partner card; link and Battle Tower half-team multi battles change too, as DESIGN.md says.
+- 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, orchestrator: the header app/include/monotype_party_grid.h is outside the ticket's paths. It holds only the declarations of the three functions the ticket moves into party_grid.c, which is in the paths; the owner is told of it with the landing.

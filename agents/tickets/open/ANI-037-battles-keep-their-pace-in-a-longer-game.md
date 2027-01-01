@@ -3,7 +3,7 @@ id: ANI-037
 team: animation
 owner_team: art
 title: Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut
-status: approved
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,8 +14,8 @@ found_by: The art lead (ui, sprites, animation), round ideas-1
 evidence: agents/results/ideas-1/research/animation-weight-and-pace.md, "Read this first" and "Pace"; agents/results/ideas-1/audit/animation-1-bug-to-ghost.md, finding 4; agents/results/ideas-1/audit/animation-2-grass-to-water.md, finding 7; agents/results/ideas-1/audit/animation-3-every-other-move.md, "What repeats", point 4; agents/results/ideas-1/research/ui-2-look-and-comfort.md, part 5; agents/results/ideas-1/checks.md, "What every lead should know first" and "animation-weight-and-pace.md"; app/data/battle_anim_scripts.s, gBattleAnimMove_ShockWave, PikaPapowShockWave, gBattleAnimMove_ShadowSneak and gBattleAnimMove_IcyWind; app/src/main.c, line 202; agents/results/ideas-1/review-art.md; agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
 paths: app/data/battle_anim_scripts.s, app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/mentor_text.h, tests/unit/monotype.c, tests/play/story_check.py, tests/play/anim_sheet.py
-assignee: -
-reviewer: -
+assignee: coder-7
+reviewer: animation.reviewer-2
 tests: make -j4; make check -j4; python3 tests/tools_check.py; sheets of tests/play/anim_sheet.py before and after looked at
 tokens: 0
 ---
@@ -58,3 +58,11 @@ Step 3, the test that fails without the change: for each cut move the frame coun
 - 2026-12-31, the orchestrator: tests set to 'make -j4; make check -j4; python3 tests/tools_check.py; sheets of tests/play/anim_sheet.py before and after looked at' (it was '-').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2027-01-01, the orchestrator: assignee set to 'coder-7' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-7: built, commits 9a92efcc, 17045021 and 75c4ea42 on t/ANI-037. Step 2 option B: each of the 18 first mentor scenes has a seventh box naming TEXT SPEED and BATTLE SPEED under OPTION. Step 3: five clips cut; whole-turn frames on the sheet before to after: Shadow Sneak 363 to 331, Shock Wave 407 to 363, Icy Wind 431 to 371, Draining Kiss 499 to 443, Flash Cannon 493 to 411, Pika Papow 371 to 359; the move's script alone 164, 208, 218, 268, 247 frames (2.75, 3.48, 3.65, 4.49, 4.13 s). anim_sheet.py films at FAST with --fast. Step 1: by eye (the builder, from stills) all 15 events are in step at FAST: both cries, the capture and level-up fanfares, Mega Evolution, ten clips; by ear nobody has checked. make ok; make check 5836 of 6274 passed, 0 failed; tools_check 256 OK.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'animation.reviewer-2' (it was '-').
+- 2027-01-01, animation.reviewer-2: verdict accept for commit 75c4ea422cff3cbff732bf839a1ece58173ebf53: accept, for 75c4ea42. Generator output identical to mentor_text.h; each of the 18 scenes went from 6 to 7 boxes, the new one sixth, so the shortened scene still drops the ROUTE 103 box; Monotype 160 of 160; the new test fails with the old text; the leak tests pass for the five moves and Pika Papow; sound effects traced on the old and new ROM. For the orchestrator: step 3's figures are met by the move's script count and by the frames saved (32, 44, 60, 56, 82), not by the sheet's whole-turn count, so the ticket's wording is not met as written; step 1's ear half waits for the owner; docs/STORY.md scene 1, tests/README.md and docs/WORKFLOWS.md need their lines at the merge.
+- 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, orchestrator: a correction to coder-7's line above: the seconds in brackets are the orchestrator's arithmetic from the script's frames (frames / 59.73), not the builder's figures; the builder gave 2.75, 3.48, 4.49, 4.49, 4.89 s by each starting figure's own measure.

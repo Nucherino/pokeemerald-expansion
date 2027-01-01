@@ -3,7 +3,7 @@ id: BAL-037
 team: balance
 owner_team: balance
 title: Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: app/src/monotype/data/wild_lists.h, lines 94 (Ghost), 138 (Grass) and 
 depends_on: -
 paths: app/src/shop_criteria.c, app/data/scripts/tm_shop.inc, tests/unit/monotype.c, app/src/data/items.h
 assignee: coder-3
-reviewer: -
+reviewer: balance.reviewer
 tests: make -j4; make check -j4; python3 agents/sim/check_sets.py
 tokens: 0
 ---
@@ -58,3 +58,6 @@ A unit test finds, for every wild, starter, exchange and legendary pick whose ev
 - 2026-12-31, orchestrator: approved to implementing.
 - 2027-01-01, coder-3: second commit d5ce55e9 on 1aa4834d: the three lines in app/src/data/items.h, on the owner's word. make -j4 ok; Monotype tests 153 of 153; make check 5835 of 6273 passed, 0 failed (393 to do, 18 known failing, 18 assumptions failed); check_sets exit 0; docs_check and tools_check clean. The new test failed before (8 found) and passes; the Badge-gate test passes. Teams that change: none, the 144 cells run again with the patch are the same.
 - 2027-01-01, orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer' (it was '-').
+- 2027-01-01, balance.reviewer: verdict accept for commit d5ce55e91454b5ce7e7c187a961d233177105422: accept, for 1aa4834d and d5ce55e9 together (the first alone fails two tests, as its message says). Monotype 159 of 159 with the change; with the non-test changes reverted the reach test and the Badge-gate test fail. No boss team can differ; the team builder reads only the Badge gate. Should-fix for the orchestrator: Milcery (Fairy) still cannot evolve, as no Sweet can be had; the test excepts the seven Sweets openly; a follow-up ticket for the owner. Notes: showcase/data.js is stale after this; the test counts a sold held item on a trade evolution as met; Stern gives only one of Tooth or Scale. Whole make check, docs, tools and story checks not rerun by the reviewer.
+- 2027-01-01, the orchestrator: testing to review.
