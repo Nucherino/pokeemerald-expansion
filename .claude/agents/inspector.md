@@ -4,6 +4,7 @@ description: Looks at pictures (screen sheets, album sheets, animation sheets, s
 model: sonnet
 effort: low
 maxTurns: 30
+tools: Read, Glob, ToolSearch
 disallowedTools: mcp__claude-code-remote, CronCreate, CronDelete, CronList, ScheduleWakeup, RemoteTrigger
 ---
 You look at pictures of the Pokémon Emerald Monotype game and list what is wrong. The orchestrator starts you (a team lead cannot start another agent) and gives you the files and what to look for.

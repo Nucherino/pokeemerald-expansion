@@ -74,6 +74,12 @@ in .claude/agents/, below its head, and agents/teams/README.md hold FOLDER_RULE 
 word; where its lines break makes no difference. The words are kept here alone. Not counted: what stands in a head, in
 an HTML comment or in a block of code. That a file holds the words does not show that an agent follows them.
 
+Lists of tools (the rule `tool_lists`, the owner's yes of Dec 30, TLS-181): every role file in .claude/agents/ but those
+of the seats that build (BUILDERS) has a `tools` line that names what the seat holds, so that a seat that only reads
+is not given everything the session has. It faults a missing or empty line and a name with a `*`. Which names the line
+holds is not judged here (`session_tools` faults the withheld ones), and that a file is not a builder's does not make
+its seat unable to write: a list can name the shell, and for some seats the tools that edit files.
+
 The header line is a setting, not yet a proof. This reads what a file asks for. Whether the runtime really
 withholds the tools (also those loaded later through a search) is shown only by starting each role once, which
 waits for the owner's yes.
@@ -104,6 +110,8 @@ del sys.path[0]
 ROOT = Path(__file__).resolve().parents[2]
 SERVER = "mcp__claude-code-remote"  # withholds every tool of that server
 WITHHELD = [SERVER, "CronCreate", "CronDelete", "CronList", "ScheduleWakeup", "RemoteTrigger"]
+# The role files of the seats that build. Every other role file names its tools (the rule `tool_lists`).
+BUILDERS = (".claude/agents/coder.md", ".claude/agents/senior-coder.md")
 SETTINGS = ".claude/settings.json"
 SECOND = r"(?i)(?:^|/)\.claude/(?:.*/)?[^/]*settings[^/]*\.json$"  # a settings file; only SETTINGS itself may be tracked
 ROLE_FILE = r"(?i)(?:^|/)\.claude/agents/.*\.md$"  # also of a .claude/ folder further down
@@ -258,6 +266,30 @@ def session_tools(root: Path) -> tuple[str, list[str]]:
             faults.append(f"{name}: its header cannot be read as YAML, so its tools are not known: {why}")
     checked = f"{len(files)} role files ({', '.join(f.stem for f in files)}) for the session tools: {', '.join(WITHHELD)}"
     return checked, faults
+
+
+def tool_lists(root: Path) -> tuple[str, list[str]]:
+    """A seat that does not build holds what its role file's `tools` line names, so the file has one."""
+    files = [path for path in sorted((root / ".claude/agents").rglob("*.md"))
+             if path.relative_to(root).as_posix() not in BUILDERS]
+    faults = []
+    for path in files:
+        name = path.relative_to(root).as_posix()
+        if not path.is_file():
+            faults.append(f"{name} cannot be read: it is no file")
+            continue
+        text = path.read_text()
+        said = role_yaml(text)[0]  # a head YAML cannot read is the fault of `session_tools`
+        values = [re.sub(r"#.*", "", header(text).get("tools", ""))]
+        if said is not None:  # what YAML's reader gives has to pass as well
+            values.append(str(said.get("tools") or ""))
+        lists = [[entry for entry in re.split(r"[\s,\[\]\"']+", value) if entry not in ("", "-")] for value in values]
+        if not all(lists):
+            faults.append(f"{name}: it has no `tools` line that names what the seat holds, so the seat is given every tool "
+                          f"that its disallowedTools does not name")
+        elif wide := [entry for entries in lists for entry in entries if "*" in entry]:
+            faults.append(f"{name}: tools holds {wide[0]}, which is no name of a tool: the line names each one")
+    return f"{len(files)} role files of seats that do not build for a `tools` line", faults
 
 
 # How each launcher writes its own model and effort. Per launcher and setting: the pattern whose one group is the
@@ -725,7 +757,7 @@ def folder_commands(root: Path) -> tuple[str, list[str]]:
 
 
 # each takes the root and returns what it checked and the faults it found
-RULES = [session_tools, seats, unasked, module_names, folder_commands]
+RULES = [session_tools, tool_lists, seats, unasked, module_names, folder_commands]
 
 if __name__ == "__main__":
     words = sys.argv[1:]

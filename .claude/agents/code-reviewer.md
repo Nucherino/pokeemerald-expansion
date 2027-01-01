@@ -4,6 +4,7 @@ description: Reviews one change it did not build (give it the ticket's id or ids
 model: sonnet
 effort: medium
 maxTurns: 150
+tools: Read, Grep, Glob, Bash, Monitor, TaskStop, WebSearch, WebFetch, ToolSearch
 disallowedTools: mcp__claude-code-remote, CronCreate, CronDelete, CronList, ScheduleWakeup, RemoteTrigger
 ---
 You review a change to the Pokémon Emerald Monotype project that another agent or the orchestrator built. You did not build it. The orchestrator started you and decides what happens with your findings.

@@ -77,6 +77,69 @@ class CheckConfig(unittest.TestCase):
         self.assertIn("no role file found", done.stdout)
 
 
+class ToolLists(unittest.TestCase):
+    """The rule `tool_lists` (TLS-181): made-up role files and this repository's own."""
+    CHECKED = "role files of seats that do not build for a `tools` line"
+
+    def check(self, *header: str, file: str = "made-up.md") -> subprocess.CompletedProcess:
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / ".claude/agents" / file
+            path.parent.mkdir(parents=True)
+            path.write_text("\n".join(["---", "name: made-up", *header, "---", "tools: Read", ""]))
+            done = run(folder, "--only", "tool_lists")
+        self.assertEqual(done.stderr, "")
+        return done
+
+    def test_the_repository(self) -> None:
+        done = run("--only", "tool_lists")
+        self.assertEqual((done.returncode, done.stdout), (0, f"checked 7 {self.CHECKED}: 0 faults\n"), done.stderr)
+
+    def test_a_file_with_a_list(self) -> None:
+        for tools in (["tools: Read, Bash"], ["tools: [Read, \"Bash\"]"], ["tools:", "  - Read", "  - Bash"],
+                      ["tools: Read  # the pictures"]):
+            with self.subTest(tools):
+                done = self.check(*tools)
+                self.assertEqual(done.returncode, 0, done.stdout)
+
+    def test_no_list(self) -> None:
+        """A line below the head does not count, and every made-up file here has one."""
+        for tools in ([], ["tools:"], ["tools: []"], ["tools: ''"], ["tools: # none yet"], ["Tools: Read"]):
+            for file in ("made-up.md", "more/coder.md"):
+                with self.subTest(tools=tools, file=file):
+                    done = self.check(*tools, file=file)
+                    self.assertEqual(done.returncode, 1, done.stdout)
+                    self.assertIn(f".claude/agents/{file}: it has no `tools` line", done.stdout)
+
+    def test_every_tool_is_no_list(self) -> None:
+        for tools in ("tools: '*'", "tools: Read, mcp__*", "tools: [mcp__gba__*]"):
+            with self.subTest(tools):
+                done = self.check(tools)
+                self.assertEqual(done.returncode, 1, done.stdout)
+                self.assertIn("which is no name of a tool", done.stdout)
+
+    def test_a_seat_that_builds_needs_none(self) -> None:
+        for file in ("coder.md", "senior-coder.md"):
+            with self.subTest(file):
+                done = self.check(file=file)
+                self.assertEqual((done.returncode, done.stdout), (0, f"checked 0 {self.CHECKED}: 0 faults\n"))
+
+    def test_what_the_repositorys_seats_hold(self) -> None:
+        """No list holds a tool that sends, publishes or starts an agent; two seats write files, by name; the seats that
+        research hold the web (the ticket's log of Dec 31), and each holds the tool search the seat probe asks with."""
+        lists = {path.stem: {name.strip() for name in line.removeprefix("tools:").split(",")}
+                 for path in (REPO / ".claude/agents").glob("*.md")
+                 for line in path.read_text().split("\n---\n")[0].split("\n") if line.startswith("tools:")}
+        known = {"Read", "Grep", "Glob", "Bash", "Edit", "Write", "Monitor", "TaskStop", "WebSearch", "WebFetch", "ToolSearch"}
+        for role, tools in lists.items():
+            with self.subTest(role):
+                self.assertLessEqual(tools, known)
+                self.assertIn("ToolSearch", tools)
+        self.assertEqual({role for role, tools in lists.items() if tools & {"Edit", "Write"}}, {"artist", "doc-keeper"})
+        self.assertEqual({role for role, tools in lists.items() if {"WebSearch", "WebFetch"} <= tools},
+                         {"analyst", "artist", "code-reviewer", "doc-keeper", "qa-release", "team-lead"})
+        self.assertNotIn("Bash", lists["inspector"])
+
+
 class Unasked(unittest.TestCase):
     """The rule `unasked`: on this repository's own settings and on made-up ones."""
     PLAY = ["Bash(agents/players/fleet.sh play *)", "Bash(agents/players/fleet.sh play:*)"]

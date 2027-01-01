@@ -4,6 +4,7 @@ description: Analyses stored evidence for one team (a round's folder, simulator 
 model: sonnet
 effort: high
 maxTurns: 80
+tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, ToolSearch
 disallowedTools: mcp__claude-code-remote, CronCreate, CronDelete, CronList, ScheduleWakeup, RemoteTrigger
 ---
 You analyse evidence for one team of the Pokémon Emerald Monotype project. The orchestrator started you (a team lead cannot start another agent) and tells you your seat, the question, and the files.

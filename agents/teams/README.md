@@ -74,14 +74,25 @@ named, is low in `playthrough.py` and high in `batch.sh`. For `playthrough.py`, 
 `batch.sh` it says the seat's own model, which `check_config.py` wants there and which never reaches the launcher.
 Rounds are started through `batch.sh`.
 
+**What a role file gives its seat.** A seat that does not build (every role file but `coder` and `senior-coder`) names
+its tools on the `tools` line of its role file (the owner's yes of Dec 30), and is to be given no other: none that
+sends a message, publishes or starts an agent, none of a connector and none of the repository's `gba` server. Only
+`artist` and `doc-keeper` have the tools that edit files, and the inspector has no shell. A shell can write, so the
+list narrows what a reviewer, QA, an analyst or a lead holds and does not make it unable to change a file.
+`check_config.py` fails when such a file has no `tools` line or names tools with a `*`. The probe below was made
+before the lists, so it does not show what a seat is offered with one.
+
 Claude Code watches `.claude/agents/` while a session runs: a role file that is added or changed there counts from the
 next start of an agent on, with no restart (its documentation, `code.claude.com/docs/en/sub-agents`, read on Dec 31,
 2026; and seen that day: a session that had begun before `analyst.md` and `artist.md` existed started both by their
-names). The exception it names is a folder added with `--add-dir`, which is not watched. Where a role file is not
-there or does not load, start a general-purpose agent with the file's text as its brief and the seat's model and
-effort. Such an agent is not held by the role file's header: it is offered the tools that start cloud
-sessions and scheduled tasks, which every role file withholds
-(`python3 agents/orchestrator/check_config.py`). Only the orchestrator starts those; say so in the brief.
+names). The exception it names is a folder added with `--add-dir`, which is not watched. It did not hold once: on Jan 1,
+2027, in a cloud session begun before `code-reviewer.md` got its `tools` line, a reviewer started after the change was
+still offered tools outside the line, and the session had not listed its agents again. The cause was not established. So
+what a changed header gives its seat is checked from a session begun after the change. Where a role file is not there or
+does not load, start a general-purpose agent with the file's text as its brief and the seat's model and effort. Such an
+agent is not held by the role file's header: it has no list of tools, and it is offered the tools that start cloud
+sessions and scheduled tasks, which every role file withholds (`python3 agents/orchestrator/check_config.py`). Only the
+orchestrator starts those; say so in the brief.
 
 **What an agent can really do.** Three things, each measured on Dec 29.
 - No agent the orchestrator starts has the tool that starts another agent of the session, so the orchestrator starts
@@ -94,7 +105,7 @@ sessions and scheduled tasks, which every role file withholds
   ([the probe's result](../results/audit-dec30/probe/README.md)).
   Not measured: what a seat is offered in another kind of session, or after the runtime changes. An agent started
   without a role file, such as a reviewer in a workflow or the general-purpose agent above, is offered them.
-- Every agent but a player and an interviewer (below) has a shell, and a shell can run any command on the machine:
+- Every agent but a player, an interviewer (below) and the inspector (above) has a shell, and a shell can run any command on the machine:
   the emulator, the `claude` program itself, and the players' launcher, which starts paid sessions. The project's settings (`.claude/settings.json`) let
   no command run without a question (the owner's yes of Dec 30; until then they let `agents/players/fleet.sh play` run
   so, for the fleet's machines). That rule does not reach a machine's own `settings.local.json` in `.claude/`, a
