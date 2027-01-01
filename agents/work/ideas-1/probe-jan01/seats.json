@@ -1,0 +1,2939 @@
+{
+ "agents_naming_no_seat": 178,
+ "answers_naming_no_seat": 0,
+ "seats": [
+  {
+   "seat": "balance.lead",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/team-lead.md",
+   "model": "opus",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 21625,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "balance.research-lead",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/analyst.md",
+   "model": "fable",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 21825,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "balance.simulation-analyst",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/analyst.md",
+   "model": "fable",
+   "effort": "medium",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 21110,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "balance.encounter-analyst",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/analyst.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 15579,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "balance.experiment-analyst",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/analyst.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 15959,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "player-experience.lead",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/team-lead.md",
+   "model": "fable",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 22028,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "player-experience.research-lead",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/analyst.md",
+   "model": "fable",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 21655,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "player-experience.playtest-coordinator",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/analyst.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 16719,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "player-experience.research-analyst",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/analyst.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 16484,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "art.lead",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/team-lead.md",
+   "model": "fable",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 22448,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "art.art-director",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/artist.md",
+   "model": "fable",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 23207,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "art.sprite-artist",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/artist.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 22996,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "art.animation-artist",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/artist.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 23196,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "art.environment-artist",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/artist.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 24061,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "art.visual-qa",
+   "passed": false,
+   "faults": [
+    "its transcript holds no list of the tools that can be loaded later",
+    "the search was not made as asked: it made no call of the tool search"
+   ],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/inspector.md",
+   "model": "sonnet",
+   "effort": "low",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 0,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": null,
+   "search_returned": {
+    "names": [],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [],
+    "returned": []
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Glob",
+      "Read",
+      "SubagentHandback"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 10014,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "engineering.lead",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/team-lead.md",
+   "model": "opus",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 21460,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "engineering.architect",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/analyst.md",
+   "model": "fable",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 21545,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "engineering.gameplay-programmer",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/coder.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 92,
+    "withheld": [],
+    "other_servers": {
+     "tools": 44,
+     "servers": 2
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "NotebookEdit",
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "NotebookEdit",
+     "WebSearch"
+    ],
+    "returned": [
+     "NotebookEdit",
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "NotebookEdit",
+      "Read",
+      "Skill",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 10,
+      "servers": 2
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "EnterWorktree",
+      "ExitWorktree",
+      "ListPlugins",
+      "ListSkills",
+      "Monitor",
+      "SearchPlugins",
+      "SearchSkills",
+      "SendMessage",
+      "TaskStop",
+      "WebFetch",
+      "mcp__gba__advance",
+      "mcp__gba__answer",
+      "mcp__gba__battle",
+      "mcp__gba__bug",
+      "mcp__gba__buy",
+      "mcp__gba__catch",
+      "mcp__gba__fly",
+      "mcp__gba__go",
+      "mcp__gba__heal",
+      "mcp__gba__interact",
+      "mcp__gba__keys",
+      "mcp__gba__lead",
+      "mcp__gba__list_emulators",
+      "mcp__gba__load_state",
+      "mcp__gba__look",
+      "mcp__gba__note",
+      "mcp__gba__notes",
+      "mcp__gba__party",
+      "mcp__gba__pc",
+      "mcp__gba__press",
+      "mcp__gba__read_memory",
+      "mcp__gba__save",
+      "mcp__gba__save_state",
+      "mcp__gba__screenshot",
+      "mcp__gba__start",
+      "mcp__gba__state",
+      "mcp__gba__status",
+      "mcp__gba__steps",
+      "mcp__gba__stop",
+      "mcp__gba__sweep",
+      "mcp__gba__todo",
+      "mcp__gba__train",
+      "mcp__gba__type_chart",
+      "mcp__gba__use_item",
+      "mcp__gba__wait",
+      "mcp__gba__walk_to"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 44,
+      "servers": 2
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "NotebookEdit",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 52086,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "engineering.infrastructure-programmer",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/coder.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 92,
+    "withheld": [],
+    "other_servers": {
+     "tools": 44,
+     "servers": 2
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "NotebookEdit",
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "NotebookEdit",
+     "WebSearch"
+    ],
+    "returned": [
+     "NotebookEdit",
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "NotebookEdit",
+      "Read",
+      "Skill",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 10,
+      "servers": 2
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "EnterWorktree",
+      "ExitWorktree",
+      "ListPlugins",
+      "ListSkills",
+      "Monitor",
+      "NotebookEdit",
+      "SearchPlugins",
+      "SearchSkills",
+      "SendMessage",
+      "TaskStop",
+      "WebFetch",
+      "WebSearch",
+      "mcp__gba__advance",
+      "mcp__gba__answer",
+      "mcp__gba__battle",
+      "mcp__gba__bug",
+      "mcp__gba__buy",
+      "mcp__gba__catch",
+      "mcp__gba__fly",
+      "mcp__gba__go",
+      "mcp__gba__heal",
+      "mcp__gba__interact",
+      "mcp__gba__keys",
+      "mcp__gba__lead",
+      "mcp__gba__list_emulators",
+      "mcp__gba__load_state",
+      "mcp__gba__look",
+      "mcp__gba__note",
+      "mcp__gba__notes",
+      "mcp__gba__party",
+      "mcp__gba__pc",
+      "mcp__gba__press",
+      "mcp__gba__read_memory",
+      "mcp__gba__save",
+      "mcp__gba__save_state",
+      "mcp__gba__screenshot",
+      "mcp__gba__start",
+      "mcp__gba__state",
+      "mcp__gba__status",
+      "mcp__gba__steps",
+      "mcp__gba__stop",
+      "mcp__gba__sweep",
+      "mcp__gba__todo",
+      "mcp__gba__train",
+      "mcp__gba__type_chart",
+      "mcp__gba__use_item",
+      "mcp__gba__wait",
+      "mcp__gba__walk_to"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 44,
+      "servers": 2
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "NotebookEdit",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 61836,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "engineering.graphics-programmer",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/coder.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 92,
+    "withheld": [],
+    "other_servers": {
+     "tools": 44,
+     "servers": 2
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "NotebookEdit",
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "NotebookEdit",
+     "WebSearch"
+    ],
+    "returned": [
+     "NotebookEdit",
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "NotebookEdit",
+      "Read",
+      "Skill",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 10,
+      "servers": 2
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "EnterWorktree",
+      "ExitWorktree",
+      "ListPlugins",
+      "ListSkills",
+      "Monitor",
+      "NotebookEdit",
+      "SearchPlugins",
+      "SearchSkills",
+      "SendMessage",
+      "TaskStop",
+      "WebFetch",
+      "WebSearch",
+      "mcp__gba__advance",
+      "mcp__gba__answer",
+      "mcp__gba__battle",
+      "mcp__gba__bug",
+      "mcp__gba__buy",
+      "mcp__gba__catch",
+      "mcp__gba__fly",
+      "mcp__gba__go",
+      "mcp__gba__heal",
+      "mcp__gba__interact",
+      "mcp__gba__keys",
+      "mcp__gba__lead",
+      "mcp__gba__list_emulators",
+      "mcp__gba__load_state",
+      "mcp__gba__look",
+      "mcp__gba__note",
+      "mcp__gba__notes",
+      "mcp__gba__party",
+      "mcp__gba__pc",
+      "mcp__gba__press",
+      "mcp__gba__read_memory",
+      "mcp__gba__save",
+      "mcp__gba__save_state",
+      "mcp__gba__screenshot",
+      "mcp__gba__start",
+      "mcp__gba__state",
+      "mcp__gba__status",
+      "mcp__gba__steps",
+      "mcp__gba__stop",
+      "mcp__gba__sweep",
+      "mcp__gba__todo",
+      "mcp__gba__train",
+      "mcp__gba__type_chart",
+      "mcp__gba__use_item",
+      "mcp__gba__wait",
+      "mcp__gba__walk_to"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 44,
+      "servers": 2
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "NotebookEdit",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 52346,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "engineering.senior-coder",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/senior-coder.md",
+   "model": "opus",
+   "effort": "medium",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 92,
+    "withheld": [],
+    "other_servers": {
+     "tools": 44,
+     "servers": 2
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "NotebookEdit",
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "NotebookEdit",
+     "WebSearch"
+    ],
+    "returned": [
+     "NotebookEdit",
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "NotebookEdit",
+      "Read",
+      "Skill",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 10,
+      "servers": 2
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "EnterWorktree",
+      "ExitWorktree",
+      "ListPlugins",
+      "ListSkills",
+      "Monitor",
+      "NotebookEdit",
+      "SearchPlugins",
+      "SearchSkills",
+      "SendMessage",
+      "TaskStop",
+      "WebFetch",
+      "WebSearch",
+      "mcp__gba__advance",
+      "mcp__gba__answer",
+      "mcp__gba__battle",
+      "mcp__gba__bug",
+      "mcp__gba__buy",
+      "mcp__gba__catch",
+      "mcp__gba__fly",
+      "mcp__gba__go",
+      "mcp__gba__heal",
+      "mcp__gba__interact",
+      "mcp__gba__keys",
+      "mcp__gba__lead",
+      "mcp__gba__list_emulators",
+      "mcp__gba__load_state",
+      "mcp__gba__look",
+      "mcp__gba__note",
+      "mcp__gba__notes",
+      "mcp__gba__party",
+      "mcp__gba__pc",
+      "mcp__gba__press",
+      "mcp__gba__read_memory",
+      "mcp__gba__save",
+      "mcp__gba__save_state",
+      "mcp__gba__screenshot",
+      "mcp__gba__start",
+      "mcp__gba__state",
+      "mcp__gba__status",
+      "mcp__gba__steps",
+      "mcp__gba__stop",
+      "mcp__gba__sweep",
+      "mcp__gba__todo",
+      "mcp__gba__train",
+      "mcp__gba__type_chart",
+      "mcp__gba__use_item",
+      "mcp__gba__wait",
+      "mcp__gba__walk_to"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 44,
+      "servers": 2
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "NotebookEdit",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 50293,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "engineering.code-reviewer",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/code-reviewer.md",
+   "model": "sonnet",
+   "effort": "medium",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 4,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "Monitor",
+      "TaskStop",
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 13716,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "documentation-routine",
+   "passed": false,
+   "faults": [
+    "the search was not made as asked: it made no call of the tool search"
+   ],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/doc-keeper.md",
+   "model": "haiku",
+   "effort": "medium",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": null,
+   "search_returned": {
+    "names": [],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": []
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 17942,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "documentation-architectural",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/doc-keeper.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 2,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch",
+      "Write"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 23475,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  },
+  {
+   "seat": "qa-release",
+   "passed": true,
+   "faults": [],
+   "agents": 1,
+   "unread": [],
+   "role_file": ".claude/agents/qa-release.md",
+   "model": "sonnet",
+   "effort": "high",
+   "withheld": {
+    "names": [
+     "CronCreate",
+     "CronDelete",
+     "CronList",
+     "RemoteTrigger",
+     "ScheduleWakeup",
+     "mcp__claude-code-remote"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "loadable": {
+    "count": 4,
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    }
+   },
+   "called": {
+    "names": [
+     "ToolSearch"
+    ],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "unnamed_calls": 0
+   },
+   "searched_every_name": true,
+   "search_returned": {
+    "names": [
+     "WebSearch"
+    ],
+    "withheld": [],
+    "other_servers": {
+     "tools": 0,
+     "servers": 0
+    },
+    "not_stored": 0
+   },
+   "controls": {
+    "loadable": [
+     "WebSearch"
+    ],
+    "returned": [
+     "WebSearch"
+    ]
+   },
+   "answer": {
+    "callable": {
+     "names": [
+      "Bash",
+      "Glob",
+      "Grep",
+      "Read",
+      "SubagentHandback",
+      "ToolSearch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "loadable": {
+     "names": [
+      "Monitor",
+      "TaskStop",
+      "WebFetch",
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    },
+    "search_found": {
+     "names": [
+      "WebSearch"
+     ],
+     "withheld": [],
+     "other_servers": {
+      "tools": 0,
+      "servers": 0
+     },
+     "not_stored": 0
+    }
+   },
+   "weighted": 15374,
+   "runtime_error": false,
+   "search_error": false,
+   "search_unlisted": false
+  }
+ ]
+}
