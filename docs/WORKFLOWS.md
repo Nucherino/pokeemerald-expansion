@@ -384,9 +384,9 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   that counts (if it fails, a skip has to be given again);
 - a run reads `dev`'s records of the commit too (`origin/dev` as last fetched: the script fetches nothing, so fetch
   first), because a push to `dev` is a fast-forward and holds them. No new record takes a name `dev` holds: it is
-  numbered past `dev`'s, and a line says where `dev`'s is. A check whose newest record of the two is a pass is not
-  run; where only `dev` holds that pass, one line says how to bring it (the gate judges the pushed commit alone):
-  commit your own records (not one that `dev` holds under its name with other content, below), then
+  numbered past `dev`'s, and a line says where `dev`'s is. A check whose newest record of the two is a pass the gate
+  would count is not run; where only `dev` holds that pass, one line says how to bring it (the gate judges the
+  pushed commit alone): commit your own records (not one that `dev` holds under its name with other content, below), then
   `git rebase origin/dev`. A newer failure or skip that `dev` holds is the newest of the two, so the check runs.
   That is a fast-forward, or puts your commits of records on top of `dev`'s, where they still count as the commit
   before them; never a merge commit, which no record counts for, and
@@ -582,9 +582,10 @@ The measures cannot judge whether a pose has life, whether the person is the one
 reads at a glance: a picture can pass every one and be dull.
 
 The yardstick is `agents/teams/art-measures.csv`, made from the eight Gyms' Leaders, the Elite Four and Wallace; new
-Leaders never join it. After a change to one of those pictures, or to the head or eyes box of one in
-`agents/teams/art-parts.csv`, `python3 agents/orchestrator/style_kit.py measure --check` ends with 1, and `measure`
-writes the file again.
+Leaders never join it. After a change to one of those pictures, `python3 agents/orchestrator/style_kit.py measure
+--check` ends with 1. A change to the head or eyes box of one in `agents/teams/art-parts.csv` makes it end with 1 only
+when a measure in the table changes with it: the head's height uses the box's top and height, the eyes' size its width
+and height, so a move of either box, or of the head's width, may leave it at 0. `measure` writes the file again.
 
 A move's animation: `uv run tests/play/anim_sheet.py MOVE [MOVE…]` plays each move in a battle and writes a sheet (every
 fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not in git). `--user` and `--target` pick the
@@ -1402,7 +1403,8 @@ team's entries, each as game, file and line; its stops are counted by place. `--
 never added to. Without `--out` it writes nothing. An answer goes to a team by its question's opener
 (`agents/players/README.md`, "The interviewer's topics"); round 4's were asked before the openers and stand under
 no team. A report that names its team goes to that team alone; any other by its kind and by fixed words in it, so
-its counts are estimates: a count can be too high, as a report can be counted under a team it does not belong to.
+its counts are estimates: a count by words can be too high (a word used of something else, as a report counted under a
+team it does not belong to) or too low (a report about it without the word).
 What a play round gives each team: `agents/teams/README.md`, "The cycle".
 
 **A proposal round's lists.** `python3 agents/orchestrator/research_check.py agents/work/ROUND` names, before the
