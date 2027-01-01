@@ -1,0 +1,88 @@
+{
+ "ticket": "BAL-039",
+ "slot": 3,
+ "from": "03a4c40b792f09fbdc155ec9bb26ac4b7d87e9ff",
+ "commit": "f1aff11110c967c98711a62e35071115954e4d54",
+ "summary": "Nine lines have their new second type on every stage, with two level-up attacks of it each. Watchog and Gumshoos total 450. The ticket's kinds are in the wild picks of Fighting, Steel, Ice, Dark and Fairy.\nexchange.h and gym_tms.h are the full output of their scripts. gym_advice.h takes only the four rows this ticket changes (Steel, Dark and Fairy before Juan, Fairy before Tate & Liza): a full rerun also changes about 35 rows that were already out of date at FROM, and then monotype_mentor_text.py stops with an AssertionError, because Oldale's hand-written Ice and Dragon boxes no longer match. Whoever joins the batch should compare the same way, or settle both together.\nTwo new tests in tests/unit/monotype/wild.c fail without the change. One base AI test used Panpour as a plain Water type; it now uses Psyduck with Damp.\nUnsure, for the owner or the join:\n- The ticket gives the total of 450 but not the spread: I chose +5 on each stat (Gumshoos +7 HP). Totem Gumshoos got the same, so the two forms stay alike.\n- Finneon, red-striped Basculin and Alomomola are picked for water only (surfing and fishing), my reading for fish.\n- Fighting's TM after a loss to Juan becomes Energy Ball instead of Close Combat, which drops to a spare. It follows from the script's rule, but players will notice it.\n- Hisuian Sliggoo opens at Badge 6 instead of 5 in Steel's exchange, following its new stretch.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "the ROM builds on the commit"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype:\"",
+   "exit_code": 0,
+   "result": "143 passed of 143"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/wild.c\" with app/src of FROM",
+   "exit_code": 2,
+   "result": "expected failure: both new tests FAIL without the change, 11 of 13 pass"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_switching.c\"",
+   "exit_code": 0,
+   "result": "144 passed of 145, 1 KNOWN_FAILING (the base project's own)"
+  },
+  {
+   "command": "the 16 base test files that name a retyped species (each test file alone, on a private copy of the test ROM)",
+   "exit_code": 0,
+   "result": "all exit 0; ai_doubles 58 of 64 passed with 1 ASSUMPTIONS_FAILED about Charizard, not compared with FROM by me"
+  },
+  {
+   "command": "uv run tests/play/smoke.py",
+   "exit_code": 0,
+   "result": "55/55 passed"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4 --scenes mx FIGHTING STEEL ICE DARK FAIRY",
+   "exit_code": 0,
+   "result": "5/5 types clean"
+  },
+  {
+   "command": "monotype_exchange.py and monotype_gym_tms.py, run again on the commit",
+   "exit_code": 0,
+   "result": "no difference from the committed files"
+  },
+  {
+   "command": "monotype_mentor_text.py",
+   "exit_code": 0,
+   "result": "runs through on the commit"
+  },
+  {
+   "command": "family count with a scratch copy of the study's counter",
+   "exit_code": 0,
+   "result": "Fighting 52, Dark 52, Fairy 48, Steel 42, Ice 40; mean 40.00"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "f1aff11110c967c98711a62e35071115954e4d54",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "gym_tms.h: Fighting's TM after a loss to Juan goes from Close Combat (77% of kinds learn it) to Energy Ball (17%); Close Combat is now the fifth choice, Earthquake and Stone Edge leave the list. The script's rule takes a super effective TM once a sixth of the kinds learn it. Changing the rule is the owner's decision. Dark's last spare before Juan goes from Sludge Bomb to Swift. Neither is in docs/DESIGN.md; read this difference again at the join.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "showcase/data.js holds species types and is outside the ticket's paths: run showcase/showcase_data.py after the join.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/DESIGN.md: the reviewer found no script for the average of 40 families (lowest 30, Dragon) and could not check it. I counted it with a scratch copy of the study's counter. Recount at the join, the other tickets change it.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's simulator runs for Normal and Grass are still open and need the owner's dated yes; the rival's and Wally's teams draw from the changed lists and are not measured.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The simulator runs for Normal and Grass in the ticket's last acceptance line (they need the owner's dated yes). Balance of the stat spread and move levels not measured. The new wild kinds were not met by hand and no picture was looked at. The showcase was not regenerated.\nI did not run the whole make check or the full story check myself. The reviewer reports running both on this commit: make check 5846 passed, 0 failed, with the same 18 assumption failures as FROM; story check 18/18 types clean.",
+ "minutes": 148
+}
