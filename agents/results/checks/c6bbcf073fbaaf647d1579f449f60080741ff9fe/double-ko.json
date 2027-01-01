@@ -1,0 +1,26 @@
+{
+ "check": "double-ko",
+ "commit": "c6bbcf073fbaaf647d1579f449f60080741ff9fe",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/check_double_ko.py"
+ ],
+ "kind": "story-check",
+ "exit_code": 0,
+ "started": "2027-01-01T10:42:17Z",
+ "ended": "2027-01-01T10:42:34Z",
+ "seconds": 17.1,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "ok: the battle went on after the knock-out, 3 of 3 times"
+ ],
+ "last_lines": [
+  "warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.",
+  "Installed 29 packages in 7ms",
+  "ok: the battle went on after the knock-out, 3 of 3 times"
+ ]
+}

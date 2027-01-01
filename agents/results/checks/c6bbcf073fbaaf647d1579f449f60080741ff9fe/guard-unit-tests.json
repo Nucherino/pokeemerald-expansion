@@ -1,0 +1,26 @@
+{
+ "guard": "unit-tests",
+ "commit": "c6bbcf073fbaaf647d1579f449f60080741ff9fe",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "With my own parser I found 162 tests before and after with identical bodies as a multiset (28 sampled across all 14 files), the only other changes being 13 helpers made static inline, sGameTrainers made global, headers and the include guard, and the Makefile builds the subfolder.",
+ "paths": [
+  "tests/unit/monotype.c",
+  "tests/unit/monotype/boss_talk.c",
+  "tests/unit/monotype/bosses.c",
+  "tests/unit/monotype/exchange.c",
+  "tests/unit/monotype/feel.c",
+  "tests/unit/monotype/mentor.c",
+  "tests/unit/monotype/monotype_test.h",
+  "tests/unit/monotype/quests.c",
+  "tests/unit/monotype/rules.c",
+  "tests/unit/monotype/screens.c",
+  "tests/unit/monotype/shops.c",
+  "tests/unit/monotype/sim.c",
+  "tests/unit/monotype/sim_levers.c",
+  "tests/unit/monotype/story.c",
+  "tests/unit/monotype/trials.c",
+  "tests/unit/monotype/wild.c"
+ ],
+ "recorded": "2027-01-01T10:18:44Z"
+}

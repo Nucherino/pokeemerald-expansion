@@ -1,0 +1,12 @@
+{
+ "guard": "gate",
+ "commit": "c6bbcf073fbaaf647d1579f449f60080741ff9fe",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read the diffs of .githooks/pre-push and pre_push.py and found that a checkout that is not a builder's machine is asked exactly what it was before, while a builder's machine can now only fast-forward its own branch.",
+ "paths": [
+  ".githooks/pre-push",
+  "agents/orchestrator/pre_push.py"
+ ],
+ "recorded": "2027-01-01T10:18:44Z"
+}

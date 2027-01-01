@@ -1,0 +1,26 @@
+{
+ "check": "harness",
+ "commit": "c6bbcf073fbaaf647d1579f449f60080741ff9fe",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/check_harness.py"
+ ],
+ "kind": "story-check",
+ "exit_code": 0,
+ "started": "2027-01-01T10:42:07Z",
+ "ended": "2027-01-01T10:42:17Z",
+ "seconds": 9.8,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "ok: path, untilany, watch (9 events), autostate, a snapshot in the middle of a save"
+ ],
+ "last_lines": [
+  "warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.",
+  "Installed 29 packages in 9ms",
+  "ok: path, untilany, watch (9 events), autostate, a snapshot in the middle of a save"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "guard": "test-folders",
+ "commit": "c6bbcf073fbaaf647d1579f449f60080741ff9fe",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read the new test_build_parts.py and the diffs of the four edited test files and found no test or assertion removed or loosened.",
+ "paths": [
+  "agents/orchestrator/tests/test_build_parts.py",
+  "agents/orchestrator/tests/test_gate_parts.py",
+  "agents/orchestrator/tests/test_locks.py",
+  "agents/orchestrator/tests/test_reference.py",
+  "agents/orchestrator/tests/test_run_job.py"
+ ],
+ "recorded": "2027-01-01T10:18:44Z"
+}
