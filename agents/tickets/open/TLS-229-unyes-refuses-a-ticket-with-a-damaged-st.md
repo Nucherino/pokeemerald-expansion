@@ -3,7 +3,7 @@ id: TLS-229
 team: tools
 owner_team: engineering
 title: `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the code review of TLS-180 at `efb5bdb2` (Dec 30), two notes: on a tic
 depends_on: TLS-180
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/ticket-states.md
 assignee: coder-28
-reviewer: -
+reviewer: tools.reviewer-13
 tests: cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference; python3 agents/tickets/ticket.py check; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -48,3 +48,8 @@ No refusal of the tool is taken away.
 - 2026-12-31, orchestrator: For this ticket's builder, from QA of TLS-180 (Dec 31, at 3674d175): the refusal of `unyes` for a ticket in implementing, testing or review names 'move ID implementing, then move ID approved'; for a ticket in review whose path another ticket is building, 'move ID implementing' is itself refused (they share a path), so its yes cannot be taken back until the other has left. Cover the state review as well as a ticket held from implementing: the line says what can be done then, and docs/ops/how-to/14-escalate-owner-gated-work.md, Rollback, names the exception (the writer's).
 - 2027-01-01, the orchestrator: assignee set to 'coder-28' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-28: Built on a machine of its own (branch claude/build-slot-5, ac290017, 10 minutes): unyes refuses, in one line, a status the tool does not know (it was a traceback) and names the file and the states to write; where the way back is closed by another ticket building a shared path, the line names that ticket and the steps to take. 5 of 5 checks. Not fixed: older edges of unyes the report lists (a held ticket with an unknown resume; a held review ticket with verdicts and no holder; a reviewer's name with a space).
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-13' (it was '-').
+- 2027-01-01, tools.reviewer-13: verdict accept for commit ac290017456664ab69070e5303e970fd26b5aa5f: The machine's reviewer: accept after 1 fix round (for a held review ticket with a verdict the new line named a move without --commit; fixed).
+- 2027-01-01, the orchestrator: testing to review.

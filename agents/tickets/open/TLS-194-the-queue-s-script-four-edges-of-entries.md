@@ -13,7 +13,7 @@ seen: 2
 found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-183, TLS-175 and TLS-182, and by the second landing
 evidence: the build and the review of TLS-182, Dec 30, at `1a3bf628` (the notes are on the Log of TLS-148); the build of TLS-148 at `225fbb5e` left all four, as its report says
 depends_on: -
-paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py
+paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, tests/tools_check.py
 assignee: coder-22
 reviewer: tools.reviewer-8
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
@@ -74,3 +74,4 @@ reason.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, orchestrator: verdict fix for commit 107b5754fa597a998920f16e02b1ebb08fe9bacc: After the merge of four tool works into the session branch, python3 tests/tools_check.py fails in one test (Fleet, 'play an entry as authorize writes it'): scheduler.py authorize now refuses the test's stand-in settings with 'agents/config/resources.yaml: priorities is not a list of names'. Seen by the builder of TLS-161 on its machine and by the orchestrator here (264 tests, 1 failure). Back to a builder as a second try; tests/tools_check.py joins the paths so that the cause can be put right where it lies.
 - 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py' (it was 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py').
+- 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, tests/tools_check.py' (it was 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py').

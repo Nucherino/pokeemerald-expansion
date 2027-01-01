@@ -3,7 +3,7 @@ id: TLS-161
 team: tools
 owner_team: art
 title: A check redraws each generated screen and compares it with the file in the game
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/leads.json, art: ART-F3 and ART-O2 (c
 depends_on: -
 paths: tests/gfx_check.py, tests/tools_check.py, agents/config/test-routing.yaml, tests/README.md
 assignee: coder-26
-reviewer: -
+reviewer: tools.reviewer-12
 tests: python3 tests/gfx_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -46,3 +46,7 @@ lists such files, and none is "repaired" by the ticket.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
 - 2027-01-01, the orchestrator: assignee set to 'coder-26' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-26: Built on a machine of its own (branch claude/build-slot-3, 32fd2bb4, 29 minutes): the new tests/gfx_check.py runs each of the 12 picture generators on a scratch copy and names each file of the game that differs from what its script wrote; nothing under app/ is written; tools_check.py runs it on made-up generators and on the game; the routing table asks for the check tools for a generator or a drawn folder, with no new check name. First run on the repository: 85 files, none differs. At the landing: python3 agents/orchestrator/reference.py (one line of docs/ops/reference/push-gate-checks.md; test_reference fails until then). Not fixed: in a shallow clone the check ends as not run; without Pillow tools_check.py fails on this part; docs/WORKFLOWS.md does not list the script.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-12' (it was '-').
+- 2027-01-01, tools.reviewer-12: verdict fix for commit 32fd2bb45542be9cb629785c097a0de65b66d4fe: The machine's reviewer: fix, with no must-fix: it asks for tests/gfx_check.py in the guard check-scripts and in the rule that lists tests/tools_check.py. Both change the push gate's table and are the owner's to allow; the builder ran no fix round.
