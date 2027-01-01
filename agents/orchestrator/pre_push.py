@@ -80,6 +80,10 @@ of several pushes to `dev` needs its checks run once more for the whole of it (`
 records pushed to `dev`, before it goes to `master`. A build that was left out leaves no ROM to tie a play check
 to: the play checks then need a second party's word too.
 
+A builder's machine (its slot is in git's settings, `git config monotype.buildSlot N`, or a branch named
+claude/build-slot-N is checked out) pushes claude/build-slot-N and nothing else, whatever records a commit holds: there
+the hook asks about every push, and --gate refuses each other ref, a deletion and a push that is no fast-forward.
+
 What this is, and is not: a hook on this machine that keeps an unchecked change from being pushed by mistake. It
 is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook installed
 (`git config core.hooksPath .githooks`), a record written by hand in the right form, or a commit that changes this
@@ -111,6 +115,8 @@ ZEROS = "0" * 40
 # Python's -m: alone, with its module attached, or after other one-letter options; and uv's --module
 MODULE = re.compile(r"-[bBdEhiIOPqRsSuvVx]*m(.*)|--module(?:=(.*))?")
 KEPT_LINES = 20
+BUILD_SLOT = "monotype.buildSlot"  # in git's settings of a builder's machine: its slot (agents/orchestrator/BUILDER.md, step 1)
+BUILD_BRANCH = re.compile(r"claude/build-slot-([1-9][0-9]?)")
 INSTALL = "git config core.hooksPath .githooks"  # the line of agents/mcp/cloud_setup.sh too
 NO_HOOK = f"The hook is NOT installed in this checkout, so a push to dev or master from here is not checked. Install it: {INSTALL}"
 AGAIN = r"\.run-([2-9]|[1-9][0-9]+)"  # in a record's name, after one that the branch's history holds
@@ -132,7 +138,8 @@ class Problem(str):
     record's name fits no part), part-sizes (parts of more than one N), skip (left out as it may not be), failed,
     not-passed (another state than passed and failed), redefined (the push takes the check out or changes what it
     runs), not-vouched (says passed and does not hold), another-rom (played a ROM the build's record does not name),
-    guard (guarded files without a second party's word)."""
+    guard (guarded files without a second party's word), builder (a builder's machine pushes something else than new
+    commits onto its own branch)."""
 
     def __new__(cls, text: str, kind: str, check: str | None = None, part: str | None = None) -> "Problem":
         problem = super().__new__(cls, text)
@@ -165,6 +172,31 @@ def hooked() -> bool:
         return said.returncode == 0 and os.path.samefile(REPO / said.stdout.removesuffix("\n"), REPO / ".githooks")
     except (OSError, ValueError):
         return False
+
+
+def build_branch(root: Path = REPO) -> str | None:
+    """The one branch this checkout may push when it is a builder's machine; None when it is none. It is one when git's
+    setting BUILD_SLOT is there, or when a builder's branch is checked out. Where the two disagree, or the setting is no
+    slot or cannot be read, '': no branch at all."""
+    said, here = git("config", "--get-all", BUILD_SLOT, root=root), git("symbolic-ref", "--quiet", "--short", "HEAD", root=root).stdout.strip()
+    names = {f"claude/build-slot-{value}" for value in said.stdout.splitlines()}
+    if here.startswith("claude/build-slot-"):
+        names.add(here)
+    if said.returncode == 1 and not names:  # 1: the setting is not there
+        return None
+    return min(names) if said.returncode in (0, 1) and len(names) == 1 and BUILD_BRANCH.fullmatch(min(names)) else ""
+
+
+def builder_fault(own: str, base: str, tip: str, ref: str, root: Path = REPO) -> list[Problem]:
+    """Why a builder's machine may not push this; empty for new commits on top of its own branch."""
+    if not own or ref != f"refs/heads/{own}":
+        which = own or f"which one cannot be told: git's setting {BUILD_SLOT} and the branch that is checked out do not name one slot"
+        return [Problem(f"this is a builder's machine, and it pushes its own branch only ({which})", "builder")]
+    if tip == ZEROS:
+        return [Problem(f"{ref} is not deleted from a builder's machine", "builder")]
+    if base != ZEROS and git("merge-base", "--is-ancestor", base, tip, root=root).returncode:
+        return [Problem(f"not a fast-forward: {ref} has commits this push would drop, or that are not fetched here", "builder")]
+    return []
 
 
 def routing(root: Path = REPO) -> dict:
@@ -647,7 +679,10 @@ def asked(paths: list[str] | None, table: dict, older: dict) -> dict[str, list[s
 
 
 def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = None) -> list[str]:
-    """Why tip may not go to ref; an empty list when it may. Each reason is a Problem: a text, with what it is."""
+    """Why tip may not go to ref; an empty list when it may. Each reason is a Problem: a text, with what it is. On a
+    builder's machine nothing but its own branch is pushed, whatever records a commit holds."""
+    if (own := build_branch(root)) is not None:
+        return builder_fault(own, base, tip, ref, root)
     if tip == ZEROS:
         return [Problem(f"{ref} is not deleted from here", "delete")]
     try:
