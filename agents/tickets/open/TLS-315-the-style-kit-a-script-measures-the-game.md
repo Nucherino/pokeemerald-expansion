@@ -3,7 +3,7 @@ id: TLS-315
 team: tools
 owner_team: engineering
 title: The style kit: a script measures the game's own people pictures, scores a new one against them and lays out its sheets
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/ledger.md, "Jan 1, 2027, 18:30 UTC: the Art team's
 depends_on: -
 paths: agents/orchestrator/style_kit.py, agents/orchestrator/sprite_parts.py, agents/orchestrator/tests/test_style_kit.py, agents/orchestrator/tests/test_sprite_parts.py, agents/orchestrator/README.md, agents/teams/art-measures.csv, agents/teams/art-parts.csv, docs/WORKFLOWS.md, docs/ops/reference/commands.md
 assignee: senior-coder-6
-reviewer: -
+reviewer: tools.reviewer-25
 tests: python3 -m unittest agents/orchestrator/tests/test_style_kit.py agents/orchestrator/tests/test_sprite_parts.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -73,3 +73,8 @@ sprite_parts.py:
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'senior-coder-6' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, senior-coder-6: Built on a machine (slot 1, from a4a3c8ad, 23 minutes) and merged into the session branch. Two scripts in plain Python without Pillow. style_kit.py: measure (writes agents/teams/art-measures.csv from the 13 battle pictures and 14 map figures; --check), score (format, then measures) and sheet. sprite_parts.py: cut (46 parts: 13 heads, 13 eyes, 10 hands, 10 poses) and walk. The measures give the ticket's own numbers again (black on the top edge 31 to 55 in the game; Lumi 95, Mote 95). The builder looked at the sheet of Lumi and Mote beside Norman and Winona, the parts sheet and three walking sheets (Lumi's steps lose her gown below row 28 and show Norman's legs, as the script's first lines say). 34 tests; reference pages, check_config, tools_check, docs_check clean. Not run: the whole folder of the orchestrator's tests.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-25' (it was '-').
+- 2027-01-01, tools.reviewer-25: verdict accept for commit c511eeeb1bbcb6050259dcf38e10750c108688b8: Review on the machine at 8677b2db: accept after one fix round (must-fix, fixed: an empty or cut measures table let score pass any picture). Open, none must-fix: a hard link to a game picture gets past the refusal to write under app/; docs/WORKFLOWS.md says a change to the boxes makes measure --check fail, true only for head and eyes boxes; walk prints its success lines before it refuses; three edge cases of reading the table.
+- 2027-01-01, the orchestrator: testing to review.

@@ -3,7 +3,7 @@ id: TLS-314
 team: tools
 owner_team: engineering
 title: A script raises all trainers of a stretch by a number of levels
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The engineering lead, campaign piece 1
 evidence: agents/work/ideas-1/campaign-piece-1.md, CAMP-3; agents/work/ideas-1/story-1-campaign-v4.md, "The ladder"
 depends_on: -
 paths: agents/orchestrator/raise_stretch.py, agents/orchestrator/tests/test_raise_stretch.py, agents/orchestrator/README.md, docs/WORKFLOWS.md, docs/ops/reference/commands.md
-assignee: -
+assignee: coder-44
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_raise_stretch.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
@@ -47,3 +47,5 @@ One command names a stretch of the road (from one Leader to the next) and the le
 - 2027-01-01, the orchestrator: filed as proposed from campaign-piece-1-first-four.md.
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes build those tickets of campaign piece 1 that a player cannot see and that need no choice, art, map or words from you [the owner's own words, Jan 1, 2027, about 18:00 UTC; which tickets those are was taken from the corrected table of agents/work/ideas-1/campaign-piece-1.md]"
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: assignee set to 'coder-44' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.

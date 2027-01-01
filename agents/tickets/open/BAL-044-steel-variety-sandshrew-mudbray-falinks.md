@@ -15,7 +15,7 @@ evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/id
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
 assignee: coder-39
-reviewer: balance.reviewer-25
+reviewer: balance.reviewer-29
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -51,3 +51,6 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, orchestrator: The owner's answer of Jan 1, 2027, about 18:00 UTC: 'Yes Mudbray takes Steel (BAL-044): Iron Head at level 28'. This is the part left out of the first build (joined and QA'd in part at 137b041a): Mudbray and Mudsdale Ground/Steel, Iron Head by level at 28, nothing else changed.
 - 2027-01-01, the orchestrator: assignee set to 'coder-39' (it was 'coder-18').
 - 2027-01-01, orchestrator: A second builder (coder-39) builds the part left out, on a machine of its own from the session branch as it is now: Mudbray and Mudsdale Ground/Steel, Iron Head by level at 28 (the owner's words of Jan 1, 2027), and whatever of the ticket's lists and tests names them (the exchange list by its script, the guardians' test).
+- 2027-01-01, coder-39: The Mudbray part built by the second builder on a machine (slot 8, from f9dd87bd, 56 minutes) and merged into the session branch (the exchange list remade by its script; of the advice table the three Ground rows as the script gives them on the merged tree). Mudbray and Mudsdale Ground/Steel, Iron Head by level at 28 after High Horsepower; Mudbray in Steel's exchange list (38 lines to 39); two rows in the second-types test. Steel catches 38 families (was 37), 46 with gifts, guardians and legendaries. Seven monotype test files pass; the second-types test fails on the start commit's sources. To know: Ground's first guardian, Mudsdale, is now Ground/Steel, so a Ground player's own attacks do double damage to it (from the type chart; not played or simulated); a Mudsdale's default four drop High Horsepower at 46 and keep Iron Head.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-29' (it was 'balance.reviewer-25').
+- 2027-01-01, balance.reviewer-29: verdict accept for commit 35f8b2d894d6d6812d24a4b2465c74e4ab8fc304: Review on the machine at e8b85968: accept, no fix round; the reviewer ran the whole make check in its own worktree on the last commit: exit 0, no failed test. Open, none must-fix: the showcase's data still lists Mudbray as Ground alone until its script is rerun; for the owner: Ground's first trial is probably easier for a Ground player; a Mudbray caught by a Steel player has no Steel attack by level before 28.

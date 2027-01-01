@@ -14,7 +14,7 @@ found_by: The engineering lead, round ideas-1, for the tools team: the Art team'
 evidence: agents/work/ideas-1/ledger.md, "Jan 1, 2027, 18:30 UTC: the Art team's methods": "Art option 1 and 2 together", with the new seat on Opus; agents/config/models.yaml, seats of art
 depends_on: TLS-315
 paths: agents/config/models.yaml, agents/teams/README.md, agents/teams/art-style.md, agents/teams/sprites.md, agents/teams/animation.md, agents/teams/maps.md, agents/teams/ui.md, agents/orchestrator/tests/test_seat_probe.py, agents/orchestrator/tests/test_check_config.py, docs/ops/reference/seats-and-models.md, docs/ops/reference/teams.md
-assignee: -
+assignee: coder-43
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest agents/orchestrator/tests/test_check_config.py agents/orchestrator/tests/test_seat_probe.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
@@ -70,3 +70,4 @@ Not covered yet: tiles and maps, a move's animation and screens. The page says s
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: depends_on set to 'TLS-315' (it was '-').
 - 2027-01-01, orchestrator: The effort of the new seat was not named to the owner: medium is proposed, and the owner was asked on Jan 1, 2027 whether it should be high. Build with medium unless the owner answers otherwise before the build.
+- 2027-01-01, the orchestrator: assignee set to 'coder-43' (it was '-').
