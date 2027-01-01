@@ -34,13 +34,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  | coder-41 | tools.reviewer-24 |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 | tools.reviewer-22 |
 
-## Implementing (1)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [BUG-027](open/BUG-027-two-rematch-teams-send-one-species-twice.md) | bugs | engineering | Two rematch teams send one species twice: Wattson's and Flannery's | normal | 1 | normal | **yes** 2027-01-01 | coder-48 |  |
 | [TLS-319](open/TLS-319-the-seat-probe-passes-a-seat-that-has-no.md) | tools | engineering | The seat probe passes a seat that has no tool search, and says so | normal | 1 | small | **yes** 2027-01-01 | coder-47 |  |
 
-## Approved (27)
+## Approved (26)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -52,7 +53,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
 | [BUG-025](open/BUG-025-every-count-of-badges-reads-one-list-in.md) | bugs | engineering | Every count of Badges reads one list, in road order | normal | 1 | hard | **yes** 2027-01-01 |  |  |
 | [BUG-026](open/BUG-026-what-follows-a-leader-today-keeps-follow.md) | bugs | engineering | What follows a Leader today keeps following that Leader when a Gym is added | normal | 1 | hard | **yes** 2027-01-01 |  |  |
-| [BUG-027](open/BUG-027-two-rematch-teams-send-one-species-twice.md) | bugs | engineering | Two rematch teams send one species twice: Wattson's and Flannery's | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [DOC-065](open/DOC-065-the-design-page-says-two-things-the-code.md) | docs | documentation | The design page says two things the code does not do: two TMs against the rival's type for Ground, and the one that beat you for Maxie's and Archie's cave fights | normal | 1 | small |  |  |  |
 | [DOC-067](open/DOC-067-the-art-briefs-name-the-order-of-sources.md) | docs | documentation | The Art briefs name the order of sources: a person's piece with verified rights, then an edit of the game's own, then a drawing from nothing | normal | 1 | small | **yes** 2027-01-01 |  |  |
