@@ -2,6 +2,11 @@
 
 **Who:** the orchestrator only. It sets the fields, moves the ticket, makes the worktree and starts the agent.
 
+The standard is a cloud machine for each builder, five at once at most, in one pool of five with the check machines
+(the owner's standing yes of Jan 1, 2027). Its steps are in [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Builders on
+machines of their own", and its brief is [BUILDER.md](../../../agents/orchestrator/BUILDER.md). Setting the ticket's
+fields is the same. The worktree below is for a ticket that is built on the orchestrator's machine.
+
 ## Preconditions
 
 - The ticket is `approved` ([how to move a ticket](03-move-a-ticket.md)) and what it depends on is `complete`.

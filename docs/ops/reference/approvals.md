@@ -20,6 +20,7 @@ without asking" below. If in doubt, ask the orchestrator.
 | Record what may be spent | owner | `agents/config/resources.yaml`, `spending` | `agents/orchestrator/job_auth.py`, `spending_fault`: whole and covering |
 | Record a paid round (its kinds, machines and last moment) | owner, each round | `resources.yaml`, an entry of `spending.rounds` | `job_auth.py`, `rounds_fault`: whole; not that the owner said it |
 | A queue job on a cloud slot, or with model sessions | owner, each job; spending approval too | the job's `owner_yes` in the queue | `agents/orchestrator/scheduler.py`, `held` |
+| A builder's machine, in the queue | owner: the standing yes of Jan 1, 2027, with no end day, written into the job; five at once at most, the check machines counted with them | `resources.yaml`, `spending.builders`; the job's `owner_yes` | `scheduler.py`, `held`; `job_auth.py`, `builders_fault` |
 | A simulator job in the queue | owner: a dated yes in each job. On the orchestrator's own machine that can be the standing yes of Dec 31, 2026 (until Jan 7, 2027) written into the job; on a cloud machine, a yes of its own | the job's `owner_yes` in the queue; the standing yes also in the ledger, section 4 (O95) | `scheduler.py`, `held`: a dated yes and its last day, not whether it is a standing one |
 | Idle simulator work | owner, a list of such work | `resources.yaml`, `pool.idle_simulator_allowed` | `scheduler.py`, `held` |
 | Players through `fleet.sh play` | owner, each job; spending approval too | `agents/orchestrator/authorized_jobs.json` on `dev` | `agents/orchestrator/job_auth.py`, `authorized` |
@@ -59,13 +60,16 @@ git show origin/dev:.claude/settings.json | sha1sum
 ```
 
 On Dec 30 at 21:15 UTC, with `dev` at b1c92487 (lines 3, 4, 6) and a checkout that holds TLS-212 (line 5), and in a
-checkout that holds TLS-216 (lines 1, 2; Dec 31), they printed what follows (comments cut at `...`).
+checkout that holds TLS-307 (lines 1, 2; Jan 1, 2027), they printed what follows (comments cut at `...`).
 
 ```
   approved: true
   approved_on: "2026-12-30"
     kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part]   # ...
     machines: 5                   # pool slots at once
+    until: "no end day"
+    kinds: [ticket-build]         # ...
+    machines: 5                   # ...
     until: "no end day"
   approved: true
   marks: [150000000, 300000000, 450000000]   # weighted tokens at which the orchestrator stops and asks
@@ -76,7 +80,7 @@ b5cd898327a430f1eee888e0da1654409b0027de  -
 
 | Fact | What it means |
 |---|---|
-| Spending approval, your checkout (lines 1, 2) | `approved: true`: recorded; script-only checks on five slots, `no end day`; no `round:` line, so no paid round is recorded: no simulator job on a slot and no players are covered |
+| Spending approval, your checkout (lines 1, 2) | `approved: true`: recorded; script-only checks and builders' machines on five slots together, `no end day`; no `round:` line, so no paid round is recorded: no simulator job on a slot and no players are covered |
 | Spending approval, `dev` (line 3) | `approved: true`: `dev` records it; `approved: false`: it does not |
 | Players' jobs, `dev` (line 4) | `"jobs": []`: none is authorized; the list is read from `dev` each time the play line asks |
 | The play line (line 5) | the settings allow no command: the check's line says `0 faults`. The play line's own check of an authorized job (`job_auth.py`) is the gate |
