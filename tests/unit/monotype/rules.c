@@ -169,6 +169,48 @@ TEST("Monotype: every segment pick and rare keeps its type, and every segment ha
     }
 }
 
+static u32 CountLevelUpAttacks(enum Species species, enum Type type)
+{
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
+    u32 count = 0;
+
+    for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+    {
+        if (IsStabAttack(learnset[i].move, type, 0))
+            count++;
+    }
+    return count;
+}
+
+// The second types the owner gave for variety: every stage and form of a line has it, with two attacks of it by level.
+TEST("Monotype: every second type holds on every stage, with two attacks of it")
+{
+    static const struct { u16 species; u8 first, second; } sLines[] =
+    {
+        {SPECIES_SANDSHREW,    TYPE_GROUND,   TYPE_STEEL},
+        {SPECIES_SANDSLASH,    TYPE_GROUND,   TYPE_STEEL},
+        {SPECIES_MUDBRAY,      TYPE_GROUND,   TYPE_STEEL},
+        {SPECIES_MUDSDALE,     TYPE_GROUND,   TYPE_STEEL},
+        {SPECIES_FALINKS,      TYPE_FIGHTING, TYPE_STEEL},
+        {SPECIES_FALINKS_MEGA, TYPE_FIGHTING, TYPE_STEEL},
+        {SPECIES_PHANPY,       TYPE_GROUND,   TYPE_STEEL},
+        {SPECIES_DONPHAN,      TYPE_GROUND,   TYPE_STEEL},
+    };
+    bool32 steelFindsFalinks = FALSE;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sLines); i++)
+    {
+        enum Species species = sLines[i].species;
+        if (GetSpeciesType(species, 0) != sLines[i].first || GetSpeciesType(species, 1) != sLines[i].second
+         || CountLevelUpAttacks(species, sLines[i].second) < 2)
+            EXPECT_EQ(species, SPECIES_NONE); // prints the species
+    }
+    // Falinks is the one line Emerald's own grass doesn't hold: Steel finds it in the second stretch, as Fighting does.
+    for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)
+        steelFindsFalinks |= gMonotypeSegmentMons[TYPE_STEEL][1][i].species == SPECIES_FALINKS;
+    EXPECT(steelFindsFalinks);
+}
+
 TEST("No monotype starter is an early wild mon")
 {
     for (enum Type starterType = TYPE_NONE + 1; starterType < NUMBER_OF_MON_TYPES; starterType++)

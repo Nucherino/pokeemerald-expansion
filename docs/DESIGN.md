@@ -83,7 +83,14 @@ the game still waits for the owner's yes.
   asked for by fans). Dragon: Serperior Grass/Dragon (Blaze Black 2 Redux), Huntail Water/Dragon (Emerald Seaglass).
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
-  has 33 families). Each has moves of its new type by level, as the STAB rule asks.
+  had 33 families then). Each has moves of its new type by level, as the STAB rule asks.
+- **Steel as a second type** (the owner, Jan 1, 2027; for variety): the Sandshrew, Mudbray and Phanpy lines Ground/Steel,
+  and Falinks and its Mega Fighting/Steel (Alolan Sandshrew and Sandslash stay Ice/Steel). Every stage has two Steel
+  attacks by level: Sandshrew's line Metal Claw at 12 and Gyro Ball, Mudbray's Iron Head at 24 and Heavy Slam, Falinks
+  Smart Strike at 15 and Iron Head at 33, Phanpy's line Metal Claw at 12 and Iron Head at 33. Falinks joins Steel's
+  second stretch; the other three are in Hoenn's own wild tables already. Steel has 37 families with them. The mentor's
+  advice before a Gym was not made again for this either, so Ground's first tip still sells Metal Claw for Sandshrew,
+  which now learns it at Lv12.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
