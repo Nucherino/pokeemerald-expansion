@@ -183,7 +183,7 @@ costs money there are more barriers, apart from the tickets:
 - `agents/orchestrator/scheduler.py`, which plans the queue, holds a paid job that has no dated yes, or that the
   recorded spending approval does not cover. A paid job is one that runs on a rented machine or runs AI sessions.
   The approval is the block `spending` in [`resources.yaml`](../../../agents/config/resources.yaml), in two parts.
-  `covers` names seven kinds of check that only run scripts, at most five rented machines at once (the file calls
+  `covers` names seven kinds of check that only run scripts, at most ten rented machines at once (the file calls
   each a **slot**), and the words `no end day`. A paid round, of players or of the **simulator** (the program that plays
   fights to measure the game's balance), is covered only by an entry of its own under `rounds`, written from the
   owner's dated yes, with its own last moment. No such entry is recorded.
