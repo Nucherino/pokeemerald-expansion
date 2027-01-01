@@ -26,5 +26,8 @@ void MonotypePartyItemWords(u32 windowId, enum Item item);
 u32 MonotypePartyExpWidth(struct Pokemon *mon, u32 width);
 void MonotypePartyExpBar(u32 windowId, struct Pokemon *mon);
 s8 MonotypePartyGridStep(s8 slot, s32 dir, u32 count, bool32 confirm, u32 column);
+u32 MonotypePartyCardCell(u32 layout, u32 slot);
+s8 MonotypePartyTagStep(s8 slot, s32 dir, u32 taken, u32 last);
+void MonotypePartySlideCard(u32 windowId, u32 right);
 
 #endif // GUARD_MONOTYPE_PARTY_GRID_H

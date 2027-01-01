@@ -7,7 +7,8 @@
   uv run tests/play/screens.py OUT [--run water-average-0-r4e] [--scale 2] [screen ...]
 
 Screens: summary, status (ailments in the party), party (its cards in every state: names, items, an Egg, small parties, the little menus), choose (three
-for a tag battle, and that battle's own party screen), double (the party in a double battle), quests, teach (a TM for the party, two switches), dex, pokenav, card, bag, mart, cards (every TM the shop sells), battle, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
+for a tag battle, that battle's own two party screens with the longest names, a status and a faint, and the check
+that all six cards stand there), double (the party in a double battle), quests, teach (a TM for the party, two switches), dex, pokenav, card, bag, mart, cards (every TM the shop sells), battle, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
 (default: all). OUT is a folder; the current pokeemerald.gba plays the save."""
 import argparse
 import struct
@@ -20,6 +21,7 @@ from story_check import Run, function_names, gba
 from PIL import Image
 from play.common import CHARS, ITEM_IDS, MOVE_NAMES, TRAINER_IDS
 
+CARD_TILE = 62  # the first of a party card's nine tiles: PARTY_CARD_TILE, app/include/monotype_party_grid.h
 MENU = ["POKéDEX", "POKéMON", "BAG", "POKéNAV", "QUESTS", "CARD", "SAVE", "OPTION", "EXIT"]
 
 
@@ -201,8 +203,17 @@ class Screens(Run):
             self.back()
         self.emu.write(parties, kept)
 
+    def six_cards(self, name: str) -> None:
+        """A problem unless a card's first and last tiles stand in all six places of BG1 (two columns of three)."""
+        tiles = self.emu.read(0x0600F000, 18 * 32 * 2)  # BG1's tilemap in VRAM
+        for place in range(6):
+            left, top = place % 2 * 15, place // 2 * 6
+            found = [struct.unpack_from("<H", tiles, (y * 32 + x) * 2)[0] & 0x3FF for x, y in ((left, top), (left + 14, top + 5))]
+            if found != [CARD_TILE, CARD_TILE + 8]:
+                self.problems.append(f"{name}: no card in place {place + 1} of 6 (BG1 tiles {found})")
+
     def choose(self) -> None:
-        """Three of the party for STEVEN's tag battle, whose own party screen is the base's (two leads, four small boxes)."""
+        """Three of the party for STEVEN's tag battle, then that battle's party screens: both teams before it, and in it."""
         self.state("save")
         self.set_flag(story_check.flag_ids("FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_STEVEN")["FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_STEVEN"], False)
         self.warp("MOSSDEEP_CITY_SPACE_CENTER_2F", (2, 8))
@@ -219,19 +230,31 @@ class Screens(Run):
             if i == 2:
                 self.shot("choose-menu")
             self.press("A", release=30); self.shot(f"choose-{i}")
+        longest = "WWWWWWWWWW"
+        self.edit_mon(0, name=longest, item="BLACK_SLUDGE")
+        self.edit_mon(1, stats={self.STATUS: ("I", 0x40)})
         self.press("A", release=30)
         for _ in range(60):
             if self.emu.read(self.emu.symbols["gPartyMenu"] + 8, 1)[0] & 0xF == 5 and self.screen() == "CB2_UpdatePartyMenu":  # PARTY_MENU_TYPE_MULTI_SHOWCASE
                 break
             self.emu.command("wait 10")
-        self.emu.command("wait 120"); self.shot("tag-showcase")
+        self.emu.command("wait 120"); self.shot("tag-showcase"); self.six_cards("tag-showcase")
         for _ in range(60):
             if self.screen() == "BattleMainCB2" and self.functions.get(self.u32("gBattlerControllerFuncs") & ~1) == "HandleInputChooseAction":
                 break
             self.press("B", release=40)
-        self.press("DOWN", release=10); self.press("A", release=150); self.shot("tag-party")
+        partner = 2 * 6  # gParties[B_TRAINER_PARTNER], six places each
+        self.edit_mon(1, name=longest, item="HEAVY_DUTY_BOOTS", stats={self.STATUS: ("I", 0x08)})
+        self.edit_mon(2, stats={self.HP: ("H", 0)})
+        self.edit_mon(partner, name=longest, item="NEVER_MELT_ICE", stats={self.LEVEL: ("B", 100), self.HP: ("H", 999), self.MAX_HP: ("H", 999)})
+        self.edit_mon(partner + 1, stats={self.STATUS: ("I", 0x10)})
+        self.press("DOWN", release=10); self.press("A", release=150); self.shot("tag-party"); self.six_cards("tag-party")
         self.press("RIGHT", release=20); self.shot("tag-party-right")
         self.press("A", release=40); self.shot("tag-party-menu")
+        self.press("B", release=40); self.press("DOWN", 2, release=20); self.shot("tag-party-down")
+        self.press("A", release=40); self.shot("tag-party-menu-down")
+        self.press("B", release=40); self.press("LEFT", release=20); self.shot("tag-party-fainted")
+        self.press("DOWN", release=20); self.shot("tag-party-cancel")
         self.state("load")
 
     def double(self) -> None:
