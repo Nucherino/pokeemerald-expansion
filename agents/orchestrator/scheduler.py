@@ -44,9 +44,11 @@ what the script cannot see is a hand that sets a running job's state to done or 
   yes, and one that does not run here or has model sessions also the recorded spending approval; without them it
   is held, with the reason, and never planned;
 - `add` writes into the entry's `owner_yes` a `digest` of the job the yes was given for: the sha256, in hex, of
-  the JSON text of its kind, where, command, commit, rom_sha1, round, builds_on (an absent one as null) and the
+  the JSON text of its id, kind, where, command, commit, rom_sha1, round, builds_on (an absent one as null) and the
   yes's `until`, keys sorted, with no space, in ASCII (digest_of). `add` refuses a yes that already holds another
-  digest. A job whose digest is not the entry's is held. Some kinds need the owner's own yes for each job
+  digest. A job whose digest is not the entry's is held. So a yes with its digest stands for the one entry it was
+  given for: copied to another, it is held, and the line names the entry it came from where the queue has it. A
+  digest written before it named the id is held too, and the line says that the yes must be given again. Some kinds need the owner's own yes for each job
   (job_auth.needs_own_yes: a simulator's job, a job that starts players, a job with model sessions but for a builder's
   machine): a yes of such a job without a digest is held too. A yes of any other kind, a script-only check or a
   builder's machine, without one is taken as it is;
@@ -194,12 +196,12 @@ def spending_ok(settings: dict, kind: str, now: str, round_id=None) -> str:
     return job_auth.spending_fault(settings, kind, moment(now), round_id)
 
 
-NAMED = ("kind", "where", "command", "commit", "rom_sha1", "round", "builds_on")  # what of a job its yes names
+NAMED = ("id", "kind", "where", "command", "commit", "rom_sha1", "round", "builds_on")  # what of a job its yes names
 
 
-def digest_of(job: dict) -> str:
+def digest_of(job: dict, keys: tuple = NAMED) -> str:
     """The job as a yes is given for it: the NAMED keys (an absent one as null) and the yes's `until`."""
-    named = {name: job.get(name) for name in NAMED}
+    named = {name: job.get(name) for name in keys}
     named["until"] = job["owner_yes"].get("until")
     return hashlib.sha256(json.dumps(named, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
@@ -578,6 +580,12 @@ class Queue:
         """The part of a recorded spending approval that a whole entry falls under (job_auth.part_of)."""
         return job_auth.part_of(self.settings["spending"], job["kind"], job.get("round"))
 
+    def holder_of(self, job: dict, digest) -> str:
+        """The id of another entry of the queue whose yes holds this digest; '' without one."""
+        return next((shown(other.get("id")) for other in self.data["jobs"]
+                     if isinstance(other, dict) and other.get("id") != job.get("id") and isinstance(other.get("owner_yes"), dict)
+                     and other["owner_yes"].get("digest") == digest), "")
+
     def yes_fault(self, job: dict, now: str) -> str:
         """'' unless the entry's yes is not one for this job, or has ended. A job with no yes is held()'s other rules'."""
         yes = job.get("owner_yes")
@@ -587,6 +595,10 @@ class Queue:
         again = f"withdraw it if it is in the queue, and add {AGAIN} and the owner's new yes; a plan that was never added is made again with a yes that is good"
         if "digest" in yes:
             if yes["digest"] != digest_of(job):
+                if yes["digest"] == digest_of(job, NAMED[1:]):  # as it was written while a yes did not name the id
+                    return f"its yes was written before a yes named the entry's id, and must be given again: {again}"
+                if other := self.holder_of(job, yes["digest"]):
+                    return f"its yes is the one given for the entry {other}, and a yes stands for one entry only: {again}"
                 return f"the owner's yes was given for another job than this entry now is: {again}"
         elif own:
             return f"its yes names no job (it has no digest): {again}"
@@ -632,7 +644,9 @@ class Queue:
             if why := job_auth.until_fault(yes, job_auth.needs_own_yes(job["kind"], self.kind(job))):
                 return why
             if "digest" in yes and yes["digest"] != digest_of(job):
-                return "its owner_yes holds a digest that is not this job's: the queue writes it itself when the job is added"
+                other = self.holder_of(job, yes["digest"])
+                return "its owner_yes holds a digest that is not this job's: " + (
+                    f"it is the one of the entry {other}, and a yes stands for one entry only" if other else "the queue writes it itself when the job is added")
         return ""
 
     def add(self, jobs: list, now: str) -> None:

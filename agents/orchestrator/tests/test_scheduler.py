@@ -586,7 +586,7 @@ class Refused(unittest.TestCase):
                 self.assertEqual(self.queue.refusal(job("p2", kind, command=[*line, "JOB=p2"])), "")
 
     def test_a_yes_copied_to_another_players_entry_is_held(self) -> None:
-        """Two entries can no longer share a play line, so the digest of a yes, which names the line, tells them apart."""
+        """A players' entry names itself in its play line, and the digest of its yes names that line and the entry's id."""
         first = as_added(job("p1", "targeted-play", "here"))
         shared = {**first, "id": "p2", "key": "p2"}  # p1's line, yes and digest under another id: once handed out
         (order,) = scheduler.Queue({"jobs": [shared]}, approved()).plan(NOW)
@@ -1455,7 +1455,7 @@ class PaidWork(unittest.TestCase):
         queue = queue_of(approved(), job("sim", "sim-share", owner_yes=given), job("story", "story-check", round="r6"), job("free", "unit-tests", "here", yes=False))
         for name in ("sim", "story"):
             entry = queue.job(name)
-            named = {key: entry.get(key) for key in ("kind", "where", "command", "commit", "rom_sha1", "round", "builds_on")}
+            named = {key: entry.get(key) for key in ("id", "kind", "where", "command", "commit", "rom_sha1", "round", "builds_on")}
             named["until"] = entry["owner_yes"].get("until")
             text = json.dumps(named, sort_keys=True, separators=(",", ":"))
             self.assertEqual(entry["owner_yes"]["digest"], hashlib.sha256(text.encode()).hexdigest(), name)
@@ -1484,6 +1484,31 @@ class PaidWork(unittest.TestCase):
                 queue_of(approved(), job("a", "sim-share", owner_yes=dict(YES, until="2027-01-08", digest=digest)))
         mine = queue_of(approved(), job("a", "sim-share")).job("a")["owner_yes"]
         self.assertEqual(queue_of(approved(), job("a", "sim-share", owner_yes=mine)).job("a")["owner_yes"], mine)
+
+    def test_a_yes_copied_to_another_entry_of_the_same_work_is_held(self) -> None:
+        """A research job has no command and a check's command names no entry: only the id tells the two apart."""
+        line = "its yes is the one given for the entry p1, and a yes stands for one entry only"
+        for kind in ("research", "story-check"):
+            with self.subTest(kind=kind):
+                queue = queue_of(approved(), job("p1", kind), job("p2", kind, repeat_on_purpose=True))
+                one, two = queue.job("p1")["owner_yes"], queue.job("p2")["owner_yes"]
+                self.assertNotEqual(one["digest"], two["digest"])
+                self.assertEqual(short(queue.plan(NOW)), ["START 1 p1", "START 2 p2"])  # each with its own: both fit
+                queue.job("p2")["owner_yes"] = dict(one)
+                self.held(queue, "p2", line)
+                self.assertEqual(short(queue.plan(NOW))[0], "START 1 p1")  # the entry it was given for keeps it
+                with self.assertRaisesRegex(scheduler.No, "p2: its owner_yes holds a digest that is not this job's: it is the one of the entry p1"):
+                    queue_of(approved(), job("p1", kind), job("p2", kind, repeat_on_purpose=True, owner_yes=dict(one)))
+
+    def test_a_yes_written_before_it_named_the_id_must_be_given_again(self) -> None:
+        for kind in ("research", "sim-share", "story-check"):
+            with self.subTest(kind=kind):
+                queue = queue_of(approved(), job("a", kind))
+                entry = queue.job("a")
+                named = {key: entry.get(key) for key in ("kind", "where", "command", "commit", "rom_sha1", "round", "builds_on")}
+                named["until"] = entry["owner_yes"].get("until")
+                entry["owner_yes"]["digest"] = hashlib.sha256(json.dumps(named, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+                self.held(queue, "a", "its yes was written before a yes named the entry's id, and must be given again")
 
     def test_a_yes_that_names_no_job(self) -> None:
         for kind in ("sim-share", "idle-sim", "targeted-play", "fleet-share", "research"):
