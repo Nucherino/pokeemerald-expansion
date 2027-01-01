@@ -37,7 +37,7 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
 3. **Route 101.** Birch's bag holds three starters of the type. Back in the LAB, after he sends the player to the
    rival, Birch introduces the mentor (on a New Game+ too): a friend of his who has trained the type all their life
    and will be waiting in Oldale's Center. Until the first meeting the quest log's Mentor entry says the same. Then
-   Birch says that the menu holds QUESTS, whose Next Step says where to go. [m]
+   Birch tells a lost player to open QUESTS in the menu and read its Next Step. [m]
 4. **Route 103, rival fight 1.** A lesson: the rival's starter holds back its super effective attacks, and it is one or
    two levels under yours (Lv3 to 5, by type) where the test players lost most. This and every later fight
    with the rival or with Wally opens with [the team's heal](DESIGN.md#bosses-and-balance). [r]

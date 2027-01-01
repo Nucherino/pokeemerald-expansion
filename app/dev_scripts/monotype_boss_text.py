@@ -580,7 +580,7 @@ STORY = {
  # Norman with one to three Badges, after NORMAN_WAIT: the base game's lines there never say what opens his doors.
  "NORMAN_FOUR": "DAD: Those doors open at four BADGES. I'll battle you then.",
  # In the LAB, after BIRCH_MENTOR: where the quest log is, which no other scene of the first hour names (TXT-038).
- "BIRCH_QUESTS": "PROF. BIRCH: Your menu has QUESTS.\nNext Step there says where to go.",
+ "BIRCH_QUESTS": "PROF. BIRCH: Lost? Open QUESTS in\nyour menu and read its Next Step.",
 }
 
 # Scenes rewritten for the story pass: map -> text label (after "MAP_Text_") -> dialogue.
