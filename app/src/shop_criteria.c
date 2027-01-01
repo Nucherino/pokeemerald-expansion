@@ -72,6 +72,9 @@ u32 GetEvoItemShopBadges(enum Item itemId)
         return 1;
     case ITEM_ICE_STONE:
     case ITEM_SUN_STONE:
+    case ITEM_GALARICA_CUFF:
+    case ITEM_GALARICA_WREATH:
+    case ITEM_UNREMARKABLE_TEACUP:
         return 2;
     case ITEM_KINGS_ROCK:
         return 3;

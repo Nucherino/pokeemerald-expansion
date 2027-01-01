@@ -3090,7 +3090,7 @@ static enum CancelerResult CancelerEffectivenessSound(struct BattleCalcValues *c
 
 static enum CancelerResult CancelerHitAnimation(struct BattleCalcValues *cv)
 {
-    u32 hit = 0; // Monotype: who is hit, for the jolt of a super effective one
+    u32 hit = 0; // Monotype: who is hit, for the signs of a super effective and of a critical one
 
     for (enum BattlerId battlerDef = 0; battlerDef < gBattlersCount; battlerDef++)
     {
@@ -3107,6 +3107,7 @@ static enum CancelerResult CancelerHitAnimation(struct BattleCalcValues *cv)
         }
     }
     MonotypeSuperHit(cv->battlerAtk, cv->move, hit);
+    MonotypeCritHit(cv->battlerAtk, hit);
 
     return CANCELER_RESULT_RUN_SCRIPT_AND_INCREMENT;
 }

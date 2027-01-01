@@ -219,17 +219,26 @@ void BS_SetMonotypeRevengeLine(void);
 const u8 *GetMonotypeGymLeaderName(u32 gym);
 u32 GetMonotypeMentorGfx(u32 type);
 u32 GetMonotypeGymTmChoice(u32 type, u32 gym, u32 i);
-// monotype/feel.c: the hit, the last stand, the Mega Evolution's thud
+// monotype/feel.c: the hit, the critical hit, the last stand, the Mega Evolution's thud
+#define MONOTYPE_CRIT_BURST_TAG 0xE727 // of the critical hit's burst, its tiles and its palette
 struct MonotypeFeel // what this battle has done; also for the tests
 {
     u8 jolts;
     u16 joltColor;
     u16 lastStandSong; // 0 until the boss is down to one
     u8 megaBeats;
+    u8 crits;      // moves that showed the sign of a critical hit
+    u8 critBursts; // bursts drawn for it: one on each Pokemon hit critically
+    bool8 critShown; // this move has had its sign
 };
 extern struct MonotypeFeel gMonotypeFeel;
+#if TESTING
+extern bool8 gMonotypeNoCritSign; // to count a turn's frames without the sign
+extern u32 gMonotypeCritFrame;    // the frame of the last blink with a critical hit of the player's
+#endif
 void MonotypeFeelReset(void);
 void MonotypeSuperHit(enum BattlerId attacker, enum Move move, u32 hit);
+void MonotypeCritHit(enum BattlerId attacker, u32 hit);
 void MonotypeTryLastStand(void);
 void MonotypeMegaBeat(enum BattlerId battler, s8 pan);
 // monotype/teams.c
