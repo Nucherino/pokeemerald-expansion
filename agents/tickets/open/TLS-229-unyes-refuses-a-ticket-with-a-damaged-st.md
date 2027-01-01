@@ -3,7 +3,7 @@ id: TLS-229
 team: tools
 owner_team: engineering
 title: `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews of 
 evidence: the code review of TLS-180 at `efb5bdb2` (Dec 30), two notes: on a ticket whose head has a yes and a status the tool does not know (typed by hand), `unyes` ends in a traceback and not in a line that begins "refused:" (nothing is written); a ticket held from `implementing` whose paths another ticket is now building cannot be moved back, so its yes cannot be taken back until the other ticket leaves; the builder's note: the state table of `docs/ops/reference/ticket-states.md` shows `move` only, so the step from approved to proposed that `unyes` takes is not on it
 depends_on: TLS-180
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/ticket-states.md
-assignee: -
+assignee: coder-28
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference; python3 agents/tickets/ticket.py check; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -46,3 +46,5 @@ No refusal of the tool is taken away.
 - 2026-12-30, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29: the orchestrator approves such a ticket itself; it is built with a builder, a reviewer and QA, and listed for the owner in the final report)
 - 2026-12-30, orchestrator: For this ticket's builder and writer, from the documents' review of TLS-180 (Dec 30): docs/learn/diagrams/2-a-changes-way.md (the picture and the table of moves) does not show that `unyes` takes an approved ticket back to proposed; docs/ops/how-to/14-escalate-owner-gated-work.md (Rollback) and agents/tickets/README.md (the paragraph on `unyes`) do not say that a ticket held from implementing cannot go back while another ticket is building its paths. Both are written with this ticket's documents.
 - 2026-12-31, orchestrator: For this ticket's builder, from QA of TLS-180 (Dec 31, at 3674d175): the refusal of `unyes` for a ticket in implementing, testing or review names 'move ID implementing, then move ID approved'; for a ticket in review whose path another ticket is building, 'move ID implementing' is itself refused (they share a path), so its yes cannot be taken back until the other has left. Cover the state review as well as a ticket held from implementing: the line says what can be done then, and docs/ops/how-to/14-escalate-owner-gated-work.md, Rollback, names the exception (the writer's).
+- 2027-01-01, the orchestrator: assignee set to 'coder-28' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.

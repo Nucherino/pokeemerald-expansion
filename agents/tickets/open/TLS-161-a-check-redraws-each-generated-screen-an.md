@@ -3,7 +3,7 @@ id: TLS-161
 team: tools
 owner_team: art
 title: A check redraws each generated screen and compares it with the file in the game
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the 
 evidence: agents/results/audit-dec30/audit/leads.json, art: ART-F3 and ART-O2 (confirmed); CLAUDE.md, rule 3
 depends_on: -
 paths: tests/gfx_check.py, tests/tools_check.py, agents/config/test-routing.yaml, tests/README.md
-assignee: -
+assignee: coder-26
 reviewer: -
 tests: python3 tests/gfx_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -44,3 +44,5 @@ lists such files, and none is "repaired" by the ticket.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
+- 2027-01-01, the orchestrator: assignee set to 'coder-26' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
