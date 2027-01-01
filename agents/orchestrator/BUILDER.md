@@ -36,6 +36,8 @@ The message gives you these words; put them in where a command names them:
 | BRANCH | your own branch, `claude/build-slot-SLOT` |
 
 If one is missing, stop: say which as the last words of your turn. Without the words nothing can be published.
+A stop in step 1 or 2 is said the same way, in your last words only: with no commit checked out there is nothing to
+report on, and step 9 is not run.
 
 1. **Make this checkout a builder's machine.** Note the time: the report asks for the minutes. Then
    `git config core.hooksPath .githooks` and `git config monotype.buildSlot SLOT`; both print nothing. From then on
@@ -52,7 +54,8 @@ If one is missing, stop: say which as the last words of your turn. Without the w
    Then give the checkout an identity, that of the commit's author; write it nowhere else:
    `git config user.name "$(git log -1 --format=%an)"` and `git config user.email "$(git log -1 --format=%ae)"`.
 3. **Make the machine ready.** `bash agents/mcp/setup.sh` if the folder `agents/mcp/mgba/` is missing, then `make -j4`
-   in a background command with the timeout set to 7200000 milliseconds (two hours, the longest allowed). It must end with exit code 0.
+   in a background command with the timeout set to 7200000 milliseconds (two hours, the longest allowed). It must end
+   with exit code 0.
 4. **Read.** `CLAUDE.md`; the ticket, whole (its file in `agents/tickets/open/` begins with its id); what its paths touch in
    `docs/ARCHITECTURE.md`; and the role file of your seat: `.claude/agents/senior-coder.md` when the ticket's `size` is
    `hard` or the message says it is a second try, else `.claude/agents/coder.md`. The orchestrator started this session
@@ -61,7 +64,9 @@ If one is missing, stop: say which as the last words of your turn. Without the w
 5. **Build it.** The smallest change that does what the ticket says, inside the ticket's `paths` and nowhere else;
    step 9 looks at every commit since COMMIT and refuses the work when one of them changes another file, also when a
    later commit takes that out again. If it happened, make the commits anew without it (`git reset --soft COMMIT`, take
-   the file out with `git restore --staged`, commit); they have new ids, so steps 6 and 7 come after that. Look at what
+   the file out with `git restore --staged FILE` and then `git checkout COMMIT -- FILE`, or delete it when COMMIT has
+   no such file, so that `git status --porcelain` prints nothing after the commit); they have new ids, so steps 6 and
+   7 come after that. Look at what
    you commit: a ROM, a log or a picture inside the paths is refused by no script, and stays in a public history. Its
    test comes with it, and is seen to fail without the change. The documents it makes untrue are changed with it where
    they lie in the paths; the others you name in the report. Small commits, each message beginning `TICKET: `. Stop
@@ -73,8 +78,9 @@ If one is missing, stop: say which as the last words of your turn. Without the w
    suite runs once for the batch, on the orchestrator's side. Write down each command, its exit code and the line of
    its output that counts. Nothing is rebuilt while a test plays the ROM.
 7. **Have it reviewed.** Start one agent from the role file `.claude/agents/code-reviewer.md`. Tell it TICKET, COMMIT
-   and your last commit's id, that it works in a scratch worktree, changes nothing, starts no agent and pushes nothing,
-   and not what you think of your own work. It answers with a verdict (`accept`, `fix` or `reject`) and its findings.
+   and your last commit's id, that it works in a scratch worktree, changes nothing in your checkout, starts no agent
+   and pushes nothing, and not what you think of your own work. It may build in its own worktree and run the ticket's
+   tests there, while you run none (one machine, four emulators). It answers with a verdict (`accept`, `fix` or `reject`) and its findings.
    - `accept`: go to step 8.
    - a finding that is a must-fix: put that right, commit, run step 6 again, and have the same reviewer read the new
      last commit. That is one fix round. There are two at most, and each only for a must-fix.
@@ -104,7 +110,9 @@ If one is missing, stop: say which as the last words of your turn. Without the w
    `python3 agents/orchestrator/build_parts.py publish --branch BRANCH --report /tmp/report.json`
    It must print a line with `published on BRANCH as` and the id of a commit: your commits, and one more that adds the
    report, in a folder `builds` of `agents/results/`. When it refuses, it says why and has pushed nothing:
-   put the report or the checkout right and run it again. Never push another way.
+   put the report or the checkout right and run it again. Never push another way, and not before this step: the rule
+   to push often (`CLAUDE.md`, rule 8) does not hold on a builder's machine. What reaches the public repository has
+   passed this step's check of the paths; a ticket's work that is lost with its machine is built again.
 10. **Say how it ended, here in your own session,** as the last words of your turn: TICKET, the verdict, the minutes
    and the commit of step 9; or the command that stopped you and its last lines. Send it to nobody.
 11. **Wait.** End your turn and do nothing until the next message. Do not end the session: the orchestrator ends it.
