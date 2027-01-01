@@ -292,3 +292,14 @@ resuggest fixes for all the new gym leader sprites and small adjustments to any 
 - **After the methods exist:** a round that proposes fixes for all three new Leaders' pictures (Sorrel, Lumi,
   Mote; the picks of 18:20 UTC stand until then) and small adjustments to the game's old Leaders' pictures. Every
   one is a proposal shown as a picture; none goes into the game without the owner's pick.
+
+## Jan 1, 2027, 18:50 UTC: two more answers
+
+The owner's words, whole: "TLS-312 option 2 / Art team option 1".
+
+- **TLS-312, option 2:** the two scripts stay in the guard; the ticket changes the one test of the gate (it keeps
+  its rule for every other script, names these two as exceptions and asserts both are guarded);
+  `agents/orchestrator/tests/test_pre_push.py` joins its paths.
+- **Human-made pieces, option 1:** the owner posts one question to the Tuxemon project; the text is in
+  `agents/work/ideas-1/research/tuxemon-question.md`. Nothing is taken before an answer names each file's licence.
+- The style reviewer's effort was asked twice and not answered: medium stands.
