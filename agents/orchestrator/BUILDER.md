@@ -52,7 +52,7 @@ If one is missing, stop: say which as the last words of your turn. Without the w
    Then give the checkout an identity, that of the commit's author; write it nowhere else:
    `git config user.name "$(git log -1 --format=%an)"` and `git config user.email "$(git log -1 --format=%ae)"`.
 3. **Make the machine ready.** `bash agents/mcp/setup.sh` if the folder `agents/mcp/mgba/` is missing, then `make -j4`
-   in a background command with the longest timeout allowed. It must end with exit code 0.
+   in a background command with the timeout set to 7200000 milliseconds (two hours, the longest allowed). It must end with exit code 0.
 4. **Read.** `CLAUDE.md`; the ticket, whole (its file in `agents/tickets/open/` begins with its id); what its paths touch in
    `docs/ARCHITECTURE.md`; and the role file of your seat: `.claude/agents/senior-coder.md` when the ticket's `size` is
    `hard` or the message says it is a second try, else `.claude/agents/coder.md`. The orchestrator started this session
