@@ -3,7 +3,7 @@ id: TLS-225
 team: tools
 owner_team: engineering
 title: At `add`, the files a simulator job builds on are looked at
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the fourth landing's guard reader (a QA agent, Dec 30, over `27f8bf6a.
 depends_on: TLS-131
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_sim_jobs.py
 assignee: coder-41
-reviewer: -
+reviewer: tools.reviewer-24
 tests: cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_run_job test_sim_jobs
 tokens: 0
 ---
@@ -58,3 +58,8 @@ gives; a missing file or another content is a fault at `add`.
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.] And, Jan 1, 2027, about 18:00 UTC: 'Yes have agents/orchestrator/tests/test_sim_jobs.py join TLS-225's paths' [the owner's own words; the earlier yes was of 2026-12-31]"
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-41: Finished by the second builder at 751cec56 (branch t/TLS-225, on the first builder's work): only the fixture of one test in test_sim_jobs.py changed, lines 310 to 336 (a made-up repository that holds the files; add run in-process; commit_of mocked to its HEAD) and line 341; the assertions are unchanged. test_scheduler, test_sim_jobs, test_run_job 222 OK; the whole folder of the orchestrator's tests 1049 OK; the replay of lost-slot.json the same as the session branch's; reference pages, check_config, docs_check clean. Outside the paths: docs/WORKFLOWS.md line 1039 (the builds_on bullet) does not name the new refusal; sim_jobs.py's docstring says it refuses what the queue would not take, untrue for uncommitted --builds-on files.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-24' (it was '-').
+- 2027-01-01, tools.reviewer-24: verdict accept for commit 751cec56cba1b2cf10669e1ba2dce5e1ed405739: Review at 751cec56: accept, no must-fix. The fixture holds only additions and the assertions are unchanged; the mock of commit_of hides nothing under test (a planner writing wrong sha1s still fails it). Probes as required: a missing file, a wrong sha1, an uncommitted file, climbing or odd paths, a mixed batch, no builds_on, another kind. The 4 new tests fail on the old script. The real queue plans the same with old and new script. Not must-fix: a symlink committed under the named .csv is taken by add when the sha1 is that of the link's target text (run_job.py refuses links later). For the landing: TLS-239 does not touch the same lines; a trial merge was clean. Not run: the whole folder of the orchestrator's tests, make, emulator.
+- 2027-01-01, the orchestrator: testing to review.
