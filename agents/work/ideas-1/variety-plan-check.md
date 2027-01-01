@@ -45,7 +45,7 @@ Plan, `agents/work/ideas-1/variety-plan.md`:
 6. Line 208: add Dark S5, Electric early and S1.
 7. Line 220: Normal, Ground, Grass and Psychic also have lines that gain a type. Only Ghost is untouched. Measure those too.
 
-Drafts, `agents/work/ideas-1/variety/proposals-variety-draft.md`:
+Drafts, `agents/work/ideas-1/proposals-variety.md`:
 1. All `tests` lines: use `make check -j4`. Add `monotype_gym_tms.py` and `monotype_gym_advice.py`.
 2. All `paths`: add `gym_tms.h` and `gym_advice.h`.
 3. All "Accepted when": name a new test, for example "Monotype: every second type holds on every stage, with two attacks of it", listing each line. The four additions without a retype need a slot check.
