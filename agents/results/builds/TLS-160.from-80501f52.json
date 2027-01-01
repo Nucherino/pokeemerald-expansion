@@ -1,0 +1,123 @@
+{
+ "ticket": "TLS-160",
+ "slot": 6,
+ "from": "80501f52790d8e8d458d1fbd68e01e932d95040b",
+ "commit": "87c242e3ddd2514e511b253de002e946210d2310",
+ "summary": "anim_sheet.py as a picture job may take --out agents/results/rounds/ROUND/jobs/ID/sheets. aggregate.py lists the PNG and GIF files there as the job's results, takes them from a machine's branch with --from-branch, and puts a .gitignore beside them so that no commit takes them all. backup.py sheet ROUND FILE copies the one cited sheet into the round's sheets/ folder and prints the path to cite; backup.py cited counts the art tickets whose cited picture git holds (today 2 of 58). Seen to fail without the change: the four new tests. Tried on a real anim_sheet run (Surf) collected in a scratch folder with a hand-made record. To weigh: a pool machine still pushes every sheet it drew to its own branch of the public repository; only dev keeps just the cited one, and such a branch must be collected, not merged. An accepted-when holds only by use: a new art ticket's picture is counted once someone runs backup.py sheet and cites the path; nothing forces that.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "exit 0 (on the start commit, before any change)"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_aggregate.py",
+   "exit_code": 0,
+   "result": "Ran 73 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_scheduler.py",
+   "exit_code": 0,
+   "result": "Ran 109 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_locks.py",
+   "exit_code": 0,
+   "result": "Ran 70 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_agent_cost.py",
+   "exit_code": 0,
+   "result": "Ran 67 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_build_parts.py",
+   "exit_code": 0,
+   "result": "Ran 16 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_gate_parts.py",
+   "exit_code": 0,
+   "result": "Ran 16 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_pre_push.py",
+   "exit_code": 0,
+   "result": "Ran 73 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_reference.py",
+   "exit_code": 0,
+   "result": "Ran 48 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_routing.py",
+   "exit_code": 0,
+   "result": "Ran 29 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_run_job.py",
+   "exit_code": 0,
+   "result": "Ran 78 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_sim_jobs.py",
+   "exit_code": 0,
+   "result": "Ran 13 tests; OK"
+  },
+  {
+   "command": "python3 tests/tools_check.py",
+   "exit_code": 0,
+   "result": "Ran 262 tests; OK (skipped=3)"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "no fault"
+  },
+  {
+   "command": "uv run tests/play/anim_sheet.py SURF --out <scratch>/agents/results/rounds/r9/jobs/shots/sheets",
+   "exit_code": 0,
+   "result": "surf.png and surf.gif drawn (before the last two commits, which do not change that script or the kind's anim_sheet pattern)"
+  },
+  {
+   "command": "python3 agents/players/backup.py cited",
+   "exit_code": 0,
+   "result": "art tickets that cite a sheet or picture: 58; of those, cite one that git holds: 2"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "87c242e3ddd2514e511b253de002e946210d2310",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "agents/config/resources.yaml, comment above picture-sheets (and the same claim in aggregate.py's docstring): said only the cited sheet is kept in git, but a pool machine's branch holds every sheet; a merged slot branch would track them all",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "aggregate.py docstring: 'without one it is listed as failed' can be read as 'without --out'; an anim_sheet job with no --out reads complete with no results, and the queue still accepts it",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "aggregate.py docstring: one rewritten line was not wrapped again (180 characters)",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "no document names backup.py sheet or cited, and 'A round's evidence' in docs/WORKFLOWS.md says nothing about sheets or not merging such a branch",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "check_play.py and check_server.py are owed at landing, because backup.py changed",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "1) Sprite sheets are not in the picture kind. A new start there changes the generated page docs/ops/reference/queue-and-locks.md, outside the ticket's paths (test_reference failed on it), so I took it out. To add: start [uv, run, \"--with\", pillow, app/dev_scripts/monotype_sprite_looks.py, \"--sheet\"], then python3 agents/orchestrator/reference.py. Its output would still stay on the machine: run_job.py refuses an agents/results path after --sheet. 2) The players' album (album.py) is not in the kind either: job_auth.py reads any command under agents/players/ as one that starts players (test_scheduler failed on it). 3) Screen sheets drawn on a pool machine still reach no inspector: screens.py has no --out and run_job.py refuses its folder under agents/results; one of the two needs a change. 4) No pool job was run end to end. 5) On this machine, a job's sheets are not ignored until aggregate.py has written the manifest; a git add before that takes them (a rule in agents/.gitignore would close it). 6) Documents, outside the paths: docs/WORKFLOWS.md 'A round's evidence' (sheets, --out, collect and do not merge); agents/teams animation, ui and sprites guides (run backup.py sheet when filing). 7) Of the orchestrator's tests I ran the 11 files that read the changed files, not the whole folder (the reviewer ran the folder at 9ab06760e9: 1014 tests, OK). check_play.py and check_server.py not run.",
+ "minutes": 50
+}
