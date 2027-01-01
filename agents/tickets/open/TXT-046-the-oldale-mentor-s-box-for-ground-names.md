@@ -3,7 +3,7 @@ id: TXT-046
 team: text
 owner_team: player-experience
 title: The Oldale mentor's box for Ground names the moves the new advice gives
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: app/dev_scripts/monotype_mentor_text.py, app/dev_scripts/monotype_gym_advice.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/
 assignee: coder-46
-reviewer: -
+reviewer: text.reviewer-12
 tests: make check -j4 TESTS="Monotype"
 tokens: 0
 ---
@@ -57,3 +57,6 @@ The mentor script's own assertion (box against advice) passes without an excepti
 - 2027-01-01, coder-46: Built on a machine (slot 1, from 3104a193, 7 minutes) up to the generated header, and merged into the session branch: the Ground box in monotype_mentor_text.py ends 'METAL CLAW on DRILBUR, THIEF on SANDSHREW. POKe MART's got both.' (6 lines as before, none over 34); Ground's first row of gym_advice.h (Sandshrew: METAL CLAW to THIEF), the other 24 rows of the older drift kept as they were; a unit test in tests/unit/monotype/mentor.c (no TM advised before Roxanne for a move learnt by level by 12; fails with the old row). The mentor script's assertion passes for all 18 types with no exception. make check TESTS=Monotype 184 of 184; the mentor scene of the story check for GROUND clean; the builder looked at the box's picture on its machine (whole box, nothing cut off). The builder stopped before the header because the ticket's paths named a folder that does not exist; no reviewer read the work on the machine. To decide: Clay does not say that THIEF is not super effective, though the advice script's notes say the mentor does and some other Oldale boxes do; the words the owner was shown were used.
 - 2027-01-01, orchestrator: The orchestrator made app/src/monotype/data/mentor_text.h again with the script (one line differs: the Ground box of Oldale) after the paths were corrected.
 - 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'text.reviewer-12' (it was '-').
+- 2027-01-01, text.reviewer-12: verdict accept for commit e4ac6dadc963823bc3ecaed56465e318e40070ae: Review at e4ac6dad: accept. The box ends as the owner saw it, 6 lines as before, none over 34; a fresh run of the script gives mentor_text.h byte for byte, all 18 assertions of box against advice pass with no exception; only Ground's Oldale box and Ground's first advice row differ; the advice script in a scratch copy gives that row again; Sandshrew can be taught THIEF (TM19) and the Mart sells TMs 1 to 22 with no Badge, Metal Claw (TM10) among them; the new test matches its name and fails on the old row (by reading). For the owner, not must-fix: THIEF is not super effective; nothing said is false, but the script rates it as adding no damage, and other boxes warn ('TIMBURR can learn THIEF. Not super effective, but it hits hard!'). Asked of the owner on Jan 1, 2027. Fixed at the merge by the orchestrator: docs/DESIGN.md said Ground before Roxanne still sells Metal Claw for Sandshrew. Not run: make, the unit tests, the story check, the box's picture.
+- 2027-01-01, the orchestrator: testing to review.

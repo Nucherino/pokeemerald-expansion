@@ -114,9 +114,9 @@ the game still waits for the owner's yes.
   Falinks Smart Strike at 15 and Iron Head at 33, Phanpy's line Metal Claw at 12 and Iron Head at 33. Iron Head comes no
   sooner for Mudbray's line (the owner), so that Ground's first guardian, Mudsdale, still knows Bulldoze at Lv24 to 27.
   Falinks joins Steel's second stretch; the other three are in Hoenn's own wild tables already. A Steel run can now catch
-  38 families. The rows of the mentor's advice that this changes were made again by the script, but for Ground before
-  Roxanne: it still sells Metal Claw for Sandshrew, which now learns it at Lv12, because Oldale's hand-written box names
-  it.
+  38 families. The rows of the mentor's advice that this changes were made again by the script. For Ground before
+  Roxanne it gives Metal Claw for Drilbur and Thief for Sandshrew, which now learns Metal Claw by itself at Lv12, and
+  Oldale's box names both.
 - **A second Fire type for two lines** (owner, Jan 1, 2027, for variety): Cubone and Marowak Ground/Fire (Flame Wheel
   14, Fire Punch 34), Snubbull and Granbull Fairy/Fire (Fire Punch 30; Fire Fang from level 1). Alolan Marowak keeps
   Fire/Ghost and stays on Fire's exchange list beside Cubone, which Hoenn cannot evolve into it (`KEPT` in
