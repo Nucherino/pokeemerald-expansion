@@ -42,7 +42,8 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
    two levels under yours (Lv3 to 5, by type) where the test players lost most. This and every later fight
    with the rival or with Wally opens with [the team's heal](DESIGN.md#bosses-and-balance). [r]
 5. **Oldale Center, mentor scene 1.** The introduction, the rival on Route 103 and the advice for Roxanne in one, with
-   the first of [the mentor's gifts](DESIGN.md#systems). [m]
+   the first of [the mentor's gifts](DESIGN.md#systems). Before the gift the mentor names TEXT SPEED and BATTLE SPEED
+   under OPTION. [m]
    - A visit walked past is not played late: once the Badges open a later one, the mentor waits
      there instead and hands over the missed gifts first.
    - Once a visit's rival fight is won the mentor says less: Oldale drops its Route 103 lines, the later ones

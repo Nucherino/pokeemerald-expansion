@@ -24,8 +24,8 @@ the game still waits for the owner's yes.
 
 - **The core stays.** A monotype run of Emerald's Hoenn: all 18 types viable, each with a journey of its own, no heavy
   grinding, no HM slaves, worth playing again.
-- **A much longer main story.** More chapters, places, dungeons and named fights. A new Gym only where the story needs
-  one, never to raise the Badge count.
+- **A much longer main story.** More chapters, places, dungeons and named fights. New Gyms may give new Badges (the owner,
+  Jan 1, 2027, who took back the earlier limit that no Gym is added to raise the Badge count).
 - **The League closes it.** Its aces stand around level 90 (67 to 72 today); 90, 95 and higher are compared before one
   is chosen. No story follows the Champion. New Game+ stays.
 - **Level 100 before the League through play, not grinding.** Two goals, studied apart: a team of six, and nearly every

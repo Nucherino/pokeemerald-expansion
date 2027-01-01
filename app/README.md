@@ -41,7 +41,7 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/mega_tab.c` | the START MEGA tab on the Mega trigger in battle |
 | `src/monotype/battle_anim.c` | the hack's own battle animation tasks and sprites (Moonblast, Bug Buzz, Foul Play, Spark, Rock Slide, Rock Tomb, Bite, Take Down, Night Slash, Air Slash, Acrobatics, Psychic, Psybeam, Dragon Pulse, Water Pulse, Power Gem, Zen Headbutt) |
 | `src/monotype/mega_anim.c` | Mega Evolution in three acts: the charge, the new form shown large before a burst in its type's colour, the landing; and the lines round it, which stand there at once |
-| `src/monotype/feel.c` | the jolt and flash of the player's super effective hit, the music for a boss's last Pokémon, the thud under the player's Mega Evolution |
+| `src/monotype/feel.c` | the jolt and flash of the player's super effective hit, the music for a boss's last Pokémon, the thud under the player's Mega Evolution, the burst and chime of the player's critical hit |
 | `src/monotype/sim.c` | the battle simulator inside the ROM, driven by `agents/sim/sim.py` |
 | `src/shop_criteria.c`, `data/scripts/tm_shop.inc` | what the shops sell by Badge |
 | `data/scripts/monotype*.inc`, `data/maps/*/scripts.inc` | scenes. The rival's, Wally's and field-move lines are rewritten by `dev_scripts/monotype_boss_text.py` |
