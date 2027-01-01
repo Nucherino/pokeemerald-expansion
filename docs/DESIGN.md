@@ -99,8 +99,10 @@ the game still waits for the owner's yes.
   (no longer Water), with Dragon Breath at 15 and Dragon Pulse at 35; Tropius Grass/Dragon (no longer Flying), with Dragon
   Breath at 15 before its Outrage at 46. Gyarados stays Water/Flying. Lapras left Water's wild list and stays in Ice's.
   In the Leaders' teams Jumpluff stands in for Tropius (Winona, first fight and rematch) and Empoleon for Lapras (Juan's
-  pair against Dragon, both fights); Glacia keeps her Lapras. Aggron, Steel's second guardian, gets Iron Head
-  when its own moves leave it without a Steel attack. Dragon has 45 families with gifts, guardians and legendaries.
+  pair against Dragon, both fights); Glacia keeps her Lapras. So that Winona's rematch does not send two Jumpluff, Xatu
+  stands in for the Jumpluff of the pair she brings against Ghost, Psychic, Poison and Fighting (with Chatot; the owner,
+  Jan 1, 2027). Aggron, Steel's second guardian, gets Iron Head when its own moves leave it without a Steel attack.
+  Dragon has 45 families with gifts, guardians and legendaries.
 - **Six Water lines are Water/Ice** (the owner, Jan 1, 2027): Remoraid, Buizel, Krabby (its Gigantamax too),
   Oshawott (Hisuian Samurott stays Water/Dark), Finizen (both Palafin forms) and Arrokuda, each stage with two Ice
   attacks by level. In Ice's lists Remoraid and Arrokuda are wild from Badge 2, Finizen from Badge 3 (all three when
