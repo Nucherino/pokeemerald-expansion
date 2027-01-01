@@ -1,0 +1,73 @@
+{
+ "ticket": "TLS-239",
+ "slot": 4,
+ "from": "62c5bd1888550b2870ff7ec80f444e866cdc8fb4",
+ "commit": "4aca59fa3732f2cc04207f91cfb0bbd0b924db40",
+ "summary": "The entry's id joins what digest_of covers, so a yes with its digest stands for the one entry it was written for. A copy is held and refused by add; the line names the entry it came from when that entry's digest still fits it. A digest of the old form is held with a line that says the yes must be given again. Docstring of scheduler.py updated; tests added and two adjusted.\nlost-slot.json is unchanged: it stores no digest (its add steps write them), and the replay prints the same lines as before.",
+ "checks": [
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_sim_jobs test_run_job test_gate_parts",
+   "exit_code": 0,
+   "result": "Ran 235 tests in 204.364s, OK (at 4aca59fa; the replay of lost-slot.json is one of them)"
+  },
+  {
+   "command": "the new tests of PaidWork with the scheduler.py of the start commit (PaidWork and Refused, at d074d903)",
+   "exit_code": 1,
+   "result": "Ran 20 tests, FAILED (failures=6): the new tests and the adjusted digest test fail without the change"
+  },
+  {
+   "command": "python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json",
+   "exit_code": 0,
+   "result": "35 lines, no difference from the output with the start commit's script"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 1,
+   "result": "commands.md differs; it differs in the same way at the start commit, so not from this change"
+  },
+  {
+   "command": "make -j4 (start commit)",
+   "exit_code": 0,
+   "result": "ROM built"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "4aca59fa3732f2cc04207f91cfb0bbd0b924db40",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "scheduler.py, holder_of: the refusal line could name the wrong entry (the original named as a copy, a second copy named as the source, an unrelated entry with no digest)",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "Landing: the queue at the start commit has 5 running and 5 assigned entries with digests of the old form. 'event started' now refuses the assigned ones (and so 'done' after it); done, failed and heartbeat of a running job do not ask the yes. Record or withdraw the assigned ones before the new script reaches the orchestrator's checkout",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Landing, mixed versions (read, not run): a job queued by the new script and pinned to a commit without this change would be held on its machine as given for another job",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Documents outside the ticket's paths are now wrong: docs/ops/diagrams/3-who-may-start-what.md ('the digest does not hold the job's id') and docs/WORKFLOWS.md (the list of what the digest covers lacks the id)",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "A new entry with the old yes's date and words but no digest is still taken by add and handed out: the ticket asks about yes and digest, and the documents say a hand is not stopped",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "scheduler.py, the module docstring says the line names the entry it came from where the queue has it; it is also not named when that entry was changed since",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The two documents above, and docs/ops/reference/unsafe-paths.md row 8 (it says TLS-239 is not built), lie outside the ticket's paths. Not run: the whole folder of the orchestrator's tests, make check, the story check, the push gate, a real pool machine.",
+ "minutes": 20
+}
