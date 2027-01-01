@@ -426,12 +426,52 @@ class Run:
             if not any(line in text for line in wanted for text in heard):
                 self.problems.append(f"{label}: no line at the moment {moment}")
 
+    def fight_goes_on(self) -> bool:
+        """In a battle that has no outcome yet: another screen than the battle's is then not the fight's end."""
+        in_battle = self.emu.read(self.emu.symbols["gMain"] + 0x439, 1)[0] & 2  # struct Main: inBattle
+        return bool(in_battle) and not self.emu.read(self.emu.symbols["gBattleOutcome"], 1)[0]
+
+    def send_next(self, refused: set[int]) -> None:
+        """One step on the way through the party screen of a fight that goes on. Where the game asks who comes in (a
+        Pokémon has fainted), send out the first that can fight (not an Egg, HP above 0); while the screen is open the
+        party in memory is in the order of its cards. On the way there and back: wait."""
+        menu = self.emu.read(self.emu.symbols["gPartyMenu"], 12)  # struct PartyMenu: slotId at 9, action at 11
+        tasks = self.tasks() if self.screen() == "CB2_UpdatePartyMenu" and menu[11] == 1 else []  # PARTY_ACTION_SEND_OUT
+        party = self.emu.read(self.emu.symbols["gParties"], 6 * gba.POKEMON_SIZE)
+        able = [i for i in range(6) if i not in refused and party[i * gba.POKEMON_SIZE + 19] & 0b110 == 0b010  # a species, no Egg
+                and struct.unpack_from("<H", party, i * gba.POKEMON_SIZE + 86)[0]]
+        if "Task_HandleSelectionMenuInput" in tasks:  # the card's little menu: SEND OUT is on top
+            self.press("A", release=20)
+        elif "Task_ReturnToChooseMonAfterText" in tasks:  # turned down: in a double battle, the one that is out already
+            refused.add(menu[9])
+            self.press("A", release=20)
+        elif "Task_HandleChooseMonInput" in tasks and able:
+            here, card = menu[9], able[0]  # two columns of three cards (src/monotype/party_grid.c)
+            if here == card:
+                button = "A"
+            elif here >= 6:  # on CANCEL
+                button = "DOWN"
+            elif here % 2 > card % 2:  # the left column first, where a row always has its card
+                button = "LEFT"
+            elif here // 2 != card // 2:
+                button = "DOWN" if here < card else "UP"
+            else:
+                button = "RIGHT"
+            self.press(button, release=12)
+        else:
+            self.emu.command("wait 10")
+
     def fight(self) -> None:
         turn = 0
         self.heard = []
+        refused = set()  # the party screen's cards that were turned down
         for step in range(4000):
             if self.screen() != "BattleMainCB2":
-                return
+                if not self.fight_goes_on():
+                    return
+                self.send_next(refused)
+                continue
+            refused.clear()
             text = decode(self.emu.read(self.emu.symbols["gDisplayedStringBattle"], 200))
             if text and text not in self.heard[-1:]:
                 self.heard.append(text)
@@ -470,8 +510,8 @@ class Run:
             # The player's battlers: 0, and 2 in a double battle.
             controllers = {b: self.functions.get(self.u32("gBattlerControllerFuncs", 4 * b) & ~1, "?") for b in (0, 2)}
             battler = next((b for b, c in controllers.items() if c.startswith("HandleInputChoose")), None)
-            if battler is None:
-                self.press("B", hold=2, release=10)
+            if battler is None:  # B reads on; "Use next Pokémon?" (a wild battle) takes A, for B tries to run
+                self.press("A" if "usenext" in squash(text) else "B", hold=2, release=10)
             elif controllers[battler] == "HandleInputChooseMove":
                 mon = self.emu.read(self.emu.symbols["gBattleMons"] + battler * self.battle_mon_size, 48)
                 moves, pp = struct.unpack_from("<4H", mon, 12), mon[37:41]

@@ -1,6 +1,8 @@
 """Self-check of harness.lua's compound commands: uv run tests/play/check_harness.py
 Walks a route in the player's bedroom with `path`, hits a wall, waits with `untilany`, and checks the event log
-and the crash snapshots, also one taken in the middle of a save (check_snapshot_in_save). Run it after changing harness.lua."""
+and the crash snapshots, also one taken in the middle of a save (check_snapshot_in_save). Then the story check's fight
+driver: the lead faints while the fight goes on (check_fight_sends_next). Run it after changing harness.lua or
+story_check.py."""
 # /// script
 # dependencies = ["mcp>=1.2", "pillow"]
 # ///
@@ -40,6 +42,52 @@ def check_snapshot_in_save(run: story.Run) -> None:
     emu.command(f"loadstate {middle}")
     emu.command("wait 600")  # the save goes on to its end
     assert not damage(save.read_bytes()), f"a snapshot in the middle of a save damaged the save file: {damage(save.read_bytes())}"
+
+
+def check_fight_sends_next(run: story.Run) -> None:
+    """The story check's fight driver sends in the next Pokémon when the lead faints and the fight goes on (TLS-311):
+    against Roxanne, and against a wild legendary, where the game first asks "Use next Pokémon?". The lead can only
+    fall, the second has fainted already, so the third (the legendary) is the first that can fight, and it wins."""
+    emu, symbols, size = run.emu, run.emu.symbols, story.gba.POKEMON_SIZE
+    party = symbols["gParties"]
+    strong, weak = (emu.read(party + i * size, size) for i in range(2))  # the legendary and the starter
+    fainted = weak[:86] + bytes(2) + weak[88:]  # struct Pokemon: hp at 86
+
+    def regirock() -> bool:
+        run.warp("DESERT_RUINS", (8, 8))
+        run.press("UP", hold=2, release=12); run.press("UP", hold=2, release=12)
+        run.press("A", release=60)
+        for _ in range(60):
+            if run.screen() == "BattleMainCB2":
+                return True
+            run.press("B", hold=2, release=30)
+        return False
+
+    run.sturdy = False  # a sturdy lead cannot faint
+    run.move_power = story.move_power_reader((story.REPO / "pokeemerald.gba").read_bytes(), emu.symbols)  # it attacks
+    for label, challenge in (("trainer", lambda: run.challenge_roxanne("driver")), ("wild", regirock)):
+        for i, mon in enumerate((weak, fainted, strong, weak)):
+            emu.write(party + i * size, mon)
+        emu.write(symbols["gPartiesCount"], b"\x04")
+        run.set_flag(run.badge_flag, False)
+        assert challenge(), f"{label}: no battle started {run.problems}"
+        for _ in range(200):
+            if run.functions.get(run.u32("gBattlerControllerFuncs") & ~1) == "HandleInputChooseAction":
+                break
+            run.press("B", hold=2, release=20)
+        else:
+            raise AssertionError(f"{label}: no action menu")
+        for battler, move in ((0, story.SPLASH), (1, story.TACKLE)):  # struct BattlePokemon: moves 12, pp 37, hp 42
+            mon = symbols["gBattleMons"] + battler * run.battle_mon_size
+            emu.write(mon + 12, struct.pack("<4H", *[move] * 4)); emu.write(mon + 37, bytes([20] * 4))
+        emu.write(symbols["gBattleMons"] + 6, struct.pack("<H", 999))  # speed: a "no" to the question would get away
+        emu.write(symbols["gBattleMons"] + 42, struct.pack("<H", 1))
+        run.fight()
+        outcome, out = emu.read(symbols["gBattleOutcome"], 1)[0], emu.read(symbols["gBattlerPartyIndexes"], 1)[0]
+        assert outcome == 1, f"{label}: the driver left the fight at {run.screen()} with outcome {outcome}, wanted 1 (won)"
+        assert out == 2, f"{label}: party member {out + 1} ended the fight, wanted 3, the first that could"
+        run.finish_scene(label)
+        assert not run.problems, run.problems
 
 
 def main() -> None:
@@ -88,7 +136,9 @@ def main() -> None:
         emu.command("autostate - 0")
         emu.command("wait 60")
         check_snapshot_in_save(run)
-        print(f"ok: path, untilany, watch ({len(lines)} events), autostate, a snapshot in the middle of a save")
+        check_fight_sends_next(run)
+        print(f"ok: path, untilany, watch ({len(lines)} events), autostate, a snapshot in the middle of a save, "
+              "the fight driver's next Pokémon")
     finally:
         emu.close()
 
