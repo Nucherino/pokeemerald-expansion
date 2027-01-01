@@ -77,20 +77,25 @@ def bag_pick(g: Game, item: int) -> bool:
     return False
 
 
-TAG_ROWS = (1, 3, 4)  # a tag battle's party screen (PARTY_LAYOUT_MULTI): your partner's stand in rows 2, 5 and 6
+TAG_ROWS = (1, 3, 4)  # a tag battle's party screen (PARTY_LAYOUT_MULTI): your three, counted from 1, are the left column
 
 
 def party_cursor(g: Game, target: int, second: bool = False) -> bool:
     """The party screen's cursor to a card, counted from 0. Two columns of three (src/monotype/party_grid.c): UP and DOWN
-    stay in a column, LEFT and RIGHT change it. A tag battle's screen has the base's order, one after the other with DOWN.
+    stay in a column, LEFT and RIGHT change it. A tag battle's screen has your cards in the left column and your partner's
+    in the right one, and the target there is one of yours: LEFT to your column, then DOWN.
     second: the cursor of a switch being made (slotId2)."""
     at = g.at["gPartyMenu"] + (10 if second else 9)
+    last = None
     for _ in range(10):
         here = g.u8(at)
         if here == target:
             return True
         if g.u8(g.at["gPartyMenu"] + 8) >> 4 == 2 or here >= 6:  # the layout: MULTI; or on CONFIRM or CANCEL
-            button = "DOWN"
+            if here >= 6 or here + 1 in TAG_ROWS:
+                button = "DOWN"
+            else:  # your partner's card. LEFT stays put where you have no card in that row: then UP first
+                button = "UP" if here == last else "LEFT"
         elif here % 2 > target % 2:  # the left column first, where a row always has its card
             button = "LEFT"
         elif here // 2 != target // 2:
@@ -98,6 +103,7 @@ def party_cursor(g: Game, target: int, second: bool = False) -> bool:
         else:
             button = "RIGHT"
         g.e.command(f"press {button} 3 9")
+        last = here
     return g.u8(at) == target
 
 

@@ -2110,6 +2110,51 @@ class PlayerScripts(Folder):
                 self.assert_usage("grind.py", *words, tag=tag)
 
 
+class TagScreen:
+    """A stand-in for `Game` on a tag battle's party screen, whose cursor moves as MonotypePartyTagStep does
+    (app/src/monotype/party_grid.c): two columns, UP and DOWN past CANCEL below them, LEFT and RIGHT in a row, and
+    nowhere where that row has no Pokémon. yours: how many you brought; your partner has three."""
+    CANCEL = 7
+
+    def __init__(self, start: int, yours: int = 3, column: int = 1):
+        self.columns = ((0, 2, 3)[:yours], (1, 4, 5))  # the places, top down: yours, your partner's
+        self.slot, self.column = start, column  # column: where CANCEL goes back to
+        self.at, self.e = {"gPartyMenu": 0}, self
+
+    def u8(self, address: int) -> int:
+        return {8: 2 << 4, 9: self.slot}[address]  # the layout: PARTY_LAYOUT_MULTI; slotId
+
+    def command(self, line: str) -> None:
+        button = line.split()[1]
+        if self.slot == self.CANCEL:
+            if button in ("UP", "DOWN"):
+                self.slot = self.columns[self.column][0 if button == "DOWN" else -1]
+            return
+        self.column = int(self.slot in self.columns[1])
+        row = self.columns[self.column].index(self.slot)
+        if button in ("UP", "DOWN"):
+            row += 1 if button == "DOWN" else -1
+            self.slot = self.columns[self.column][row] if 0 <= row < len(self.columns[self.column]) else self.CANCEL
+        elif row < len(self.columns[not self.column]):
+            self.slot = self.columns[not self.column][row]
+
+
+class PartyCursor(unittest.TestCase):
+    """The players' party_cursor (agents/mcp/play/menus.py) on a tag battle's screen (TLS-304)."""
+
+    def test_a_tag_battles_cursor_reaches_your_cards_from_anywhere(self) -> None:
+        with mock.patch.dict(sys.modules), mock.patch.object(sys, "path", [str(REPO / "agents/mcp"), *sys.path]):
+            from play.menus import party_cursor
+        for yours in (3, 2, 1):  # STEVEN lets you come with fewer: no card of yours beside some of your partner's
+            places = (0, 2, 3)[:yours]
+            for start in (1, 4, 5, TagScreen.CANCEL, *places):
+                for target in places:
+                    with self.subTest(yours=yours, start=start, target=target):
+                        screen = TagScreen(start, yours)
+                        self.assertTrue(party_cursor(screen, target), f"the cursor stopped at {screen.slot}")
+                        self.assertEqual(screen.slot, target)
+
+
 # In place of mGBA: it opens the harness's port, answers each line with what the file `answers` holds (with "nothing",
 # it closes its side without a word) and, like a hung mGBA, goes on running when its job has given it up.
 STAND_IN = """#!{python}

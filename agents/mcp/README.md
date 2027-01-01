@@ -25,7 +25,7 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `books.py` | `Game` on the run's books: album, journal, `battles.csv`, `status.json`, the stuck rule. `poll` runs after every tool; `screen.advance` also books a battle where it begins and ends, so that none is missed or merged |
 | `story.py` | the quest log's line, the longer hints, what a Gym Leader's rematch needs, and who stands behind a picture the game chooses at run time |
 | `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money, a Mega Evolution, counted where a trip has the same one several times; once a run, what to do with the Mega Stone) |
-| `menus.py` | battle boxes, START menu, bag, party screen (`party_cursor`: two columns of three, a tag battle in one line), PC boxes |
+| `menus.py` | battle boxes, START menu, bag, party screen (`party_cursor`: two columns of three, in a tag battle yours on the left and your partner's on the right), PC boxes |
 | `walking.py` | `walk_to`, `steps`; field moves, the Mach Bike up muddy slopes, floor switches, rooms with a puzzle |
 | `rooms.py` | the way through Fortree's gates and Mossdeep's statues, switches and pads, worked out from the map and memory before a step is taken |
 | `travel.py` | `go`, `sweep` |
