@@ -223,6 +223,93 @@ TEST("Monotype: a stretch shows all its picks, each place has its own mix, and e
     }
 }
 
+// Two attacks of the type learned by level: what a run of the second type fights with before it can buy TMs.
+static u32 CountLevelUpAttacks(enum Species species, u32 type)
+{
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
+    u32 count = 0;
+
+    for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+    {
+        bool32 again = FALSE;
+
+        for (u32 j = 0; j < i; j++)
+            again |= learnset[j].move == learnset[i].move;
+        if (!again && GetMoveType(learnset[i].move) == type && GetMoveCategory(learnset[i].move) != DAMAGE_CATEGORY_STATUS)
+            count++;
+    }
+    return count;
+}
+
+TEST("Monotype: every second type holds on every stage, with two attacks of it")
+{
+    static const struct { enum Species species; u8 first, second; } stages[] =
+    {
+        {SPECIES_PANPOUR, TYPE_WATER, TYPE_FIGHTING}, {SPECIES_SIMIPOUR, TYPE_WATER, TYPE_FIGHTING},
+        {SPECIES_PANSAGE, TYPE_GRASS, TYPE_FIGHTING}, {SPECIES_SIMISAGE, TYPE_GRASS, TYPE_FIGHTING},
+        {SPECIES_FINNEON, TYPE_WATER, TYPE_ICE}, {SPECIES_LUMINEON, TYPE_WATER, TYPE_ICE},
+        {SPECIES_PATRAT, TYPE_NORMAL, TYPE_DARK}, {SPECIES_WATCHOG, TYPE_NORMAL, TYPE_DARK},
+        {SPECIES_YUNGOOS, TYPE_NORMAL, TYPE_DARK}, {SPECIES_GUMSHOOS, TYPE_NORMAL, TYPE_DARK}, {SPECIES_GUMSHOOS_TOTEM, TYPE_NORMAL, TYPE_DARK},
+        {SPECIES_BASCULIN_RED_STRIPED, TYPE_WATER, TYPE_DARK}, {SPECIES_BASCULIN_BLUE_STRIPED, TYPE_WATER, TYPE_DARK},
+        {SPECIES_CHERUBI, TYPE_GRASS, TYPE_FAIRY}, {SPECIES_CHERRIM_OVERCAST, TYPE_GRASS, TYPE_FAIRY}, {SPECIES_CHERRIM_SUNSHINE, TYPE_GRASS, TYPE_FAIRY},
+        {SPECIES_GOSSIFLEUR, TYPE_GRASS, TYPE_FAIRY}, {SPECIES_ELDEGOSS, TYPE_GRASS, TYPE_FAIRY},
+        {SPECIES_ALOMOMOLA, TYPE_WATER, TYPE_FAIRY},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(stages); i++)
+    {
+        enum Species species = stages[i].species;
+
+        if (GetSpeciesType(species, 0) != stages[i].first || GetSpeciesType(species, 1) != stages[i].second
+         || CountLevelUpAttacks(species, stages[i].second) < 2)
+            EXPECT_EQ(species, SPECIES_NONE); // prints the species
+    }
+    // White-Striped Basculin evolves into a Water/Ghost one, so it stays as it was.
+    EXPECT_EQ(GetSpeciesType(SPECIES_BASCULIN_WHITE_STRIPED, 1), TYPE_WATER);
+    EXPECT(!HasType(SPECIES_BASCULEGION_M, TYPE_DARK));
+    EXPECT(!HasType(SPECIES_BASCULEGION_F, TYPE_DARK));
+    // Raised: a final form has 450 or more.
+    EXPECT_EQ(GetSpeciesBaseStatTotal(SPECIES_WATCHOG), 450);
+    EXPECT_EQ(GetSpeciesBaseStatTotal(SPECIES_GUMSHOOS), 450);
+}
+
+TEST("Monotype: the kinds added to a type's list are in their stretch, once, and show there")
+{
+    static const struct { enum Species species; u8 type, stretch; bool8 water; } added[] =
+    {
+        // had the type already
+        {SPECIES_FLAMIGO, TYPE_FIGHTING, 8}, {SPECIES_SNEASEL_HISUI, TYPE_FIGHTING, 8}, {SPECIES_TAUROS_PALDEA_AQUA, TYPE_FIGHTING, 4},
+        {SPECIES_SLIGGOO_HISUI, TYPE_STEEL, 6},
+        // by their second type
+        {SPECIES_PANPOUR, TYPE_FIGHTING, 6}, {SPECIES_PANSAGE, TYPE_FIGHTING, 7}, {SPECIES_FINNEON, TYPE_ICE, 8, TRUE},
+        {SPECIES_PATRAT, TYPE_DARK, 4}, {SPECIES_YUNGOOS, TYPE_DARK, 6}, {SPECIES_BASCULIN_RED_STRIPED, TYPE_DARK, 7, TRUE},
+        {SPECIES_CHERUBI, TYPE_FAIRY, 4}, {SPECIES_GOSSIFLEUR, TYPE_FAIRY, 6}, {SPECIES_ALOMOMOLA, TYPE_FAIRY, 7, TRUE},
+    };
+
+    VarSet(VAR_STARTER_MON, 0);
+    for (u32 i = 0; i < ARRAY_COUNT(added); i++)
+    {
+        u32 times = 0, stretch = 0;
+
+        for (u32 row = 0; row < NUM_BADGES; row++)
+        {
+            for (u32 j = 0; j < MONOTYPE_SEGMENT_PICKS; j++)
+            {
+                if (gMonotypeSegmentMons[added[i].type][row][j].species == added[i].species)
+                {
+                    times++;
+                    stretch = row + 1;
+                }
+            }
+        }
+        VarSet(VAR_MONOTYPE, added[i].type);
+        if (times != 1 || stretch != added[i].stretch || !HasType(added[i].species, added[i].type)
+         || !IsPickInStretch(added[i].species, added[i].stretch, added[i].water))
+            EXPECT_EQ(added[i].species, SPECIES_NONE); // prints the species
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 TEST("Monotype: DexNav lists the map's picks by habitat")
 {
     u16 picks[MONOTYPE_MAX_MAP_PICKS];
