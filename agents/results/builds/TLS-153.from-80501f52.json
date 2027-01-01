@@ -1,0 +1,83 @@
+{
+ "ticket": "TLS-153",
+ "slot": 5,
+ "from": "80501f52790d8e8d458d1fbd68e01e932d95040b",
+ "commit": "316bc21f8decb622a226124ec6ac65cdc69ef0ae",
+ "summary": "Without app/src/data/pokemon/teachable_learnsets.h, agents/sim/check_sets.py now checks nothing, prints one 'not run:' line naming the file and ends with 3; with it, nothing changes.\nThe routing table marks the check with a new key, needs_build, and its head says what the key means. Nothing in the gate reads the key: the gate runs no build for it and counts exit 3 as a failure.\nneeds_rom was not used. By reading: it would break two asserts of agents/orchestrator/tests/test_pre_push.py, outside the ticket's paths, and on a quick-tier check the build would run after it. If the gate is to build first, that is a further change.",
+ "checks": [
+  {
+   "command": "python3 tests/tools_check.py",
+   "exit_code": 0,
+   "result": "Ran 264 tests in 78.440s; OK (skipped=3)"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "every line it ends with says: 0 faults"
+  },
+  {
+   "command": "python3 tests/tools_check.py CheckSets (check_sets.py and the table as at the start commit)",
+   "exit_code": 1,
+   "result": "Ran 6 tests; FAILED (failures=2): the two new tests fail without the change"
+  },
+  {
+   "command": "python3 agents/sim/check_sets.py (built checkout)",
+   "exit_code": 0,
+   "result": "no output"
+  },
+  {
+   "command": "python3 agents/sim/check_sets.py (fresh worktree, no build)",
+   "exit_code": 3,
+   "result": "not run: app/src/data/pokemon/teachable_learnsets.h is missing; the build writes it (make -j4)"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_routing.py",
+   "exit_code": 0,
+   "result": "Ran 29 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_pre_push.py",
+   "exit_code": 0,
+   "result": "Ran 73 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_ci.py",
+   "exit_code": 0,
+   "result": "Ran 22 tests; OK"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "316bc21f8decb622a226124ec6ac65cdc69ef0ae",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "agents/config/test-routing.yaml: the comment says 'not run', and the gate records exit 3 as failed. sets is in the quick tier, so from a checkout without a build the gate stops before the build; make has to be run first, as before.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "agents/orchestrator/tests/test_ci.py (outside the paths): NEEDS_BUILD still names sets by hand and its comment speaks of needs_rom only; only the new test reads needs_build. The tools check reads the same header, is not marked and skips one test.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "agents/sim/check_sets.py: the path is relative, so a run from another folder of a built checkout says the header is missing (before: a traceback).",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/WORKFLOWS.md, the row of the tools check: its list of files read by path lacks agents/config/test-routing.yaml, which tools_check.py now reads.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The new tests assert exit 3 and the line, not the gate's judgement; test_pre_push.py covers a non-zero exit.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The push's second-party words were not given: the reviewer's run of pre_push.py --list asks for two, check-scripts (check_sets.py, tools_check.py) and gate (test-routing.yaml), and for every check, because the table changes.\nNot run here: the whole orchestrator tests, make check, the play checks (left to the batch).\nDocuments outside the paths, not changed: agents/sim/README.md ('ends with 1 on either' could add: 3 without a build); docs/WORKFLOWS.md, the list above.",
+ "minutes": 19
+}
