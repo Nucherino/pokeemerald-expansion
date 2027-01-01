@@ -98,14 +98,15 @@ the game still waits for the owner's yes.
   Oshawott (Hisuian Samurott stays Water/Dark), Finizen (both Palafin forms) and Arrokuda, each stage with two Ice
   attacks by level. In Ice's lists Remoraid and Arrokuda are wild from Badge 2, Finizen from Badge 3 (all three when
   surfing or fishing), and Oshawott is a rare; Buizel and Krabby are in no Ice list (the exchange aides give them). The
-  advice before a Gym was not made again for it.
+  rows of the advice before a Gym that this changes were made again by the script.
 - **Steel as a second type** (the owner, Jan 1, 2027; for variety): the Sandshrew and Phanpy lines Ground/Steel, and
   Falinks and its Mega Fighting/Steel (Alolan Sandshrew and Sandslash stay Ice/Steel). Every stage has two Steel attacks
   by level: Sandshrew's line Metal Claw at 12 and Gyro Ball, Falinks Smart Strike at 15 and Iron Head at 33, Phanpy's
   line Metal Claw at 12 and Iron Head at 33. Falinks joins Steel's second stretch; the other two are in Hoenn's own wild
-  tables already. Steel has 36 families with them. Mudbray's line, in the same yes, is not in yet: with Iron Head at 24,
-  Ground's first guardian, Mudsdale, would know no Ground attack at Lv25 to 27. The mentor's advice before a Gym was not
-  made again for this either, so Ground's first tip still sells Metal Claw for Sandshrew, which now learns it at Lv12.
+  tables already. A Steel run can now catch 37 families. Mudbray's line, in the same yes, is not in yet: with Iron Head at 24,
+  Ground's first guardian, Mudsdale, would know no Ground attack at Lv25 to 27. The rows
+  of the mentor's advice that this changes were made again by the script, but for Ground before Roxanne: it still sells Metal Claw for
+  Sandshrew, which now learns it at Lv12, because Oldale's hand-written box names it.
 - **A second Fire type for two lines** (owner, Jan 1, 2027, for variety): Cubone and Marowak Ground/Fire (Flame Wheel
   14, Fire Punch 34), Snubbull and Granbull Fairy/Fire (Fire Punch 30; Fire Fang from level 1). Alolan Marowak keeps
   Fire/Ghost and stays on Fire's exchange list beside Cubone, which Hoenn cannot evolve into it (`KEPT` in
@@ -115,7 +116,7 @@ the game still waits for the owner's yes.
   Water/Dark (Red- and Blue-Striped only: the White-Striped one evolves into Water/Ghost), Cherubi's and Gossifleur's
   Grass/Fairy, Alomomola Water/Fairy. Two attacks of the new type by level on every stage; Watchog and Gumshoos raised
   to 450. Four that had the type joined its list: Flamigo, Hisuian Sneasel and Aqua Tauros (Fighting), Hisuian Sliggoo
-  (Steel). Counting gifts, guardians and legendaries too, Fighting and Dark have 52 families, Fairy 48, Steel 42, Ice 40.
+  (Steel). Counting gifts, guardians and legendaries too, Fighting and Dark have 52 families, Fairy 48, Ice 46, Steel 45.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
@@ -245,11 +246,11 @@ the game still waits for the owner's yes.
   | The rival at Ever Grande | without his lowest Pokémon (five fight); he keeps his items and his Mega |
 
   The level shifts by type, `sMonotypeSwaps` and everyone's level relief are as they were.
-  The mentor's advice before a Gym (`app/src/monotype/data/gym_advice.h`) was not made again: it is what the measured
-  teams followed. A rerun of `app/dev_scripts/monotype_gym_advice.py` now would read the new teams and change some of it
-  (also Roxanne's row of Ice and Dragon, which Oldale's hand-written boxes name). BAL-039 took from a rerun only the four
-  rows its own new kinds changed: Steel and Dark before Juan, Fairy before Tate & Liza and before Juan.
-  One cell was made again since, Psychic's before Juan (BAL-046: Elgyem learns Thunderbolt by level now).
+  The mentor's advice before a Gym (`app/src/monotype/data/gym_advice.h`) was not made again as a whole: it is what the
+  measured teams followed. For the variety batch (Jan 1, 2027; BAL-039 to 041, 043 to 046) the script,
+  `app/dev_scripts/monotype_gym_advice.py`, made again the 17 rows that it changes. Ground before Roxanne, which it
+  changes too, was kept, because Oldale's hand-written box names it. The rows that had drifted from the script before
+  that wait for BAL-048.
 - **Win targets (the owner, Dec 28): a band for each of 27 cells**, in `agents/sim/calibration/targets.json`: the
   matchup (strong, neutral, weak: a type 10 points or more above, within 9 of, or 10 or more below that boss's rate
   over all types) by the mentor's advice (all of it, some, none) by the party's median level against the boss's
