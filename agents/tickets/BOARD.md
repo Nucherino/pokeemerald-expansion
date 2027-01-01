@@ -23,11 +23,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  | coder-41 | tools.reviewer-24 |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 | tools.reviewer-22 |
 
-## Implementing (1)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-050](open/BAL-050-a-retyped-pokemon-learns-the-tms-and-hms.md) | balance | balance | A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it | normal | 1 | small | **yes** 2027-01-01 | coder-45 |  |
+| [DOC-068](open/DOC-068-the-documents-catch-up-with-the-tools-bu.md) | docs | documentation | The documents catch up with the tools built on Jan 1: the reviews' open notes | normal | 1 | small |  | docs.keeper-7 |  |
 
 ## Approved (35)
 
