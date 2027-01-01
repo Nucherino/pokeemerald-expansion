@@ -267,9 +267,9 @@ TEST("Monotype: DexNav lists the map's picks by habitat")
     VarSet(VAR_MONOTYPE, TYPE_WATER);
     VarSet(VAR_STARTER_MON, 2);
     SetMap(MAP_ROUTE119);
-    EXPECT_EQ(GetMonotypeMapPicks(TRUE, picks), 3); // two of the stretch's, one from before
-    EXPECT_EQ(picks[0], SPECIES_LAPRAS);
-    EXPECT(!IsMonotypeMapPick(SPECIES_LAPRAS, FALSE));
+    EXPECT_EQ(GetMonotypeMapPicks(TRUE, picks), 2); // one of the stretch's, one from before
+    EXPECT_EQ(picks[0], SPECIES_QWILFISH);
+    EXPECT(!IsMonotypeMapPick(SPECIES_QWILFISH, FALSE));
     EXPECT(!IsMonotypeMapPick(SPECIES_MUDKIP, FALSE)); // the starter picked
     SetMap(MAP_ROUTE101);
     EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 2);
@@ -307,9 +307,9 @@ TEST("Monotype: the Pokédex's AREA page marks the maps of the type's picks")
     SetMap(MAP_PETALBURG_CITY); // the map asked about, not the one the player is on
     EXPECT(PickOfMap(MAP_ROUTE101, &grass, SPECIES_POLIWAG));
     EXPECT(!PickOfMap(MAP_ROUTE101, &surf, SPECIES_POLIWAG));
-    EXPECT(PickOfMap(MAP_ROUTE119, &surf, SPECIES_LAPRAS));
-    EXPECT(PickOfMap(MAP_ROUTE119, &rod, SPECIES_LAPRAS));
-    EXPECT(!PickOfMap(MAP_ROUTE119, &grass, SPECIES_LAPRAS));
+    EXPECT(PickOfMap(MAP_ROUTE119, &surf, SPECIES_QWILFISH));
+    EXPECT(PickOfMap(MAP_ROUTE119, &rod, SPECIES_QWILFISH));
+    EXPECT(!PickOfMap(MAP_ROUTE119, &grass, SPECIES_QWILFISH));
     EXPECT(!PickOfMap(MAP_ROUTE119, &grass, SPECIES_MUDKIP)); // the starter picked has no place
     EXPECT(!PickOfMap(MAP_BATTLE_FRONTIER_OUTSIDE_WEST, &grass, SPECIES_POLIWAG));
     VarSet(VAR_MONOTYPE, TYPE_NONE);

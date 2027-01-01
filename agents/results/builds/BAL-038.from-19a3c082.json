@@ -1,0 +1,258 @@
+{
+ "ticket": "BAL-038",
+ "slot": 7,
+ "from": "19a3c082b04a9414070c11d5d40f3acbb49522a4",
+ "commit": "088d019d2a995a319a251ffa44a37c624fc33322",
+ "summary": "Built whole, but one must-fix of the review waits for a choice of the owner's: Winona's rematch fields two Jumpluff against Ghost, Psychic, Poison and Fighting, because that pair already had one. The first fight has one.\nAron, Lairon, Aggron and its Mega are Steel/Dragon (Dragon Tail 15, Dragon Claw 34), Lapras and its Gigantamax Ice/Dragon (Dragon Breath 15, Dragon Pulse 35; out of Water's wild list), Tropius Grass/Dragon (Dragon Breath 15, Outrage 46 as it was). Jumpluff stands in Tropius's place for Winona, first fight (Tropius's four moves, which it can all learn) and rematch; Empoleon in Lapras's place for Juan, both fights. Aggron as Steel's second guardian gets Iron Head.\nMy own small choice: Empoleon cannot learn Sing, so it has Yawn in its place.\nFamilies, counted with the variety study's counter: Dragon 42 to 45, Rock 46, Flying 52, Water 68, Ice 46, as the ticket expects.\nThe second-types test has the seven rows; a new test holds the Leaders and the Elite Four to their type, Altaria excepted. Seven base test files use other species.",
+ "checks": [
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/rules.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 19 TOTAL: 19"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/bosses.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 20 TOTAL: 20"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/trials.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 8 TOTAL: 8"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/wild.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 12 TOTAL: 12"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/exchange.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 10 TOTAL: 10"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/mentor.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 12 TOTAL: 12"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/boss_talk.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 16 TOTAL: 16"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 12 TOTAL: 12"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim_levers.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 7 TOTAL: 7"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/shops.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 7 TOTAL: 7"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/story.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 13 TOTAL: 13"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/quests.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 8 TOTAL: 8"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/effectiveness.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 4 TOTAL: 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/spread_moves.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 30 TOTAL: 30"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/revelation_dance.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 5 TOTAL: 5"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/assist.c\"",
+   "exit_code": 0,
+   "result": "TO_DO: 11 PASSED: 3 TOTAL: 14"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect_secondary/salt_cure.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 10 TOTAL: 10"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_flag_risky.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 5 TOTAL: 5"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_multi.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 14 TOTAL: 14"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_thinking_time.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 6 TOTAL: 6"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_doubles.c\"",
+   "exit_code": 0,
+   "result": "KNOWN_FAILING: 2 TO_DO: 3 PASSED: 58 TOTAL: 64 (the one left is an ASSUME that Charizard is Flying, which it is not in this build: not of this ticket)"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_switching.c\"",
+   "exit_code": 0,
+   "result": "KNOWN_FAILING: 1 PASSED: 144 TOTAL: 145"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/ally_switch.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 21 TOTAL: 21"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/endure.c\"",
+   "exit_code": 0,
+   "result": "TO_DO: 7 PASSED: 6 TOTAL: 13"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/fixed_hp_damage.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 4 TOTAL: 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/photon_geyser.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 3 TOTAL: 3"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/gimmick/zmove.c\"",
+   "exit_code": 0,
+   "result": "TO_DO: 3 PASSED: 55 TOTAL: 58"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect_secondary/recharge.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 5 TOTAL: 5"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_flags/ignores_target_ability.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 3 TOTAL: 3"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/test_runner_features.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 5 TOTAL: 5"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/trainer_control.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 21 TOTAL: 21"
+  },
+  {
+   "command": "with the old trainers.party, trials.c and wild_lists.h: make check -j4 TESTS=\"test/monotype/bosses.c\"",
+   "exit_code": 2,
+   "result": "FAILED: 1 as it must: a Tropius outside Winona's type"
+  },
+  {
+   "command": "same state: make check -j4 TESTS=\"test/monotype/trials.c\"",
+   "exit_code": 2,
+   "result": "FAILED: 1 as it must: Aggron at 48"
+  },
+  {
+   "command": "same state: make check -j4 TESTS=\"test/monotype/wild.c\"",
+   "exit_code": 2,
+   "result": "FAILED: 1 as it must: DexNav's picks on Route 119"
+  },
+  {
+   "command": "with the old types and learnsets: make check -j4 TESTS=\"test/monotype/rules.c\"",
+   "exit_code": 2,
+   "result": "FAILED: 1 as it must: every second type holds on every stage"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "Dragon 34 to 37 lines, Rock 41 to 40, Water 76 to 75, Flying 56 to 55; committed whole"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "no change to its file"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "run on COMMIT and on the change: 10 rows differ (before Winona: Normal, Ground, Rock, Fire, Water, Psychic, Ice, Fairy; before Juan: Water, Ice); only those are committed"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "the ROM builds"
+  },
+  {
+   "command": "uv run tests/play/smoke.py",
+   "exit_code": 0,
+   "result": "55/55 passed"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4 STEEL DRAGON ICE GRASS",
+   "exit_code": 1,
+   "result": "3/4 types clean. DRAGON FAIL: stuck in the party menu from the rival's Lilycove fight on, every later step fails with it; the symptom TLS-311 describes (the check's driver), not traced again here"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 2 --scenes mqtspxldbn DRAGON WATER",
+   "exit_code": 0,
+   "result": "2/2 types clean (all scenes but the rival's and Wally's fights)"
+  }
+ ],
+ "review": {
+  "verdict": "fix",
+  "commit": "088d019d2a995a319a251ffa44a37c624fc33322",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "trainers.party, TRAINER_WINONA_5: with Jumpluff in Tropius's place, Winona's rematch fields two Jumpluff against Ghost, Psychic, Poison and Fighting, whose pair (Jumpluff and Chatot) already held one. Which Pokemon stands there instead, or whether the double stays, is the owner's choice",
+    "must_fix": true,
+    "fixed": false
+   },
+   {
+    "finding": "Winona's rematch ace Altaria is Dragon/Fairy, older than this ticket; the new boss test names it as its one exception",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Fortree Gym's JARED and DARIUS still field Tropius, now Grass/Dragon, in the Flying Gym; the ticket names only the Leaders",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Petalburg's gift for Dragon can now be Lapras, Aron or Tropius before Roxanne; no Dragon run against Roxanne or Brawly is in the ticket's list to simulate",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Five of the ten advice rows had drifted before, so they bring that drift along",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "For the merge, outside the paths: showcase/index.html line 384 says Aggron is Steel/Rock (its retype list to be checked too); docs/HANDOFF.md lines 64 to 68 say that Tropius and Juan wait for the owner",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Stopped at step 7: the must-fix needs the owner's word, so no fix round was made. Three ways: another Flying Pokemon in the rematch's second pair; her own Dodrio in that pair's place for Jumpluff; or the double stays. The full story check for Dragon failed (see the checks) and no whole run of it has passed. Not run: all of make check, test/battle/move_animations/all_anims.c, the story check for the other 13 types. No simulation: Glacia, Winona, Juan, Steven, the Space Center, Steel's second guardian and the runs of Grass are not measured. Outside the paths: showcase/index.html and docs/HANDOFF.md.",
+ "minutes": 46
+}
