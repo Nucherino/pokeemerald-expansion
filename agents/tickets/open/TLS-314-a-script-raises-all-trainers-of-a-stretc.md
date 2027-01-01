@@ -3,7 +3,7 @@ id: TLS-314
 team: tools
 owner_team: engineering
 title: A script raises all trainers of a stretch by a number of levels
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/campaign-piece-1.md, CAMP-3; agents/work/ideas-1/s
 depends_on: -
 paths: agents/orchestrator/raise_stretch.py, agents/orchestrator/tests/test_raise_stretch.py, agents/orchestrator/README.md, docs/WORKFLOWS.md, docs/ops/reference/commands.md
 assignee: coder-44
-reviewer: -
+reviewer: tools.reviewer-27
 tests: python3 -m unittest agents/orchestrator/tests/test_raise_stretch.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -49,3 +49,8 @@ One command names a stretch of the road (from one Leader to the next) and the le
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-44' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-44: Built on a machine (slot 1, from 4356d030, 10 minutes) and merged into the session branch. New agents/orchestrator/raise_stretch.py BOSS --leader LEVEL --add N [--also NAME ...] [--write], with its test and its lines in docs/WORKFLOWS.md, the orchestrator's README and the command reference. A stretch is level_curve.py's trainers up to BOSS, and BOSS; it changes only the digits of the Level lines, and only with --write; rematches, the grunts at the legendary spots and every trainer a script fights that is in no stretch are listed as left out. To know before a real use: the stretch to SIDNEY raises Sidney but not the other four of the League unless named; name everything in one run, a second is refused; the refusal above 100 looks at the file's levels only, not at the shifts by type. No trainer's level changed: run only on a scratch copy. test_raise_stretch 10 OK; test_reference 48 OK; the whole folder of the orchestrator's tests not run.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-27' (it was '-').
+- 2027-01-01, tools.reviewer-27: verdict accept for commit e5ca528f6bf6f391e273dfcd2336028c730eaa41: Review on the machine at 908d542e: accept after one fix round (must-fix, fixed: 36 trainers in no stretch were neither raised nor listed). Open, none must-fix: --also takes any trainer of the file without comment; the file is written in place, not atomically; the heading reads '1 levels up'.
+- 2027-01-01, the orchestrator: testing to review.
