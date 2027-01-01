@@ -18,11 +18,11 @@ from BASE to HEAD changed, removed or renamed, or a folder that holds one, so th
 is taken from a code span, a fenced block or a relative link: a path from the root or from the document's folder, in
 code also a path of two parts or more from inside `app/`, as the game's documents write it (`src/x.c`; each one that is
 there), or a file name that only one file has (a name without a dot only where it is all that the code span or fenced
-line holds: `test -d` names no file). A name too long for the disk is a line on stderr, and the list goes on. A folder counts in code only when written with a `/`, and a top folder
-(TOP) named alone does not count: something under it changes with almost every commit. The lines of one page stand
-together, and the pages that name a changed file come before those that only name a folder. It writes nothing and ends
-with 0 whatever it lists, also when the reader of the list stops early (`| head`), and with 2 when BASE is empty or git
-cannot compare with it.
+line holds: `test -d` names no file). A name too long for the disk is a line on stderr, and the list goes on. A folder
+counts in code only when written with a `/`, and a top folder (TOP) named alone does not count: something under it
+changes with almost every commit. The lines of one page stand together, and the pages that name a changed file come
+before those that only name a folder. It writes nothing and ends with 0 whatever it lists, also when the reader of the
+list stops early (`| head`), and with 2 when BASE is empty or git cannot compare with it.
 """
 import argparse
 import errno
