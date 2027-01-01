@@ -23,7 +23,7 @@ under `app/`).
 2. Removing `keep_sheets_out()` from `aggregate.main` leaves its 73 tests green (the code works; no test holds it).
 3. `docs/WORKFLOWS.md`, "Jobs and locks", lags TLS-194: tag ids are now held on this machine too, and reasons that
    cannot be printed are refused.
-4. `docs/ops/how-to/14`, Rollback, leaves out TLS-229's exception for shared paths, which its Log asked for.
+4. `docs/ops/how-to/14-escalate-owner-gated-work.md`, Rollback, leaves out TLS-229's exception for shared paths, which its Log asked for.
 5. "Every count is a floor" remains (`docs/WORKFLOWS.md` about line 1351, `agents/teams/README.md` about line 295).
 
 No sentence in `docs/WORKFLOWS.md`, `tests/README.md` or `docs/HANDOFF.md` is made untrue by the game batch's absence.
