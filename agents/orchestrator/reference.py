@@ -394,7 +394,7 @@ MOVE_SHA256 = "fce192a5a7039142adf73ee8b2e1c9d8a6fc1ad552bee0e6e7531be833f65c49"
 # What the page says of set_field(): the column "Changed with `ticket.py set`" and the sentence under "## Fields".
 SET_FIELD_SHA256 = "368fcd9fc1b8e1c168d24d43168dbcad4b5b7493cbbebae2e27f8c1b897859c6"
 # What the page says of unyes(): the sentence under the table of "## States".
-UNYES_SHA256 = "a6e0f2f0ff62f2e69d3cdf1e0a5b2cc56103e619ce412c4b9dd8cedbbafc9688"
+UNYES_SHA256 = "2f5254b78a457c614d067ae628c6822b139b08e85aa499d0bca3b0ec8a765803"
 # What the page says of documents_only(): the sentences under "## States" on which tickets close without QA's `ready`.
 # One fingerprint for each name it reads (reads()). Read those sentences against the changed code before renewing one.
 DOCUMENTS_SHA256 = {

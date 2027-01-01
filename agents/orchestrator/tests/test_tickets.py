@@ -1836,6 +1836,39 @@ class UnderAYes(History):
                     self.accepted("move", one, step)
                 self.accepted("unyes", one, "--why", "x")
 
+    def test_unyes_of_a_held_review_ticket_names_a_move_that_its_verdicts_let_through(self) -> None:
+        commit = self.commit(app__src__x="one")
+        for given in ("accept", "fix", None):  # the reviewer's newest word; None: the Log holds only another's
+            with self.subTest(given=given):
+                one = self.building("testing")
+                if given:
+                    self.verdict(one, given, commit)
+                else:
+                    self.verdict(one, "accept", commit, by="another-reviewer")
+                if given == "accept":
+                    self.accepted("move", one, "review", "--commit", commit)
+                else:  # past the tool: a ticket in review whose newest verdict does not pass
+                    path, t = self.t.find(one)
+                    self.t.write(path, {**t, "status": "review"}, self.t.body_of(path))
+                self.t.move(one, "blocked", why="later")
+                other = self.building("implementing")
+                code, _, line = self.command("unyes", one, "--why", "x")
+                self.assertEqual((code, len(line.splitlines())), (1, 1), line)
+                if given != "accept":
+                    holds = f"{given} as the newest one of theirs" if given else "no verdict of theirs"
+                    self.assertIn(f"the Log holds {holds}; without an accept only `move {one} rejected --why ...` is open", line)
+                    self.assertIn(f"`log {one} \"...\" --by code-reviewer --verdict accept --commit SHA`: ", line)
+                self.t.move(other, "testing")
+                self.t.move(other, "review")  # it has left
+                if given != "accept":
+                    self.refuses("", "move", one, "review", "--commit", commit)
+                    self.verdict(one, "accept", commit)
+                named = re.findall(r"`(move [^`]*)`", line.rsplit(": ", 1)[1])
+                self.assertEqual(len(named), 3, line)
+                for words in named:  # each as the line has it
+                    self.accepted(*words.replace("SHA", commit).split())
+                self.accepted("unyes", one, "--why", "x")
+
     def test_unyes_in_implementing_is_not_held_up_by_a_shared_path(self) -> None:
         one = self.building("implementing")
         other = self.approved_by_the_owner(state="approved")

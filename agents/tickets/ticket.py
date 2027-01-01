@@ -645,9 +645,22 @@ def unyes(ticket_id: str, why: str, by: str = "the orchestrator") -> None:
                    if whole(u) and u["id"] != ticket_id and u["status"] in ("implementing", "testing") and in_common(t, u)]
         if holders:
             steps = ([back_to] if was in HELD else []) + ([] if back_to == "implementing" else ["implementing"]) + ["approved"]
+            then, ways = "Once no ticket builds there: ", [f"`move {ticket_id} {step}`" for step in steps]
+            given = verdicts(body_of(path)) if was in HELD and back_to == "review" else []
+            if given:  # this move to review rests on the verdicts: it names a commit the reviewer's newest one passes
+                name = t["reviewer"]
+                verdict, at = ([(v, c) for who, v, c in given if person(who) == person(name)] or [("", "")])[-1]
+                if verdict in PASSING:
+                    ways[0] = f"`move {ticket_id} review --commit {at}`"
+                else:
+                    ways[0] = f"`move {ticket_id} review --commit SHA`"
+                    holds = f"{verdict} as the newest one of theirs" if verdict else "no verdict of theirs"
+                    then = (f"`move {ticket_id} review` also needs an accept from {name}, and the Log holds {holds}; without "
+                            f"an accept only `move {ticket_id} rejected --why ...` is open, and the yes stays. "
+                            f"Once no ticket builds there and {name} has read it again and logged `log {ticket_id} \"...\" "
+                            f"--by {name} --verdict accept --commit SHA`: ")
             raise No(f"{ticket_id} is {was}: its yes cannot be taken back while a path of it is being built by "
-                     f"{' and by '.join(holders)}. Once no ticket builds there: "
-                     + ", then ".join(f"`move {ticket_id} {step}`" for step in steps) + ", then `unyes` again")
+                     f"{' and by '.join(holders)}. " + then + ", then ".join(ways) + ", then `unyes` again")
     if was in ("implementing", "testing", "review"):
         steps = ([] if was == "implementing" else ["implementing"]) + ["approved"]
         raise No(f"{ticket_id} is {was}: move it back to `approved` first (" + ", then ".join(f"`move {ticket_id} {step}`" for step in steps) + ")")
