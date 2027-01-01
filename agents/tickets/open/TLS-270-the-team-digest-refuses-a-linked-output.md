@@ -3,7 +3,7 @@ id: TLS-270
 team: tools
 owner_team: engineering
 title: The team digest refuses a linked output file and reads a damaged game file as damaged
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: the last follow-ups that review
 evidence: the reviewers of TLS-262 on Dec 31 (that ticket's Log, the orchestrator's line after the second look, and the look at the merged commit 8a2b1206); `agents/orchestrator/team_digest.py`, `MAPS_WORDS`, the screen row "the quest log (START, QUESTS)" with the pattern `quest`, and the lines that write `teams.json`
 depends_on: -
 paths: agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py, agents/orchestrator/digest.py
-assignee: -
+assignee: coder-21
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests -p "test_team_digest.py"
 tokens: 0
@@ -60,3 +60,5 @@ phrase.
 - 2026-12-31, orchestrator: proposed to approved. A follow-up that changes no rule (the owner, O29): approved by the orchestrator on Dec 31 with QA's six points added; to be built before the first play test's digests are read.
 - 2026-12-31, orchestrator: Not built before the owner's answer to point 70 of agents/results/audit-dec30/owner-questions-4.md. The orchestrator approved this follow-up itself; on Dec 31 two reviewers that had approved none of the audit's follow-ups found that it brings a new fault of a check, a change of the push gate or a new refusal, or could not rule it out, and the owner's rule of Dec 30 (the ledger, O29) says such a follow-up is asked first. The ticket tool has no way back from approved to proposed, so this line and the handoff hold it. On the owner's yes: `set needs_owner yes`, then `yes` with the owner's words.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.]"
+- 2027-01-01, the orchestrator: assignee set to 'coder-21' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.

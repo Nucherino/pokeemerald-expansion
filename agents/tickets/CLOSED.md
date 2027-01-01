@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (456)
+## Complete (457)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -170,6 +170,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-287](archive/TLS-287-three-tests-of-the-locks-carry-the-emula.md) | tools | engineering | Three tests of the locks carry the emulator count they need themselves | normal | 1 | small |  | coder | code-reviewer |
 | [TLS-294](archive/TLS-294-a-round-s-working-papers-ask-only-the-qu.md) | tools | engineering | A round's working papers ask only the quick checks | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-304](archive/TLS-304-the-players-party-cursor-walks-the-tag-b.md) | tools | engineering | The players' party cursor walks the tag battle's new card screen | normal | 1 | small |  | coder-9 | tools.reviewer |
+| [TLS-310](archive/TLS-310-the-pool-of-check-and-builder-machines-h.md) | tools | engineering | The pool of check and builder machines holds ten at once, on the owner's word | normal | 1 | small | **yes** 2027-01-01 | coder-15 | tools.reviewer-6 |
 | [TXT-038](archive/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 | merge.reviewer |
 | [TXT-039](archive/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
 | [TXT-042](archive/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | merge.reviewer |

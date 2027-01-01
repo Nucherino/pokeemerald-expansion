@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (6)
+## Review (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -10,16 +10,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-306](open/TLS-306-the-unit-test-file-of-the-hack-is-split.md) | tools | engineering | The unit-test file of the hack is split by area, so that tickets stop sharing it | normal | 1 | small | **yes** 2027-01-01 | coder-10 | tools.reviewer-3 |
 | [TLS-307](open/TLS-307-builders-work-on-cloud-machines-of-their.md) | tools | engineering | Builders work on cloud machines of their own, five at once from the pool the check machines use | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-1 | tools.reviewer-2 |
 | [TLS-309](open/TLS-309-a-clip-with-sound-of-a-battle-moment-so.md) | tools | engineering | A clip with sound of a battle moment, so the owner can hear a change | normal | 1 | small |  | coder-11 | tools.reviewer-4 |
-| [TLS-310](open/TLS-310-the-pool-of-check-and-builder-machines-h.md) | tools | engineering | The pool of check and builder machines holds ten at once, on the owner's word | normal | 1 | small | **yes** 2027-01-01 | coder-15 | tools.reviewer-6 |
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  | coder-12 | tools.reviewer-5 |
 
-## Implementing (1)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-038](open/BAL-038-four-type-changes-to-dragon-aggron-lapra.md) | balance | balance | Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out | high | 1 | hard | **yes** 2027-01-01 | senior-coder-2 |  |
+| [TLS-270](open/TLS-270-the-team-digest-refuses-a-linked-output.md) | tools | engineering | The team digest refuses a linked output file and reads a damaged game file as damaged | normal | 1 | small |  | coder-21 |  |
 
-## Approved (42)
+## Approved (41)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -31,10 +31,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-044](open/TXT-044-after-an-in-game-trade-four-people-still.md) | text | player-experience | After an in-game trade four people still name Emerald's species, not the one the type received | normal | 2 | small |  |  |  |
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [BAL-042](open/BAL-042-poison-variety-shelmet-and-tangela-as-se.md) | balance | balance | Poison variety: Shelmet and Tangela as second Poison types | normal | 1 | normal | **yes** 2027-01-01 | coder-16 |  |
-| [BAL-043](open/BAL-043-bug-variety-fomantis-and-zangoose-as-sec.md) | balance | balance | Bug variety: Fomantis and Zangoose as second Bug types | normal | 1 | normal | **yes** 2027-01-01 |  |  |
-| [BAL-044](open/BAL-044-steel-variety-sandshrew-mudbray-falinks.md) | balance | balance | Steel variety: Sandshrew, Mudbray, Falinks and Phanpy as second Steel types | normal | 1 | normal | **yes** 2027-01-01 |  |  |
-| [BAL-045](open/BAL-045-fire-variety-cubone-and-snubbull-as-seco.md) | balance | balance | Fire variety: Cubone and Snubbull as second Fire types | normal | 1 | normal | **yes** 2027-01-01 |  |  |
-| [BAL-046](open/BAL-046-electric-variety-porygon-klink-and-elgye.md) | balance | balance | Electric variety: Porygon, Klink and Elgyem as second Electric types | normal | 1 | normal | **yes** 2027-01-01 |  |  |
+| [BAL-043](open/BAL-043-bug-variety-fomantis-and-zangoose-as-sec.md) | balance | balance | Bug variety: Fomantis and Zangoose as second Bug types | normal | 1 | normal | **yes** 2027-01-01 | coder-17 |  |
+| [BAL-044](open/BAL-044-steel-variety-sandshrew-mudbray-falinks.md) | balance | balance | Steel variety: Sandshrew, Mudbray, Falinks and Phanpy as second Steel types | normal | 1 | normal | **yes** 2027-01-01 | coder-18 |  |
+| [BAL-045](open/BAL-045-fire-variety-cubone-and-snubbull-as-seco.md) | balance | balance | Fire variety: Cubone and Snubbull as second Fire types | normal | 1 | normal | **yes** 2027-01-01 | coder-19 |  |
+| [BAL-046](open/BAL-046-electric-variety-porygon-klink-and-elgye.md) | balance | balance | Electric variety: Porygon, Klink and Elgyem as second Electric types | normal | 1 | normal | **yes** 2027-01-01 | coder-20 |  |
 | [BAL-047](open/BAL-047-milcery-a-fairy-exchange-pick-cannot-evo.md) | balance | balance | Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had | normal | 1 | small | **yes** 2027-01-01 |  |  |
 | [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
@@ -48,7 +48,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-238](open/TLS-238-the-simulator-s-planner-can-plan-a-faile.md) | tools | engineering | The simulator's planner can plan a failed or ended share again on the owner's new yes | normal | 1 | normal |  |  |  |
 | [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  |  |  |
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
-| [TLS-270](open/TLS-270-the-team-digest-refuses-a-linked-output.md) | tools | engineering | The team digest refuses a linked output file and reads a damaged game file as damaged | normal | 1 | small |  |  |  |
 | [TLS-305](open/TLS-305-the-reach-test-counts-a-sold-held-item-o.md) | tools | engineering | The reach test counts a sold held item on a trade evolution as a way | normal | 1 | small |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
@@ -128,5 +127,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 456, in [CLOSED.md](CLOSED.md)
+- Complete: 457, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)

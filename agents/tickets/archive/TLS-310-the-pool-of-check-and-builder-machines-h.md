@@ -3,7 +3,7 @@ id: TLS-310
 team: tools
 owner_team: engineering
 title: The pool of check and builder machines holds ten at once, on the owner's word
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -33,6 +33,7 @@ Both numbers become 10, with the owner's words of Jan 1 added to spending.builde
 python3 agents/orchestrator/check_config.py reports 0 faults; the whole folder of the orchestrator's tests passes; a test shows ten builders and checks together may hold slots and an eleventh job is held; python3 tests/docs_check.py is clean; no document still says five for the pool.
 
 ## Decided
+2027-01-01: complete. On dev since the twelfth landing (Jan 1, 2027): the pool of builders' and check machines holds ten.
 
 
 ## Log
@@ -66,3 +67,4 @@ python3 agents/orchestrator/check_config.py reports 0 faults; the whole folder o
 - 2027-01-01, tools.reviewer-6: verdict accept for commit 88c3c4c47c77dd2c34eea787e2daf63f906589fb: Review of 3c147f05 and 88c3c4c4: accept, no must-fix. Both numbers are 10 and nothing else of the settings moved (pool.slots, test_slots, marks, end days, kinds, the story check's five parts); the earlier quotes are unchanged and the new words match the owner_yes; no five-slot limit in code or hook, and the branch patterns take two digits; only the pool's sentences of CLAUDE.md changed; no test loosened; with the number at 5 or 11 the new tests fail. Notes: the owner's words name no number, ten is the orchestrator's choice and the entries say so; if the two numbers differ the smaller holds, and only one test asks that they agree; one lock test failed once under load and passed on the second run (a process-timing test of TLS-248).
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit 548fcff6aeed0aa28198f3af297ebb8f1024ef9d: QA of the batch (548fcff6): with 5 put back the new tests fail, with 10 they pass; check_config 0 faults; reference pages 0 differ; the whole folder 1002 OK; docs_check clean.
+- 2027-01-01, the orchestrator: review to complete. On dev since the twelfth landing (Jan 1, 2027): the pool of builders' and check machines holds ten.
