@@ -13,7 +13,7 @@ seen: 1
 found_by: The player-experience lead (text), round ideas-1
 evidence: agents/results/ideas-1/audit/text-2-game-words.md, findings 3 and 4, read with its part of agents/results/ideas-1/checks.md; the review, agents/results/ideas-1/review-player-experience.md (until the round ends agents/results/ideas-1/review-player-experience.md); looked up for this correction: app/data/scripts/monotype_trials.inc lines 265 to 296 (the two calls) and 505 to 521 (Wallace), app/src/monotype/mentor.c lines 926 to 962 (the Three Trials entry), app/src/braille_puzzles.c line 98, the Gym scripts' NoRematch, app/data/maps/EverGrandeCity/scripts.inc lines 61 to 76, agents/tickets/archive/TXT-031 (the owner, Dec 28); agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
-paths: app/data/scripts/monotype_trials.inc, app/src/monotype/mentor.c, tests/unit/monotype.c, tests/play/story_check.py, docs/STORY.md, agents/mcp/play/story.py
+paths: app/data/scripts/monotype_trials.inc, app/src/monotype/mentor.c, tests/unit/monotype/, tests/play/story_check.py, docs/STORY.md, agents/mcp/play/story.py
 assignee: -
 reviewer: -
 tests: make check -j4 TESTS=Monotype; uv run tests/play/story_check.py -j 4
@@ -62,3 +62,4 @@ Cost of option 1: two changed texts and one entry, a small coder ticket. Risk: o
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-player-experience.md.
+- 2027-01-01, the orchestrator: paths set to 'app/data/scripts/monotype_trials.inc, app/src/monotype/mentor.c, tests/unit/monotype/, tests/play/story_check.py, docs/STORY.md, agents/mcp/play/story.py' (it was 'app/data/scripts/monotype_trials.inc, app/src/monotype/mentor.c, tests/unit/monotype.c, tests/play/story_check.py, docs/STORY.md, agents/mcp/play/story.py').

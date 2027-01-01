@@ -13,7 +13,7 @@ seen: 1
 found_by: The player-experience lead (text), round ideas-1
 evidence: agents/results/ideas-1/audit/text-1-story-words.md, findings 2, 3 and 10, read with its part of agents/results/ideas-1/checks.md; the review, agents/results/ideas-1/review-player-experience.md (until the round ends agents/results/ideas-1/review-player-experience.md); looked up for this correction: app/src/monotype/mentor.c lines 352 to 393 (the advice), app/data/scripts/monotype_mentor.inc lines 263 to 270 (the first box after a loss), app/data/scripts/monotype_trials.inc lines 265 to 296 (the calls), app/dev_scripts/monotype_boss_text.py line 497 (the storm line), agents/tickets/archive/TXT-031 (the owner, Dec 28); agents/results/ideas-1/research/text-writing.md, findings 5, 6 and 8; agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
-paths: app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/mentor_text.h, app/src/monotype/mentor.c, app/src/monotype/loss.c, app/include/monotype.h, app/data/scripts/monotype_mentor.inc, app/data/scripts/monotype_trials.inc, tests/unit/monotype.c, tests/play/story_check.py, docs/STORY.md
+paths: app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/mentor_text.h, app/src/monotype/mentor.c, app/src/monotype/loss.c, app/include/monotype.h, app/data/scripts/monotype_mentor.inc, app/data/scripts/monotype_trials.inc, tests/unit/monotype/, tests/play/story_check.py, docs/STORY.md
 assignee: -
 reviewer: -
 tests: python3 app/dev_scripts/monotype_mentor_text.py; make check -j4 TESTS=Monotype; uv run tests/play/story_check.py -j 4
@@ -64,3 +64,4 @@ Cost of option 1: one writer's pass of 54 lines of at most one box each, one cod
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-player-experience.md.
+- 2027-01-01, the orchestrator: paths set to 'app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/mentor_text.h, app/src/monotype/mentor.c, app/src/monotype/loss.c, app/include/monotype.h, app/data/scripts/monotype_mentor.inc, app/data/scripts/monotype_trials.inc, tests/unit/monotype/, tests/play/story_check.py, docs/STORY.md' (it was 'app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/mentor_text.h, app/src/monotype/mentor.c, app/src/monotype/loss.c, app/include/monotype.h, app/data/scripts/monotype_mentor.inc, app/data/scripts/monotype_trials.inc, tests/unit/monotype.c, tests/play/story_check.py, docs/STORY.md').

@@ -13,7 +13,7 @@ seen: 1
 found_by: The art lead (ui, sprites, animation), round ideas-1
 evidence: agents/results/ideas-1/audit/animation-1-bug-to-ghost.md, findings 1 and 2; agents/results/ideas-1/audit/animation-2-grass-to-water.md, findings 4, 5 and 10; agents/results/ideas-1/audit/animation-3-every-other-move.md, "What repeats"; agents/results/ideas-1/research/animation-weight-and-pace.md, "Weight of a strong move" and "Comfort"; agents/results/ideas-1/checks.md, "animation-2-grass-to-water.md"; docs/DESIGN.md, "Hits you can feel, music that turns"; app/src/monotype/feel.c, its head and MonotypeSuperHit; app/src/battle_move_resolution.c, CancelerHitAnimation; app/src/main.c, line 202; agents/results/ideas-1/review-art.md; agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
-paths: app/src/monotype/feel.c, app/include/monotype.h, app/src/battle_move_resolution.c, app/data/battle_anim_scripts.s, tests/unit/monotype.c, docs/DESIGN.md
+paths: app/src/monotype/feel.c, app/include/monotype.h, app/src/battle_move_resolution.c, app/data/battle_anim_scripts.s, tests/unit/monotype/, docs/DESIGN.md
 assignee: -
 reviewer: -
 tests: -
@@ -57,3 +57,4 @@ The owner has seen the compare sheets and GIFs of the six moves (`uv run tests/p
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-art.md.
+- 2027-01-01, the orchestrator: paths set to 'app/src/monotype/feel.c, app/include/monotype.h, app/src/battle_move_resolution.c, app/data/battle_anim_scripts.s, tests/unit/monotype/, docs/DESIGN.md' (it was 'app/src/monotype/feel.c, app/include/monotype.h, app/src/battle_move_resolution.c, app/data/battle_anim_scripts.s, tests/unit/monotype.c, docs/DESIGN.md').

@@ -13,7 +13,7 @@ seen: 1
 found_by: The player-experience lead (text), round ideas-1
 evidence: agents/results/ideas-1/audit/text-2-game-words.md, findings 2 and 6, read with its part of agents/results/ideas-1/checks.md; the review, agents/results/ideas-1/review-player-experience.md (until the round ends agents/results/ideas-1/review-player-experience.md); looked up for this correction: app/src/monotype/mentor.c line 891 (BufferMonotypeQuestEntry), app/include/constants/monotype_quests.h (the ids, 23 of them), app/src/monotype/quest_log.c lines 154 to 161 (the seen marks: two variables of 16 bits), app/src/battle_message.c lines 911 and 912, app/data/scripts/monotype_mentor.inc line 308; agents/results/ideas-1/research/text-writing.md, findings 9 and 12; agents/results/ideas-1/research/owner-retention-and-two-hoenn-hacks.md, parts 1.8 and 6 (P1.1); agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
-paths: app/include/constants/monotype_quests.h, app/src/monotype/mentor.c, app/src/monotype/quest_log.c, app/src/battle_message.c, tests/unit/monotype.c, tests/play/story_check.py, docs/DESIGN.md
+paths: app/include/constants/monotype_quests.h, app/src/monotype/mentor.c, app/src/monotype/quest_log.c, app/src/battle_message.c, tests/unit/monotype/, tests/play/story_check.py, docs/DESIGN.md
 assignee: -
 reviewer: -
 tests: make check -j4 TESTS=Monotype; uv run tests/play/story_check.py -j 4
@@ -63,3 +63,4 @@ Cost: one coder ticket, size normal; a picture of the entry and of the catch mes
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-player-experience.md.
+- 2027-01-01, the orchestrator: paths set to 'app/include/constants/monotype_quests.h, app/src/monotype/mentor.c, app/src/monotype/quest_log.c, app/src/battle_message.c, tests/unit/monotype/, tests/play/story_check.py, docs/DESIGN.md' (it was 'app/include/constants/monotype_quests.h, app/src/monotype/mentor.c, app/src/monotype/quest_log.c, app/src/battle_message.c, tests/unit/monotype.c, tests/play/story_check.py, docs/DESIGN.md').

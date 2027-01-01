@@ -13,7 +13,7 @@ seen: 1
 found_by: The engineering lead (bugs, docs), round ideas-1
 evidence: agents/results/ideas-1/audit/bugs-engine-room.md, part 1 'Trainer ids' and findings 1 and 3; agents/results/ideas-1/campaign-facts.md, line 151; agents/results/ideas-1/research/bugs-engine.md, part 2; app/src/main_menu.c, lines 677 to 705; app/src/new_game.c, lines 170 to 213; app/src/start_menu.c, lines 1141 to 1143; app/data/scripts/monotype_story.inc, EventScript_BirchNewStudy; agents/results/ideas-1/review-engineering.md; agents/results/ideas-1/qa-balance-and-engineering.md
 depends_on: -
-paths: app/src/main_menu.c, app/src/new_game.c, app/src/save.c, app/include/save.h, app/include/global.h, tests/unit/save.c, tests/unit/monotype.c, tests/play/smoke.py, tests/README.md, README.md
+paths: app/src/main_menu.c, app/src/new_game.c, app/src/save.c, app/include/save.h, app/include/global.h, tests/unit/save.c, tests/unit/monotype/, tests/play/smoke.py, tests/README.md, README.md
 assignee: -
 reviewer: -
 tests: -
@@ -68,3 +68,4 @@ First must happen: the architect's layout of the new save, so that the mark has 
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-engineering.md.
+- 2027-01-01, the orchestrator: paths set to 'app/src/main_menu.c, app/src/new_game.c, app/src/save.c, app/include/save.h, app/include/global.h, tests/unit/save.c, tests/unit/monotype/, tests/play/smoke.py, tests/README.md, README.md' (it was 'app/src/main_menu.c, app/src/new_game.c, app/src/save.c, app/include/save.h, app/include/global.h, tests/unit/save.c, tests/unit/monotype.c, tests/play/smoke.py, tests/README.md, README.md').

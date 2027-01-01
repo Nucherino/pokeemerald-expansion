@@ -13,7 +13,7 @@ seen: 1
 found_by: The player-experience lead (text), round ideas-1
 evidence: agents/results/ideas-1/audit/text-1-story-words.md, finding 5 and its list of what is not known, confirmed in agents/results/ideas-1/checks.md, the table of faults; the review, agents/results/ideas-1/review-player-experience.md (until the round ends agents/results/ideas-1/review-player-experience.md), its finding on the trade lines; looked up for this correction: app/data/maps/RustboroCity_House1/scripts.inc lines 39 and 47, app/data/maps/FortreeCity_House1/scripts.inc lines 45 and 60, app/src/monotype/monotype.c line 430 (GetMonotypeTrade), app/src/monotype/data/starters.h line 31, tests/unit/monotype.c lines 1833 (TextFits) and 2466; agents/results/ideas-1/research/text-writing.md, findings 2 and 7; agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: TXT-035
-paths: tests/text_check.py, tests/README.md, tests/unit/monotype.c, docs/WORKFLOWS.md, agents/teams/text.md, agents/teams/known_not_faults.md, app/data/maps/RustboroCity_House1/scripts.inc, app/data/maps/FortreeCity_House1/scripts.inc, app/data/maps/PacifidlogTown_House3/scripts.inc, app/data/maps/BattleFrontier_Lounge6/scripts.inc
+paths: tests/text_check.py, tests/README.md, tests/unit/monotype/, docs/WORKFLOWS.md, agents/teams/text.md, agents/teams/known_not_faults.md, app/data/maps/RustboroCity_House1/scripts.inc, app/data/maps/FortreeCity_House1/scripts.inc, app/data/maps/PacifidlogTown_House3/scripts.inc, app/data/maps/BattleFrontier_Lounge6/scripts.inc
 assignee: -
 reviewer: -
 tests: python3 tests/text_check.py; make check -j4 TESTS=Monotype
@@ -59,3 +59,4 @@ Cost: one coder ticket, size normal and not small as first written: two parts, a
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-player-experience.md.
+- 2027-01-01, the orchestrator: paths set to 'tests/text_check.py, tests/README.md, tests/unit/monotype/, docs/WORKFLOWS.md, agents/teams/text.md, agents/teams/known_not_faults.md, app/data/maps/RustboroCity_House1/scripts.inc, app/data/maps/FortreeCity_House1/scripts.inc, app/data/maps/PacifidlogTown_House3/scripts.inc, app/data/maps/BattleFrontier_Lounge6/scripts.inc' (it was 'tests/text_check.py, tests/README.md, tests/unit/monotype.c, docs/WORKFLOWS.md, agents/teams/text.md, agents/teams/known_not_faults.md, app/data/maps/RustboroCity_House1/scripts.inc, app/data/maps/FortreeCity_House1/scripts.inc, app/data/maps/PacifidlogTown_House3/scripts.inc, app/data/maps/BattleFrontier_Lounge6/scripts.inc').

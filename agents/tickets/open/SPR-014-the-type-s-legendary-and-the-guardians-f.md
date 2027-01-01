@@ -13,7 +13,7 @@ seen: 1
 found_by: The art lead (ui, sprites, animation), round ideas-1
 evidence: agents/results/ideas-1/audit/sprites-2-people-and-items.md, finding 8 and "Battle backgrounds"; agents/results/ideas-1/research/sprites-faces-and-sets.md, part 5; agents/results/ideas-1/campaign-brief.md, "Threads that wait for an answer"; docs/DESIGN.md, "Look" (the rim and the aura), "Hits you can feel" and the Totem Den's line; app/src/battle_bg.c, lines 909 to 920; app/src/monotype/trials.c, lines 179 and 238; app/src/monotype/data/legendary_spots.h; app/src/monotype/data/starters.h, line 95; agents/results/ideas-1/review-art.md; agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
-paths: app/src/battle_bg.c, app/src/battle_setup.c, app/src/monotype/trials.c, app/src/monotype/monotype.c, app/graphics/battle_environment, app/dev_scripts, tests/unit/monotype.c, docs/DESIGN.md
+paths: app/src/battle_bg.c, app/src/battle_setup.c, app/src/monotype/trials.c, app/src/monotype/monotype.c, app/graphics/battle_environment, app/dev_scripts, tests/unit/monotype/, docs/DESIGN.md
 assignee: -
 reviewer: -
 tests: -
@@ -57,3 +57,4 @@ A sheet of the 18 backgrounds, each with its type's legendary and one of the pla
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-art.md.
+- 2027-01-01, the orchestrator: paths set to 'app/src/battle_bg.c, app/src/battle_setup.c, app/src/monotype/trials.c, app/src/monotype/monotype.c, app/graphics/battle_environment, app/dev_scripts, tests/unit/monotype/, docs/DESIGN.md' (it was 'app/src/battle_bg.c, app/src/battle_setup.c, app/src/monotype/trials.c, app/src/monotype/monotype.c, app/graphics/battle_environment, app/dev_scripts, tests/unit/monotype.c, docs/DESIGN.md').

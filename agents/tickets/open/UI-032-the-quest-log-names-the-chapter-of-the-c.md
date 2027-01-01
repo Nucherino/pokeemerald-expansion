@@ -13,7 +13,7 @@ seen: 1
 found_by: The art lead (ui, sprites, animation), round ideas-1
 evidence: agents/results/ideas-1/audit/ui-every-screen.md, finding 1 and "What a longer campaign and a bigger cast would need answered"; agents/results/ideas-1/research/ui-quests-map-roster.md, parts 1 and 2; agents/results/ideas-1/checks.md, "ui-every-screen.md"; app/src/monotype/quest_log.c, QuestAtPlace, ListEntries, DrawHeader and Task_QuestLog; app/src/monotype/data/quests.h, sStorySteps; agents/tickets/archive/UI-023-quest-log-the-header-reads-done-0-after.md, the log of Dec 26; agents/results/ideas-1/review-art.md; agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
-paths: app/src/monotype/quest_log.c, app/src/monotype/data/quests.h, app/src/monotype/mentor.c, app/include/constants/monotype_quests.h, agents/mcp/play/story.py, tests/play/story_check.py, tests/unit/monotype.c, docs/DESIGN.md, docs/STORY.md
+paths: app/src/monotype/quest_log.c, app/src/monotype/data/quests.h, app/src/monotype/mentor.c, app/include/constants/monotype_quests.h, agents/mcp/play/story.py, tests/play/story_check.py, tests/unit/monotype/, docs/DESIGN.md, docs/STORY.md
 assignee: -
 reviewer: -
 tests: -
@@ -54,3 +54,4 @@ Pictures of the log at three points of a game (first hour, middle, before the Le
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-art.md.
+- 2027-01-01, the orchestrator: paths set to 'app/src/monotype/quest_log.c, app/src/monotype/data/quests.h, app/src/monotype/mentor.c, app/include/constants/monotype_quests.h, agents/mcp/play/story.py, tests/play/story_check.py, tests/unit/monotype/, docs/DESIGN.md, docs/STORY.md' (it was 'app/src/monotype/quest_log.c, app/src/monotype/data/quests.h, app/src/monotype/mentor.c, app/include/constants/monotype_quests.h, agents/mcp/play/story.py, tests/play/story_check.py, tests/unit/monotype.c, docs/DESIGN.md, docs/STORY.md').
