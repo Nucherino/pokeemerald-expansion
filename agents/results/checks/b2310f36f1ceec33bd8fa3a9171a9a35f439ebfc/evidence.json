@@ -1,0 +1,24 @@
+{
+ "check": "evidence",
+ "commit": "b2310f36f1ceec33bd8fa3a9171a9a35f439ebfc",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "tests/evidence_check.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-01T09:19:41Z",
+ "ended": "2027-01-01T09:19:43Z",
+ "seconds": 2.7,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "4135 stored files and 251 closed tickets against 68370714b7, 4714 stored files and 467 closed tickets against origin/dev 30a694eb26, 1 later records: 0 changed or missing"
+ ],
+ "last_lines": [
+  "compared with the audit's commit 68370714b7 and with origin/dev as last fetched, 30a694eb26",
+  "4135 stored files and 251 closed tickets against 68370714b7, 4714 stored files and 467 closed tickets against origin/dev 30a694eb26, 1 later records: 0 changed or missing"
+ ]
+}
