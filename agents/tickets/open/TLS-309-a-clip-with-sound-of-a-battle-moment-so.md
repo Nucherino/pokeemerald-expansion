@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: tests/play/anim_sheet.py, tests/play/clip.py, tests/tools_check.py, tests/README.md, docs/WORKFLOWS.md, agents/mcp/README.md
 assignee: coder-11
-reviewer: -
+reviewer: tools.reviewer-4
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -50,3 +50,5 @@ The command writes a clip of the player's critical hit, one of a critical hit th
 - 2027-01-01, the orchestrator: approved to implementing.
 - 2027-01-01, coder-11: Built on branch t/TLS-309 (b3ccc19b): tests/play/clip.py films a battle moment with the game's own sound (SDL into ALSA's file device, read at real speed; one pass; picture and sound within two frames, measured on a pair of clips with and without a critical hit) and writes an mp4; anim_sheet.py takes a held item and HP. Six clips made and given to the owner on Jan 1 (three critical hits, Flash Cannon at both speeds, a minute at FAST). tools_check 262 OK (3 skipped); docs_check clean. Not verified by ear or on a phone. For the merge: agents/config/test-routing.yaml does not know the new script.
 - 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, tools.reviewer-4: verdict accept for commit b3ccc19b6d6ae1a0ad42c6b87db45b01a4784253: Review of b3ccc19b: accept, no must-fix. Inside its paths; merges cleanly; the emulator lock is the usual one; no argument reaches a shell unquoted; the 5 clip tests pass. Not must-fix: a bad --out (no extension, a folder, ffmpeg missing) is found only after filming and the film is lost: check it first; a stop by signal leaves the temp folder and a display process behind (the display's from the shared play server, so other play tools share it); cut() can take out real silence with loud edges; filming itself and anim_sheet's item and HP have no test. For the merge: clip.py beside anim_sheet.py in the three lists of agents/config/test-routing.yaml.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-4' (it was '-').

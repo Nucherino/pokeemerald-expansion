@@ -3,11 +3,11 @@ id: BAL-047
 team: balance
 owner_team: balance
 title: Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had
-status: discovered
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: 2027-01-01: The owner, Jan 1, 2027, about 11:15 UTC, asked which of three ways (a Strawberry Sweet sold in the shop beside the other evolution items; Milcery comes from the exchange holding one; Milcery replaced by another Fairy family): 'Sell a Strawberry Sweet in the shop.'
+owner_yes: 2027-01-01: The owner, Jan 1, 2027, about 10:40 UTC, asked which of three ways (a Strawberry Sweet sold in the shop beside the other evolution items; Milcery comes from the exchange holding one; Milcery replaced by another Fairy family): 'Sell a Strawberry Sweet in the shop.'
 size: small
 seen: 1
 found_by: balance.reviewer
@@ -43,3 +43,7 @@ The shop's list holds the Strawberry Sweet; the unit test of shop evolution item
 - 2027-01-01, the orchestrator: paths set to 'app/data/maps/*/scripts.inc, app/data/scripts/*.inc, app/src/data/items.h, tests/unit/monotype/shops.c, docs/DESIGN.md' (it was '-').
 - 2027-01-01, the orchestrator: tests set to 'make check -j4 TESTS="test/monotype/shops.c"; make check -j4' (it was '-').
 - 2027-01-01, orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, about 11:15 UTC, asked which of three ways (a Strawberry Sweet sold in the shop beside the other evolution items; Milcery comes from the exchange holding one; Milcery replaced by another Fairy family): 'Sell a Strawberry Sweet in the shop.'"
+- 2027-01-01, orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, about 10:40 UTC, asked which of three ways (a Strawberry Sweet sold in the shop beside the other evolution items; Milcery comes from the exchange holding one; Milcery replaced by another Fairy family): 'Sell a Strawberry Sweet in the shop.'"
+- 2027-01-01, the orchestrator: discovered to analyzed.
+- 2027-01-01, the orchestrator: analyzed to proposed.
+- 2027-01-01, the orchestrator: proposed to approved.

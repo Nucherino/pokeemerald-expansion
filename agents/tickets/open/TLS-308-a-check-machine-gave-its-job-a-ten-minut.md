@@ -42,3 +42,4 @@ Each of the four briefs names 7200000 milliseconds wherever it starts a long com
 - 2027-01-01, the orchestrator: section 'Accepted when' written.
 - 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/CHECKER.md, agents/orchestrator/WORKER.md, agents/orchestrator/BUILDER.md, agents/players/fleet_machine.md' (it was '-').
 - 2027-01-01, the orchestrator: tests set to 'python3 tests/docs_check.py' (it was '-').
+- 2027-01-01, tools.reviewer-4: verdict accept for commit 63a7c31d9cf299bae85950646af86fe47128337e: Review of the briefs (8e0b0647, 63a7c31d and BUILDER.md): accept. CHECKER (both places), WORKER, BUILDER and fleet_machine name 7200000 milliseconds; the sentence about Jan 1 matches what happened; nothing else changed in meaning. Left: agents/sim/calibration/MACHINE.md line 14 still says the longest timeout allowed without a number.
