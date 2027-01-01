@@ -4360,6 +4360,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Galarica Cuff"),
         .price = (I_PRICE >= GEN_9) ? 3000 : 6000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A cuff that\n"
             "makes Galarian\n"
@@ -4378,6 +4379,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Galarica Wreath"),
         .price = (I_PRICE >= GEN_9) ? 3000 : 6000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A wreath that\n"
             "makes Galarian\n"
@@ -15854,6 +15856,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Unremarkable Teacup"),
         .price = 1600,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A peculiar teacup\n"
             "that makes certain\n"
