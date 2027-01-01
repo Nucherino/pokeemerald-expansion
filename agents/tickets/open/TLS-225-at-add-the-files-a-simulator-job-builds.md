@@ -3,8 +3,8 @@ id: TLS-225
 team: tools
 owner_team: engineering
 title: At `add`, the files a simulator job builds on are looked at
-status: blocked
-resume: implementing
+status: implementing
+resume: -
 priority: low
 needs_owner: no
 owner_yes: 2027-01-01: Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.] And, Jan 1, 2027, about 18:00 UTC: 'Yes have agents/orchestrator/tests/test_sim_jobs.py join TLS-225's paths' [the owner's own words; the earlier yes was of 2026-12-31]
@@ -13,8 +13,8 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews, QA and the fourth landing's guard readers (Dec 30, 20:40 to 21:20 UTC)
 evidence: the fourth landing's guard reader (a QA agent, Dec 30, over `27f8bf6a..c21b6ed7`): in a made-up queue a simulator job with a made-up sha1 in `builds_on` and another key is accepted beside an identical job and reads "may start"; `agents/orchestrator/scheduler.py`, `builds_on_fault()` and `same_work()`; `agents/orchestrator/run_job.py` refuses it only on the machine, after a pool session would have been started; the job still needs its dated yes and the approval that covers its kind
 depends_on: TLS-131
-paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py
-assignee: coder-30
+paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_sim_jobs.py
+assignee: coder-41
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_run_job test_sim_jobs
 tokens: 0
@@ -50,3 +50,11 @@ gives; a missing file or another content is a fault at `add`.
 - 2027-01-01, the orchestrator: implementing to blocked. Its work on claude/build-slot-5 fails one test outside its paths (test_sim_jobs, a top-up test whose made-up result files no commit holds). Changing that test's fixture is a change to a test of a gate check: asked of the owner on Jan 1, 2027.
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.] And, Jan 1, 2027, about 18:00 UTC: 'Yes have agents/orchestrator/tests/test_sim_jobs.py join TLS-225's paths' [the owner's own words; the earlier yes was of 2026-12-31]"
 - 2027-01-01, orchestrator: The owner's yes of Jan 1, 2027: test_sim_jobs.py joins the paths. To finish: the top-up test (test_a_line_names_the_files_of_its_out_name_with_their_sha1) gets a made-up repository that really holds the files it names; its assertion stays. The first builder's work is on claude/build-slot-5 (0234acc9). It waits for TLS-239, which is being built in the same two files.
+- 2027-01-01, the orchestrator: assignee set to 'coder-41' (it was 'coder-30').
+- 2027-01-01, the orchestrator: blocked to implementing.
+- 2027-01-01, the orchestrator: implementing to approved.
+- 2027-01-01, the orchestrator: the owner's yes taken back, approved to proposed: "2027-01-01: Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.] And, Jan 1, 2027, about 18:00 UTC: 'Yes have agents/orchestrator/tests/test_sim_jobs.py join TLS-225's paths' [the owner's own words; the earlier yes was of 2026-12-31]". Reason: The owner allowed agents/orchestrator/tests/test_sim_jobs.py to join the paths (Jan 1, 2027, about 18:00 UTC)
+- 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_sim_jobs.py' (it was 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py').
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.] And, Jan 1, 2027, about 18:00 UTC: 'Yes have agents/orchestrator/tests/test_sim_jobs.py join TLS-225's paths' [the owner's own words; the earlier yes was of 2026-12-31]"
+- 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: approved to implementing.
