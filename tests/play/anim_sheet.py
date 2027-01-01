@@ -6,10 +6,13 @@
 
   uv run tests/play/anim_sheet.py Flamethrower Surf "Close Combat" [--user DRAGONITE] [--target AMPHAROS] [--side foe] [--out DIR]
   uv run tests/play/anim_sheet.py Flamethrower --before DIR     # before a change and again after it
+  uv run tests/play/anim_sheet.py Flamethrower --fast           # with BATTLE SPEED FAST in the options
   python3 tests/play/anim_sheet.py --list-shared        # no emulator, no build
 
-Each move is played once in a wild battle of the built ROM with battle animations on, at normal speed. Frame 0
-is the frame the move's name is announced; the last is the one where the target's HP bar has stopped moving
+Each move is played once in a wild battle of the built ROM with battle animations on, at normal speed, or with
+--fast with BATTLE SPEED FAST (a battle's frame runs twice; the files' names end in -fast, and the counts are still
+frames of the screen). The pictures and the GIF have no sound: what a cry or a fanfare does is heard by a person.
+Frame 0 is the frame the move's name is announced; the last is the one where the target's HP bar has stopped moving
 (a move that hurts nobody: where its last animation ends). Per move, in DIR (default tests/play/results/anim/):
   MOVE.png  every fourth frame (--step N: every Nth) and the last, each labelled with its number
   MOVE.gif  every second frame at the game's speed, then a short hold on the last one
@@ -128,6 +131,8 @@ def list_shared() -> None:
 class Battle:
     """One emulator, standing at the action menu of a wild battle (the first one). `player` and `foe` are species constants."""
 
+    fast = False  # BATTLE SPEED in the options; set before an emulator is made (--fast)
+
     def __init__(self, player: str, foe: str, side: str):
         import story_check  # reads the game's sources and the build: not needed for --list-shared
         from story_check import Run, gba
@@ -190,7 +195,7 @@ class Battle:
         options = game.u32("gSaveBlock2Ptr")
         trainer_id = struct.unpack("<I", emu.read(options + 0x0A, 4))[0]
         bits = struct.unpack("<H", emu.read(options + 0x14, 2))[0]
-        bits = bits & ~(7 | 1 << 10 | 1 << 12) | 1  # text speed MID, battle scenes on, battles not doubled
+        bits = bits & ~(7 | 1 << 10 | 1 << 12) | 1 | self.fast << 12  # text speed MID, battle scenes on, BATTLE SPEED
         emu.write(options + 0x14, struct.pack("<H", bits))
 
         party = self.symbols["gParties"]
@@ -452,6 +457,7 @@ def main() -> None:
     parser.add_argument("--user", default="DRAGONITE", help="species that uses the move (default %(default)s)")
     parser.add_argument("--target", default="AMPHAROS", help="species it hits (default %(default)s: no immunities, few resistances)")
     parser.add_argument("--side", choices=("player", "foe"), default="player", help="whose the user is")
+    parser.add_argument("--fast", action="store_true", help="film with BATTLE SPEED FAST; the files' names end in -fast")
     parser.add_argument("--step", type=int, default=SHEET_STEP, help="the sheet shows every Nth frame (default %(default)s)")
     parser.add_argument("--out", type=Path, default=REPO / "tests/play/results/anim")
     parser.add_argument("--before", type=folder, metavar="DIR", help="keep the sheets from before a change there, or compare with them")
@@ -481,7 +487,7 @@ def main() -> None:
             parser.error(f"no such species: {species}")
 
     constants = [known[plain(m)] for m in arguments.moves]
-    suffix = "-foe" if arguments.side == "foe" else ""
+    suffix = ("-foe" if arguments.side == "foe" else "") + ("-fast" if arguments.fast else "")
     made_with = {"step": arguments.step, "user": user, "target": target}
     before = arguments.before.resolve() if arguments.before else None
     if before:  # said now, not after the moves have been played
@@ -502,6 +508,7 @@ def main() -> None:
     out = arguments.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     player, foe = (target, user) if arguments.side == "foe" else (user, target)
+    Battle.fast = arguments.fast
     battle = Battle(player, foe, arguments.side)
     if arguments.step % GIF_STEP:
         battle.shot_every = 1
@@ -518,7 +525,8 @@ def main() -> None:
             frames, seconds = len(shots), len(shots) / FRAMES_PER_SECOND
             script = "" if battle.script_frame is None else f", animation from frame {battle.script_frame}"
             title = (f"{name}   {user.replace('_', ' ').title()}{' (foe)' if arguments.side == 'foe' else ''} -> "
-                     f"{target.replace('_', ' ').title()}   {frames} frames, {seconds:.1f} s{script}" + (f"   ({warning})" if warning else ""))
+                     f"{target.replace('_', ' ').title()}{'   BATTLE SPEED FAST' if arguments.fast else ''}   "
+                     f"{frames} frames, {seconds:.1f} s{script}" + (f"   ({warning})" if warning else ""))
             write_sheet(stem.with_suffix(".png"), title, shots, arguments.step)
             write_gif(stem.with_suffix(".gif"), shots)
             compared = "" if not before else keep_or_compare(before / f"{stem.name}-before", stem, shots, title,

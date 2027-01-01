@@ -2051,8 +2051,9 @@ gBattleAnimMove_ShadowSneak::
 	clearmonbg ANIM_ATTACKER
 	invisible ANIM_ATTACKER
 	delay 1
-	createvisualtask AnimTask_DestinyBondWhiteShadow, 5, 0, 48
-	delay 48
+	@ ANI-037: a shorter clip. The shadow's running time and its wait are halved together (were 48).
+	createvisualtask AnimTask_DestinyBondWhiteShadow, 5, 0, 24
+	delay 24
 	blend_color_cycle selector=F_PAL_TARGET, delay=2, num_blends=2, initial_blend_y=0, target_blend_y=15, color=RGB_BLACK
 	createsprite gShadowSneakImpactSpriteTemplate, ANIM_TARGET, 2, -10, -10, 0
 	call ShadowSneakMovement
@@ -2064,7 +2065,8 @@ gBattleAnimMove_ShadowSneak::
 	call ShadowSneakMovement
 	waitforvisualfinish
 	visible ANIM_ATTACKER
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 1, 7, 0, RGB_BLACK
+	@ ANI-037: the background comes back from black at once (delay 0, was 1).
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 7, 0, RGB_BLACK
 	waitforvisualfinish
 	end
 ShadowSneakMovement:
@@ -2220,27 +2222,31 @@ gBattleAnimMove_MirrorShot::
 gBattleAnimMove_FlashCannon::
 	monbg ANIM_ATTACKER
 	setalpha 13, 8
-	createvisualtask AnimTask_ElectricChargingParticles, 2, ANIM_ATTACKER, 60, 2, 12
-	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
-	delay 30
-	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
-	delay 30
-	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
+	@ ANI-037: a shorter clip. Fewer particles (44, was 60), shorter waits between the charge sounds, the orb grows
+	@ from the start, and the ball leaves 20 frames into the last loop instead of after the orb is gone. The loop
+	@ plays 3 times (was 5): a later play would take SE1 from SE_M_PAY_DAY, the ball's release.
+	createvisualtask AnimTask_ElectricChargingParticles, 2, ANIM_ATTACKER, 44, 2, 12
 	createsprite gFlashCannonGrayChargeTemplate, ANIM_ATTACKER, 2, 0
-	delay 25
 	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
-	delay 20
+	delay 26
 	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
-	delay 15
+	delay 26
 	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
-	delay 10
+	delay 22
+	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
+	delay 18
+	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
+	delay 14
+	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
+	delay 9
 	delay 6
-	loopsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER, 6, 5
-	waitforvisualfinish
+	loopsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER, 6, 3
+	delay 20
 	playsewithpan SE_M_PAY_DAY, SOUND_PAN_ATTACKER
 	createsprite gFlashCannonBallMovementTemplate, ANIM_TARGET, 2, 0, 0, 21
-	clearmonbg ANIM_ATTACKER
 	waitforvisualfinish
+	@ The charge orb is still up as the ball leaves: the user stays in the background, or the orb would hide it.
+	clearmonbg ANIM_ATTACKER
 	playsewithpan SE_M_LEER, SOUND_PAN_ATTACKER
 	createvisualtask AnimTask_Flash, 2
 	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 1, 16, 0, RGB_RED
@@ -7550,19 +7556,24 @@ gBattleAnimMove_TopsyTurvy::
 
 gBattleAnimMove_DrainingKiss::
 	loopsewithpan SE_M_CHARM, SOUND_PAN_ATTACKER, 12, 3
-	call CreateRedHeart
+	@ ANI-037: a shorter clip. CreateRedHeart is written out here to send the heart after 4 frames (15 there), the
+	@ hit lands while the small hearts still fly (was waitforvisualfinish), and the healing starts while the last
+	@ orbs still travel (no waitforvisualfinish, delay 8, was 15).
+	createvisualtask AnimTask_SwayMon, 5, 0, 12, 4096, 4, ANIM_ATTACKER
+	delay 4
+	createsprite gRedHeartProjectileSpriteTemplate, ANIM_TARGET, 3, 20, -8
 	waitforvisualfinish
 	playsewithpan SE_M_ATTRACT, SOUND_PAN_TARGET
 	call CreateRedHeartBurst
-	waitforvisualfinish
+	delay 12
 	create_basic_hitsplat_sprite ANIM_ATTACKER, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
 	delay 5
 	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 0, 5, 5, 1
 	waitforvisualfinish
-	delay 3
+	@ ANI-037: the absorb's bubble sound takes SE1: it waits until SE_M_ATTRACT has ended.
+	delay 11
 	call MegaDrainAbsorbEffect
-	waitforvisualfinish
-	delay 15
+	delay 8
 	call HealingEffect
 	waitforvisualfinish
 	end
@@ -21014,14 +21025,14 @@ gBattleAnimMove_IcyWind::
 	fadetobg BG_ICE
 	waitbgfadeout
 	playsewithpan SE_M_ICY_WIND, SOUND_PAN_MIDDLE
-	waitbgfadein
-	waitforvisualfinish
+	@ ANI-037: a shorter clip. The snowballs start while the ice fades in (no wait for the fade), follow each other
+	@ after 3 frames (was 5) and fly faster (below), and the ice spikes wait for them 31 frames (was 55).
 	panse SE_M_GUST, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, +2, 0
 	call IcyWindSwirlingSnowballs
-	delay 5
+	delay 3
 	call IcyWindSwirlingSnowballs
 	playsewithpan SE_M_GUST2, SOUND_PAN_TARGET
-	delay 55
+	delay 31
 	call IceSpikesEffectLong
 	waitforvisualfinish
 	clearmonbg ANIM_DEF_PARTNER
@@ -21030,16 +21041,17 @@ gBattleAnimMove_IcyWind::
 	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG | F_PAL_ATK_SIDE, 4, 4, 0, RGB_BLACK
 	waitbgfadein
 	end
+@ ANI-037: 96 (was 72) is the snowballs' speed, not a time: they arrive sooner.
 IcyWindSwirlingSnowballs:
-	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, 0, 0, 0, 72, 1
-	delay 5
-	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, 10, 0, 10, 72, 1
-	delay 5
-	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, -10, 0, -10, 72, 1
-	delay 5
-	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, 15, 0, 15, 72, 1
-	delay 5
-	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, -5, 0, -5, 72, 1
+	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, 0, 0, 0, 96, 1
+	delay 3
+	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, 10, 0, 10, 96, 1
+	delay 3
+	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, -10, 0, -10, 96, 1
+	delay 3
+	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, 15, 0, 15, 96, 1
+	delay 3
+	createsprite gSwirlingSnowballSpriteTemplate, ANIM_TARGET, 40, 0, -5, 0, -5, 96, 1
 	return
 
 gBattleAnimMove_Smokescreen::
@@ -23245,7 +23257,8 @@ CreateDragonDanceOrbs:
 
 gBattleAnimMove_ShockWave::
 	call ShockWaveStrike
-	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_BG, 3, 16, 0, RGB_WHITE
+	@ ANI-037: a shorter clip. The fade from the white is faster (delay 1, was 3).
+	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_BG, 1, 16, 0, RGB_WHITE
 	goto ShockWaveFlashEnd
 
 @ Pika Papow at this friendship: Shock Wave with a quick fade from the white, so that it ends on its hit.
@@ -23270,7 +23283,8 @@ ShockWaveStrike:
 	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
 	delay 12
 	createsprite gGrowingShockWaveOrbSpriteTemplate, ANIM_ATTACKER, 2
-	delay 30
+	@ ANI-037: the bolt leaves 12 frames sooner (delay 18, was 30). Pika Papow shares this strike and is as much shorter.
+	delay 18
 	createvisualtask AnimTask_ShockWaveProgressingBolt, 5, ANIM_TARGET
 	delay 12
 	waitforvisualfinish
