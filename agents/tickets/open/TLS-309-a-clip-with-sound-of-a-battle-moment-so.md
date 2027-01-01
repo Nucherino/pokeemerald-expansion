@@ -3,7 +3,7 @@ id: TLS-309
 team: tools
 owner_team: engineering
 title: A clip with sound of a battle moment, so the owner can hear a change
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -48,3 +48,5 @@ The command writes a clip of the player's critical hit, one of a critical hit th
 - 2027-01-01, orchestrator: Approved by the orchestrator: a tool, no rule, check or gate changes; the owner asked how to hear the two tickets.
 - 2027-01-01, the orchestrator: assignee set to 'coder-11' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-11: Built on branch t/TLS-309 (b3ccc19b): tests/play/clip.py films a battle moment with the game's own sound (SDL into ALSA's file device, read at real speed; one pass; picture and sound within two frames, measured on a pair of clips with and without a critical hit) and writes an mp4; anim_sheet.py takes a held item and HP. Six clips made and given to the owner on Jan 1 (three critical hits, Flash Cannon at both speeds, a minute at FAST). tools_check 262 OK (3 skipped); docs_check clean. Not verified by ear or on a phone. For the merge: agents/config/test-routing.yaml does not know the new script.
+- 2027-01-01, the orchestrator: implementing to testing.
