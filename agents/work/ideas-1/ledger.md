@@ -356,3 +356,11 @@ The owner's words, whole: "Say what helps the player". The option as asked (2 of
 player to teach Drilbur Metal Claw and that Sandshrew learns it by itself by level 12. The advice table's row for
 Sandshrew changes with it." Built as a second round of TXT-046 after BUG-027 (their paths meet in the unit tests'
 folder); the finished box is shown to the owner.
+
+## Jan 1, 2027, 22:20 UTC: the order of the story's work
+
+The owner's words, whole: "Can you give me the story in a .md file with the open decisions and how the story in a
+summary would look given different options. Option 1 makes the most sense." Option 1 as asked: "Build part 1,
+play-test it, then decide." The paper is `agents/work/ideas-1/story-for-the-owner.md`. Corrected in it and told to
+the owner: three of the five open decisions (the card, exchanges, a harder loss) are needed **before** part 1 can
+be built, not after its play test, as the orchestrator's message had said; only decisions 6 and 7 can wait.
