@@ -53,6 +53,13 @@ first, and a job's result files only when the newest of its records here says `d
 that has that record as it is here. So what a try that did not end as done left behind is not taken, and does not
 stand in for a later try's files, also when the tries are collected by separate commands.
 
+A picture job whose command names `--out` and the folder `sheets` of its own folder (anim_sheet.py) has for its
+results the .png and .gif files of that folder, listed as the others; without one it is listed as failed. With
+--from-branch they are taken from the branch under the rules above. No record holds their size or sha1, which a gap
+says. They are not kept in git: a run that writes the manifest puts a .gitignore into the folder (the one sheet a
+ticket cites is kept by `backup.py sheet`), and a folder that holds the .gitignore and no sheet, as in a clone, is a
+gap, not a failure.
+
 A simulator job's entry holds `sim`: for each run in its settings file the configuration's hash (`config`), the ROM's
 sha1 (`rom_sha1`) and the setting, which is what the command line asked for (mode, seed, skill, healed, levers and the
 like), not what it was fought with (ROM, save, shapes, emulator, scripts); or the word unknown where the file is not
@@ -129,6 +136,10 @@ PER_GAME = ("commit", "rom_sha1", "model", "effort", "temper", "slot", "session_
 FROM_REPORT = ("play_hours", "sessions", "calls", "ktokens", "dollars", "bugs", "hints", "trainer_losses")
 WRITES = ("--out", "--summary")  # the options of a job's command that name a file it writes, as in scheduler.py
 SIM = "agents/sim/sim.py"  # its command also writes a settings file beside its --out, which the command does not name
+ANIM = "tests/play/anim_sheet.py"  # its --out is a folder: the sheets it draws there are a picture job's results
+SHEETS = "sheets"  # that folder's name in the job's own folder (agents/config/resources.yaml, the kind picture-sheets)
+PICTURES = (".png", ".gif")
+UNKEPT = "# A job's sheets stay out of git: only the one a ticket cites is kept (backup.py sheet).\n*\n!.gitignore\n"
 ASKED = ("mode", "seed", "skill", "healed", "teams", "replay", "after_loss", "levels", "levers")  # of a settings file: the setting; the rest is what it was fought with
 UNKNOWN = "unknown"
 NOT_ITS = "not the file its record names"
@@ -255,10 +266,22 @@ def settings_files(command: list, own: str) -> list[str]:
             if runs_sim(command) and option == "--out" and isinstance(word, str) and plain_name(word, own)]
 
 
+def sheets_folder(command: list, own: str) -> str:
+    """The folder a picture job of the folder `own` draws its sheets into, where its command names it; else ""."""
+    folder = f"{own}/{SHEETS}"
+    draws = any(isinstance(word, str) and os.path.normpath(word) == ANIM for word in command)
+    return folder if draws and ("--out", folder) in zip(command, command[1:]) else ""
+
+
+def is_sheet(word: str, folder: str) -> bool:
+    return plain_name(word, folder) and word.endswith(PICTURES)
+
+
 def named_results(command: list, own: str) -> list[str]:
     """The paths a record's command names after --out and --summary, as they are written there, and the settings file
-    that goes with them."""
-    named = [word for option, word in zip(command, command[1:]) if option in WRITES and isinstance(word, str)]
+    that goes with them. A picture job's folder of sheets is none of them: sheets_of() reads it."""
+    sheets = sheets_folder(command, own)
+    named = [word for option, word in zip(command, command[1:]) if option in WRITES and isinstance(word, str) and word != sheets]
     return list(dict.fromkeys(named + settings_files(command, own)))
 
 
@@ -283,6 +306,32 @@ def recorded_results(record: Path) -> list | None:
     except (OSError, ValueError, KeyError, TypeError, RecursionError):
         return None
     return said if isinstance(said, list) else []
+
+
+def sheets_of(folder: str, root: Path) -> tuple[list[dict], list[str], dict[str, str]]:
+    """As results_of, for a picture job's folder of sheets: every .png and .gif in it. A folder with none is missing
+    them, unless a run that wrote the manifest had found some there and left its .gitignore."""
+    there, missing, wrong, place = [], [], {}, root / folder
+    if place.is_symlink() or place.resolve() != root.resolve() / folder:
+        return [], [f"{folder} (not a folder of the job's own folder)"], {folder: LINKED}
+    for path in sorted(place.iterdir()) if place.is_dir() else []:
+        word = f"{folder}/{path.name}"
+        if not path.name.endswith(PICTURES):
+            continue
+        if path.is_symlink():
+            wrong[word] = LINKED
+            missing.append(f"{word} ({LINKED})")
+        elif not own_file(word, root, folder) or not path.is_file():
+            missing.append(f"{word} (not a file of the job's own folder)")
+        elif (data := bytes_of(path)) is None:
+            missing.append(f"{word} (cannot be read)")
+        elif not data:
+            missing.append(f"{word} (empty)")
+        else:
+            there.append({"path": word, "bytes": len(data), "sha1": hashlib.sha1(data).hexdigest()})
+    if not there and not missing and not (place / ".gitignore").is_file():
+        missing.append(f"{folder} (no sheet)")
+    return there, missing, wrong
 
 
 def results_of(folder: Path, root: Path) -> tuple[list[dict], list[str], dict[str, str], bool]:
@@ -313,6 +362,9 @@ def results_of(folder: Path, root: Path) -> tuple[list[dict], list[str], dict[st
                 missing.append(f"{word} (empty)")
             else:
                 there.append(found)
+    if records and (sheets := sheets_folder(command_of(records[-1]), own)):
+        drawn, without, swapped = sheets_of(sheets, root)
+        there, missing, wrong = there + drawn, missing + without, {**wrong, **swapped}
     return there, missing, wrong, said is not None
 
 
@@ -370,7 +422,14 @@ def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], li
         tries = tries_of(folder / "jobs" / job_id)
         there, without, wrong, says = results_of(folder / "jobs" / job_id, root)
         faults += [f"job {job_id}: {word} is {why}" for word, why in wrong.items()]
-        if there and not says:
+        records = records_of(folder / "jobs" / job_id)
+        command = command_of(records[-1]) if records else []
+        sheets = sheets_folder(command, (folder / "jobs" / job_id).relative_to(root).as_posix())
+        if sheets and there:
+            gaps.append(f"job {job_id}: no record holds the size or sha1 of a sheet, so its sheets are not shown to be the machine's")
+        elif sheets and not without:
+            gaps.append(f"job {job_id}: its sheets are not kept in git, and none is here")
+        elif there and not says:
             gaps.append(f"job {job_id}: its record names no `results`, so these files are not shown to be the machine's: "
                         + ", ".join(Path(result["path"]).name for result in there))
         if job_id not in planned:
@@ -383,8 +442,6 @@ def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], li
             if not says_done(tries[-1]) or without:
                 failed.append(job_id)
         entry = {"id": job_id, "state": state, "tries": tries, "results": there, "missing_results": without}
-        records = records_of(folder / "jobs" / job_id)
-        command = command_of(records[-1]) if records else []
         if runs_sim(command):
             beside = settings_files(command, (folder / "jobs" / job_id).relative_to(root).as_posix())
             read = [result["path"] for result in there if result["path"] in beside]  # only a file that passed as a result file is read
@@ -852,6 +909,12 @@ def on_branch(root: Path, ref: str, path: str) -> bytes | None:
     return subprocess.run(["git", "-C", str(root), "cat-file", "blob", entry.split()[2].decode()], capture_output=True, check=True).stdout
 
 
+def files_on_branch(root: Path, ref: str, folder: str) -> list[str]:
+    """What the branch has in one folder, each by its path."""
+    listed = subprocess.run(["git", "-C", str(root), "ls-tree", "-z", "--name-only", ref, "--", f"{folder}/"], capture_output=True).stdout
+    return [os.fsdecode(name) for name in listed.split(b"\0") if name]
+
+
 def results_from_branch(round_id: str, ref: str, root: Path = REPO, *, differs: list[str] | None = None) -> list[str]:
     """Copies out of one branch the result files of the newest record here of each job (named_results), when that record
     says done and the branch has it as it is here. Returns what it did, line by line; a file that is here with other
@@ -868,8 +931,11 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO, *, differs: 
         theirs = on_branch(root, ref, f"{own}/{newest.name}")  # the branch's record of that try
         same_run = theirs == newest.read_bytes()
         named = named_results(command_of(newest), own) + ([] if theirs is None else named_results(command_in(theirs), own))
+        sheets = sheets_folder(command_of(newest), own)
+        if sheets:
+            named += [word for word in files_on_branch(root, ref, sheets) if is_sheet(word, sheets)]
         for word in dict.fromkeys(named):
-            if not own_file(word, root, own):
+            if not own_file(word, root, sheets if sheets and is_sheet(word, sheets) else own):
                 if same_run:
                     lines.append(f"{ref}: {own}/{newest.name} names {word}, which is not a file of the job's own folder: not taken")
                 continue
@@ -885,6 +951,7 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO, *, differs: 
                 if differs is not None:
                     differs.append(lines[-1])
             else:
+                target.parent.mkdir(exist_ok=True)  # a folder of sheets is not there before the first of them
                 target.write_bytes(data)
                 lines.append(f"{ref}: took {word}")
     return lines
@@ -978,6 +1045,14 @@ def summary(manifest: dict) -> list[str]:
     return lines
 
 
+def keep_sheets_out(manifest: dict, root: Path = REPO) -> None:
+    """A .gitignore in every folder of sheets the manifest lists one of, so that no commit takes them all."""
+    for job in manifest["jobs"]:
+        folder = f"{ROUNDS}/{manifest['round']}/jobs/{job['id']}/{SHEETS}"  # not the parent's name: a job can be called sheets
+        if any(result["path"].startswith(f"{folder}/") for result in job["results"]) and not os.path.lexists(root / folder / ".gitignore"):
+            (root / folder / ".gitignore").write_text(UNKEPT)
+
+
 def main(arguments: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("round")
@@ -1001,6 +1076,7 @@ def main(arguments: list[str] | None = None) -> int:
     proven = manifest["complete"] == "yes" and manifest["comparable"] == "yes"
     if args.check:
         return 0 if proven else 1
+    keep_sheets_out(manifest)
     (REPO / ROUNDS / args.round / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
     print(f"wrote {ROUNDS}/{args.round}/manifest.json")
     return 0

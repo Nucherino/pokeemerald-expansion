@@ -74,7 +74,7 @@ groups:
   smoke: "the smoke test: the run folders smoke-TYPE-N"
   play-checks: "check_play.py and check_server.py: the run folders check-play, check-a, check-b"
   players: "games played by players: the run folders TYPE-TEMPER-STARTER-TAG"
-  pictures: "the screen, animation and boss-team sheets: the run folders screens, anim-SIDE, boss-teams"
+  pictures: "the screen, animation, boss-team, album and sprite sheets: the run folders screens, anim-SIDE, boss-teams"
   unit-tests: "make check: the test build in app/, which no other build may run beside"
 # What a job of each kind takes. minutes: after this long it has failed (state timed-out). retries: how often it goes
 # back in the queue after a failure; a failure after the last one stops the job and opens a ticket. A kind whose every
@@ -202,6 +202,10 @@ job_kinds:
     commands:
       - start: [agents/players/fleet.sh, play]
         rest: " JOB=[a-z0-9][a-z0-9._-]*"
+  # A sheet of anim_sheet.py that a pool machine draws reaches an inspector: `--out .../jobs/ID/sheets`, the job's own
+  # folder, which the machine pushes and aggregate.py --from-branch collects. The other three draw into ignored folders
+  # (run_job.py refuses a word under agents/results that no --out or --summary precedes), so their sheets stay where
+  # they are drawn. Of any kind, only the sheet a ticket cites is kept in git (backup.py sheet).
   picture-sheets:
     priority: picture-inspection
     emulators: 1
@@ -215,7 +219,11 @@ job_kinds:
       - start: [uv, run, tests/play/screens.py]
         rest: " (tests/play/results|agents/runs)/[A-Za-z0-9_/-]+( --run [a-z0-9-]+)?( --scale [1-4])?( [a-z_]+)*"
       - start: [uv, run, tests/play/anim_sheet.py]
-        rest: "( [A-Z0-9_]+)+( --user [A-Z_]+)?( --target [A-Z_]+)?( --side (player|foe))?( --step [0-9]+)?"
+        rest: "( [A-Z0-9_]+)+( --user [A-Z_]+)?( --target [A-Z_]+)?( --side (player|foe))?( --step [0-9]+)?( --out agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/sheets)?"
+      - start: [uv, run, agents/players/album.py]
+        rest: "( [a-z0-9][a-z0-9_-]*)*( --kinds [a-z,]+)?( --new)?"
+      - start: [uv, run, "--with", pillow, app/dev_scripts/monotype_sprite_looks.py, "--sheet"]
+        rest: " (tests/play/results|agents/runs)/[A-Za-z0-9_/-]+( [a-z0-9_]+)*"
   research:
     priority: research
     emulators: 0

@@ -11,6 +11,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import types
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -19,8 +20,11 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
 import aggregate  # noqa: E402
+import conf  # noqa: E402
+import scheduler  # noqa: E402
 
 COMMIT, ROM = "1" * 40, "2" * 40
+PNG = b"\x89PNG\r\n\x1a\n"  # how a PNG file begins
 CONFIG = "a" * 12
 NO_HASH = "not shown comparable: whether every game and job ran on one commit and one ROM cannot be told: not every commit and ROM hash is 40 hex digits (see the faults)"
 
@@ -1413,6 +1417,105 @@ class MadeUp(unittest.TestCase):
             with self.subTest(word=word):
                 self.caretakers(*rows, caretaker(word, "sonnet"))
                 self.assertEqual(self.about_caretakers()[0], {"haiku": 25500, "sonnet": 8500})
+
+    def sheets(self, job: str, files: dict | None = None, state: str = "done") -> None:
+        """A picture job's record as run_job.py writes it (a folder is no result file of its own), and its sheets."""
+        self.record(job, 1, state, results=[], command=["uv", "run", "tests/play/anim_sheet.py", "SURF", "--out", self.own(job, "sheets")])
+        for name, data in (files or {}).items():
+            path = self.root / self.own(job, f"sheets/{name}")
+            path.parent.mkdir(exist_ok=True)
+            path.write_bytes(data)
+
+    @unittest.skipUnless(shutil.which("git"), "needs git")
+    def test_a_pool_machines_sheets_are_collected_as_results_and_no_commit_takes_them(self) -> None:
+        self.describe(games={}, jobs=["shots"])
+        self.repository()
+        files = {"surf.png": PNG + b"sheet", "surf.gif": b"GIF89a film"}
+        self.branch("slot-3", lambda: self.sheets("shots", {**files, "frames.txt": b"no picture"}))
+        lines = aggregate.from_branches("r9", ["slot-3"], self.root)
+        self.assertEqual(lines[1:], [f"slot-3: took {self.own('shots', f'sheets/{name}')}" for name in ("surf.gif", "surf.png")])
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(m["jobs"][0]["results"], [{"path": self.own("shots", f"sheets/{name}"), "bytes": len(files[name]), "sha1": hashlib.sha1(files[name]).hexdigest()}
+                                                   for name in ("surf.gif", "surf.png")])
+        self.assertEqual((m["complete"], m["faults"], m["jobs"][0]["missing_results"]), ("yes", [], []))
+        self.assertIn("job shots: no record holds the size or sha1 of a sheet, so its sheets are not shown to be the machine's", m["gaps"])
+        aggregate.keep_sheets_out(m, self.root)
+        named = {"round": "r9", "jobs": [{"id": "sheets", "results": [{"path": self.own("sheets", "sim.csv")}]}]}  # a job that is called so
+        aggregate.keep_sheets_out(named, self.root)
+        self.assertFalse((self.root / self.own("sheets", ".gitignore")).exists())
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", "what was collected")
+        held = subprocess.run(["git", "-C", str(self.root), "ls-files", self.own("shots", "sheets")], capture_output=True, text=True).stdout.split()
+        self.assertEqual(held, [self.own("shots", "sheets/.gitignore")])
+        for name in files:  # as a clone has the round: the .gitignore and no sheet
+            (self.root / self.own("shots", f"sheets/{name}")).unlink()
+        clone = aggregate.collect("r9", self.root)
+        self.assertEqual((clone["complete"], clone["jobs"][0]["results"], clone["jobs"][0]["missing_results"]), ("yes", [], []))
+        self.assertIn("job shots: its sheets are not kept in git, and none is here", clone["gaps"])
+
+    def test_a_picture_job_without_a_sheet_or_with_a_linked_one_has_failed(self) -> None:
+        self.describe(games={}, jobs=["shots"])
+        self.sheets("shots")
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["failed"]["jobs"], m["jobs"][0]["missing_results"]), (["shots"], [self.own("shots", "sheets") + " (no sheet)"]))
+        self.sheets("shots", {"surf.png": b""})
+        self.assertEqual(aggregate.collect("r9", self.root)["jobs"][0]["missing_results"], [self.own("shots", "sheets/surf.png") + " (empty)"])
+        (self.root / self.own("shots", "sheets/surf.png")).unlink()
+        (self.root / self.own("shots", "sheets/surf.png")).symlink_to(self.round / "round.json")
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["failed"]["jobs"], m["jobs"][0]["results"]), (["shots"], []))
+        self.assertEqual(m["faults"], [f"job shots: {self.own('shots', 'sheets/surf.png')} is {aggregate.LINKED}"])
+
+    def test_the_picture_kind_may_draw_into_its_own_folder_and_draw_sprite_and_album_sheets(self) -> None:
+        queue = types.SimpleNamespace(settings=conf.load(REPO / "agents/config/resources.yaml"))
+        fault = lambda *command: scheduler.Queue.command_fault(queue, {"kind": "picture-sheets", "id": "shots", "round": "r9", "command": list(command)})  # noqa: E731
+        anim = ("uv", "run", "tests/play/anim_sheet.py", "SURF")
+        self.assertEqual(fault(*anim, "--out", self.own("shots", "sheets")), "")
+        self.assertIn("its own folder", fault(*anim, "--out", self.own("other", "sheets")))
+        self.assertIn("may only go on as", fault(*anim, "--out", "agents/results/sheets"))
+        self.assertEqual(fault("uv", "run", "agents/players/album.py", "water-average-0-r4e", "--kinds", "front,back", "--new"), "")
+        sprites = ("uv", "run", "--with", "pillow", "app/dev_scripts/monotype_sprite_looks.py", "--sheet")
+        self.assertEqual(fault(*sprites, "tests/play/results/sprites", "dugtrio"), "")
+        self.assertIn("may only go on as", fault(*sprites, "app/graphics/x"))
+
+    @unittest.skipUnless(shutil.which("git"), "needs git")
+    def test_the_sheet_a_ticket_cites_is_kept_and_counted(self) -> None:
+        for script in ("agents/players/backup.py", "agents/.gitignore", "tests/play/.gitignore"):
+            (self.root / script).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(REPO / script, self.root / script)
+        backup = lambda *words: subprocess.run([sys.executable, self.root / "agents/players/backup.py", *words], cwd=self.root, capture_output=True, text=True)  # noqa: E731
+        drawn = self.root / "tests/play/results/anim/surf.png"
+        drawn.parent.mkdir(parents=True)
+        drawn.write_bytes(PNG + b"before")
+
+        def ticket(name: str, team: str, evidence: str) -> None:
+            path = self.root / f"agents/tickets/open/{name}-x.md"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(f"---\nid: {name}\nteam: {team}\nevidence: {evidence}\n---\n")
+
+        done = backup("sheet", "r9", str(drawn))
+        self.assertEqual((done.returncode, done.stdout), (0, "agents/results/rounds/r9/sheets/surf.png\n"))
+        ticket("ANI-001", "animation", done.stdout.strip())
+        ticket("ANI-002", "animation", "tests/play/results/anim/surf.png")  # cited where it was drawn: no clone has it
+        ticket("SPR-001", "sprites", "the album's sheet of the backs; app/graphics/pokemon/muk/back.png")  # the game's art is no sheet
+        ticket("UI-001", "ui", "agents/runs/fire-average-1-r4s/shots/bug-4.png")  # saved with the game
+        ticket("UI-002", "ui", "app/src/party_menu.c, line 3")  # cites no picture
+        ticket("TLS-001", "tools", "a sheet")  # no art ticket
+        for path in ("agents/saved_runs/fire-average-1-r4s/shots/bug-4.png", "app/graphics/pokemon/muk/back.png"):
+            (self.root / path).parent.mkdir(parents=True, exist_ok=True)
+            (self.root / path).write_bytes(PNG)
+        self.repository()
+        self.assertEqual(backup("cited").stdout, "art tickets that cite a sheet or picture: 4; of those, cite one that git holds: 2\n"
+                                                 "cite none that git holds: ANI-002 SPR-001\n")
+        drawn.write_bytes(PNG + b"after")  # a kept sheet is evidence: another picture of its name goes beside it
+        again = backup("sheet", "r9", str(drawn)).stdout.strip()
+        self.assertEqual(again, f"agents/results/rounds/r9/sheets/surf-{hashlib.sha1(PNG + b'after').hexdigest()[:8]}.png")
+        self.assertEqual((self.root / "agents/results/rounds/r9/sheets/surf.png").read_bytes(), PNG + b"before")
+        drawn.write_bytes(b"a log, not a picture")
+        for words, said in ((("r9", str(drawn)), "is not a .png or .gif picture"), (("../x", str(drawn)), "a round's name"), (("r9", "none.png"), "cannot be read")):
+            done = backup("sheet", *words)
+            self.assertEqual((done.returncode, done.stdout), (1, ""))
+            self.assertIn(said, done.stderr)
 
 
 def caretaker(machine, family="haiku", **counts) -> dict:
