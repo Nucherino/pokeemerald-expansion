@@ -1,0 +1,49 @@
+{
+ "check": "story",
+ "commit": "1a8c1ce2fcb0baff6b66d3502e88fa9f89af0c27",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/story_check.py",
+  "-j",
+  "4",
+  "ELECTRIC",
+  "GHOST",
+  "POISON"
+ ],
+ "kind": "story-check",
+ "exit_code": 0,
+ "started": "2027-01-01T16:53:30Z",
+ "ended": "2027-01-01T17:06:09Z",
+ "seconds": 759.3,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "3/3 types clean in 757s; sheets in tests/play/results/story/"
+ ],
+ "last_lines": [
+  "warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.",
+  "Installed 29 packages in 12ms",
+  "GHOST credits: 168s to THE END watched, 5.7s with START",
+  "POISON credits: 168s to THE END watched, 5.7s with START",
+  "ELECTRIC credits: 168s to THE END watched, 5.7s with START",
+  "ELECTRIC played, 757s: ['party: ZEKROM Lv95 HP 337/337 DRAGON/ELECTRIC; FLAAFFY Lv56 HP 152/152 ELECTRIC; ROTOM Lv60 HP 155/155 ELECTRIC/GHOST; EELEKTROSS Lv58 HP 190/190 ELECTRIC; MAGNEZONE Lv60 HP 179/179 ELECTRIC/STEEL; (egg) ARCTOZOLT']",
+  "GHOST played, 757s: ['party: GIRATINA_ALTERED Lv95 HP 429/429 GHOST/DRAGON; HOUNDSTONE Lv56 HP 167/167 GHOST; MIMIKYU_DISGUISED Lv60 HP 160/160 GHOST/FAIRY; FROSLASS Lv60 HP 178/178 ICE/GHOST; DRAGAPULT Lv58 HP 193/193 DRAGON/GHOST; (egg) SINISTEA_PHONY']",
+  "POISON played, 757s: ['party: ETERNATUS Lv95 HP 412/412 POISON/DRAGON; TOXAPEX Lv55 HP 140/140 POISON/WATER; TOXICROAK Lv60 HP 194/194 POISON/FIGHTING; GENGAR Lv59 HP 163/163 GHOST/POISON; DRAGALGE Lv60 HP 172/172 POISON/DRAGON; (egg) VAROOM']",
+  "ELECTRIC  ok   party: ZEKROM Lv95 HP 337/337 DRAGON/ELECTRIC; FLAAFFY Lv56 HP 152/152 ELECTRIC; ROTOM Lv60 HP 155/155 ELECTRIC/GHOST; EELEKTROSS Lv58 HP 190/190 ELECTRIC; MAGNEZONE Lv60 HP 179/179 ELECTRIC/STEEL; (egg) ARCTOZOLT",
+  "GHOST     ok   party: GIRATINA_ALTERED Lv95 HP 429/429 GHOST/DRAGON; HOUNDSTONE Lv56 HP 167/167 GHOST; MIMIKYU_DISGUISED Lv60 HP 160/160 GHOST/FAIRY; FROSLASS Lv60 HP 178/178 ICE/GHOST; DRAGAPULT Lv58 HP 193/193 DRAGON/GHOST; (egg) SINISTEA_PHONY",
+  "POISON    ok   party: ETERNATUS Lv95 HP 412/412 POISON/DRAGON; TOXAPEX Lv55 HP 140/140 POISON/WATER; TOXICROAK Lv60 HP 194/194 POISON/FIGHTING; GENGAR Lv59 HP 163/163 GHOST/POISON; DRAGALGE Lv60 HP 172/172 POISON/DRAGON; (egg) VAROOM",
+  "3/3 types clean in 757s; sheets in tests/play/results/story/"
+ ],
+ "part": {
+  "k": 4,
+  "n": 5,
+  "words": [
+   "ELECTRIC",
+   "GHOST",
+   "POISON"
+  ]
+ }
+}
