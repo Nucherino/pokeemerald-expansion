@@ -656,6 +656,20 @@ script holds: all three are the orchestrator's duty by rule.
   it from a yes for one job. A job is for a pool machine unless the line says `--where here`. The script fills in
   no day of its own. It writes no plan file for one or two of the three, for a yes the queue would not take or for
   one whose last day is over ("Jobs and locks": a yes, and what else holds a job).
+- A round's shares that failed, or whose yes ended, are planned again by one command, with the owner's new yes:
+  `python3 agents/orchestrator/sim_jobs.py --again --round ROUND --yes-date DAY --yes-words "…" --yes-until DAY`,
+  then `scheduler.py add` with the file it names; no plan's file is edited by hand. It reads the round's `sim-share`
+  entries in the queue (`--queue`; entries with one key, or the same work, are one share) and writes an entry for
+  each share whose newest entry is of that round and is stopped (it failed, or lost its slot) or waits with a yes
+  whose last day is over. An entry it would copy that is not whole refuses the run. The new entry has the old one's commit, ROM, command, key, place to run and `builds_on`, and a new id (the
+  old one's, ending `-againN`), its own result folder, `repeat_on_purpose` and the new yes. It fights all of its
+  share again, but for what the files it builds on hold. A share with an entry that is done is never planned again,
+  in whatever round that entry is. Nor is one with an entry that is assigned, runs, or waits with a yes that is not
+  over or with none: an assigned job whose yes ended is first ended as `slot-lost`. A share whose newest entry is withdrawn is not
+  planned either, so run the command before you withdraw an entry whose yes ended: withdraw it once the new one is
+  added (the command names them). A job held for another reason, such as a queued job without a yes, is not
+  planned again. Without a new yes, or with nothing to plan, no file is written and one line says why. It cannot
+  know when the owner gave the yes: that it is a new one is the orchestrator's duty.
 - `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py
   FIRE` shows the teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't
   learn (the Leaders, the Elite Four and the Champion, or the trainers you name) and ends with 1 when it lists one.
@@ -968,7 +982,9 @@ plans. The file starts nothing.
     `owner_yes` a `digest` of the job the yes was given for: its kind, where, command, commit, ROM, round,
     `builds_on` and the yes's `until`. A job that no longer matches its digest is held, and so is a job of those
     first kinds whose yes has none: it is withdrawn and, with the owner's new yes, added again as a new entry (a
-    new id, its own result folder if it writes results, `repeat_on_purpose`; below).
+    new id, its own result folder if it writes results, `repeat_on_purpose`; below). `sim_jobs.py --again`
+    ("Balance") does not write that entry for a simulator share that waits with a yes whose last day is not over, or
+    for one that is withdrawn.
     A script-only check's yes without a digest is taken as it is. `add` refuses a yes that already holds another
     digest. A hand that writes a new digest, or takes a script-only check's away, is not stopped;
   - a yes names its last day, `until`. A job of those kinds must have it, a script-only check may. It is a day
@@ -977,8 +993,8 @@ plans. The file starts nothing.
     renewed at least that often; it is written into each job like any other, and the queue cannot tell it from a
     yes for that one job;
   - a kind that needs its own yes has `retries: 0` (so has `ticket-build`), and the script refuses settings that give
-    it one: such a failed job waits for the owner. A script-only check keeps the retries its kind has, on a pool slot
-    too;
+    it one: such a failed job waits for the owner (a simulator share's new entry: "Balance"). A script-only check
+    keeps the retries its kind has, on a pool slot too;
   - a job that starts players gets no pool slot while `pool.players_run_measured` in `resources.yaml` is not
     `true`. It is `false`: no players' run on a pool machine has been measured;
   - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit. For the queue,

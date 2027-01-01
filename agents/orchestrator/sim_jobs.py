@@ -4,6 +4,8 @@
     python3 agents/orchestrator/sim_jobs.py FILE… --round ROUND --commit SHA --rate N [--minutes M] [--where pool|here]
                                             [--built FOLDER] [--yes-date DAY --yes-words "..." --yes-until DAY]
                                             [--out FILE] [--queue FILE] [--builds-on RESULT…]
+    python3 agents/orchestrator/sim_jobs.py --again --round ROUND --yes-date DAY --yes-words "..." --yes-until DAY
+                                            [--out FILE] [--queue FILE]
 
 It writes the plan's file for `scheduler.py add` and nothing else: it starts no fight, no machine and no session,
 and it reads the queue without writing it. FILE holds the lines agents/sim/calibration/plan.py prints (`-`: they
@@ -36,9 +38,17 @@ A simulator job needs the owner's dated yes, and a yes names its last day. The s
 cannot know who said it): --yes-date, --yes-words and --yes-until, all three or none, and no day of its own. Without
 them it writes no yes, and the queue then holds the job. It refuses what the queue of this checkout would not take,
 and a yes the queue would hold a job for (its last day over). `scheduler.py add` ties the yes to the job it stands in.
+
+--again plans a round's failed shares anew, on the owner's new yes, which it needs. It reads the queue's `sim-share`
+entries: entries with one key, or the same work by the queue's own rule, are one share. A share is planned again when
+its newest entry is of the round and is stopped (it failed or lost its slot) or waits with a yes whose last day is
+over, and no entry of it is done, is assigned, runs, or waits with a yes that is not over or with none. A share whose
+newest entry is withdrawn is not planned again. The new entry is the old one with a new id (the old one's, ending
+-againN), its result folder, `repeat_on_purpose` and the new yes; commit, ROM, command, key, where and `builds_on` stay.
 """
 import argparse
 import hashlib
+import itertools
 import json
 import math
 import re
@@ -50,6 +60,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import conf  # noqa: E402
 import gate_parts  # noqa: E402
+import job_auth  # noqa: E402
 import run_job  # noqa: E402
 import scheduler  # noqa: E402
 
@@ -59,6 +70,7 @@ START = ["uv", "run", "agents/sim/sim.py"]
 SPLIT = ("--types", "--bosses", "--advice", "--delta")  # in the order a long line is cut
 ONE = ("-j", "-n", "--mode", "--out", "--summary")  # the options with one word
 WORDS = {*SPLIT, *ONE, "--lever", "--profile"}  # what plan.py writes
+NOT_WITH_AGAIN = ("commit", "rate", "minutes", "where", "built", "builds_on")  # the queue's entry says each of them
 
 
 class No(Exception):
@@ -150,9 +162,147 @@ def job(line: dict, round_id: str, where: str, commit: str, rom: str, rate: floa
     return {**made, "owner_yes": yes} if yes else made
 
 
+def given_yes(args, now: str) -> dict | None:
+    """The owner's yes as the command line gives it; None when it gives none."""
+    given = (args.yes_date, args.yes_words, args.yes_until)
+    if all(word is None for word in given):
+        return None
+    yes = {"date": args.yes_date, "words": args.yes_words, "until": args.yes_until}
+    if None in given or not scheduler.dated_yes(yes, now):
+        raise No("the owner's yes is a day up to today (like 2026-12-30), the owner's words and the last day it is good for "
+                 "(--yes-date, --yes-words, --yes-until): all three, or none")
+    return yes
+
+
+def judged(queue: scheduler.Queue, jobs: list, now: str) -> list[dict]:
+    """The entries as `add` will write them, each yes naming its job; what the queue would not take or would hold for
+    its yes is refused. The queue is changed in memory only."""
+    queue.add(jobs, now)
+    added = queue.data["jobs"][-len(jobs):]
+    # the yes is asked about by itself: held() gives one reason, and one about the spending approval would hide it
+    for one in added:
+        if why := queue.yes_fault(one, now):
+            raise No(f"{one['id']}: {why}")
+    return added
+
+
+def write(jobs: list, round_id: str, out: Path | None) -> Path:
+    """The plan's file, never over another."""
+    text = json.dumps({"jobs": jobs}, indent=1) + "\n"
+    out = out or REPO / f"agents/runs/sim-jobs/{round_id}-{hashlib.sha1(text.encode()).hexdigest()[:8]}.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        with open(out, "x") as file:
+            file.write(text)
+    except FileExistsError:
+        raise No(f"{out} is there already: take it away, or name another file with --out") from None
+    return out
+
+
+def ending(queue: scheduler.Queue, added: list, out: Path, now: str) -> None:
+    for why, count in Counter(filter(None, (queue.held(one, now) for one in added))).items():
+        print(f"the queue would hold {count:,} of them now: {why}")
+    print(f"Written to {out}. Nothing is queued: python3 agents/orchestrator/scheduler.py add {shlex.quote(str(out))}")
+
+
+def yes_over(entry: dict, now: str) -> bool:
+    """Whether the last day of the entry's yes is over. A yes that is at fault in another way has not ended."""
+    yes = entry.get("owner_yes")
+    last = job_auth.day(yes.get("until")) if isinstance(yes, dict) else None
+    return last is not None and scheduler.moment(now).date() > last
+
+
+def shares(queue: scheduler.Queue, entries: list) -> list[list[dict]]:
+    """For each entry, the entries of its share in the queue's order: those with its key, or with the same work as `add`
+    asks it of two entries (stored files or the rows in them)."""
+    signs, index = [], defaultdict(set)
+    for at, one in enumerate(entries):
+        own = {("key", scheduler.plain(one["key"]))} if one.get("key") else set()
+        if one.get("command"):
+            own |= {(how, repr(queue.same_work(one, how))) for how in (False, True)}
+        signs.append(own)
+        for sign in own:
+            index[sign].add(at)
+    return [[entries[other] for other in sorted({at}.union(*(index[sign] for sign in own)))] for at, own in enumerate(signs)]
+
+
+def again_entry(queue: scheduler.Queue, old: dict, yes: dict, taken: set) -> dict:
+    """The old entry as new work: an id and a result folder that no entry and no earlier run has, and the new yes."""
+    base = re.sub(r"-again[0-9]+$", "", old["id"])
+    for number in itertools.count(2):
+        tail = f"-again{number}"
+        name = base[:64 - len(tail)] + tail
+        folder = f"{scheduler.ROUNDS}/{old['round']}/jobs/{name}"
+        if name not in taken and not (REPO / folder).exists():
+            break
+    taken.add(name)
+    command = list(old["command"])
+    for at, word in enumerate(command[:-1]):
+        if word in scheduler.WRITES:
+            command[at + 1] = f"{folder}/{command[at + 1].rsplit('/', 1)[1]}"
+    note = re.sub(r"(; )?again for \S+$", "", str(old.get("note", "")))
+    made = {key: old[key] for key in scheduler.KEPT if key in old}
+    return {**made, "id": name, "command": command, "repeat_on_purpose": True, "owner_yes": dict(yes),
+            "note": f"{note}; again for {old['id']}" if note else f"again for {old['id']}"}
+
+
+def again(args) -> int:
+    """The round's shares that failed or whose yes ended, as a plan of new entries."""
+    if extra := [f"--{name.replace('_', '-')}" for name in NOT_WITH_AGAIN if getattr(args, name) not in (None, [])] + args.files:
+        raise No(f"--again reads the shares from the queue and takes no {', '.join(extra)}")
+    now = scheduler.now_text()
+    yes = given_yes(args, now)
+    if not yes:
+        raise No("--again writes nothing without the owner's new yes (--yes-date, --yes-words, --yes-until)")
+    queue = scheduler.Queue(scheduler.load(args.queue), conf.load(REPO / "agents/config/resources.yaml"))
+    entries = [one for one in queue.data["jobs"] if isinstance(one, dict) and one.get("kind") == KIND]
+    old, ended_ids, left, seen = [], [], Counter(), set()
+    for entry, share in zip(entries, shares(queue, entries)):
+        if entry.get("round") != args.round:
+            continue
+        newest = share[-1]
+        if id(newest) in seen:
+            continue
+        seen.add(id(newest))
+        over = [one.get("state") == "waiting" and yes_over(one, now) for one in share]
+        if any(one.get("state") == "done" for one in share):
+            left["done"] += 1
+        elif any(one.get("state") not in ("stopped", "withdrawn") and not ended for one, ended in zip(share, over)):
+            left["still waiting or running"] += 1
+        elif newest.get("state") == "withdrawn":
+            left["withdrawn"] += 1
+        elif newest.get("round") != args.round:
+            left["planned again in another round"] += 1
+        else:
+            if why := queue.fault(newest):
+                raise No(f"{queue.name(newest)}: the queue's entry is not whole ({why}): put it right first")
+            old.append(newest)
+            ended_ids += [one["id"] for one, ended in zip(share, over) if ended]
+    rest = ", ".join(f"{count} {why}" for why, count in left.items())
+    if not old:
+        raise No(f"nothing to plan again in the round {args.round}: none of its shares is stopped or waits with a yes that ended"
+                 + (f" ({rest})" if rest else f" (the queue has no {KIND} job of it)"))
+    taken = {one.get("id") for one in queue.data["jobs"] if isinstance(one, dict)}
+    jobs = [again_entry(queue, one, yes, taken) for one in old]
+    added = judged(queue, jobs, now)
+    out = write(jobs, args.round, args.out)
+    print(f"{len(jobs):,} shares of the round {args.round} again" + (f"; left out: {rest}" if rest else "") + ".")
+    for one, job in zip(old, jobs):
+        why = f"stopped, {scheduler.shown(one.get('reason', 'no reason given'))}" if one["state"] == "stopped" else f"its yes ended {one['owner_yes']['until']}"
+        print(f"  {one['id']} ({why}) -> {job['id']}")
+    print("Each writes into a folder of its own, so it fights all of its share, but for what the files it builds on hold.")
+    if ended_ids:
+        print("Once the plan is added, withdraw the entries whose yes ended (scheduler.py event withdrawn --job ID --reason TEXT): "
+              + ", ".join(dict.fromkeys(ended_ids)))
+    ending(queue, added, out, now)
+    return 0
+
+
 def plan(args) -> int:
     if not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,31}", args.round):
         raise No("a round's name is of small letters, digits, dots and dashes")
+    if args.again:
+        return again(args)
     settings = conf.load(REPO / "agents/config/resources.yaml")
     queue = scheduler.Queue(scheduler.load(args.queue), settings)
     limit = settings["job_kinds"][KIND]["minutes"]
@@ -162,44 +312,26 @@ def plan(args) -> int:
     if not 0 < minutes <= limit:
         raise No(f"--minutes is above 0 and at most the {limit} a {KIND} job may take")
     now = scheduler.now_text()
-    yes, given = None, (args.yes_date, args.yes_words, args.yes_until)
-    if any(word is not None for word in given):
-        yes = {"date": args.yes_date, "words": args.yes_words, "until": args.yes_until}
-        if None in given or not scheduler.dated_yes(yes, now):
-            raise No("the owner's yes is a day up to today (like 2026-12-30), the owner's words and the last day it is good for "
-                     "(--yes-date, --yes-words, --yes-until): all three, or none")
+    yes, built = given_yes(args, now), args.built or REPO
     commit = gate_parts.commit_of(args.commit)
-    rom_file = args.built / "app/pokeemerald.gba"
+    rom_file = built / "app/pokeemerald.gba"
     if not rom_file.is_file():
-        raise No(f"there is no built ROM in {args.built} (--built: the checkout the commit was built in)")
+        raise No(f"there is no built ROM in {built} (--built: the checkout the commit was built in)")
     rom = hashlib.sha1(rom_file.read_bytes()).hexdigest()
 
     lines = [line for name in args.files for line in planner_lines(sys.stdin.read() if name == "-" else Path(name).read_text())]
     if not lines:
         raise No("no sim.py line was given: the planner prints none when nothing is needed")
-    earlier = earlier_files(args.builds_on, args.built, args.round)
+    earlier = earlier_files(args.builds_on, built, args.round)
     written = {file_name(line["--out"][0]) for line in lines}
     if unused := [pairs[0][0] for name, pairs in earlier.items() if name not in written]:
         raise No(f"--builds-on {unused[0]}: no line writes into a file of its name (the lines write into {', '.join(sorted(written))[:200]})")
     most = int(args.rate * minutes * 60)
     parts = [cut(line, most) for line in lines]
-    jobs = [job(part, args.round, args.where, commit, rom, args.rate, yes, earlier.get(file_name(part["--out"][0]), []))
+    jobs = [job(part, args.round, args.where or "pool", commit, rom, args.rate, yes, earlier.get(file_name(part["--out"][0]), []))
             for own in parts for part in own]
-    queue.add(jobs, now)  # in memory: what the queue would refuse is refused here
-    added = queue.data["jobs"][-len(jobs):]  # the entries as `add` will write them, each yes naming its job
-    # the yes is asked about by itself: held() gives one reason, and one about the spending approval would hide it
-    for one in added:
-        if why := queue.yes_fault(one, now):
-            raise No(f"{one['id']}: {why}")
-
-    text = json.dumps({"jobs": jobs}, indent=1) + "\n"
-    out = args.out or REPO / f"agents/runs/sim-jobs/{args.round}-{hashlib.sha1(text.encode()).hexdigest()[:8]}.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    try:
-        with open(out, "x") as file:
-            file.write(text)
-    except FileExistsError:
-        raise No(f"{out} is there already: take it away, or name another file with --out") from None
+    added = judged(queue, jobs, now)
+    out = write(jobs, args.round, args.out)
     total = sum(fights(line) for line in lines)
     longest = max(fights(part) for own in parts for part in own)
     print(f"{len(lines):,} lines, {total:,} fights: {len(jobs):,} jobs in the round {args.round} ({sum(len(own) > 1 for own in parts):,} lines cut). "
@@ -209,29 +341,31 @@ def plan(args) -> int:
               "they lack (of the same game, simulator and switches). Any other job fights all of its line. The fights and times above are of the whole lines.")
     else:
         print("Each job writes into a folder of its own, so it fights all of its line: a top-up's earlier fights are fought again, unless it names their files (--builds-on).")
-    for why, count in Counter(filter(None, (queue.held(one, now) for one in added))).items():
-        print(f"the queue would hold {count:,} of them now: {why}")
-    print(f"Written to {out}. Nothing is queued: python3 agents/orchestrator/scheduler.py add {shlex.quote(str(out))}")
+    ending(queue, added, out, now)
     return 0
 
 
 def main(arguments: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("files", nargs="+", metavar="FILE", help="the planner's printed lines; -: piped in")
+    parser.add_argument("files", nargs="*", metavar="FILE", help="the planner's printed lines; -: piped in")
+    parser.add_argument("--again", action="store_true", help="plan the round's failed shares, and those whose yes ended, anew from the queue; needs the new yes")
     parser.add_argument("--round", required=True, help="the round the jobs and their results belong to")
-    parser.add_argument("--commit", required=True, help="the commit the machines check out")
-    parser.add_argument("--rate", type=float, required=True, help="fights a second of one machine; no default, since no stored run measured it")
+    parser.add_argument("--commit", help="the commit the machines check out")
+    parser.add_argument("--rate", type=float, help="fights a second of one machine; no default, since no stored run measured it")
     parser.add_argument("--minutes", type=float, help="the minutes a job is cut to (default: the kind's)")
-    parser.add_argument("--where", choices=("pool", "here"), default="pool")
+    parser.add_argument("--where", choices=("pool", "here"), help="default: pool")
     parser.add_argument("--builds-on", type=Path, nargs="+", action="extend", default=[], metavar="RESULT",
                         help="a top-up's earlier result files of the round (.csv, .csv.gz): each goes to the lines that write into a file of its name")
-    parser.add_argument("--built", type=Path, default=REPO, help="the checkout the commit was built in (default: this one)")
+    parser.add_argument("--built", type=Path, help="the checkout the commit was built in (default: this one)")
     parser.add_argument("--yes-date", help="the day of the owner's yes, with --yes-words and --yes-until")
     parser.add_argument("--yes-words", help="the owner's words")
     parser.add_argument("--yes-until", metavar="DAY", help="the last day (UTC) the yes is good for, as the owner gave it; there is no default")
     parser.add_argument("--out", type=Path, help="the plan's file (default: in agents/runs/sim-jobs/, which is not in git)")
     parser.add_argument("--queue", type=Path, default=REPO / run_job.QUEUE, help="the queue the jobs are judged against; only read")
     args = parser.parse_args(arguments)
+    needed = (("FILE", args.files), ("--commit", args.commit), ("--rate", args.rate))
+    if not args.again and (missing := [name for name, value in needed if value in (None, [])]):
+        parser.error(f"the following arguments are required: {', '.join(missing)}")
     try:
         return plan(args)
     except (No, gate_parts.No, scheduler.No, conf.ConfError, OSError, UnicodeDecodeError) as why:
