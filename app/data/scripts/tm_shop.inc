@@ -11,7 +11,7 @@ Common_EventScript_TMClerk::
 	end
 
 	.align 2
-Common_TMShop_AllTMs:
+Common_TMShop_AllTMs:: @ global for tests/unit/monotype.c
 	.2byte ITEM_TM01
 	.2byte ITEM_TM02
 	.2byte ITEM_TM03
@@ -128,6 +128,9 @@ Common_TMShop_AllTMs:
 	.2byte ITEM_LINKING_CORD
 	.2byte ITEM_ICE_STONE
 	.2byte ITEM_SUN_STONE
+	.2byte ITEM_GALARICA_CUFF
+	.2byte ITEM_GALARICA_WREATH
+	.2byte ITEM_UNREMARKABLE_TEACUP
 	.2byte ITEM_KINGS_ROCK
 	.2byte ITEM_PEAT_BLOCK
 	.2byte ITEM_BLACK_AUGURITE
