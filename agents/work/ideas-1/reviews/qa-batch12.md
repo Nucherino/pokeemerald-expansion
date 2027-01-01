@@ -7,7 +7,7 @@
 **Must-fix:** none.
 
 **Should-fix**
-1. 23 open tickets (17 proposed, 6 in review) name `tests/unit/monotype.c` in `paths`; `publish` would refuse their tests in the new folder.
+1. 23 open tickets (17 proposed, 6 in review) name tests/unit/monotype.c (the old file) in `paths`; `publish` would refuse their tests in the new folder.
 2. BUILDER.md sends a stop at step 1 or 2 to step 8, but `publish` needs COMMIT checked out and clean (from reading).
 3. BUILDER.md step 7 does not let the reviewer build or run an emulator, so its role file forbids it.
 4. One push at the end goes against CLAUDE.md rule 8; a lost machine loses the work.
