@@ -1500,6 +1500,20 @@ class PaidWork(unittest.TestCase):
                 with self.assertRaisesRegex(scheduler.No, "p2: its owner_yes holds a digest that is not this job's: it is the one of the entry p1"):
                     queue_of(approved(), job("p1", kind), job("p2", kind, repeat_on_purpose=True, owner_yes=dict(one)))
 
+    def test_only_the_entry_a_yes_was_written_for_is_named(self) -> None:
+        generic = "the owner's yes was given for another job than this entry now is"
+        queue = queue_of(approved(), *(job(name, "research", repeat_on_purpose=True) for name in ("p3", "p2", "p1")))
+        one = queue.job("p1")["owner_yes"]
+        queue.job("p3")["owner_yes"], queue.job("p2")["owner_yes"] = dict(one), dict(one)  # two copies, listed before p1
+        self.held(queue, "p2", "the one given for the entry p1,")
+        queue.job("p1")["commit"] = "3" * 40  # p1 changed afterwards: it is not told that its yes is a copy's
+        self.held(queue, "p1", generic)
+        self.held(queue, "p2", generic)
+        queue = queue_of(approved(), job("a", "research"), job("b", "script-check"))
+        queue.job("b")["owner_yes"].pop("digest")
+        queue.job("a")["owner_yes"]["digest"] = None  # no digest of b's: b has none
+        self.held(queue, "a", generic)
+
     def test_a_yes_written_before_it_named_the_id_must_be_given_again(self) -> None:
         for kind in ("research", "sim-share", "story-check"):
             with self.subTest(kind=kind):

@@ -581,10 +581,11 @@ class Queue:
         return job_auth.part_of(self.settings["spending"], job["kind"], job.get("round"))
 
     def holder_of(self, job: dict, digest) -> str:
-        """The id of another entry of the queue whose yes holds this digest; '' without one."""
+        """The id of the other entry of the queue that this digest was written for: it holds it, and it still fits that
+        entry. '' without one: a copy, or an entry changed since, is not named as where the yes came from."""
         return next((shown(other.get("id")) for other in self.data["jobs"]
                      if isinstance(other, dict) and other.get("id") != job.get("id") and isinstance(other.get("owner_yes"), dict)
-                     and other["owner_yes"].get("digest") == digest), "")
+                     and other["owner_yes"].get("digest") == digest == digest_of(other)), "")
 
     def yes_fault(self, job: dict, now: str) -> str:
         """'' unless the entry's yes is not one for this job, or has ended. A job with no yes is held()'s other rules'."""
