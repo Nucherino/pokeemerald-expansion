@@ -4,7 +4,7 @@
 %%{init: {"flowchart": {"wrappingWidth": 330}}}%%
 flowchart TD
     OWN["owner: a dated yes<br/>(guide 14)"] --> ORC["orchestrator<br/>records it (writes)"]
-    ORC --> SP["spending approval:<br/>covers script-only checks<br/>and builders' machines,<br/>5 pool slots, no end day.<br/>Paid rounds: none"]
+    ORC --> SP["spending approval:<br/>covers script-only checks<br/>and builders' machines,<br/>10 pool slots, no end day.<br/>Paid rounds: none"]
     G141["guard approvals (TLS-141):<br/>a push that changes one of<br/>its files needs a second<br/>party's word"] -->|"guards"| SP
     ORC --> LIST["authorized jobs file:<br/>EMPTY (Dec 30)"]
     ORC --> Q["the queue:<br/>queue.json<br/>(guide 07)"]
@@ -57,8 +57,8 @@ product applies the settings and a session's mode; the repository cannot show it
 
 **Today.** This checkout holds the approval and the settings as the picture draws them. The approval has three parts.
 `spending.covers` names seven script-only kinds of job (`script-check`, `build`, `unit-tests`, `smoke`,
-`play-checks`, `story-check`, `gate-part`), five pool slots at once and `no end day`. `spending.builders` is the
-owner's standing yes of Jan 1, 2027 for builders' machines (`ticket-build`), in the same five slots, also with `no end
+`play-checks`, `story-check`, `gate-part`), ten pool slots at once and `no end day`. `spending.builders` is the
+owner's standing yes of Jan 1, 2027 for builders' machines (`ticket-build`), in the same ten slots, also with `no end
 day`; each such job's entry still carries that dated yes. `spending.rounds` holds the
 paid rounds, each with its own kinds, machines and last moment, and none is recorded. So no players are covered, and
 `sim-share`, the simulator's job kind, is not covered either. Every simulator job and every players' job also needs

@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "4d3c07e2da1bdb8e9c2ae3116e8bdfd281e0c67f",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Checked that only the five story jobs changed in queue.json (assigned to done, matching their records), none added or altered in command, commit or owner_yes, with 0 assigned and 0 running, so no paid job can start without the owner's yes.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T10:54:51Z"
+}

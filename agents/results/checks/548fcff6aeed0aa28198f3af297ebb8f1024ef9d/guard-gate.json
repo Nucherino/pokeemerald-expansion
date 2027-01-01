@@ -1,0 +1,11 @@
+{
+ "guard": "gate",
+ "commit": "548fcff6aeed0aa28198f3af297ebb8f1024ef9d",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read the diff of locks.py, the only gate file changed, and test_locks.py passes: what a push is asked is unchanged and no lock is freed earlier, though a shell marked for another folder whose MONOTYPE_LOCKS names this one is now counted, and may be stopped, as TLS-248 intends.",
+ "paths": [
+  "agents/orchestrator/locks.py"
+ ],
+ "recorded": "2027-01-01T11:50:00Z"
+}

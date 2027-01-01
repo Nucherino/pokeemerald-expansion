@@ -241,7 +241,7 @@ HELD: one (story-check): it costs tokens (a cloud slot or model sessions) and ha
 game and the money. A job that costs tokens needs the owner's dated yes and a **spending approval**: the owner's
 permission, recorded in the settings file (`agents/config/resources.yaml`, under `spending`). It has two parts.
 The first, `covers`, names only script-only checks (jobs that run a test or a build, with no AI model playing and
-no simulation). It lets them hold five slots at once, and where an end day would stand it says `no end day`. The
+no simulation). It lets them hold ten slots at once, and where an end day would stand it says `no end day`. The
 second, `rounds`, is for paid **rounds**: a round is a batch of work of the simulator or of **players** (AI
 agents that play the game to test it) that the owner said yes to. Each round needs an entry of its own, written
 from that dated yes, with its own number of machines and its own last moment. None is recorded, so no simulator job on a slot and no players are covered. A job that

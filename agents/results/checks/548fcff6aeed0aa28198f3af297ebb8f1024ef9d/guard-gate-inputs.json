@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "548fcff6aeed0aa28198f3af297ebb8f1024ef9d",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I compared resources.yaml as loaded before and after: only the two machine numbers go from 5 to 10, with owner words appended and one comment, and no job kind, lock, limit, mark or end day moves.",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2027-01-01T11:50:00Z"
+}

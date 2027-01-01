@@ -1,0 +1,29 @@
+{
+ "check": "tools",
+ "commit": "548fcff6aeed0aa28198f3af297ebb8f1024ef9d",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "tests/tools_check.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-01T11:38:35Z",
+ "ended": "2027-01-01T11:40:02Z",
+ "seconds": 87.2,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "OK (skipped=3)"
+ ],
+ "last_lines": [
+  "........................................................s...........ss.............................................................................................................................................................../usr/local/lib/python3.13/unittest/suite.py:107: ResourceWarning: unclo",
+  "  for index, test in enumerate(self):",
+  "ResourceWarning: Enable tracemalloc to get the object allocation traceback",
+  "............................",
+  "----------------------------------------------------------------------",
+  "Ran 257 tests in 87.027s",
+  "OK (skipped=3)"
+ ]
+}
