@@ -15,7 +15,7 @@ evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/id
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
 assignee: coder-17
-reviewer: -
+reviewer: balance.reviewer-23
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -44,3 +44,6 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-17' (it was '-').
 - 2027-01-01, orchestrator: Built on a cloud machine of its own, side by side with the other variety tickets, on the owner's word of Jan 1, 2027; its state follows when its report is in.
+- 2027-01-01, coder-17: Built on a machine of its own (branch claude/build-slot-6, 88b7f440, 39 minutes): Fomantis, Lurantis and its totem are Grass/Bug; Zangoose is Normal/Bug (four type lines). No move, slot or wild list changed: Bug players meet both in Hoenn's own tables and at the exchange. exchange.h rerun; gym_tms.h unchanged; new test in rules.c, seen to fail without the retype.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-23' (it was '-').
+- 2027-01-01, balance.reviewer-23: verdict accept for commit 88b7f440b9d1cdf35f4d6170140d95b7408f0e76: The machine's reviewer: accept after 0 fix rounds.

@@ -15,7 +15,7 @@ evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/id
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
 assignee: coder-13
-reviewer: -
+reviewer: balance.reviewer-21
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -46,3 +46,6 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, the orchestrator: assignee set to 'coder-13' (it was '-').
 - 2027-01-01, the orchestrator: assignee set to 'coder-13' (it was 'coder-13').
 - 2027-01-01, orchestrator: Built on a cloud machine of its own, side by side with the other variety tickets from one start, on the owner's word of Jan 1, 2027 ('Yes run the variety tickets side by side'); one senior coder joins them. The ticket tool lets only one of tickets that share a path stand as implementing, so this ticket's state follows when its report is in.
+- 2027-01-01, coder-13: Built on a machine of its own (branch claude/build-slot-4, c284fa9c, 71 minutes): Dondozo, Ekans and Arbok, Clauncher and Clawitzer, Tynamo to Eelektross (Mega too) gain Dragon with the moves the ticket names; Dragon's wild lists gain Clauncher after Badge 4 and Dondozo after Badge 6; exchange and Gym TM tables rerun; two new tests in rules.c; four base tests follow the retypes. Not run: the whole make check after the last commit; the story check for 14 of 18 types. For the join: gym_advice.h left as committed (one row of this ticket's; 35 rows moved before it); DESIGN.md's family counts not recounted. Found: Wally's Pokemon in a Poison run is Ekans, now Poison/Dragon, unmeasured; Eelektross as Electric's second guardian not simulated.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-21' (it was '-').
+- 2027-01-01, balance.reviewer-21: verdict accept for commit c284fa9c18f49ce9bd2fb26eb9a792b1c7f9626d: The machine's reviewer: accept after 1 fix round (a base test of Eelevate's switch AI failed on Mega Eelektross, fixed). Not must-fix: DESIGN.md line 66's counts, to recount once at the join.

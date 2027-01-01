@@ -15,7 +15,7 @@ evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/id
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md, app/src/monotype/data/starters.h
 assignee: coder-20
-reviewer: -
+reviewer: balance.reviewer-24
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -44,3 +44,6 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-20' (it was '-').
 - 2027-01-01, orchestrator: Built on a cloud machine of its own, side by side with the other variety tickets, on the owner's word of Jan 1, 2027; its state follows when its report is in.
+- 2027-01-01, coder-20: Built on a machine of its own (branch claude/build-slot-9, cfb05e4e, 38 minutes): Porygon's line Normal/Electric; Klink's line Steel/Electric; Elgyem and Beheeyem Psychic/Electric with Charge Beam at 15 and Thunderbolt at 34. Klink is Electric's third early kind; Porygon is in Electric's stretch 7; Elgyem gets no slot (Routes 119 and 120 hold it). No choice of the owner's came up. New test in rules.c, seen to fail without the change.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-24' (it was '-').
+- 2027-01-01, balance.reviewer-24: verdict accept for commit cfb05e4e1047004712d594335dce786e792bd731: The machine's reviewer: accept after 0 fix rounds.
