@@ -162,9 +162,10 @@ SINGLE_BATTLE_TEST("Anticipation considers Flying Press as an ordinary Fighting-
 {
     GIVEN {
         ASSUME(GetMoveType(MOVE_FLYING_PRESS) == TYPE_FIGHTING);
-        ASSUME(GetSpeciesType(SPECIES_TANGELA, 0) == TYPE_GRASS);
-        ASSUME(GetSpeciesType(SPECIES_TANGELA, 1) == TYPE_GRASS);
-        PLAYER(SPECIES_TANGELA);
+        // monotype: Tangela is Grass/Poison, so Chikorita is the pure Grass target
+        ASSUME(GetSpeciesType(SPECIES_CHIKORITA, 0) == TYPE_GRASS);
+        ASSUME(GetSpeciesType(SPECIES_CHIKORITA, 1) == TYPE_GRASS);
+        PLAYER(SPECIES_CHIKORITA);
         OPPONENT(SPECIES_EEVEE) { Ability(ABILITY_ANTICIPATION); Moves(MOVE_FLYING_PRESS, MOVE_SKILL_SWAP, MOVE_POUND, MOVE_CELEBRATE); }
     } WHEN {
         TURN { MOVE(opponent, MOVE_SKILL_SWAP); }

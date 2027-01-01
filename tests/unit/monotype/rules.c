@@ -267,6 +267,11 @@ static const struct
     {SPECIES_GOSSIFLEUR,            TYPE_GRASS,    TYPE_FAIRY},
     {SPECIES_ELDEGOSS,              TYPE_GRASS,    TYPE_FAIRY},
     {SPECIES_ALOMOMOLA,             TYPE_WATER,    TYPE_FAIRY},
+    // Poison (BAL-042)
+    {SPECIES_TANGELA,               TYPE_GRASS,    TYPE_POISON},
+    {SPECIES_TANGROWTH,             TYPE_GRASS,    TYPE_POISON},
+    {SPECIES_SHELMET,               TYPE_BUG,      TYPE_POISON},
+    {SPECIES_ACCELGOR,              TYPE_BUG,      TYPE_POISON},
 };
 
 TEST("Monotype: every second type holds on every stage, with two attacks of it")
@@ -291,6 +296,8 @@ TEST("Monotype: every second type holds on every stage, with two attacks of it")
     // Where an Electric player meets them in the wild
     EXPECT_EQ(gMonotypeEarlyWildMons[TYPE_ELECTRIC][2], SPECIES_KLINK);
     EXPECT_EQ(gMonotypeSegmentMons[TYPE_ELECTRIC][6][2].species, SPECIES_PORYGON);
+    // Hoenn's own tables hold Tangela only on Mirage Island, so Poison's seventh stretch has it.
+    EXPECT_EQ(gMonotypeSegmentMons[TYPE_POISON][6][2].species, SPECIES_TANGELA);
     // Falinks is the one Steel line Emerald's own grass doesn't hold: Steel finds it in the second stretch, as Fighting does.
     for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)
         steelFindsFalinks |= gMonotypeSegmentMons[TYPE_STEEL][1][i].species == SPECIES_FALINKS;
