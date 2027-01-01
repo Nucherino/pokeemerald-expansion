@@ -107,6 +107,11 @@ class OnePool(unittest.TestCase):
         settings = copy.deepcopy(REAL)
         settings["spending"]["rounds"] = [round_]
         self.assertIn("a builder's machine is counted with the checks' alone", scheduler.settings_fault(settings))
+        for value in (1, 3, False, None, "0"):  # a failed builder is not started again with no word from anyone
+            settings = copy.deepcopy(REAL)
+            settings["job_kinds"]["ticket-build"]["retries"] = value
+            with self.subTest(retries=value):
+                self.assertIn(f"the kind ticket-build has retries {value!r}, and a builder's machine has 0", scheduler.settings_fault(settings))
         for change in ({"commands": [{"start": ["uv", "run", "agents/sim/sim.py"], "rest": ""}]}, {"detached": ["agents/players/batch.sh"]}, {"groups": ["players"]}, {"emulators": 4}):
             settings = copy.deepcopy(REAL)  # the kind's name alone opens nothing: what it may run is read
             settings["job_kinds"]["ticket-build"].update(change)
@@ -208,7 +213,7 @@ class Machines(unittest.TestCase):
         self.write("src/game.txt", "two\n", at=at)
         self.commit("the work", at=at)
         before = self.on_origin()
-        targets = ("HEAD:dev", "HEAD:master", "HEAD:refs/heads/claude/build-slot-4", "HEAD:refs/heads/claude/check-slot-3", "HEAD:refs/heads/claude/landing", "HEAD:refs/tags/v1", ":dev")
+        targets = ("HEAD:dev", "HEAD:master", "HEAD:refs/heads/claude/build-slot-4", "HEAD:refs/heads/claude/build-slot-30", "HEAD:refs/heads/claude/check-slot-3", "HEAD:refs/heads/claude/landing", "HEAD:refs/tags/v1", ":dev")
         for target in targets:
             with self.subTest(target=target):
                 done = self.run_git("push", "origin", target, at=at)
@@ -231,7 +236,11 @@ class Machines(unittest.TestCase):
         self.assertIn("its own branch only (claude/build-slot-3)", push("claude/other").stderr)
         self.git("checkout", "-q", "claude/build-slot-3", at=at)
         self.git("config", "--unset", "monotype.buildSlot", at=at)  # the branch alone
-        self.assertIn("its own branch only (claude/build-slot-3)", push("dev").stderr)
+        for target in ("dev", "claude/other"):  # the second is asked about because of the branch that is checked out, and only so
+            self.assertIn("its own branch only (claude/build-slot-3)", push(target).stderr)
+        self.git("tag", "claude/build-slot-3", at=at)  # a tag of the same name changes how git shortens the branch's
+        self.assertIn("its own branch only (claude/build-slot-3)", push("claude/other").stderr)
+        self.git("tag", "-d", "claude/build-slot-3", at=at)
         for value in ("4", "", "x", "3; true", "03"):  # not the same slot, or none: nothing goes at all
             self.git("config", "monotype.buildSlot", value, at=at)
             for target in ("claude/build-slot-3", "claude/build-slot-4", "dev"):
@@ -298,6 +307,41 @@ class Machines(unittest.TestCase):
         self.assertEqual(self.git("diff", "--name-status", work, tip), f"A\tagents/results/builds/TLS-2.from-{self.start[:8]}.json")
         self.assertIn(f"already published: claude/build-slot-2 holds this report as {tip}", self.publish(at, report))
         self.assertIn("which this work does not start from", self.publish(at, {**report, "minutes": 13}, code=2))
+
+    def test_a_file_that_one_commit_adds_and_the_next_removes_is_refused(self) -> None:
+        """The two ends of the work are alike, and the file would be in the landing branch's history."""
+        at = self.machine(1)
+        self.write("src/game.txt", "two\n", at=at)
+        self.commit("TLS-1: made up", at=at)
+        self.write("docs/big.bin", "a ROM\n", at=at)
+        odd = self.commit("TLS-1: too much", at=at)
+        (at / "docs/big.bin").unlink()
+        work = self.commit("TLS-1: taken out", at=at)
+        self.assertEqual(self.git("diff", "--name-only", self.start, work, at=at), "src/game.txt")
+        why = f"the work changes what is not the ticket's: docs/big.bin (in {odd[:10]})"
+        report = self.report(1, 1, work)
+        self.assertIn(why, self.publish(at, report, code=2))
+        self.assertNotIn("build-slot", self.on_origin())
+        self.write(f"agents/results/builds/TLS-1.from-{self.start[:8]}.json", json.dumps(report), at=at)  # pushed by hand, past the script
+        self.commit("a report by hand", at=at)
+        self.git("push", "-q", "origin", "HEAD:refs/heads/claude/build-slot-1", at=at)
+
+        at = self.machine(2)  # the file comes in by a merge and goes again
+        self.git("checkout", "-q", "-b", "aside", at=at)
+        self.write("src/other.txt", "x\n", at=at)
+        aside = self.commit("TLS-2: aside", at=at)
+        self.git("checkout", "-q", "claude/build-slot-2", at=at)
+        self.write("docs/a.md", "b\n", at=at)
+        self.commit("TLS-2: made up", at=at)
+        self.git("merge", "-q", "--no-ff", "-m", "TLS-2: merged", "aside", at=at)
+        (at / "src/other.txt").unlink()
+        self.assertIn(f"not the ticket's: src/other.txt (in {aside[:10]})", self.publish(at, self.report(2, 2, self.commit("TLS-2: taken out", at=at)), code=2))
+
+        self.fetch()
+        first = self.git("rev-parse", "HEAD")
+        self.assertIn(f"origin/claude/build-slot-1: NOT PUBLISHED: {why}", self.tool("list", code=1))
+        self.assertIn(why, self.tool("merge", "--into", "claude/landing", "origin/claude/build-slot-1", code=2))
+        self.assertEqual(self.git("rev-parse", "HEAD"), first)
 
     def test_a_machine_that_stopped_early_still_publishes_and_is_not_merged(self) -> None:
         at = self.machine(1)
@@ -371,6 +415,14 @@ class Machines(unittest.TestCase):
         for into in ("dev", "master", "refs/heads/dev", "claude/build-slot-1", "claude/check-slot-1"):
             self.assertIn("is no landing branch", self.tool("merge", "--into", into, one, code=2))
         self.assertIn("is not the branch that is checked out", self.tool("merge", "--into", "claude/elsewhere", one, code=2))
+        self.git("tag", "dev")  # git then shortens the branch dev to heads/dev
+        self.git("checkout", "-q", "-B", "dev", "refs/heads/dev")
+        for into in ("dev", "heads/dev", "refs/heads/dev"):
+            with self.subTest(into=into):
+                self.assertRegex(self.tool("merge", "--into", into, one, code=2), "is no landing branch|is not the branch that is checked out")
+        self.assertEqual(self.git("rev-parse", "refs/heads/dev"), self.start)
+        self.git("checkout", "-q", "claude/landing")
+        self.git("tag", "-d", "dev")
         self.write("src/left.txt", "x\n")
         self.assertIn("not committed: ?? src/left.txt", self.tool("merge", "--into", "claude/landing", one, code=2))
         (self.here / "src/left.txt").unlink()

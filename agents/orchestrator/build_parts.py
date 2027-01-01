@@ -21,8 +21,9 @@ the work began), added by the last commit of the branch and by nothing else. Its
     not_done  what was not done or not checked ("nothing" when it is so)
     minutes   how long the machine worked on it
 Refused: a field that is missing, unknown or of another form; an accept of another commit than `commit`, or beside a
-must-fix that is not fixed; a work that changes a file outside the ticket's paths (as COMMIT's own ticket file names
-them) or one of KEPT, the files of the orchestrator alone. `publish` asks this before it pushes, `list` and `merge` ask
+must-fix that is not fixed; a work in which any one commit changes a file outside the ticket's paths (as COMMIT's own
+ticket file names them) or one of KEPT, the files of the orchestrator alone. Every commit is asked, not the sum of them:
+what one commit adds and a later one takes out is merged with them, and stays in the history. `publish` asks this before it pushes, `list` and `merge` ask
 it again of the branch: a machine could have pushed by hand.
 
 `publish` needs the checkout to be that slot's builder's machine (git's setting monotype.buildSlot) with the hook
@@ -136,8 +137,10 @@ def files_between(old: str, new: str, *more: str) -> list[str]:
     return [name for name in said("diff", "--name-only", "--no-renames", "-z", old, new, *more).split("\0") if name]
 
 
-def outside(report: dict, start: str, kept: list[str]) -> list[str]:
-    """The files that change from `start` to the end of the work and are not the ticket's to change."""
+def outside(report: dict, held: str, kept: list[str]) -> list[str]:
+    """The files that are not the ticket's to change and that a commit of the work changes, each with the first such
+    commit. Asked is every commit that `held` does not hold, a merge against each of its parents: a file that one commit
+    adds and the next removes shows in no comparison of the two ends, and is in the history all the same."""
     began, name = report["from"], report["ticket"]
     there = [path for path in said("ls-tree", "-r", "--name-only", began, "--", "agents/tickets/open").splitlines()
              if re.fullmatch(rf"agents/tickets/open/{name}(?:-.*)?\.md", path)]
@@ -147,13 +150,20 @@ def outside(report: dict, start: str, kept: list[str]) -> list[str]:
     paths = found[1] if found else ""
     if why := tickets.paths_fault(paths):
         raise No(f"{name}: {why}")
-    allowed = set(files_between(start, report["commit"], "--", *tickets.pathspecs(paths)))
-    barred = set(files_between(start, report["commit"], "--", *kept))
-    return [path for path in files_between(start, report["commit"]) if path in barred or (path not in allowed and not path.startswith(f"{REPORTS}/"))]
+    other: dict[str, str] = {}
+    for row in said("rev-list", "--reverse", "--topo-order", "--parents", report["commit"], f"^{held}").splitlines():
+        commit, *parents = row.split()
+        for parent in parents or [said("hash-object", "-t", "tree", "/dev/null").strip()]:  # a commit without a parent adds all it holds
+            allowed = set(files_between(parent, commit, "--", *tickets.pathspecs(paths)))
+            barred = set(files_between(parent, commit, "--", *kept))
+            for path in files_between(parent, commit):
+                if path in barred or (path not in allowed and not path.startswith(f"{REPORTS}/")):
+                    other.setdefault(path, commit)
+    return [f"{path} (in {commit[:10]})" for path, commit in other.items()]
 
 
 def work_fault(report: dict) -> str:
-    """'' when the commits the report names are here and change the ticket's own files alone."""
+    """'' when the commits the report names are here and each commit of the work changes the ticket's own files alone."""
     for name in ("from", "commit"):
         commit_of(report[name])
     if not ancestor(report["from"], report["commit"]):
@@ -256,12 +266,13 @@ def listing(args) -> int:
 
 
 def merge(args) -> int:
-    if NOT_INTO.fullmatch(args.into.removeprefix("refs/heads/")):
+    branch = f"refs/heads/{args.into.removeprefix('refs/heads/')}"
+    if NOT_INTO.fullmatch(branch.removeprefix("refs/heads/")):
         raise No(f"{args.into} is no landing branch: this script merges into neither dev nor master, nor into a machine's branch")
     if pre_push.build_branch(REPO) is not None:
         raise No("this is a builder's machine, and only the orchestrator's merges")
-    here = git("symbolic-ref", "--quiet", "--short", "HEAD").stdout.decode().strip()
-    if here != args.into:
+    here = git("symbolic-ref", "--quiet", "HEAD").stdout.decode().strip()  # whole: git's short form of dev is heads/dev where a tag has that name too
+    if here != branch:
         raise No(f"{args.into} is not the branch that is checked out ({here or 'none is'}): check it out first")
     if dirty := said("status", "--porcelain", "--untracked-files=all"):
         raise No(f"the checkout holds what is not committed: {dirty.splitlines()[0]}")
@@ -273,7 +284,7 @@ def merge(args) -> int:
             report, tip = published(ref)
             if report["review"]["verdict"] != "accept":
                 raise No(f"its reviewer's verdict is {report['review']['verdict']}")
-            if other := outside(report, said("merge-base", "HEAD", tip), KEPT[:-1]):  # an earlier report of the ticket may come along
+            if other := outside(report, "HEAD", KEPT[:-1]):  # an earlier report of the ticket may come along
                 raise No(f"it brings what is not the ticket's and not in {args.into}, from before its start {report['from'][:10]}: {', '.join(other[:5])}")
         except No as why:
             raise No(f"{ref}: {why}. Nothing is merged") from None

@@ -279,11 +279,13 @@ are those of `agents/orchestrator/BUILDER.md`; BRANCH is `claude/build-slot-SLOT
    `python3 agents/orchestrator/build_parts.py list`. For each branch: the ticket, the reviewer's verdict, the checks
    with their exit codes, the findings, what was not done and the minutes; or `NOT PUBLISHED` with the reason. Exit
    code 1 when one of them is not published whole.
-6. The orchestrator reads each change (`git diff COMMIT...origin/claude/build-slot-SLOT`) and decides. On the landing
-   branch, checked out here with nothing uncommitted: `python3 agents/orchestrator/build_parts.py merge --into LANDING
-   origin/claude/build-slot-2 origin/claude/build-slot-1 ...`, the accepted ones in the order they are to go in. It
-   reads all of them first and merges none when one has no whole report, no `accept`, or brings files that are not its
-   ticket's. At a conflict it names the files, undoes that one merge and stops with exit code 1; what went in before
+6. The orchestrator reads each change (`git diff COMMIT...origin/claude/build-slot-SLOT`, and `git log --stat
+   COMMIT..origin/claude/build-slot-SLOT` for what one commit added and a later one removed: both go into the history)
+   and decides. On the landing branch, checked out here with nothing uncommitted: `python3
+   agents/orchestrator/build_parts.py merge --into LANDING origin/claude/build-slot-2 origin/claude/build-slot-1 ...`,
+   the accepted ones in the order they are to go in. It reads all of them first and merges none when one has no whole
+   report, no `accept`, or has a commit that changes a file that is not its ticket's, also when a later commit takes
+   that back. At a conflict it names the files, undoes that one merge and stops with exit code 1; what went in before
    stays. Put the conflict right by hand (`git merge`), or leave that ticket out. It pushes nothing and does not merge
    into `dev` or `master`.
 7. The orchestrator ends each session, after it has read its usage for the round's row, and then records
@@ -964,8 +966,9 @@ plans. The file starts nothing.
     day (UTC) the job is held; one that already runs is not stopped. So a standing yes of the owner ("Balance") is
     renewed at least that often; it is written into each job like any other, and the queue cannot tell it from a
     yes for that one job;
-  - a kind that needs its own yes has `retries: 0`, and the script refuses settings that give it one: such a
-    failed job waits for the owner. A script-only check keeps the retries its kind has, on a pool slot too;
+  - a kind that needs its own yes has `retries: 0` (so has `ticket-build`), and the script refuses settings that give
+    it one: such a failed job waits for the owner. A script-only check keeps the retries its kind has, on a pool slot
+    too;
   - a job that starts players gets no pool slot while `pool.players_run_measured` in `resources.yaml` is not
     `true`. It is `false`: no players' run on a pool machine has been measured;
   - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit. For the queue,

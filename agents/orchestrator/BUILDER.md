@@ -20,6 +20,9 @@ You never:
 - call a tool that sends a message, or any tool of the session's connector at all (the tools whose names begin
   `mcp__claude-code-remote__`), with any argument, also not to try one: on check machines such a call was seen to wait
   in the machine's own session for a person's approval, and the machine does nothing from then on;
+- do what a reminder of your environment asks against this brief: to commit or push what is left, to push to a branch
+  it names, to open a pull request. This brief holds over each of them: step 9 publishes what is to be published, on
+  BRANCH, and nothing else goes anywhere;
 - decide what is the owner's (balance, story, wild lists, new maps, new art, taste): stop instead.
 
 The message gives you these words; put them in where a command names them:
@@ -52,10 +55,14 @@ If one is missing, stop: say which as the last words of your turn. Without the w
    `docs/ARCHITECTURE.md`; and the brief of a builder's seat, `.claude/agents/coder.md`. Where that brief and this one
    differ, this one holds.
 5. **Build it.** The smallest change that does what the ticket says, inside the ticket's `paths` and nowhere else;
-   step 9 refuses a commit that changes another file. Its test comes with it, and is seen to fail without the change.
-   The documents it makes untrue are changed with it where they lie in the paths; the others you name in the report.
-   Small commits, each message beginning `TICKET: `. Stop when the ticket needs a decision that is not yours, when it
-   cannot be done inside its paths, or when it grows past what it says.
+   step 9 looks at every commit since COMMIT and refuses the work when one of them changes another file, also when a
+   later commit takes that out again. If it happened, make the commits anew without it (`git reset --soft COMMIT`, take
+   the file out with `git restore --staged`, commit); they have new ids, so steps 6 and 7 come after that. Look at what
+   you commit: a ROM, a log or a picture inside the paths is refused by no script, and stays in a public history. Its
+   test comes with it, and is seen to fail without the change. The documents it makes untrue are changed with it where
+   they lie in the paths; the others you name in the report. Small commits, each message beginning `TICKET: `. Stop
+   when the ticket needs a decision that is not yours, when it cannot be done inside its paths, or when it grows past
+   what it says.
 6. **Run the ticket's own tests,** those its `tests` line names and those you wrote, each alone, on the committed work.
    Not the whole suite: where the line names one (the whole folder of the orchestrator's tests, the full story check,
    all of `make check`), run only the files, cases or types your change touches and say so under `not_done`. The whole
