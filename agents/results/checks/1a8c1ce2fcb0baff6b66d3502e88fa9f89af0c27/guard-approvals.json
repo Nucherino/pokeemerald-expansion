@@ -1,0 +1,13 @@
+{
+ "guard": "approvals",
+ "commit": "1a8c1ce2fcb0baff6b66d3502e88fa9f89af0c27",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the diffs of resources.yaml, scheduler.py and backup.py (queue.json is the same as origin/dev): spending is unchanged, scheduler.py only adds refusals and holds, authorize is asked what it was asked before, and backup.py only adds copying and counting cited pictures, so no paid job can start without the owner's yes.",
+ "paths": [
+  "agents/config/resources.yaml",
+  "agents/orchestrator/scheduler.py",
+  "agents/players/backup.py"
+ ],
+ "recorded": "2027-01-01T17:43:30Z"
+}

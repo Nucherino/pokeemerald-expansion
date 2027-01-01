@@ -1,0 +1,13 @@
+{
+ "guard": "check-scripts",
+ "commit": "1a8c1ce2fcb0baff6b66d3502e88fa9f89af0c27",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the diffs of check_sets.py (without the built table it says not run and exits 3, which the gate records as failed), ticket.py (only more refusals in unyes) and tools_check.py (only additions): no assertion is removed or weakened.",
+ "paths": [
+  "agents/sim/check_sets.py",
+  "agents/tickets/ticket.py",
+  "tests/tools_check.py"
+ ],
+ "recorded": "2027-01-01T17:43:30Z"
+}

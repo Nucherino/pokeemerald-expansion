@@ -1,0 +1,12 @@
+{
+ "guard": "gate",
+ "commit": "1a8c1ce2fcb0baff6b66d3502e88fa9f89af0c27",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the diffs of test-routing.yaml (only needs_build on sets and its comment) and pre_push.py (a record or guard word that is not UTF-8 now refuses the push with a reason instead of a traceback): no check, rule or guard is removed or loosened, and test_routing passes 29 of 29.",
+ "paths": [
+  "agents/config/test-routing.yaml",
+  "agents/orchestrator/pre_push.py"
+ ],
+ "recorded": "2027-01-01T17:43:30Z"
+}
