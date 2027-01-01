@@ -1,0 +1,123 @@
+{
+ "ticket": "BAL-044",
+ "slot": 8,
+ "from": "f9dd87bd98284a1e68b274c3c8dbcbf182c0184e",
+ "commit": "e8b8596883fc7756d108fadf2f00e4a2aeab62ba",
+ "summary": "The part left out of the first build: Mudbray and Mudsdale are Ground/Steel and learn Iron Head by level at 28 (the owner, Jan 1, 2027), listed after High Horsepower at 28. Mudbray joins Steel's exchange list (38 lines to 39, by its script). Two rows added to the test's table of second types. The Gym advice script moves three Ground rows (before Flannery, Norman and Winona); only those were taken, not the older drift. DESIGN: the Steel bullet, and the counts: Steel catches 38 families (was 37), 46 with gifts, guardians and legendaries (was 45, the ticket's own figure is 46). No change was needed in the guardians' test or in trials.c.\nTo know: Ground's first guardian, Mudsdale, is now Ground/Steel, so Ground attacks do double damage to it and that trial is probably easier for a Ground player (from the type chart; not played or simulated). Because Iron Head comes after High Horsepower in the list, a Mudsdale's default four drop High Horsepower at 46 and keep Iron Head.",
+ "checks": [
+  {
+   "command": "make -j4 (on the last commit)",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "no difference from the committed table"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "no difference from the committed table"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "differs in 30 lines that were already out of date at the start commit, not taken; file restored"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_mentor_text.py (before the commit)",
+   "exit_code": 0,
+   "result": "no difference"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/rules.c\"",
+   "exit_code": 0,
+   "result": "19 of 19 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/trials.c\"",
+   "exit_code": 0,
+   "result": "8 of 8 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/exchange.c\"",
+   "exit_code": 0,
+   "result": "10 of 10 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/mentor.c\"",
+   "exit_code": 0,
+   "result": "12 of 12 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/wild.c\"",
+   "exit_code": 0,
+   "result": "12 of 12 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/bosses.c\"",
+   "exit_code": 0,
+   "result": "19 of 19 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/shops.c\"",
+   "exit_code": 0,
+   "result": "7 of 7 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/stamina.c\"",
+   "exit_code": 0,
+   "result": "4 of 4 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\", with app/src as at the start commit",
+   "exit_code": 2,
+   "result": "FAIL as it should: rules.c EXPECT_EQ(749, 0), Mudbray"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4 GROUND STEEL",
+   "exit_code": 0,
+   "result": "2/2 types clean"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "e8b8596883fc7756d108fadf2f00e4a2aeab62ba",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "showcase/data.js (outside the paths) still lists Mudbray as Ground alone: its script needs a rerun when this reaches dev.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/HANDOFF.md (outside the paths), lines 47 and 55, still says the Mudbray line is left out or waiting.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Balance, for the owner: Ground's first guardian Mudsdale now takes double damage from Ground, the Ground player's own type, so that trial is probably easier. Not played or simulated.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Balance: a Mudbray caught by a Steel player has no Steel attack by level before Lv28, as the chosen level gives.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "gym_advice.h: a full rerun still changes many cells beyond the committed table, from before this change.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's log has no builder's line for this second part yet; the orchestrator writes it.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The whole make check was not run by the builder (the reviewer ran it on the last commit in its own worktree: exit 0, no failed test). The story check of the other 16 types was not run. showcase/data.js and docs/HANDOFF.md are outside the paths and were not changed. No picture was taken of the mentor's new Ground advice (the mentor test checks that the words fit the box). The simulator's measurement of Ground's runs waits for the owner's dated yes.",
+ "minutes": 56
+}
