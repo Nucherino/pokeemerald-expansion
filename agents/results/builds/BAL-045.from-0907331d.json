@@ -1,0 +1,123 @@
+{
+ "ticket": "BAL-045",
+ "slot": 8,
+ "from": "0907331dd8f7b37c62d496044a7201a4bbd4b63f",
+ "commit": "5fef8bc196c7cc567bb089599e0a748665e5f691",
+ "summary": "Cubone and Marowak are Ground/Fire (Flame Wheel 14, Fire Punch 34); Snubbull and Granbull are Fairy/Fire (Fire Punch 30, Fire Fang stays). Alolan Marowak is untouched. Fire's exchange list gains Cubone and Snubbull (36 to 38 lines).\nTo confirm: the exchange script, as it was, took Alolan Marowak off Fire's list once Cubone had Fire, although Hoenn cannot evolve Cubone into it. I kept it with a one-entry exception (KEPT in monotype_exchange.py), because the ticket says Fire keeps it beside the new Cubone line; the exchange test's 'earliest member' rule has the same one exception, and a new test requires both lines.\nFor the merge: other variety tickets may add a test of the same name in rules.c, one table of {species, type} rows, so the rows can be joined.",
+ "checks": [
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "no difference from the committed exchange.h"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "no difference from the committed gym_tms.h"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "differs from the committed gym_advice.h in 38 lines (35 already on the starting commit, 3 from this ticket); read and not taken, file restored"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"*onotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 169, TOTAL: 169"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/hold_effect/thick_club.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 2, TOTAL: 2"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/low_kick.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 1, TOTAL: 1"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ghost.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 5, TOTAL: 5"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/species.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 8, TOTAL: 8"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/pokemon.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 28, TOTAL: 28"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Party grid\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 5, TOTAL: 5"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 3 FIRE FAIRY GROUND",
+   "exit_code": 0,
+   "result": "3/3 types clean"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\" (species and learnset files of the starting commit)",
+   "exit_code": 2,
+   "result": "expected failure without the change: EXPECT_EQ(104, 0), Cubone"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: Fire's exchange\" (KEPT emptied, list written again)",
+   "exit_code": 2,
+   "result": "expected failure without the exception: Tests FAILED: 1"
+  },
+  {
+   "command": "python3 tests/docs_check.py (first commit; DESIGN.md unchanged since)",
+   "exit_code": 0,
+   "result": "233 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 agents/sim/check_sets.py (first commit; game files unchanged since)",
+   "exit_code": 0,
+   "result": "exit 0"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_level_curve.py agents/orchestrator/tests/test_map_check.py agents/orchestrator/tests/test_map_sketch.py agents/orchestrator/tests/test_map_table.py (first commit; game files unchanged since)",
+   "exit_code": 0,
+   "result": "Ran 64 tests, OK"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "5fef8bc196c7cc567bb089599e0a748665e5f691",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "tests/unit/monotype/exchange.c: nothing failed if Alolan Marowak left Fire's exchange list; a test now requires it beside Cubone",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "Snubbull is a Fairy starter (starters.h), so Fairy runs change too (new Water, Ground and Rock weaknesses), while the ticket names Ground's runs only: the dated measurement should probably cover Fairy, and the owner may want to be told",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "gym_advice.h not made again is defensible; the change accounts for three rows of the rerun; whether the new typing makes a committed pick worse was not simulated",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "the showcase page, which a script writes, may need regenerating for the new types and exchange lines",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "1. The mentor's advice table was not made again (a rerun also brings 35 changes that are there without this ticket, and docs/DESIGN.md says the table is what the measured teams followed). This ticket alone would change: Ground before the 4th Gym gains Cubone; Fairy before the 3rd swaps Snubbull and Dedenne; Fairy before the 4th loses Cleffa.\n2. Of make check and the story check only the tests and types named under checks were run here; the reviewer ran the whole make check on the first commit (none failed).\n3. Ground's runs (and Fairy's) are not measured: that needs the owner's dated yes.\n4. The showcase page is outside the ticket's paths and was not changed.\n5. The family count 'Fire 46' was not counted again.\n6. smoke.py and the push gate's other play checks were not run.",
+ "minutes": 84
+}
