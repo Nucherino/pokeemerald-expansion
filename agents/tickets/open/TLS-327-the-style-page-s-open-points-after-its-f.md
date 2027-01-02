@@ -3,7 +3,7 @@ id: TLS-327
 team: tools
 owner_team: engineering
 title: The style page's open points after its first review: by-eye judgements marked, the hack's own pictures kept out of comparisons, sheets for Pokémon and base screens made by a script
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/builds/TLS-324.from-46871c0c.json, the review's open fi
 depends_on: -
 paths: agents/teams/art-style.md, agents/work/ideas-1/style-rules/
 assignee: coder-63
-reviewer: -
+reviewer: tools.reviewer-31
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -60,3 +60,7 @@ Not in this ticket: a script that makes the Pokémon sheets or draws the base sc
 - 2027-01-02, the orchestrator: assignee set to 'coder-63' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
 - 2027-01-02, coder-63: Built in a worktree of its own: Animation 6 names Tackle and Slam (a lunge and a slide command quoted from their scripts); 'by eye' marked where the papers mark it; Pokémon 7 says 95 of 100; rule 3's exception is for the gaps; the lists of what the reviewer is given keep the hack's redrawn Pokémon and changed maps out, give the footprint, give timing as text, and name greyscale and loose-tile files with what stands in for them; non-person map objects under 'Not covered yet'; the owner's decision on screens written in; Screens 9 corrected. docs check, check_config and reference.py clean. The builder's own readings to check: new screens are compared with base-style screens from the running game; for an addition, where a rule and that screen differ, the screen holds; sheets without a script are made by hand. Not run: anim_sheet.py, screens.py.
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-31' (it was '-').
+- 2027-01-02, tools.reviewer-31: verdict accept for commit f3d81a8bb292ec7a3e859df98fc7b0763920da74: First read at 9d37af1f: fix. Must-fix: Screens 12's named files did not show its count or its HP bar. Should-fix: 'addition' was undefined. Opened and found the rules visible, per rule set: Pokémon: Treecko front, icon and footprint, Ralts, Lucario, Aggron, Chandelure, Snorlax, Gardevoir, Gastly, Wooper, Machamp's and Lucario's backs; Tiles: General and Rustboro tiles.png (greyscale, as the page says), RustboroCity and its Gym drawn, tileset_anims.c; Animation: impact, embers, explosion, thin_ring, hands_and_feet_new, teeth_new, leaves, ice.png, the scripts of Pound, Crunch, Hydro Pump and Fissure; Screens: text_window/4 and std, latin_normal, text_pal1.pal, Frontier Pass, arrow_cursor, Potion, the Fire badge, status icons, ball_display, the health box. Animation 6: Tackle line 19457 (gHorizontalLungeSpriteTemplate), Slam lines 20330 and 20342 (gSlideMonToOffsetSpriteTemplate and back). Second read at f3d81a8b: accept; the five strings Screens 12 names read as stated, the two pictures show it, the definition of an addition is in; docs check, check_config and reference.py clean. Not checked: anim_sheet.py, screens.py, the emulator, the papers' medians.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
