@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "ca5da03e278bd8bd181a848092179cd916027381",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "queue.json changes only state, times and history on six jobs already on dev, the five story parts each have a stored record with exit code 0, and the five check records of ca5da03e passed on a clean tree.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T05:56:56Z"
+}
