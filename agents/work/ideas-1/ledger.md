@@ -776,3 +776,21 @@ How the orchestrator reads them (told to the owner at once, for correction):
   stay the owner's.
 - Not covered, and not done without the owner: balance changes, new story or text choices, new art, a second
   play test, anything public.
+
+### Jan 2, 2027, about 15:14 UTC: the five guarded saved games (TLS-341)
+
+The orchestrator had asked, repeated in full in each status note since about 14:40 UTC: "May I replace the five
+guarded saved games with the converter's output once its proof has passed review and QA?" (the tools' five stored
+saved games under `agents/mcp/saves`, which the evidence check guards byte for byte and which the game with the
+raised trainer limit misreads; options given: replace them with the converter's output, each with a dated line and
+a new id; replay the five by hand; keep the old limit).
+
+The owner's answer, whole: "I already said all needed tools are auto approved for your autonomy with in the next 12
+hours"
+
+How the orchestrator reads it (told to the owner at once, for correction): the question is a tool matter and is
+covered by the blanket approval of about 10:16 UTC; so TLS-341 has the owner's yes: the five converted files go in
+place, each with a dated line and its new id in the evidence check's table, after the converter's proof has passed
+review and QA. The orchestrator does not ask again about tool tickets inside these twelve hours, tickets that touch
+the evidence check's table for a tool's own stored files included. Still read as not covering: a check made
+looser beyond the files a ticket names, a failing run made to pass, and balance, story, art or public changes.

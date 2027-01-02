@@ -3,7 +3,11 @@
 One paper, as asked on Jan 2, 2027 (the ledger holds the words). It grows while the work runs; the part about the
 players is written when their games have ended. Nothing in "Suggestions" is built: each waits for the owner's pick.
 
-## 0. One decision that waits for you
+## 0. The one decision that waited for you: answered
+
+**Answered, Jan 2, about 15:14 UTC:** "I already said all needed tools are auto approved for your autonomy with in
+the next 12 hours". Read as yes to the first option below: the five converted saved games go in place once the
+converter's proof has passed review and QA (TLS-341). What follows is kept as the record of what was asked.
 
 **The tools' five saved games after the trainer limit is raised.** BAL-055 (Brandon and the nineteen trainers) raises
 the trainer limit from 864 to 1000, as you approved ("a save from before does not load rightly after it"). The play
