@@ -3663,18 +3663,20 @@
     "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.] You have free rein to as manyVMs as you need [The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side. The orchestrator then told the owner it would raise the pool from five to ten.]",
     "digest": "9eaf9295d8ff9488691753416dc3fb5d0fe1e45efb589ffc1d9883a4d361fc75"
    },
-   "state": "running",
+   "state": "done",
    "tries": 0,
-   "slot": 1,
+   "slot": null,
    "added": "2027-01-02T01:32:10Z",
    "history": [
     "2027-01-02T01:32:10Z queued",
     "2027-01-02T01:32:10Z assigned to slot 1",
-    "2027-01-02T01:32:29Z started on slot 1"
+    "2027-01-02T01:32:29Z started on slot 1",
+    "2027-01-02T03:58:44Z done"
    ],
    "assigned": "2027-01-02T01:32:10Z",
    "started": "2027-01-02T01:32:29Z",
-   "heartbeat": "2027-01-02T01:32:29Z"
+   "heartbeat": "2027-01-02T01:32:29Z",
+   "ended": "2027-01-02T03:58:44Z"
   },
   {
    "id": "build-map-001",
