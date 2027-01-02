@@ -3,7 +3,7 @@ id: TLS-328
 team: tools
 owner_team: engineering
 title: Two play runs started together can take the same port: one smoke run of four ended with 'address in use'
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: qa-release
 evidence: QA's third look at 71477640: smoke run 3 crashed with ConnectionResetError; its log says 'port 55143: address in use' (free_port in agents/mcp mcp_server.py); the kernel log also shows mgba-qt segfaults during runs, cause not checked
 depends_on: -
 paths: agents/mcp/mcp_server.py, tests/play/check_server.py
-assignee: -
+assignee: coder-69
 reviewer: -
 tests: uv run tests/play/check_server.py; uv run tests/play/smoke.py -j 4; python3 tests/evidence_check.py
 tokens: 0
@@ -46,3 +46,5 @@ tests/play/check_server.py gets a case in which two starts are handed the same p
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A tool ticket that repairs a check (the owner's standing yes, Jan 1, 2027): the smoke test's verdicts are unchanged, only a crash of the tool goes.
+- 2027-01-02, the orchestrator: assignee set to 'coder-69' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
