@@ -1,0 +1,29 @@
+// Ember Dig, plan B second drawing, room 2
+// Written by build.py: change it there.
+tilesets: General MirageTower
+size: 15 9
+legend:
+a = 539 1,0
+b = 537 1,0
+c = 565 1,0
+d = 540 1,0
+e = 530 1,0
+f = 527 1,0
+g = 528 1,0
+h = 529 0,3
+i = 535 0,3
+j = 514 1,0
+k = 515 1,0
+l = 536 1,0
+m = 538 1,0
+n = 521 1,0
+rows:
+abbbbbbbcccbbbd
+ebfbdabbcccbbbg
+ehihgejkhhhkhhg
+ehhhgehhhhhhhhg
+ehhhgehhhhhhhhg
+ehhhlmhhhhhhhhg
+ehhhhhhhhhhhhkg
+ejhhhhhhhhhhhjg
+nnnnnnnnnnnnnnn

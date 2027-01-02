@@ -116,6 +116,8 @@ def key(width, items):
         cx, cy = x + 30, y + line // 2 + 4
         if kind == "badge":
             badge(d, cx, cy, mark, BOSS if mark == "T" else GRUNT)
+        elif kind == "watched":
+            d.rectangle((cx - 22, cy - 22, cx + 22, cy + 22), fill=(185, 125, 180), outline=SEEN, width=5)
         elif kind == "square":
             d.rectangle((cx - 20, cy - 20, cx + 20, cy + 20), outline=mark, width=6)
         else:
@@ -538,6 +540,258 @@ def labelled(picture, text, x):
     return out
 
 
+# ---------------------------------------------------------------- plan B, second drawing: five fights nobody walks past
+
+# who faces where and how far he sees; in map.json: movement_type FACE_*, trainer_type NORMAL and this sight number
+SIGHT = {"1": ("right", 4), "2": ("down", 1), "3": ("left", 6), "4": ("down", 1), "5": ("left", 7)}
+STEP = {"up": (0, -1), "down": (0, 1), "left": (-1, 0), "right": (1, 0)}
+
+
+def tower_room(mask):
+    grid = sandstone(mask)
+    north_wall(grid)
+    return grid
+
+
+def plan_b1_v2():
+    mask = ["################",
+            "################",
+            "#.....##.......#",
+            "#.....##.......#",
+            "#.....##.......#",
+            "#.....##.......#",
+            "#.....##.......#",
+            "#.....##.......#",
+            "#..............#",
+            "#..............#",
+            "################"]
+    grid = tower_room(mask)
+    stamp(grid, 2, 1, [[527]])
+    stamp(grid, 2, 2, [[535]], FLOOR)
+    stamp(grid, 13, 2, [[575]], FLOOR)
+    for x, y, n in ((4, 2, 515), (5, 2, 514), (14, 6, 514), (14, 7, 515), (1, 9, 515), (11, 9, 514)):
+        stamp(grid, x, y, [[n]])
+    path = write_plan("plan-b-v2-room1", "General MirageTower", grid, "Ember Dig, plan B second drawing, room 1")
+    m, f = "team_magma/magma_member_m", "team_magma/magma_member_f"
+    people = [((1, 5), m, "1"), ((7, 8), f, "2"), ((14, 5), m, "3")]
+    warps = [((2, 2), "MAP_ROUTE111", 3), ((13, 2), "MAP_PLAN_B2V", 0)]
+    return path, people, warps
+
+
+def plan_b2_v2():
+    mask = ["###############",
+            "###############",
+            "#...##........#",
+            "#...##........#",
+            "#...##........#",
+            "#...##........#",
+            "#.............#",
+            "#.............#",
+            "###############"]
+    grid = tower_room(mask)
+    stamp(grid, 8, 0, [[565, 565, 565], [565, 565, 565]])
+    stamp(grid, 2, 1, [[527]])
+    stamp(grid, 2, 2, [[535]], FLOOR)
+    for x, y, n in ((6, 2, 514), (7, 2, 515), (11, 2, 515), (13, 7, 514), (13, 6, 515), (1, 7, 514)):
+        stamp(grid, x, y, [[n]])
+    path = write_plan("plan-b-v2-room2", "General MirageTower", grid, "Ember Dig, plan B second drawing, room 2")
+    m, f = "team_magma/magma_member_m", "team_magma/magma_member_f"
+    people = [((5, 6), f, "4"), ((13, 5), m, "5"), ((9, 3), m, "T")]
+    warps = [((2, 2), "MAP_PLAN_B1V", 1)]
+    return path, people, warps
+
+
+def watched(grid, people, who):
+    """The squares a grunt sees: straight ahead up to his range, stopped by a wall or a person."""
+    at = next(a for a, _, t in people if t == who)
+    (dx, dy), far = STEP[SIGHT[who][0]], SIGHT[who][1]
+    bodies, seen = {a for a, _, _ in people}, []
+    for n in range(1, far + 1):
+        p = (at[0] + dx * n, at[1] + dy * n)
+        if p not in grid or grid[p][0] or p in bodies:
+            break
+        seen.append(p)
+    return seen
+
+
+def walk_states(grid, people, start, goals, doors):
+    """Plays every walk: where the player stands, which grunts are beaten and where each one stands now.
+
+    A grunt who sees the player walks up to the square before him and stays there; one spoken to from beside stays put.
+    Returns (states, faults). A fault: the goal reached with a grunt unbeaten, two grunts seeing at once, or a state
+    from which the goal or the way out can no longer be reached (also after leaving, when every grunt stands at home)."""
+    grunts = [t for _, _, t in people if t in SIGHT]
+    home = tuple(next(a for a, _, t in people if t == g) for g in grunts)
+    boss = {a for a, _, t in people if t not in SIGHT}
+    floor = {p for p, (c, _, _) in grid.items() if not c}
+    everyone = (1 << len(grunts)) - 1
+    faults = set()
+
+    def sees(i, spots, player):
+        (dx, dy), far = STEP[SIGHT[grunts[i]][0]], SIGHT[grunts[i]][1]
+        for n in range(1, far + 1):
+            p = (spots[i][0] + dx * n, spots[i][1] + dy * n)
+            if p == player:
+                return n
+            if p not in floor or p in spots or p in boss:
+                return 0
+        return 0
+
+    def moves(state):
+        player, spots, beaten = state
+        if player == "out":  # back in by the first door: positions are as map.json has them, the beaten stay beaten
+            yield start, home, beaten
+            return
+        if player in doors and player != start:
+            return
+        for dx, dy in STEP.values():
+            p = (player[0] + dx, player[1] + dy)
+            if p in spots:  # speaking to him starts the fight where he stands
+                i = spots.index(p)
+                if not beaten >> i & 1:
+                    yield player, spots, beaten | 1 << i
+                continue
+            if p not in floor or p in boss:
+                continue
+            if p == start:
+                yield "out", home, beaten
+            seen = [(i, n) for i in range(len(grunts)) if not beaten >> i & 1 and (n := sees(i, spots, p))]
+            if len(seen) > 1:
+                faults.add(f"two grunts see {p} at once")
+            if not seen:
+                yield p, spots, beaten
+                continue
+            i, n = seen[0]
+            ex, ey = STEP[SIGHT[grunts[i]][0]]
+            stands = (spots[i][0] + ex * (n - 1), spots[i][1] + ey * (n - 1))
+            yield p, spots[:i] + (stands,) + spots[i + 1:], beaten | 1 << i
+
+    first = (start, home, 0)
+    back = {first: []}
+    todo = [first]
+    while todo:
+        state = todo.pop()
+        for nxt in moves(state):
+            if nxt not in back:
+                back[nxt] = []
+                todo.append(nxt)
+            back[nxt].append(state)
+    for player, spots, beaten in back:
+        if player in goals and beaten != everyone:
+            faults.add(f"goal reached at {player} with grunts unbeaten (mask {beaten})")
+
+    def can_reach(test):
+        good = {st for st in back if test(st)}
+        todo = list(good)
+        while todo:
+            for prev in back[todo.pop()]:
+                if prev not in good:
+                    good.add(prev)
+                    todo.append(prev)
+        return good
+
+    for what, good in (("the goal", can_reach(lambda st: st[0] in goals)), ("the way out", can_reach(lambda st: st[0] == "out"))):
+        stuck = [st for st in back if st not in good and not (st[0] in doors and st[0] != start)]
+        if stuck:
+            faults.add(f"{len(stuck)} states from which {what} cannot be reached, e.g. {stuck[0]}")
+    return len(back), sorted(faults)
+
+
+def prove(rooms):
+    """rooms: [(plan, start door, goal squares, goal's name)]. Reads the built plans, not the masks.
+
+    1. For every set of grunts already fought (all subsets), the squares the others watch are walls: the goal must be out
+       of reach unless the set is all of the room's grunts. The fought ones are taken off the map, which only adds ways.
+    2. walk_states() plays every walk, with the grunts moving as the game moves them."""
+    ok = True
+    for (path, people, warps), start, goals, name in rooms:
+        _, w, h, cells, _ = map_sketch.build(ROOT, path)
+        grid = {(i % w, i // w): (c >> 10 & 3, c >> 12, "") for i, c in enumerate(cells)}
+        grunts = [t for _, _, t in people if t in SIGHT]
+        eyes = {g: set(watched(grid, people, g)) for g in grunts}
+        bad = [f"grunt {g} sees nothing" for g in grunts if not eyes[g]]
+        tried = 0
+        for bits in range(2 ** len(grunts)):
+            fought = {g for i, g in enumerate(grunts) if bits >> i & 1}
+            shut = set().union(*(eyes[g] for g in grunts if g not in fought), set())
+            bodies = {a for a, _, t in people if t not in fought}
+            reached = map_check.flood(grid, set(), [start], {p: "x" for p in bodies | shut}, "x")
+            tried += 1
+            if bool(reached & goals) != (len(fought) == len(grunts)):
+                bad.append(f"fought {sorted(fought)}: {name} {'reached' if len(fought) < len(grunts) else 'not reached'}")
+        states, faults = walk_states(grid, people, start, goals, {d for d, _, _ in warps})
+        bad += faults
+        free = sum(not c for c, _, _ in grid.values())
+        print(f"{path.stem}: {free} walkable squares; {tried} sets of fought grunts tried, {states} states walked; "
+              f"{'every grunt must be fought, no state is stuck' if not bad else 'FAILED'}")
+        for line in bad:
+            print("   FAULT", line)
+        ok &= not bad
+    return ok
+
+
+def facing_sprite(name, way):
+    im = Image.open(PEOPLE / f"{name}.png")
+    frame = {"down": 0, "up": 1, "left": 2, "right": 2}[way]
+    part = im.crop((frame * 16, 0, frame * 16 + 16, 32))
+    rgba = part.convert("RGBA")
+    rgba.putdata([(r, g, b, 0 if i == 0 else 255) for i, (r, g, b, a) in zip(part.tobytes(), rgba.get_flattened_data())])
+    return rgba.transpose(Image.Transpose.FLIP_LEFT_RIGHT) if way == "right" else rgba
+
+
+SEEN = (165, 45, 215)  # a purple: nothing on the sand or the walls is near it
+
+
+def picture_v2(plan, start, goals, marks, scale=3):
+    path, people, _ = plan
+    _, w, h, cells, image = draw_plan(path)
+    grid = {(i % w, i // w): (c >> 10 & 3, c >> 12, "") for i, c in enumerate(cells)}
+    side = 16 * scale
+    big = image.resize((image.width * scale, image.height * scale), Image.NEAREST)
+    light = Image.new("RGBA", big.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(light)
+    for at, _, t in people:
+        if t in SIGHT:
+            for x, y in watched(grid, people, t):
+                ld.rectangle((x * side + 2, y * side + 2, (x + 1) * side - 3, (y + 1) * side - 3),
+                             fill=SEEN + (135,), outline=SEEN + (255,), width=5)
+    big.alpha_composite(light)
+    d = ImageDraw.Draw(big)
+    dotted(d, path_between(cells, w, h, start, goals, {a for a, _, _ in people}), scale)
+    for at, who, t in sorted(people, key=lambda p: p[0][1]):
+        way = SIGHT.get(t, ("down", 0))[0]
+        art = facing_sprite(who, way).resize((side, 2 * side), Image.NEAREST)
+        big.alpha_composite(art, (at[0] * side, (at[1] - 1) * side))
+    for at, _, t in people:
+        if t in SIGHT:  # a small arrow on the edge of the grunt's square, the way he faces
+            dx, dy = STEP[SIGHT[t][0]]
+            cx, cy = at[0] * side + side / 2 + dx * side / 2, at[1] * side + side / 2 + dy * side / 2
+            tip = (cx + dx * 20, cy + dy * 20)
+            base = [(cx - dy * 13, cy + dx * 13), (cx + dy * 13, cy - dx * 13)]
+            d.polygon([tip] + base, fill=SEEN, outline=(255, 255, 255))
+    for at, _, t in people:  # the number stands away from the way he looks
+        dx = STEP[SIGHT[t][0]][0] if t in SIGHT else 0
+        badge(d, at[0] * side + (0 if dx > 0 else side), at[1] * side - 6, t, BOSS if t == "T" else GRUNT)
+    for at, colour, text, where in marks:
+        square(d, at, scale, colour, text, where)
+    return big, (w, h)
+
+
+def plan_b_v2():
+    one, two = plan_b1_v2(), plan_b2_v2()
+    ok = check({"PLAN_B1V": one, "PLAN_B2V": two})
+    ok &= prove([(one, (2, 2), {(13, 2)}, "the ladder down"), (two, (2, 2), beside(two[1]), "Tabitha")])
+    a, (w1, h1) = picture_v2(one, (2, 2), {(13, 2)}, [((2, 2), RED, "in / out", "below"), ((13, 2), BLUE, "down", "below")])
+    b, (w2, h2) = picture_v2(two, (2, 2), beside(two[1]), [((2, 2), BLUE, "up", "below")])
+    ImageDraw.Draw(b).rectangle((8 * 48 - 3, 0, 11 * 48 + 2, 2 * 48 + 2), outline=(255, 220, 120), width=5)
+    b = labelled(b, "braille seal, stays shut", 9 * 48 + 24)
+    titled([(f"Room 1: {w1} x {h1} squares", a), (f"Room 2: {w2} x {h2} squares", b)], "Plan B: every grunt must be fought",
+           [("badge", "1-5", "Magma grunts"), ("badge", "T", "Tabitha"), ("watched", None, "what a grunt sees"),
+            ("square", RED, "in / out"), ("square", BLUE, "ladder between rooms"), ("dots", None, "way to Tabitha")]
+           ).save(HERE / "plan-b-v2.png")
+    return ok
+
+
 def main():
     a, b1, b2, c = plan_a(), plan_b1(), plan_b2(), plan_c()
     ok = check({"PLAN_A": a, "PLAN_B1": b1, "PLAN_B2": b2, "PLAN_C": c})
@@ -559,6 +813,7 @@ def main():
     titled([(f"{w} x {h} squares, Route 111's own tiles", pic)], "Plan C: a trench", people + out + way).save(HERE / "plan-c.png")
 
     route().save(HERE / "route-111-entrance.png")
+    ok &= plan_b_v2()
     print("all checks passed" if ok else "CHECKS FAILED")
     return 0 if ok else 1
 
