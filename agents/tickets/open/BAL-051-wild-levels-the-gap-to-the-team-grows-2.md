@@ -3,18 +3,18 @@ id: BAL-051
 team: balance
 owner_team: balance
 title: Wild levels: the gap to the team grows 2 levels a Badge
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: 2027-01-02: Your rule as written: the gap grows 2 levels per Badge. It is simple to explain, but late training gets slower. End game meeting only level 96 wild Pokémon would be insane, make up the exp difference in the story/trajner fights or by modifying exp gain itself later on if needed. [The owner's own words, Jan 2, 2027, 00:25 UTC; the rule as told back to the owner: never more than 2 levels a Badge under the party's strongest, the ceiling under the next Gym's ace stays.]
+owner_yes: 2027-01-02: Your rule as written: the gap grows 2 levels per Badge. It is simple to explain, but late training gets slower. End game meeting only level 96 wild Pokémon would be insane, make up the exp difference in the story/trajner fights or by modifying exp gain itself later on if needed. [The owner's own words, Jan 2, 2027, 00:25 UTC; the rule as told back to the owner: never more than 2 levels a Badge under the party's strongest, the ceiling under the next Gym's ace stays. Recorded again after the paths were narrowed to the two test files, nothing else changed.]
 size: normal
 seen: 1
 found_by: orchestrator
 evidence: agents/work/ideas-1/ledger.md
 depends_on: -
-paths: app/src/monotype/monotype.c, tests/unit/monotype/, docs/DESIGN.md
-assignee: -
+paths: app/src/monotype/monotype.c, tests/unit/monotype/wild.c, tests/unit/monotype/quests.c, docs/DESIGN.md
+assignee: coder-49
 reviewer: -
 tests: make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py -j 4 GROUND WATER BUG
 tokens: 0
@@ -46,3 +46,9 @@ make check -j4 TESTS="Monotype" passes with the new tests, which fail on the old
 - 2027-01-02, the orchestrator: analyzed to proposed.
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Your rule as written: the gap grows 2 levels per Badge. It is simple to explain, but late training gets slower. End game meeting only level 96 wild Pokémon would be insane, make up the exp difference in the story/trajner fights or by modifying exp gain itself later on if needed. [The owner's own words, Jan 2, 2027, 00:25 UTC; the rule as told back to the owner: never more than 2 levels a Badge under the party's strongest, the ceiling under the next Gym's ace stays.]"
 - 2027-01-02, the orchestrator: proposed to approved.
+- 2027-01-02, the orchestrator: the owner's yes taken back, approved to proposed: "2027-01-02: Your rule as written: the gap grows 2 levels per Badge. It is simple to explain, but late training gets slower. End game meeting only level 96 wild Pokémon would be insane, make up the exp difference in the story/trajner fights or by modifying exp gain itself later on if needed. [The owner's own words, Jan 2, 2027, 00:25 UTC; the rule as told back to the owner: never more than 2 levels a Badge under the party's strongest, the ceiling under the next Gym's ace stays.]". Reason: Only to narrow the paths from the unit tests' folder to its two files of wild levels, so that the mentor's tickets can be built beside it
+- 2027-01-02, the orchestrator: paths set to 'app/src/monotype/monotype.c, tests/unit/monotype/wild.c, tests/unit/monotype/quests.c, docs/DESIGN.md' (it was 'app/src/monotype/monotype.c, tests/unit/monotype/, docs/DESIGN.md').
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Your rule as written: the gap grows 2 levels per Badge. It is simple to explain, but late training gets slower. End game meeting only level 96 wild Pokémon would be insane, make up the exp difference in the story/trajner fights or by modifying exp gain itself later on if needed. [The owner's own words, Jan 2, 2027, 00:25 UTC; the rule as told back to the owner: never more than 2 levels a Badge under the party's strongest, the ceiling under the next Gym's ace stays. Recorded again after the paths were narrowed to the two test files, nothing else changed.]"
+- 2027-01-02, the orchestrator: proposed to approved.
+- 2027-01-02, the orchestrator: assignee set to 'coder-49' (it was '-').
+- 2027-01-02, the orchestrator: approved to implementing.

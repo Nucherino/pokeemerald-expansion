@@ -3,7 +3,7 @@ id: BUG-028
 team: bugs
 owner_team: engineering
 title: The Order Up test allows 2 points of rounding since Dondozo's retype; make it exact again
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: qa-release
 evidence: agents/results/checks/a621e72104afeecbbf51172db99c3202a6ca7391/guard-unit-tests.json
 depends_on: -
 paths: tests/unit/battle/move_effect_secondary/order_up.c
-assignee: -
+assignee: coder-50
 reviewer: -
 tests: make check -j4 TESTS="Order Up"
 tokens: 0
@@ -44,3 +44,5 @@ The test passes with the base's tolerance or an exact figure, and fails if Sheer
 - 2027-01-02, the orchestrator: discovered to analyzed.
 - 2027-01-02, the orchestrator: analyzed to proposed.
 - 2027-01-02, the orchestrator: proposed to approved. Makes a test stricter; no rule changes (the owner's standing yes of Jan 1, 2027 for tickets that make a check stricter)
+- 2027-01-02, the orchestrator: assignee set to 'coder-50' (it was '-').
+- 2027-01-02, the orchestrator: approved to implementing.

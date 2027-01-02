@@ -2,8 +2,8 @@
 id: TXT-047
 team: text
 owner_team: player-experience
-title: Fairy's mentor suggests Snubbull against Roxanne, which now takes double from Rock
-status: approved
+title: The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,10 +13,10 @@ seen: 1
 found_by: qa-release
 evidence: agents/work/ideas-1/reviews/qa-variety15.md
 depends_on: -
-paths: app/dev_scripts/monotype_gym_advice.py, app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/
-assignee: -
+paths: app/dev_scripts/monotype_gym_advice.py, app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/mentor.c
+assignee: coder-51
 reviewer: -
-tests: make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py FAIRY
+tests: make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py GROUND FAIRY
 tokens: 0
 ---
 
@@ -44,3 +44,9 @@ The mentor script's own assertions pass for all 18 types; a unit test in tests/u
 - 2027-01-02, the orchestrator: discovered to analyzed.
 - 2027-01-02, the orchestrator: analyzed to proposed.
 - 2027-01-02, the orchestrator: proposed to approved. A text fault left by a retype; no rule changes (CLAUDE.md: text faults are built without asking); the owner is shown the box
+- 2027-01-02, the orchestrator: paths set to 'app/dev_scripts/monotype_gym_advice.py, app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/mentor.c' (it was 'app/dev_scripts/monotype_gym_advice.py, app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/').
+- 2027-01-02, the orchestrator: title set to 'The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull' (it was 'Fairy's mentor suggests Snubbull against Roxanne, which now takes double from Rock').
+- 2027-01-02, the orchestrator: tests set to 'make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py GROUND FAIRY' (it was 'make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py FAIRY').
+- 2027-01-02, orchestrator: Clay's second round is built here, not under TXT-046, whose first round is on dev and in review: one builder, one script, one rule for both boxes. The owner's word for Clay: 'Say what helps the player' (Jan 1, 2027, recorded on TXT-046 and in the ledger). Valerie's part is a text fault and needs no yes; both boxes are shown to the owner.
+- 2027-01-02, the orchestrator: assignee set to 'coder-51' (it was '-').
+- 2027-01-02, the orchestrator: approved to implementing.
