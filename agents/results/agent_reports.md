@@ -1,4 +1,4 @@
-# Agent reports, Jan 2 14:53
+# Agent reports, Jan 2 14:56
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -13,7 +13,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (22)
 
-### dark-average-0-p20b (4 badges, playing)
+### dark-average-0-p20b (5 badges, done)
 - **0:36 Route104**: Lost to gym trainer Josh (Geodude L9) in Rustboro gym at about L8-9 team; the gym trainers seem strong for a low-level Dark team. Roxanne's Rock types resist Normal and Fire, so the Dark monotype has few clean hits there.
 - **1:03 RustboroCity_PokemonCenter_1F**: Training on Route 104 with a Dark team at L11-12: wild battles keep knocking a member to 0 HP within 2-4 fights, so each train call stops every 1-3 battles and needs a heal trip to Rustboro. Leveling a weak team is slow and call-heavy; a Route 104 Center nearby or less hard wild Pokemon would help.
 - **3:12 MauvilleCity_Gym**: go(to="WALLY") routed to Wally's house in Petalburg via Mr. Briney, sailing across two routes, instead of the Wally waiting at the Mauville Gym. Using the name alone is ambiguous; a trainer on the current route or the active story target would be a safer pick.
@@ -26,7 +26,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### dragon-average-0-p20b (5 badges, done)
 - **1:54 MauvilleCity_PokemonCenter_1F**: Wattson gym at Mauville: lost on auto at 11 turns vs Chinchou/Emolga/Electrike/Manectric (Lv22-25) with team Druddigon 23, Dracozolt 20, Noibat 20, Dratini 20, Cyclizar 19, Applin 17. The team is roughly 3-5 levels under the gym; the gym gives no sign of its electric-type difficulty before you walk in, and the team has no Ground moves to answer it (Mud Shot only came as the post-loss reward from Clair).
 
-### fairy-average-0-p20 (4 badges, playing)
+### fairy-average-0-p20 (5 badges, done)
 - **0:06 LittlerootTown_BrendansHouse_1F**: Rival battle on Route 103 at the start: my lone Togepi (L5, Growl/Pound/Sweet Kiss, all the starter has) lost to her L3 Bulbasaur after 9 turns, under auto-play. Expected a win. Starter move set is very thin: no damaging fairy move at all, so a fairy-only team starts weak and the first rival fight is a real risk.
 - **0:13 OldaleTown_PokemonCenter_1F**: train (stops at half HP) kept fighting: with Togepi at 8/20 it took on a wild Snubbull, and the next battle started at 5/20 HP with no stop before it. Snubbull (FAIRY/FIRE, Ice Fang, Fire Fang, Charm) then wiped Togepi, and Run failed. Also wild Swablu/Snubbull/Zigzagoon are tough for a lone L5-6 Togepi. Early fairy monotype needs more guidance or a better starting move.
 - **1:35 PetalburgCity_PokemonCenter_1F**: Dewford Gym (Brawly, Fairy monotype team at L15-16): lost in 22 turns. Scraggy (Dark/Fighting), Croagunk (Poison/Fighting, Poison is 2x on Fairy), Machop and Makuhita (Fighting) wore down Marill, Mimikyu and Clefairy. Our team is low-level for the Dewford challenge; Route 104-102 gives only weak wild Pokemon, so there is no good way to reach ~L17 without long grinding. Gym trainers before Brawly took all our HP, so the leader fight came with a depleted team.
@@ -51,20 +51,22 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (45)
+## Reviews (49)
 
-### dark-average-0-p20 (4 badges, playing)
+### dark-average-0-p20 (5 badges, done)
 - **0:44 RustboroCity_Gym**: 8/10: the first badge came quickly and fairly; Roxanne's team (Geodude, Amaura, Nosepass) was beatable with plain Dark and Normal moves from a team of low-level Pokemon. The Dark-only restriction feels fresh, and Roxanne commenting on it was a nice touch. The fight was long (12 turns) with Poochyena fainting, so a Dark-type counter or a stronger move would help the early gyms.
 - **1:27 DewfordTown_Gym**: 2/10 so far for a Dark-only run: the Dewford gym and its trainers are easy after Rustboro, but the run relies on a few Dark-type catches and little else. Brawly fell to Houndour with no trouble. Mr. Briney's sail worked smoothly.
 - **2:58 MauvilleCity_Gym**: 8/10 as a player: the monotype Dark restriction makes the Wally gate a real test, and I liked that a trainer at the gym door forced proper training rather than a free pass. Dark is weak to Fighting/Bug/Fairy so Wally's Impidimp (Dark/Fairy) and Liepard were tough, and two losses to the same team taught me to grind to Lv23-24 instead of guessing. Wattson's gym with its rigged doors and gym trainers was fun and the Dark team still handled Electric types without trouble. Downsides: the Wally-at-the-gym trainer fight is easy to miss, and `go` to WALLY sends you to his Petalburg house, which is confusing. Overall the hack is fun and a good challenge so far.
 - **4:57 LavaridgeTown_Gym_1F**: 6/10. Beating Flannery with the Heat Badge felt good, and Liepard's Knock Off carried the fight, but the stretch was a grind: three losses to her Fire team before a Ground-type answer (Dig on Thievul, Stunky and Mightyena) worked out. Against Fire and Ground bosses a Dark monotype has few good attacks, so Dig TM and Fire Fang/Incinerate coverage feel thin. Flannery's Numel used Magnitude to one-shot a full-HP Houndoom (97 HP) from a single hit, which felt cheap for a Gym Leader. The team feels strong and characterful, but it needs more Dark-type options or a type-neutral way to answer Fire bosses to feel powerful against them.
 - **4:57 LavaridgeTown_Gym_1F**: [maps] Route 113, the ash-covered road between Fallarbor and Lavaridge: it is the place I remember best. It is easy to read because the route runs straight east-west, and it was where I caught Inkay and Pawniard, so it stuck. I did not get lost there; the only real puzzle was getting to Lavaridge with the road shut by Team Magma, which the notes say I handled by going around.
+- **5:23 PetalburgCity_WallysHouse**: 6/10 for this stretch, Badges 4 to 5. Best: Wally's father's Balance Badge scene and the Surf gift tie the story together, and the Dark team's mix of Bite, Knock Off and Dig gave real variety. Worst: the road to Petalburg was a string of trainer fights where Thievul and Mightyena fainted before Norman (I had to heal twice), and the Flannery fight took three losses before Dig worked. Norman's Normal team was beaten by a Dark team, but the fight was long (31 turns) and the team felt strong only when Liepard's Knock Off landed. Against strong bosses the team felt capable but fragile, and Dark monotype coverage against Fire and Ground needs more options.
 
-### dark-average-0-p20b (4 badges, playing)
+### dark-average-0-p20b (5 badges, done)
 - **1:14 RustboroCity_Gym**: 6/10. The stretch from Littleroot to the first badge had good pacing with rival and Petalburg Woods catches, but the gym trainers at Rustboro (Josh, Tommy) beat a L9 team twice and the grind on Route 104 was repetitive. The Dark monotype team felt weak early: Dark moves hit Rock poorly, so Houndour's Ember carried the gym, and the Dark-type options are thin until later. Roxanne's team was easier than the gym trainers that came before her, which made the fight feel uneven.
 - **2:27 DewfordTown_PokemonCenter_1F**: 8/10 (Stone and Knuckle badges so far). Brawly's team is all Fighting, so a Dark team has to lean on levels and Dark/Flying Murkrow; with the party around L19-20 the gym felt fair and the win was quick. The Dark type makes Fighting gyms a tough sell early, which makes the type feel like a real challenge, not a free ride. The Roxanne and Brawly fights both felt well paced.
 - **3:12 MauvilleCity_Gym**: 8/10 after the third badge. Mauville's gym is a fun gauntlet with trap doors and a good run of trainers, and Wattson's Manectric and Magneton made the fight feel earned at L23. Dark types are a real pleasure to play in this setup, and Wally's little side-story was a nice touch. The main friction is the repeated sea-ferry trips and heavy grinding between gyms, which makes the mid-game feel slower than it needs to be.
 - **5:11 LavaridgeTown_Gym_1F**: 8/10: Flannery's fire gym was the hardest fight so far for a Dark-only team, since none of our types hit Fire or Ground super effectively, yet it was won by switching and using potions well. The Dark types feel strong and characterful (Thievul, Houndoom, Murkrow, Stunky with their own moves), and Sucker Punch and Night Slash carried the fight. What dragged was the long grinding between the two losses and how easily Rock Slide crits and Magnitude one-shot our flyers and poison types. The Gym Leader's speech was a nice touch and the TM reward is useful.
+- **5:39 PetalburgCity_WallysHouse**: 8/10: Badges 5 of 8 for this Dark-only run. The best moments were the Flannery rematch, where a comeback with Thievul and Houndoom felt earned, and Norman's dad scene with the Balance Badge, Surf and the Vs. Seeker. The worst was the long walk to Petalburg, where one go call fought about a dozen trainers and left the team half-dead, and Norman's Normal team beat four of my five Pokémon in one battle, so autoplay hid how close it was. Against bosses, the Dark team felt strong but thin on Fire and Ground matchups, and Rock Slide crits and Magnitude did most of the damage to the team.
 
 ### dragon-average-0-p20 (5 badges, done)
 - **0:40 RustboroCity_Gym**: 8/10 after the Stone Badge: the Dragon monotype gives a real identity, and Birch's aide giving a free Druddigon plus the Exp Share made the first hours feel generous. Route 103 to Route 116 gave steady, quick battles, and training on Route 116 got the team from L8 to L12 in a few minutes. Roxanne's gym was fair, with her team a little higher than mine, and she is fun to beat with a Dragon team. Pure Dragon is thin on attacks early (Druddigon had Scratch/Leer/Bite until a level-up), so the monotype will lean on TMs and Dragon Breath. Only two Poke Balls plus one Great Ball is tight, so more Poke Balls in early Mart stock would help.
@@ -80,12 +82,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:09 LavaridgeTown_Gym_1F**: 8/10. The stretch from Wattson to Flannery had a good rhythm: catching Turtonator and the Dragalge trial at Meteor Falls gave the team real variety, and the Dragon-type line (Druddigon, Cyclizar, Dragonair, Dracozolt) felt distinct. What dragged was grinding on Route 112, where wild Pokémon hit hard enough to faint Dracozolt twice, and a fire-heavy gym that punishes a monotype team with few Fire or Ground answers. Confusing: Cyclizar fainted to a single Ancient Power at a HP that looked fine, so the party HP was not clear. Against bosses the team felt powerful when Druddigon with Draco Plate was healthy, but Dragon coverage is thin against Fire leaders with Ground and Rock moves.
 - **4:29 PetalburgCity_WallysHouse**: 8/10 for the stretch from Wattson to Norman. Best: the Dragalge trial at Meteor Falls, the Turtonator and Drampa catches, the Flannery fight with Dragon Pulse and Dragon Claw, and Wally's father giving Surf. Worst: party HP was unclear, with Cyclizar fainting from full HP to one Ancient Power, and an automatic walk through Petalburg's trainers left Druddigon at 2/115. A monotype Dragon team has too few answers to Fire and Normal leaders; against Norman's team Druddigon won almost alone in 16 turns, and the rest of the team felt less reliable.
 
-### fairy-average-0-p20 (4 badges, playing)
+### fairy-average-0-p20 (5 badges, done)
 - **1:05 RustboroCity_Gym**: 6/10 for now: the Fairy-only rule is interesting, and Roxanne's Rock team was beatable with a mixed Fairy/Water/Ghost team. Early routes are rough though: Togepi and Swablu faint in wild fights on 102, and trainers like Billy on 104 beat us twice. Catching Marill (Water/Fairy) and Snubbull (Fairy) felt good, but a Snubbull fainted before I could land a Ball, which was frustrating. Roxanne was a fair fight once the team hit about L11-13 with healing in between.
 - **1:54 DewfordTown_Gym**: 8/10. The stretch from Rustboro through Rusturf Tunnel, Devon Corp and Route 104 to Dewford was fun: Roxanne and Brawly both felt like real gyms, and the Fairy-type theme pays off, since Disarming Voice and Fire Fang are super effective against the Fighting and Dark bosses. My first Brawly attempt was lost by under-levelling, which felt fair. The team felt powerful once levels caught up: Clefairy swept Brawly's four Pokémon with one move. Mr Briney wandering around his cottage, and needing to interact when adjacent, was the slowest part.
 - **1:54 DewfordTown_Gym**: [maps] The place I remember best is Mr Briney's cottage on Route 104: he wanders off, so you have to find him again and talk to him when you are next to him, which made the boat trip feel lost. Otherwise the Dewford gym and town stood out clearly.
 - **2:43 MauvilleCity_Gym**: 8/10. Three Badges in, the Fairy monotype feels strong: Disarming Voice and Fairy-type Granbull/Azumarill carry most fights, and Dragon/Fighting/Dark gym teams are easy to answer. The Wally fight at the gym door was the first real challenge: Dedenne (Electric/Fairy) and Kirlia hit hard, and Fairy has no resistance to Electric, so it needed real switching. Wattson's gym was a fun gimmick with the rigged doors, and the gym trainers are quick to clear with go. Weak spot: Swablu and Mimikyu fall behind in levels, and caught Fairy types (Tinkatink) go to the PC box with no easy way to swap them in without a Pokémon Center visit.
 - **3:56 LavaridgeTown_PokemonCenter_1F**: 8/10. Fairy monotype feels fun: Disarming Voice, Play Rough and Meteor Mash carry through most gyms, and the catches on the road keep the team varied. Flannery's Vulpix at L34 against my L30s was a real fight that took 18 turns and two of my Pokémon fainted, so the gyms push back. Route and cave trainers are steady but the levels jump quickly, and Wally's gym-door ambush was a bit abrupt.
+- **4:38 PetalburgCity_WallysHouse**: 8/10. Beating Norman was the high point: four tries, and each loss taught me something (his Slaking's Yawn and Facade, his Kecleon turning Fighting). Winning with a Fighting move (Togetic's Drain Punch) into a Fairy Wind/Meteor Mash finish felt like real strategy. The team felt powerful against a strong father-boss, but Fairy-only means few answers to Steel and Fighting and I had to rotate a lot. Dialogue with Norman and Wally's family was warm and short. Fixed Togetic's Safeguard prompt was fine.
+- **4:38 PetalburgCity_WallysHouse**: 8/10. Best: Norman's fight, where each loss taught me a new trick and the win came from a Fighting move (Drain Punch) into Fairy moves, which felt like real strategy. Worst: Fairy-only means few answers to Steel and Fighting, and I had to rotate a lot; the Norman line-up of Slaking/Kecleon/Linoone needed four tries. The team felt powerful against strong bosses once I rotated well, and Clefairy, Togetic and Mimikyu carried the finish.
 
 ### fairy-average-0-p20b (5 badges, done)
 - **0:41 RustboroCity_Gym**: 8/10: The Stone Badge fight was fun with a Fairy-only team of Snubbull, Togepi, Klefki, Swablu and Cleffa, and the Exp. Share kept everyone levelling. Roxanne's Geodude, Amaura and Nosepass were a fair fight, though Fairy moves are only neutral on Rock so the team leaned on luck and Bite. Early rival and wild fights felt harsh for a Togepi at level 5, but Roxanne was a good first Gym.
@@ -116,12 +120,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (21)
 
-### dark-average-0-p20 (4 badges, playing)
+### dark-average-0-p20 (5 badges, done)
 - **0:44 RustboroCity_Gym**: Move list in battle shows only move names and PP; type and power are hidden until you check the summary. Showing the type and power of each move in the fight menu would help a Monotype player choose quickly.
 - **2:58 MauvilleCity_Gym**: The Pokémon Center healing and the sail/trip routing pick odd towns: healing at Mauville sometimes logs Slateport, and asking for WALLY lands you in Wally's Petalburg house instead of the Mauville gym door. Clearer: a note on the map name or a marker when a trainer is at a gym door.
 - **4:57 LavaridgeTown_Gym_1F**: Pokédex entry, INFO page (Rattata): the "Weak to Fighting" line sits tiny in the bottom-left corner, squeezed against the edge of the description box, and the weakness is a small red tag that is easy to miss. Show the type weaknesses as a row of coloured type badges beside the NORMAL type tag, with the type chart ("Weak to / Resists") labelled clearly. AREA, STATS and EVO tabs read well and the white cards with dark text look good; the area map is clear too.
 
-### dark-average-0-p20b (4 badges, playing)
+### dark-average-0-p20b (5 badges, done)
 - **1:14 RustboroCity_Gym**: Quest log (START > QUESTS) is clear: a list on the left, the text under it, and NEW tags that look fine. The start menu is harder: the cursor starts on POKéMON or wherever it was last, and OPTION sits right beside SAVE at the bottom, so a couple of stray presses open the Options screen. Change: put the cursor back on the top item each time, or leave a gap before OPTION.
 - **5:11 LavaridgeTown_Gym_1F**: I had no Mart list open this session, so I could not check the shop screen; the move-learn prompt text ("Should another move be forgotten and replaced...") and the party switch prompt are clear enough, but the move-replace screen could show the move being forgotten next to the new one. Nothing else to change from my side.
 
@@ -133,7 +137,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:33 MauvilleCity_PokemonCenter_1F**: The `state` and battle screens show moves but not each move's effectiveness; a small marker (or the type-matchup hint) next to the move in the battle menu would help, since Aerial Ace looked like a good pick but was resisted by Manectric.
 - **4:09 LavaridgeTown_Gym_1F**: Gym battle party display: the battle menu shows Dragonair's HP but not the HP of benched Pokémon, and the switch prompt lists only names and levels, not HP, so a player has to open the party screen to find a healthy switch-in. Add HP to the switch list, for example "CYCLIZAR L36 HP 12/105".
 
-### fairy-average-0-p20 (4 badges, playing)
+### fairy-average-0-p20 (5 badges, done)
 - **1:05 RustboroCity_Gym**: The catch tool's stop message (weaken first, 'send another in') shows up after a battle step, and there's no clear in-game hint on which Pokémon is good to weaken; the party list in state lacks HP for the current battle. Also the PC/aide for Fairy catches is not obvious in a Pokémon Center.
 - **1:54 DewfordTown_Gym**: Pokédex, the list and INFO page: the list shows every species as "----------" when unseen, and the INFO page for an unseen species is an empty white box with ????? and ??'??" fields, so the screen looks unfinished. The header "Seen 36 Own 7 Fairy caught 7/80" is useful but tiny. I would show the species' type icons in the list and a short "Not yet seen" line in the empty description box. Otherwise the screen is clear and the sprite and tabs (INFO, AREA, STATS, EVO, CRY, SIZE) are easy to read.
 
@@ -155,14 +159,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (7)
 
-### dark-average-0-p20b (4 badges, playing)
+### dark-average-0-p20b (5 badges, done)
 - **1:16 PetalburgCity_Gym**: After Roxanne's Stone Badge in Rustboro, which route or gym is open next; the quest log says walk by Roxanne's gym before Dewford but Dewford needs Surf and Mauville needs Rock Smash.
 
 ### dragon-average-0-p20 (5 badges, done)
 - **0:43 Route104_MrBrineysHouse**: After Roxanne's Stone Badge in Rustboro, how do I reach Dewford Town? Mr. Briney's house on Route 104 is empty and Dewford needs a field move I do not have.
 - **1:03 DewfordTown**: Where does the LETTER from Devon get delivered in Dewford Town? The quest log only says to earn the second badge at Brawly's gym.
 
-### fairy-average-0-p20 (4 badges, playing)
+### fairy-average-0-p20 (5 badges, done)
 - **1:24 Route104_MrBrineysHouse**: In Mr. Briney's cottage on Route 104 the expert man keeps wandering away, and the Wingull named Peeko blocks him; I cannot get a talk with Mr. Briney to get the boat to Dewford.
 - **4:04 Route113**: After Lavaridge Heat Badge, no way found to Fortree City or Route 119 ('needs a field move'); Route 113 reached. Which road leads to Fortree?
 

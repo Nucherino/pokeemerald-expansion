@@ -45,3 +45,11 @@
 - [4:46, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33. Party: THIEVUL:32 HOUNDOOM:32 MIGHTYENA:32 LIEPARD:32 STUNKY:31 MURKROW:33.
 - [4:47, 3 badges, LavaridgeTown_PokemonCenter_1F] [4:48, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost 2nd try to Flannery again (Numel Magnitude finished Stunky; all others fell). Declined straight rematch. Rock Tomb (TM06) NOT learnable by our Dark team. Only Mightyena has Dig (2x vs all Flannery's fire mons). Plan: train to L34+ on Route 112 with EXP_SHARE, then rematch. Lead Mightyena for Dig.
 - [5:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: MIGHTYENA:35 THIEVUL:34 HOUNDOOM:33 LIEPARD:33 STUNKY:32 MURKROW:34. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [5:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: MIGHTYENA:35 THIEVUL:34 HOUNDOOM:33 LIEPARD:33 STUNKY:32 MURKROW:34. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [5:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [5:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MIGHTYENA:35 THIEVUL:35 HOUNDOOM:34 LIEPARD:34 STUNKY:33 MURKROW:34.
+- [5:11, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won vs Flannery on try 3. Team: Thievul L35, Houndoom L34, Mightyena L35 (1 HP), Liepard L34, Stunky L33 (fainted), Murkrow L34 (fainted). Next: heal, then pick the next Gym (check Next in state).
+- [5:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MIGHTYENA:37 THIEVUL:36 HOUNDOOM:34 LIEPARD:35 SKUNTANK:34 MURKROW:36. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34.
+- [5:38, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [5:38, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MIGHTYENA:37 THIEVUL:37 HOUNDOOM:35 LIEPARD:35 SKUNTANK:34 MURKROW:36.
+- [5:39, 5 badges, PetalburgCity_WallysHouse] RUN OVER at 5:30 play time. Badges 5 of 8 (Stone, Knuckle, Dynamo, Heat, Balance). Party: Mightyena L37, Thievul L36, Houndoom L34, Liepard L35, Skuntank L34 (Stunky evolved), Murkrow L36. Surf (HM03) and Vs. Seeker obtained. Next Gym after Petalburg: Mauville or Rustboro-side, see state.

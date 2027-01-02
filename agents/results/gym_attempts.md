@@ -11,7 +11,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 8 | 6 | 1.2 | 1.5 | 11.6 |
 | WATTSON | 8 | 5 | 1.5 | 1.2 | 26.1 |
 | FLANNERY | 8 | 2 | 2.1 | 1.5 | 32.0 |
-| NORMAN | 6 | 4 | 1.7 | 2.0 | 6.3 |
+| NORMAN | 8 | 6 | 1.5 | 2.2 | 5.2 |
 
 ## dark-average-0-p20
 
@@ -33,6 +33,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 3: won** (+3 above; before: 7 wild, 4 trainers, 15 min)
   - THIEVUL:36 LIEPARD:33 HOUNDOOM:33 STUNKY:32 MORPEKO_FULL_BELLY:34 MIGHTYENA:34
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 3 wild, 16 trainers, 21 min)
+  - MORPEKO_FULL_BELLY:35 LIEPARD:34 HOUNDOOM:34 STUNKY:33 THIEVUL:37 MIGHTYENA:36
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
 
 ## dark-average-0-p20b
 
@@ -57,6 +60,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 3: won** (+2 above; before: 29 wild, 0 trainers, 20 min)
   - MIGHTYENA:35 THIEVUL:34 HOUNDOOM:33 LIEPARD:33 STUNKY:32 MURKROW:34
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 20 trainers, 23 min)
+  - MIGHTYENA:37 THIEVUL:36 HOUNDOOM:34 LIEPARD:35 SKUNTANK:34 MURKROW:36
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
 
 ## dragon-average-0-p20
 

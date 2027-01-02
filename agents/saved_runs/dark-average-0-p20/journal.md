@@ -44,3 +44,11 @@
 - [4:42, 3 badges, Route112] (auto) Caught: MASCHIFF:29. Party: MIGHTYENA:33 THIEVUL:35 HOUNDOOM:32 STUNKY:31 MORPEKO_FULL_BELLY:33 LIEPARD:32.
 - [4:52, 3 badges, LavaridgeTown_PokemonCenter_1F] [4:53, 3 badges] Caught Maschiff (in PC box1) and attempted Seviper (lost). Bought 15 Great Balls. Taught Dig to Mightyena (forgot Tackle). Thievul and Stunky have Dig. Team L32-35. Going back to Flannery with Dig as the answer to her Fire team.
 - [4:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: THIEVUL:35 LIEPARD:33 HOUNDOOM:32 STUNKY:32 MORPEKO_FULL_BELLY:33 MIGHTYENA:34. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [4:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: THIEVUL:36 LIEPARD:33 HOUNDOOM:33 STUNKY:32 MORPEKO_FULL_BELLY:34 MIGHTYENA:34. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [4:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: THIEVUL:36 LIEPARD:33 HOUNDOOM:33 STUNKY:32 MORPEKO_FULL_BELLY:34 MIGHTYENA:34.
+- [4:58, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:57, 4 badges (Heat added), LavaridgeTown] Beat Flannery on try 4: Liepard Knock Off finished it. Magnitude from Numel one-shot Houndoom. Team: Thievul36, Liepard33, Houndoom33, Stunky32, Morpeko34, Mightyena34, all Dig except Liepard/Houndoom/Morpeko. Reviews (6/10), UI (Pokedex weakness line) and maps (Route 113) filed. Next per quest log: Norman (father) at Petalburg, then badge 5; fly to Petalburg (3rd badge).
+- [5:18, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MORPEKO_FULL_BELLY:35 LIEPARD:34 HOUNDOOM:34 STUNKY:33 THIEVUL:37 MIGHTYENA:36. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34.
+- [5:22, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [5:22, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MORPEKO_FULL_BELLY:35 LIEPARD:35 HOUNDOOM:35 STUNKY:33 THIEVUL:37 MIGHTYENA:37.
+- [5:23, 5 badges, PetalburgCity_WallysHouse] [RUN OVER, Badges 5: Balance Badge from Norman at Petalburg, plus Surf (HM03) and Facade TM34. Team: Thievul37, Liepard34, Houndoom34, Stunky33, Morpeko35, Mightyena36. Reviews filed (6/10 for this stretch). Next for a successor: Rustboro (Roxanne) onward, with Surf now available.
