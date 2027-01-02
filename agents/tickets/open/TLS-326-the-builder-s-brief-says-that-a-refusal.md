@@ -3,7 +3,7 @@ id: TLS-326
 team: tools
 owner_team: engineering
 title: The builder's brief says that a refusal covers every address of the host's repository, and that a site's robots file is read before any of its pages
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: agents/results/builds/TLS-317.from-12433f12.json on claude/build-slot-2: a release file of another GitHub repository was downloaded by its direct address after that repository's release page had answered 403 in the session; three pages of a maker's site were fetched before its robots file was read
 depends_on: -
 paths: agents/orchestrator/BUILDER.md, agents/teams/README.md
-assignee: -
+assignee: coder-67
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 -m unittest agents.orchestrator.tests.test_build_parts
 tokens: 0
@@ -46,3 +46,5 @@ The three sentences are in the brief; the docs check and the config check pass; 
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A tool ticket that makes a rule's wording stricter (the owner's words, Jan 2, 2027: keep the result with the note; the brief is made stricter); nothing passes that fails today.
+- 2027-01-02, the orchestrator: assignee set to 'coder-67' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
