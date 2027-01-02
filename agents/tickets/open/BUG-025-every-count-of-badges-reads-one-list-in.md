@@ -63,3 +63,4 @@ One table says which Badge is which. One function counts them, one finds the fir
 - 2027-01-02, bugs.reviewer-34: verdict accept for commit 8b7c18a42e9d936516901ad86f49cd9409064a74: Accept, no fix round by the ticket tool's count (two sentences that claimed too much were corrected before the verdict). Open, outside the ticket: the play tools still count badge_flag + i (TLS-313); app/src/caps.c has lists per Badge with no guard (those caps are off); AI_FirstBattle makes the first wild Pokémon flee when the starter has 20% HP or less and smoke.py counts that as a fault; monotype_gym_advice.py rewrites 21 lines of gym_advice.h on the base too.
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit 714776401b2818053574364479414a91d94dfc1c: QA: suite 0 failed, story 4/4 types, asserts tried, flag numbers unmoved; old save not loaded

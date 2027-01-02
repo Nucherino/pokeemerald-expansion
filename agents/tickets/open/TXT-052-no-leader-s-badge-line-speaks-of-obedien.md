@@ -53,3 +53,4 @@ No Gym's script says 'obey' in its Badge-giving text. Each changed box was looke
 - 2027-01-02, text.reviewer-16: verdict accept for commit e8edbd9ebe32fec3b70bc30c390e0efa665e1b23: Accept after one fix round (Norman's line breaks now follow the script's wrapping). Merge notes, not to be dropped: Juan's line and the script's Norman entry need a follow-up (TXT-053); Winona names no field move; no test reads these strings.
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit 714776401b2818053574364479414a91d94dfc1c: QA: no Gym script says obey; Badge boxes captured

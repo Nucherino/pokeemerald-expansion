@@ -52,3 +52,4 @@ No Gym's script says 'obey' or 'obedience' in its Badge-giving text. A run of ap
 - 2027-01-02, text.reviewer-17: verdict accept for commit 2c43b5a52b294b89726d9c809b3da6346e096d4a: Accept, no fix round. Open: a townsperson in Rustboro City still says a Pokémon may not obey without certain Badges (not a Gym's text).
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit 714776401b2818053574364479414a91d94dfc1c: QA: Juan's box gone; boss text script changes nothing

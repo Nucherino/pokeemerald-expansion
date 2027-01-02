@@ -56,3 +56,4 @@ The box was looked at in the game, whole and inside its frame, with the boxes be
 - 2027-01-02, text.reviewer-18: verdict accept for commit 93a28929e89c959c50866536d9f7234a0263b4ae: Accept, no fix round. No test reads the text; the picture is the proof.
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit 714776401b2818053574364479414a91d94dfc1c: QA: Winona's box seen in game, whole
