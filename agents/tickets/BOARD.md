@@ -126,7 +126,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (11)
+## Discovered (12)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -141,6 +141,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-334](open/TLS-334-mgba-qt-sometimes-crashes-when-it-is-sto.md) | tools | engineering | mgba-qt sometimes crashes when it is stopped (its painter thread): does the saved game survive? | normal | 1 | small |  |  |  |
 | [TLS-336](open/TLS-336-setup-sh-a-half-unpacked-emulator-is-tak.md) | tools | engineering | setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word | normal | 1 | small |  |  |  |
 | [TLS-337](open/TLS-337-finished-worktrees-and-scratch-checkouts.md) | tools | engineering | Finished worktrees and scratch checkouts pile up until the disk is full, and nothing warns before a build or a landing | normal | 1 | small |  |  |  |
+| [UI-035](open/UI-035-the-card-s-two-helpers-are-declared-twic.md) | ui | art | The card's two helpers are declared twice: GetMonotypeCardPlace and BufferMonotypeBadgeCount belong in monotype.h | normal | 1 | small |  |  |  |
 
 ## Closed
 
