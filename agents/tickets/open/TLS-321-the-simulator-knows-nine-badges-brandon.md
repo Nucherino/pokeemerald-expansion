@@ -3,11 +3,11 @@ id: TLS-321
 team: tools
 owner_team: engineering
 title: The simulator knows nine Badges, Brandon, Tabitha and the first sleeper
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-01: Yes to all nine
 size: normal
 seen: 1
 found_by: The engineering lead, campaign piece 1, final
@@ -38,3 +38,5 @@ A unit test builds teams before Brandon, Tabitha, Norman and Winona and finds gu
 ## Log
 - 2027-01-02, the orchestrator: filed as proposed from ideas-1-campaign-part-1.md.
 - 2027-01-02, the orchestrator: depends_on set to 'BUG-029, TLS-320' (it was 'TLS-320').
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes to all nine"
+- 2027-01-02, orchestrator: proposed to approved. The owner, Jan 1, 2027, 23:45 UTC, answer 3 of part 1's nine: the Lv. 40 legendary before Norman 'is measured', and on Jan 2 the League 'measured afterwards'; this tool is what measures them. No run is started by it.

@@ -48,7 +48,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [MAP-001](open/MAP-001-the-mirage-tower-always-stands-and-can-b.md) | maps | art | The Mirage Tower always stands, and can be climbed on foot | normal | 1 | normal | **yes** 2027-01-01 | coder-52 |  |
 | [TXT-049](open/TXT-049-four-leaders-promise-that-their-badge-ma.md) | text | player-experience | Four Leaders promise that their Badge makes Pokémon stronger, and it does not | normal | 1 | small |  | coder-53 |  |
 
-## Approved (34)
+## Approved (38)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -68,15 +68,19 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [DOC-065](open/DOC-065-the-design-page-says-two-things-the-code.md) | docs | documentation | The design page says two things the code does not do: two TMs against the rival's type for Ground, and the one that beat you for Maxie's and Archie's cave fights | normal | 1 | small |  |  |  |
 | [DOC-067](open/DOC-067-the-art-briefs-name-the-order-of-sources.md) | docs | documentation | The Art briefs name the order of sources: a person's piece with verified rights, then an edit of the game's own, then a drawing from nothing | normal | 1 | small | **yes** 2027-01-01 |  |  |
+| [MAP-002](open/MAP-002-the-desert-underpass-opens-after-flanner.md) | maps | art | The Desert Underpass opens after Flannery | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [MAP-003](open/MAP-003-brandon-leads-gym-5-in-the-mirage-tower.md) | maps | art | Brandon leads Gym 5 in the Mirage Tower, and the tower falls when the player leaves | normal | 1 | hard | **yes** 2027-01-02 |  |  |
 | [MAP-005](open/MAP-005-the-ember-dig-and-tabitha.md) | maps | art | The Ember Dig, and Tabitha | normal | 1 | hard | **yes** 2027-01-02 |  |  |
 | [SPR-015](open/SPR-015-with-the-kit-and-the-reviewer-the-three.md) | sprites | art | With the kit and the reviewer: the three new Leaders are proposed again, and small adjustments to the old Leaders | normal | 1 | normal | **yes** 2027-01-01 |  |  |
+| [STY-001](open/STY-001-the-first-seal-mark-opens-the-desert-rui.md) | story | player-experience | The first seal mark opens the Desert Ruins | normal | 1 | hard | **yes** 2027-01-01 |  |  |
 | [TLS-163](open/TLS-163-the-move-animations-the-hack-changed-are.md) | tools | art | The move animations the hack changed are played by a standing check | normal | 1 | normal |  |  |  |
 | [TLS-207](open/TLS-207-the-gate-s-own-scripts-cannot-be-made-to.md) | tools | engineering | The gate's own scripts cannot be made to load a file beside them in a standard module's place | normal | 1 | normal |  |  |  |
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
 | [TLS-305](open/TLS-305-the-reach-test-counts-a-sold-held-item-o.md) | tools | engineering | The reach test counts a sold held item on a trade evolution as a way | normal | 1 | small |  |  |  |
 | [TLS-313](open/TLS-313-the-players-tools-and-the-play-checks-re.md) | tools | engineering | The players' tools and the play checks read the Badges from the built game | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-320](open/TLS-320-the-simulator-s-player-can-hold-the-ment.md) | tools | engineering | The simulator's player can hold the mentor's late gifts | normal | 1 | normal | **yes** 2027-01-02 |  |  |
+| [TLS-321](open/TLS-321-the-simulator-knows-nine-badges-brandon.md) | tools | engineering | The simulator knows nine Badges, Brandon, Tabitha and the first sleeper | normal | 1 | normal | **yes** 2027-01-01 |  |  |
+| [TXT-050](open/TXT-050-the-mentor-at-gym-5.md) | text | player-experience | The mentor at Gym 5 | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-221](open/TLS-221-the-settings-check-a-binary-tag-written.md) | tools | engineering | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph | low | 1 | small |  |  |  |
@@ -87,7 +91,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-317](open/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  |  |  |
 
-## Proposed (52)
+## Proposed (48)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -103,19 +107,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-044](open/DOC-044-what-becomes-of-a-proposal-that-its-revi.md) | docs | engineering | What becomes of a proposal that its review rejected or QA found not ready | normal | 1 | small | **yes** |  |  |
 | [DOC-052](open/DOC-052-a-brief-for-the-player-experience-team-w.md) | docs | documentation | A brief for the player-experience team: what its seats read after a play test and what they hand in | normal | 1 | normal |  |  |  |
 | [DOC-063](open/DOC-063-what-a-player-finds-beside-the-next-vers.md) | docs | documentation | What a player finds beside the next version: a word on saves, what is new, pictures, and how much reference | normal | 1 | normal | **yes** |  |  |
-| [MAP-002](open/MAP-002-the-desert-underpass-opens-after-flanner.md) | maps | art | The Desert Underpass opens after Flannery | normal | 1 | normal | **yes** |  |  |
 | [SPR-014](open/SPR-014-the-type-s-legendary-and-the-guardians-f.md) | sprites | art | The type's legendary and the guardians fight on a ground in the type's colour | normal | 1 | normal | **yes** |  |  |
-| [STY-001](open/STY-001-the-first-seal-mark-opens-the-desert-rui.md) | story | player-experience | The first seal mark opens the Desert Ruins | normal | 1 | hard | **yes** |  |  |
 | [TLS-159](open/TLS-159-a-fleet-job-plays-with-haiku-unless-the.md) | tools | player-experience | A fleet job plays with Haiku unless the owner's yes names another model and why | normal | 1 | small | **yes** |  |  |
 | [TLS-250](open/TLS-250-the-evidence-check-after-the-audit-the-a.md) | tools | engineering | The evidence check after the audit: the audit's five lines go, and a file that may differ is still a file | normal | 1 | small | **yes** |  |  |
 | [TLS-274](open/TLS-274-a-run-whose-lock-record-could-not-be-wri.md) | tools | engineering | A run whose lock record could not be written does not end with the command's own 0 | normal | 1 | small | **yes** |  |  |
 | [TLS-279](open/TLS-279-the-simulator-s-fingerprint-of-a-fight-l.md) | tools | engineering | The simulator's fingerprint of a fight leaves out the program that steers the emulator | normal | 1 | small | **yes** |  |  |
 | [TLS-292](open/TLS-292-a-game-that-ends-at-its-end-badge-leaves.md) | tools | engineering | A game that ends at its end Badge leaves the save of that Badge and its closing review | normal | 1 | normal |  |  |  |
 | [TLS-295](open/TLS-295-the-animation-sheets-go-on-after-a-move.md) | tools | engineering | The animation sheets go on after a move whose turn never ends | normal | 1 | small |  |  |  |
-| [TLS-321](open/TLS-321-the-simulator-knows-nine-badges-brandon.md) | tools | engineering | The simulator knows nine Badges, Brandon, Tabitha and the first sleeper | normal | 1 | normal | **yes** |  |  |
 | [TXT-040](open/TXT-040-the-first-trial-s-call-says-what-the-thr.md) | text | player-experience | The first trial's call says what the three trials are for, and a later demand before a door is told when its first piece opens | normal | 1 | small | **yes** |  |  |
 | [TXT-041](open/TXT-041-outside-the-written-scenes-each-mentor-o.md) | text | player-experience | Outside the written scenes each mentor opens in their own voice: one own first line for the Gym advice, the talk after a loss and the trial call | normal | 1 | normal | **yes** |  |  |
-| [TXT-050](open/TXT-050-the-mentor-at-gym-5.md) | text | player-experience | The mentor at Gym 5 | normal | 1 | normal | **yes** |  |  |
 | [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** |  |  |
 | [TLS-298](open/TLS-298-the-tool-that-films-a-move-never-presses.md) | tools | engineering | The tool that films a move never presses a button, and crashes when a message waits for one | low | 4 | small |  |  |  |
 | [BUG-019](open/BUG-019-catch-names-the-pok-mon-it-caught-when-i.md) | bugs | player-experience | `catch` names the Pokémon it caught when it is asked during the evolution after a catch | low | 2 | small |  |  |  |
