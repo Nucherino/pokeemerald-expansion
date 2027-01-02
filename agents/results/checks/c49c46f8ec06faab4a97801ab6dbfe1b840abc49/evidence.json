@@ -1,0 +1,23 @@
+{
+ "check": "evidence",
+ "commit": "c49c46f8ec06faab4a97801ab6dbfe1b840abc49",
+ "state": "failed",
+ "why": "exit code 1",
+ "command": [
+  "python3",
+  "tests/evidence_check.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 1,
+ "started": "2027-01-02T05:23:43Z",
+ "ended": "2027-01-02T05:23:46Z",
+ "seconds": 2.6,
+ "tree_clean": true,
+ "rom_sha1": "b765529689ef15ae22edfbaff0ce499afe1851b5",
+ "judged_on": [],
+ "last_lines": [
+  "compared with the audit's commit 68370714b7 and with origin/dev as last fetched, 20821b3e34",
+  "changed: app/src/monotype/sim.c (in the working tree and in the last commit)",
+  "4135 stored files and 251 closed tickets against 68370714b7, 4987 stored files and 488 closed tickets against origin/dev 20821b3e34, 1 later records: 1 changed or missing"
+ ]
+}

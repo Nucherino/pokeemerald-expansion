@@ -1,0 +1,33 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "c49c46f8ec06faab4a97801ab6dbfe1b840abc49",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-02T05:23:48Z",
+ "ended": "2027-01-02T05:34:18Z",
+ "seconds": 629.7,
+ "tree_clean": true,
+ "rom_sha1": "b765529689ef15ae22edfbaff0ce499afe1851b5",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "............................................................................................................................................................................................................................................................................................................",
+  "note: TLS-323 (rejected in 4a3fe9a2b5): agents/work/ideas-1/style-rules/animations.md has a later commit, 46871c0c8d, and 2 more after it",
+  "note: TXT-047 (rejected in 10a39702fe): app/dev_scripts/monotype_gym_advice.py has a later commit, 166a2c657f, and 3 more after it",
+  "........................................................................",
+  "----------------------------------------------------------------------",
+  "Ran 1115 tests in 629.132s",
+  "OK"
+ ]
+}

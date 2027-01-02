@@ -1,0 +1,31 @@
+{
+ "check": "game-tables",
+ "commit": "c49c46f8ec06faab4a97801ab6dbfe1b840abc49",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "agents/orchestrator/tests/test_level_curve.py",
+  "agents/orchestrator/tests/test_map_check.py",
+  "agents/orchestrator/tests/test_map_sketch.py",
+  "agents/orchestrator/tests/test_map_table.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-02T05:34:18Z",
+ "ended": "2027-01-02T05:34:26Z",
+ "seconds": 7.9,
+ "tree_clean": true,
+ "rom_sha1": "b765529689ef15ae22edfbaff0ce499afe1851b5",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "................................................................",
+  "----------------------------------------------------------------------",
+  "Ran 64 tests in 7.685s",
+  "OK"
+ ]
+}

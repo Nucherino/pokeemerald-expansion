@@ -1,0 +1,29 @@
+{
+ "check": "tools",
+ "commit": "c49c46f8ec06faab4a97801ab6dbfe1b840abc49",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "tests/tools_check.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-02T05:34:26Z",
+ "ended": "2027-01-02T05:36:07Z",
+ "seconds": 100.3,
+ "tree_clean": true,
+ "rom_sha1": "b765529689ef15ae22edfbaff0ce499afe1851b5",
+ "judged_on": [
+  "OK (skipped=4)"
+ ],
+ "last_lines": [
+  ".................................................................s...........ss...................................................................s..................................................................................................../usr/local/lib/python3.13/unittest/suite.py:107: Reso",
+  "  for index, test in enumerate(self):",
+  "ResourceWarning: Enable tracemalloc to get the object allocation traceback",
+  "............................",
+  "----------------------------------------------------------------------",
+  "Ran 275 tests in 100.086s",
+  "OK (skipped=4)"
+ ]
+}

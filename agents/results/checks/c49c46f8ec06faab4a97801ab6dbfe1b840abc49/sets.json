@@ -1,0 +1,21 @@
+{
+ "check": "sets",
+ "commit": "c49c46f8ec06faab4a97801ab6dbfe1b840abc49",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/sim/check_sets.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-02T05:36:07Z",
+ "ended": "2027-01-02T05:36:07Z",
+ "seconds": 0.3,
+ "tree_clean": true,
+ "rom_sha1": "b765529689ef15ae22edfbaff0ce499afe1851b5",
+ "judged_on": [
+  ""
+ ],
+ "last_lines": []
+}
