@@ -8,7 +8,8 @@ if a command or a script drives it. Each was held against the style kit's own Py
 ## The answer
 
 **One program is worth having, Porytiles, and only once somebody draws new map tiles. For people pictures and
-animations: none of those tried.** How Porytiles' file was obtained is noted in its section; the owner decided on Jan 2, 2027 to keep the result with that note.
+animations: none of those tried.** How Porytiles' file was obtained is noted in its section; the owner decided on Jan
+2, 2027 to keep the result with that note.
 
 | Program | Installs here | Verdict | Why |
 |---|---|---|---|
@@ -129,7 +130,8 @@ looked at, never for a file of the game.
 > did not try that page, and GitHub did answer 403 here for another program's release page. A session's GitHub rule
 > also says not to read other repositories. Nothing of the program is in this repository. On Jan 2, 2027 the owner
 > decided to keep the result with this note (`agents/work/ideas-1/ledger.md`); the rule is unchanged, and the
-> builder's brief is made stricter by TLS-326.
+> builder's brief is to be made stricter (TLS-326, filed, not built). The setup lines below record what was done;
+> do not run them again without the owner's word.
 
 By grunt-lucas, <https://github.com/grunt-lucas/porytiles>.
 
@@ -240,6 +242,8 @@ def pixels(tiles, palettes, entry):
 
 ## Not tried
 
+- The trial's task scripts were not kept: the commands and the few lines above are what remains of them.
+- The libraries ImageMagick would pull onto a fresh machine beyond its five own packages were not measured.
 - A secondary tileset with Porytiles, which is what a new map would most likely get.
 - Building the game with what Porytiles wrote, and looking at it.
 - Whether the game's build takes LibreSprite's pictures of 8 bits a pixel.

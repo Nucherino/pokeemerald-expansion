@@ -643,8 +643,6 @@ and the paper says how the file was got. 3. Strike it and drop Porytiles."
 The owner's words, whole, in two paragraphs: "New screens follow the base; an addition to a redrawn screen matches
 that screen (heavily recommended;" and "Keep it with the note"
 
-Keep it with the note"
-
 - A new screen follows the base game's look. An addition to a screen the hack has redrawn matches that screen. No
   redrawn screen is redone for this, and no screen mixes the two looks.
 - The Porytiles result stays in the trial's paper, with the note on how the file was got. The rule itself is
