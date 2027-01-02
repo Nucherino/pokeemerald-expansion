@@ -15,7 +15,7 @@ evidence: QA of the sixteenth batch at f83aa6be: the first battle's foe is Lv. 3
 depends_on: -
 paths: app/src/wild_encounter.c, app/src/battle_controllers.c, tests/unit/monotype/first_battle.c, docs/DESIGN.md
 assignee: coder-54
-reviewer: bugs.reviewer-33
+reviewer: merge.reviewer-4
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
 ---
@@ -55,3 +55,5 @@ A unit test in tests/unit/monotype/wild.c creates the first battle's Pokémon wi
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: Lv 2 read for 4 types, smoke 55/55 four times, test fails on the old code.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'bugs.reviewer-33').
+- 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. Its code, test and sentence in DESIGN.md are unchanged.

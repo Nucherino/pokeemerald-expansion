@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/ledger.md
 depends_on: -
 paths: app/src/monotype/monotype.c, tests/unit/monotype/wild.c, tests/unit/monotype/quests.c, docs/DESIGN.md
 assignee: coder-49
-reviewer: balance.reviewer-40
+reviewer: merge.reviewer-4
 tests: make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py -j 4 GROUND WATER BUG
 tokens: 0
 ---
@@ -59,3 +59,5 @@ make check -j4 TESTS="Monotype" passes with the new tests, which fail on the old
 - 2027-01-02, the orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict not-ready for commit f83aa6be918614e57bbba26a770c16c82eb0939a: QA: first battle foe Lv3, was Lv2 (battle_controllers.c:168 goes through the team rule: starter Lv5 minus the gap of 2); smoke fails 3 battles in 4 full runs (Chikorita, Flabebe, Togepi), origin/dev 0 in 4. The table is correct and does not wrap; the Totem Den and the mentor's named wild form also follow the rule; gifts, static and scripted encounters do not.
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: first battle Lv 2 again, smoke 55/55 four times, suite has no FAILED. Wild levels met at 8 Badges not checked (unit test only).
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'balance.reviewer-40').
+- 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. The gap of 2 levels a Badge and its tests are whole; BUG-025 only changed how Badges are counted; the rule in DESIGN.md stands with BUG-030's sentence added.

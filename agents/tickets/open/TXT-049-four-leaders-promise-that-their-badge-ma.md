@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/brandon-words.md
 depends_on: -
 paths: app/data/maps/RustboroCity_Gym/scripts.inc, app/data/maps/MauvilleCity_Gym/scripts.inc, app/data/maps/PetalburgCity_Gym/scripts.inc, app/data/maps/MossdeepCity_Gym/scripts.inc
 assignee: coder-53
-reviewer: text.reviewer-14
+reviewer: merge.reviewer-4
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
 ---
@@ -53,3 +53,5 @@ None of the four texts speaks of a stat; every changed line fits the box (34 cha
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, text.inspector: An inspector looked at Wattson's box from QA's run (the other three boxes were rewritten by TXT-052 since): it fits, no fault, in his voice.
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: no stat promised, levels match the code, boxes fit. Inspector still to look. Superseded by TXT-052.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'text.reviewer-14').
+- 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. TXT-052 removed only the obedience sentences; no stat is promised; Mauville is unchanged.

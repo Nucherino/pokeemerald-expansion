@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/reviews/qa-variety15.md
 depends_on: -
 paths: app/dev_scripts/monotype_gym_advice.py, app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/mentor.c
 assignee: coder-51
-reviewer: text.reviewer-13
+reviewer: merge.reviewer-4
 tests: make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py GROUND FAIRY
 tokens: 0
 ---
@@ -54,3 +54,5 @@ The mentor script's own assertions pass for all 18 types; unit tests in tests/un
 - 2027-01-02, orchestrator: The owner, Jan 2, 2027, asked whether the 12 changed advice rows before Gyms 2 to 8 stay: 'keep the advice rows'.
 - 2027-01-02, text.inspector: An inspector looked at the ten pictures of the Ground and Fairy boxes before Roxanne (QA's run at f83aa6be): no line leaves the box, no split word or stray character; Ground names Drilbur with Metal Claw and Sandshrew learning it by level 12, and tells nothing not to use; Fairy names Flabébé and Cleffa, not Snubbull. A wording remark, not a fault: 'learns it by itself by level 12' repeats 'by'.
 - 2027-01-02, qa-release: verdict ready for commit f83aa6be918614e57bbba26a770c16c82eb0939a: QA: 14 rows match the script, mentor text matches, GROUND FAIRY story clean
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'text.reviewer-13').
+- 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. Only tests/unit/monotype/mentor.c changed since (BUG-025's flag spelling); both scripts and both generated headers are as accepted. The scripts were not run.

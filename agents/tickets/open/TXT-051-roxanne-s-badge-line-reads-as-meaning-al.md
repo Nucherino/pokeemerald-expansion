@@ -15,7 +15,7 @@ evidence: agents/results/builds/TXT-049.from-102687ff.json, the review's first f
 depends_on: -
 paths: app/data/maps/RustboroCity_Gym/scripts.inc
 assignee: coder-55
-reviewer: text.reviewer-15
+reviewer: merge.reviewer-4
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
 ---
@@ -53,3 +53,5 @@ The box was looked at in the game, whole and inside its frame, with the box afte
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: lines 184 and 176 of 208 px, seen in game. Superseded by TXT-052.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'text.reviewer-15').
+- 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept, superseded: Roxanne's accepted sentence is gone because TXT-052 replaced it on the owner's 'Option 3'; QA's log says so.

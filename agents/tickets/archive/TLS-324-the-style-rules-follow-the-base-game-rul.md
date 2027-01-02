@@ -3,7 +3,7 @@ id: TLS-324
 team: tools
 owner_team: engineering
 title: The style rules follow the base game: rule 3 by its measures, and rules for Pokémon, tiles and maps, screens and animations
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/builds/TLS-316.from-12433f12.json (the builder's note o
 depends_on: -
 paths: agents/teams/art-style.md, agents/teams/sprites.md, agents/teams/maps.md, agents/teams/animation.md, agents/teams/ui.md, agents/work/ideas-1/style-rules/
 assignee: coder-61
-reviewer: tools.reviewer-29
+reviewer: merge.reviewer-4
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -43,6 +43,7 @@ The Art briefs (sprites.md, maps.md, animation.md, ui.md) point to the rule set 
 - check_config.py and reference.py --check stay at 0; nothing under .claude/agents/ or agents/config/ changes.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready; the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -67,3 +68,6 @@ The Art briefs (sprites.md, maps.md, animation.md, ui.md) point to the rule set 
 - 2027-01-02, qa-release: verdict not-ready for commit ad7706f0e1ac990b9b16635c45fca11559f4b43b: QA: Animation 6's named moves show no lunge or slide; no record of line 4's picture check; uncovered kinds get no pictures
 - 2027-01-02, orchestrator: The orchestrator: the page is in the sixteenth landing's candidate, which was built and planned before this word; it changes nothing of the game and no style reviewer is started before the faults are put right. QA's two must-fix points and its should-fix go into TLS-327, which is built straight after the landing; this ticket closes on QA's word for the page as TLS-327 leaves it.
 - 2027-01-02, qa-release: verdict ready for commit 33c4d37263b81c7161f9f1099038cb72e8c4e291: QA: earlier faults answered by TLS-327, paths exist, rule 3 matches the csv
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'tools.reviewer-29').
+- 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept as TLS-327 leaves it: the base game as the standard, rule 3 (20 to 47), the four rule sets and the four pointers of the brief are there. Nothing was run and no picture opened at this read.
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready; the merge reviewer's accept at the landed commit.

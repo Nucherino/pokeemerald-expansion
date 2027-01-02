@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/ledger.md, "Jan 1, 2027, 18:30 UTC: the Art team's
 depends_on: TLS-315
 paths: agents/config/models.yaml, agents/teams/README.md, agents/teams/art-style.md, agents/teams/sprites.md, agents/teams/animation.md, agents/teams/maps.md, agents/teams/ui.md, agents/orchestrator/tests/test_seat_probe.py, agents/orchestrator/tests/test_check_config.py, docs/ops/reference/seats-and-models.md, docs/ops/reference/teams.md
 assignee: coder-59
-reviewer: tools.reviewer-28
+reviewer: merge.reviewer-4
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest agents/orchestrator/tests/test_check_config.py agents/orchestrator/tests/test_seat_probe.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -79,3 +79,5 @@ Not covered yet: tiles and maps, a move's animation and screens. The page says s
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit ad7706f0e1ac990b9b16635c45fca11559f4b43b: QA: accepted-when lines hold; 170 tests OK; tried fault named
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'tools.reviewer-28').
+- 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. The seat, README, tests and reference pages are unchanged; the brief, the ten rules for people, the limit of three rounds and the sentence that an artist never reviews remain; TLS-324 replaced the 'Not covered yet' part and rule 3's share.

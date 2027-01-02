@@ -3,7 +3,7 @@ id: TXT-052
 team: text
 owner_team: player-experience
 title: No Leader's Badge line speaks of obedience
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/ledger.md, Jan 2, 2027: no Leader speaks of obedie
 depends_on: -
 paths: app/data/maps/RustboroCity_Gym/scripts.inc, app/data/maps/DewfordTown_Gym/scripts.inc, app/data/maps/LavaridgeTown_Gym_1F/scripts.inc, app/data/maps/PetalburgCity_Gym/scripts.inc, app/data/maps/FortreeCity_Gym/scripts.inc, app/data/maps/MossdeepCity_Gym/scripts.inc
 assignee: coder-56
-reviewer: text.reviewer-16
+reviewer: merge.reviewer-4
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
 ---
@@ -33,6 +33,7 @@ In the Badge-giving text of the six Gyms' scripts, take out the sentence about o
 No Gym's script says 'obey' in its Badge-giving text. Each changed box was looked at in the game, whole and inside its frame, with the box before and after it; line widths measured by the game's text-width function. make and the Monotype tests pass; the smoke test passes.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready; the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -55,3 +56,6 @@ No Gym's script says 'obey' in its Badge-giving text. Each changed box was looke
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit 714776401b2818053574364479414a91d94dfc1c: QA: no Gym script says obey; Badge boxes captured
 - 2027-01-02, text.inspector: An inspector read all eight Badge scenes from QA's third look (37 boxes): no Leader speaks of obedience or promises a stat, nothing is cut off or repeated; Winona's new box is there, whole and inside the frame. Its one remark, Tate's 'You should also take this, too.', is the base game's own line.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'text.reviewer-16').
+- 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. No Gym script holds 'obey'; TXT-054 added Winona's one sentence on the owner's choice.
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready; the merge reviewer's accept at the landed commit.
