@@ -582,3 +582,16 @@ The owner's words, whole: "Option 3, do the same for all gyms as well."
   Winona, Tate); each says only what the Badge does for its field move. Ticket TXT-052.
 - It holds for the Leaders to come: Brandon's words (version B) do not speak of obedience; the new Gyms' lines
   must not either.
+
+## Jan 2, 2027, 03:35 UTC: Winona says one true sentence about her Badge
+
+Told: with the obedience sentences gone (TXT-052), Winona says nothing of what her Badge does; Juan's line still
+spoke of obedience and is put right by TXT-053. Asked: "Should Winona say something about her Badge? 1. Leave her as
+she is (the usual practice). 2. One short sentence that is true in this game (recommended), for example 'The FEATHER
+BADGE is proof you beat / FORTREE's GYM. Wear it with pride.' I would show you the exact words first. 3. Words you
+name."
+
+The owner's words, whole: "Option 2".
+
+- Winona gets one short sentence that is true in this game. The exact words are shown to the owner before they are
+  built; the text lead writes three candidates.
