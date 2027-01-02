@@ -18,7 +18,7 @@ propose it as a wish with a reference and leave the drawing to the owner or an a
 
 **A fault's fix needs no yes. New or changed art does.**
 
-**A new picture** goes to the owner only after the style kit and a style reviewer: [art-style.md](art-style.md).
+**A new picture** goes to the owner only after a style reviewer (a person's after the style kit too): [art-style.md](art-style.md), rules "Pokémon pictures" or "people".
 
 ## Places to look for Pokémon and character sprites
 

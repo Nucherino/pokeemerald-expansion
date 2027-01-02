@@ -44,7 +44,7 @@ changed map says: what it is for, in the story and in play; where it joins the w
 through which warps); what the player needs to get in; its events and trainers; what in it is optional; its look
 and the tiles it needs; and what it means for each of the 18 types (what can be caught there).
 
-**A new picture** goes to the owner only after a style reviewer: [art-style.md](art-style.md), which has no kit and no rules for tiles and maps yet.
+**A new picture** goes to the owner only after a style reviewer: [art-style.md](art-style.md), rules "tiles and maps" (no kit).
 
 **Every new or changed map needs the owner's yes, and so does a changed wild list.** A warp that leads nowhere, a
 tile one can walk through, a sign with the wrong name are bugs: hand them to that team; they need no yes.
