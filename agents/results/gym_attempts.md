@@ -10,8 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 8 | 7 | 1.1 | 2.1 | 22.8 |
 | BRAWLY | 8 | 6 | 1.2 | 1.5 | 11.6 |
 | WATTSON | 8 | 5 | 1.5 | 1.2 | 26.1 |
-| FLANNERY | 4 | 0 | 2.2 | 2.5 | 33.5 |
-| NORMAN | 4 | 3 | 1.2 | 2.5 | 7.2 |
+| FLANNERY | 8 | 2 | 2.1 | 1.5 | 32.0 |
+| NORMAN | 6 | 4 | 1.7 | 2.0 | 6.3 |
 
 ## dark-average-0-p20
 
@@ -24,6 +24,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 35 wild, 24 trainers, 88 min)
   - LIEPARD:23 THIEVUL:25 MIGHTYENA:25 STUNKY:21 HOUNDOUR:23 MORPEKO_FULL_BELLY:23
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-1 above; before: 9 wild, 47 trainers, 73 min)
+  - HOUNDOOM:30 THIEVUL:32 MIGHTYENA:31 STUNKY:28 MORPEKO_FULL_BELLY:29 LIEPARD:29
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: lost** (+1 above; before: 20 wild, 0 trainers, 22 min)
+  - MIGHTYENA:33 THIEVUL:34 HOUNDOOM:32 STUNKY:30 MORPEKO_FULL_BELLY:32 LIEPARD:32
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 3: won** (+3 above; before: 7 wild, 4 trainers, 15 min)
+  - THIEVUL:36 LIEPARD:33 HOUNDOOM:33 STUNKY:32 MORPEKO_FULL_BELLY:34 MIGHTYENA:34
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
 
 ## dark-average-0-p20b
 
@@ -39,6 +48,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (-1 above; before: 2 wild, 22 trainers, 41 min)
   - LIEPARD:23 HOUNDOUR:22 MIGHTYENA:22 THIEVUL:24 STUNKY:19 MURKROW:23
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-3 above; before: 4 wild, 44 trainers, 60 min)
+  - MURKROW:30 HOUNDOOM:28 MIGHTYENA:28 LIEPARD:29 STUNKY:27 THIEVUL:29
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: lost** (+0 above; before: 38 wild, 0 trainers, 31 min)
+  - THIEVUL:32 HOUNDOOM:32 MIGHTYENA:32 LIEPARD:32 STUNKY:31 MURKROW:33
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 3: won** (+2 above; before: 29 wild, 0 trainers, 20 min)
+  - MIGHTYENA:35 THIEVUL:34 HOUNDOOM:33 LIEPARD:33 STUNKY:32 MURKROW:34
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
 
 ## dragon-average-0-p20
 
@@ -105,6 +123,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (-1 above; before: 3 wild, 20 trainers, 46 min)
   - CLEFAIRY:24 AZUMARILL:23 GRANBULL:23 SWABLU:18 MIMIKYU_DISGUISED:22 TOGEPI:24
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-2 above; before: 6 wild, 44 trainers, 69 min)
+  - GRANBULL:30 AZUMARILL:31 MIMIKYU_DISGUISED:27 TINKATUFF:27 TOGETIC:30 CLEFAIRY:32
+  - against VULPIX:34 TURTONATOR:34 NUMEL:32 SLUGMA:32 TORKOAL:34
+- **NORMAN, try 1: lost** (+0 above; before: 1 wild, 10 trainers, 16 min)
+  - CLEFAIRY:35 AZUMARILL:33 MIMIKYU_DISGUISED:29 TINKATUFF:29 TOGETIC:32 GRANBULL:33
+  - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
+- **NORMAN, try 2: lost** (+0 above; before: 5 wild, 0 trainers, 3 min)
+  - CLEFAIRY:35 AZUMARILL:34 MIMIKYU_DISGUISED:30 TINKATUFF:30 TOGETIC:33 GRANBULL:34
+  - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
+- **NORMAN, try 3: lost** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - CLEFAIRY:36 AZUMARILL:35 MIMIKYU_DISGUISED:30 TINKATUFF:31 TOGETIC:33 GRANBULL:34
+  - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
+- **NORMAN, try 4: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - GRANBULL:35 AZUMARILL:35 MIMIKYU_DISGUISED:31 TINKATUFF:32 TOGETIC:34 CLEFAIRY:37
+  - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
 
 ## fairy-average-0-p20b
 
@@ -117,6 +150,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 21 wild, 24 trainers, 75 min)
   - KLEFKI:25 CLEFAIRY:24 KIRLIA:21 TINKATINK:23 TOGEPI:26 GRANBULL:26
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 9 wild, 52 trainers, 69 min)
+  - GRANBULL:33 CLEFAIRY:32 TINKATUFF:30 TOGETIC:32 KLEFKI:32 RAPIDASH_GALAR:32
+  - against VULPIX:34 TURTONATOR:34 NUMEL:32 SLUGMA:32 TORKOAL:34
+- **NORMAN, try 1: won** (+0 above; before: 3 wild, 13 trainers, 19 min)
+  - RAPIDASH_GALAR:35 CLEFAIRY:35 TINKATUFF:33 TOGETIC:34 KLEFKI:34 GRANBULL:35
+  - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
 
 ## ice-average-0-p20
 

@@ -1,1 +1,2 @@
 - [1:24, 1 badges, Route104_MrBrineysHouse] In Mr. Briney's cottage on Route 104 the expert man keeps wandering away, and the Wingull named Peeko blocks him; I cannot get a talk with Mr. Briney to get the boat to Dewford.
+- [4:04, 4 badges, Route113] After Lavaridge Heat Badge, no way found to Fortree City or Route 119 ('needs a field move'); Route 113 reached. Which road leads to Fortree?

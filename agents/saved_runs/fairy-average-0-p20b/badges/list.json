@@ -1,4 +1,7 @@
 [
 {"badge": 1, "save": "badge-1_played-2523_rom-db86752205f772d87e458d9a2ab7699b6c8407b3.sav", "badges_in_save": 1, "played_seconds": 2523, "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3"},
-{"badge": 2, "save": "badge-2_played-4201_rom-db86752205f772d87e458d9a2ab7699b6c8407b3.sav", "badges_in_save": 2, "played_seconds": 4201, "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3"}
+{"badge": 2, "save": "badge-2_played-4201_rom-db86752205f772d87e458d9a2ab7699b6c8407b3.sav", "badges_in_save": 2, "played_seconds": 4201, "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3"},
+{"badge": 3, "save": "badge-3_played-8868_rom-db86752205f772d87e458d9a2ab7699b6c8407b3.sav", "badges_in_save": 3, "played_seconds": 8868, "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3"},
+{"badge": 4, "save": "badge-4_played-13248_rom-db86752205f772d87e458d9a2ab7699b6c8407b3.sav", "badges_in_save": 4, "played_seconds": 13248, "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3"},
+{"badge": 5, "save": null, "badges_in_save": null, "played_seconds": null, "rom_sha1": null}
 ]
