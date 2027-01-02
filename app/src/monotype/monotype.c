@@ -685,14 +685,15 @@ u64 GetMonotypeBossAiFlags(u32 trainerId, u64 flags)
     return flags;
 }
 
-// How many pairs the boss of row `row` lists behind its own team; the spares of sMonotypeSwaps stand after them.
+// How many pairs the boss of row `row` lists behind its own team; in a first fight's list the spares of sMonotypeSwaps
+// stand after them. A rematch lists no spares.
 u32 CountMonotypeBossPairs(u32 row, const struct Trainer *trainer)
 {
     u32 spares = 0;
 
     for (u32 j = 0; j < ARRAY_COUNT(sMonotypeSwaps); j++)
     {
-        if (sMonotypeSwaps[j].trainerId == sMonotypeBosses[row].trainerId && trainer->poolSize > trainer->partySize)
+        if (sMonotypeSwaps[j].trainerId == sMonotypeBosses[row].trainerId && !IsMonotypeGymRematch(trainer) && trainer->poolSize > trainer->partySize)
             spares = max(spares, sMonotypeSwaps[j].spare + 1);
     }
     return trainer->poolSize > trainer->partySize + spares ? (trainer->poolSize - trainer->partySize - spares) / 2 : 0;
@@ -718,7 +719,9 @@ void PickMonotypeBossParty(u32 row, const struct Trainer *trainer, bool32 rematc
             break;
         }
     }
-    for (u32 j = 0; j < ARRAY_COUNT(sMonotypeSwaps) && !levers->bossNoRelief; j++)
+    // The spares are the first fight's alone. In a rematch's list those places hold pairs, so a swap would send a
+    // Pokémon of a pair twice (BUG-027).
+    for (u32 j = 0; j < ARRAY_COUNT(sMonotypeSwaps) && !rematch && !levers->bossNoRelief; j++)
     {
         if (sMonotypeSwaps[j].trainerId == sMonotypeBosses[row].trainerId && (sMonotypeSwaps[j].types & (1 << type))
          && sMonotypeSwaps[j].slot < monsCount && trainer->poolSize > trainer->partySize + sMonotypeSwaps[j].spare) // (the test build lists no spares)

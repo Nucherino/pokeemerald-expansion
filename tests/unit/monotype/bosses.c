@@ -191,8 +191,6 @@ TEST("Monotype: no Leader or Elite Four member fields a Pokémon outside their t
 }
 
 // The teams as sent against each type, own Pokémon, pair and spares together: a boss's list may repeat a species, a team may not.
-// Two rematch teams are older than the rule and are excepted, though nothing says they are meant to do it: Wattson's sends
-// Lanturn and Emolga twice against Ground, Grass and Dragon, Flannery's Magcargo against Steel, Ice, Bug and Grass.
 TEST("Monotype: no Leader or Elite Four member sends two of the same species")
 {
     // A row of sMonotypeBosses each: the eight Gym Leaders, then the Elite Four.
@@ -223,9 +221,7 @@ TEST("Monotype: no Leader or Elite Four member sends two of the same species")
                     {
                         enum Species species = trainer->party[picks[j]].species;
 
-                        if (species == trainer->party[picks[k]].species
-                         && !(id == TRAINER_WATTSON_5 && (species == SPECIES_LANTURN || species == SPECIES_EMOLGA))
-                         && !(id == TRAINER_FLANNERY_5 && species == SPECIES_MAGCARGO))
+                        if (species == trainer->party[picks[k]].species)
                             EXPECT_EQ(species, SPECIES_NONE); // prints the species
                     }
                 }
