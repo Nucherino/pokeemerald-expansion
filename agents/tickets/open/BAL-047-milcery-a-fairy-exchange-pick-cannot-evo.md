@@ -3,7 +3,7 @@ id: BAL-047
 team: balance
 owner_team: balance
 title: Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: app/data/maps/*/scripts.inc, app/data/scripts/*.inc, app/src/data/items.h, tests/unit/monotype/shops.c, docs/DESIGN.md
 assignee: coder-64
-reviewer: -
+reviewer: balance.reviewer-41
 tests: make check -j4 TESTS="test/monotype/shops.c"; make check -j4
 tokens: 0
 ---
@@ -50,3 +50,7 @@ The shop's list holds the Strawberry Sweet; the unit test of shop evolution item
 - 2027-01-02, the orchestrator: assignee set to 'coder-64' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
 - 2027-01-02, coder-64: Built in a worktree of its own (2d3e45c4, cherry-picked as 3daee4b1). The Strawberry Sweet is sold by the TM clerk beside the stones (app/data/scripts/tm_shop.inc) at its own price of 1000, from 0 Badges like them. Only ITEM_STRAWBERRY_SWEET left the test's exceptions: the other six Sweets each lead to Alcremie forms of their own, which the test counts one by one. make ok; Monotype tests 192 of 192; with the Sweet taken out of the shop the evolution test fails ('Milcery can't become Alcremie'); evidence check 0 changed; docs check clean; smoke 55 of 55. Not done: docs/DESIGN.md (it does not describe the shop's evolution items); the whole make check; the spin evolution tried in the game.
+- 2027-01-02, the orchestrator: reviewer set to 'balance.reviewer-41' (it was '-').
+- 2027-01-02, balance.reviewer-41: verdict accept for commit 3daee4b1b64d16471b6125e573b2b8b6f86d2361: Accept, no must-fix. The list is the clerk's beside the stones and ends with its marker; no length kept elsewhere and no generator; the Sweet has no Badge condition, like the 0-Badge stones; the evolution is a spin with the Sweet held and the game's field code for it exists; only one exception left the test and the other six Sweets lead to other forms; price 1000 against 1600, 2200 and 3000 of its neighbours. Notes: no Strawberry form evolves in the morning (06:00 to 10:00), the evening needs a spin of 10 seconds or more, and nothing in the item's text tells a player to spin; Alcremie is possible before Roxanne, as Clefable is with Cleffa on the same exchange and the Moon Stone. The builder's checks were not rerun; the spin was not tried in the game.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
