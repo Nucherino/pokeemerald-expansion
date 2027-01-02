@@ -3,7 +3,7 @@ id: TLS-336
 team: tools
 owner_team: engineering
 title: setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: TLS-335's review at 236032b3: agents/mcp/setup.sh lines 10-11, 15 and 
 depends_on: -
 paths: agents/mcp/setup.sh, agents/mcp/README.md, .gitignore, agents/mcp/.gitignore
 assignee: coder-77
-reviewer: -
+reviewer: tools.reviewer-39
 tests: bash agents/mcp/setup.sh on scratch copies; uv run tests/play/check_harness.py; uv run tests/play/check_server.py; uv run tests/play/smoke.py
 tokens: 0
 ---
@@ -47,3 +47,7 @@ On scratch copies: a fresh run installs and a second downloads nothing; with an 
 - 2027-01-02, orchestrator: proposed to approved. A tool repair that changes no rule and no check (CLAUDE.md, Who decides; the owner's blanket yes of Jan 2, 2027 for tool faults found in these twelve hours).
 - 2027-01-02, the orchestrator: assignee set to 'coder-77' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, coder-77: Built in a worktree (5ed00734 on tls-336-build). Scratch cases with exit code and last line: a fresh run, a second run (curl stubbed to fail) and a run after a failed unpack end 0 with Ready; a failing unsquashfs ends 1 ('unpacking the emulator failed, so it was not installed') and leaves no mgba folder; a folder without .build, one with another sum, one without the binary and the newer nightly 0.12-9263 are each named and replaced, 0; a failed download over an old folder ends 1 and keeps the old one; a wrong sum ends 1 and leaves nothing; two runs at once end 0 and 0 with one download (a lock file); a linked mgba is replaced as a link, its target untouched. A kill during the download, during the unpack, between the two moves or after the second: the next run clears the leftovers and installs (or, after the second move, downloads nothing). A swap under a running emulator is safe (no plugins; nothing opened under mgba/ after the first 3 s of a 71 s run; a real swap in mid-run passed), so the script does not refuse. check_harness ok; check_server all passed; smoke 55 of 55; docs check clean; tools_check 275. The ignore lines are in the root .gitignore. Follow-up: CHECKER.md, WORKER.md, fleet_machine.md and MACHINE.md run the setup only when agents/mcp/mgba is missing, so an old build stays there. Not run: make, check_play, the story check. The commit's co-author line names a model: the message is written again when the commit is taken onto the session branch.
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-39' (it was '-').
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.

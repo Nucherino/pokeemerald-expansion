@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (21)
+## Review (22)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -25,14 +25,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-307](open/TLS-307-builders-work-on-cloud-machines-of-their.md) | tools | engineering | Builders work on cloud machines of their own, five at once from the pool the check machines use | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-1 | tools.reviewer-2 |
 | [TLS-313](open/TLS-313-the-players-tools-and-the-play-checks-re.md) | tools | engineering | The players' tools and the play checks read the Badges from the built game | normal | 1 | normal | **yes** 2027-01-01 | coder-72 | tools.reviewer-38 |
 | [TLS-319](open/TLS-319-the-seat-probe-passes-a-seat-that-has-no.md) | tools | engineering | The seat probe passes a seat that has no tool search, and says so | normal | 1 | small | **yes** 2027-01-01 | coder-47 | tools.reviewer-28 |
+| [TLS-336](open/TLS-336-setup-sh-a-half-unpacked-emulator-is-tak.md) | tools | engineering | setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word | normal | 1 | small |  | coder-77 | tools.reviewer-39 |
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 | [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** 2027-01-02 | senior-coder-9 | ui.reviewer-1 |
 
-## Implementing (2)
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-336](open/TLS-336-setup-sh-a-half-unpacked-emulator-is-tak.md) | tools | engineering | setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word | normal | 1 | small |  | coder-77 |  |
 | [TLS-337](open/TLS-337-finished-worktrees-and-scratch-checkouts.md) | tools | engineering | Finished worktrees and scratch checkouts pile up until the disk is full, and nothing warns before a build or a landing | normal | 1 | small |  | coder-76 |  |
 
 ## Approved (38)
@@ -67,7 +67,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-321](open/TLS-321-the-simulator-knows-nine-badges-brandon.md) | tools | engineering | The simulator knows nine Badges, Brandon, Tabitha and the first sleeper | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-329](open/TLS-329-a-ticket-whose-paths-name-a-file-the-evi.md) | tools | engineering | A ticket whose paths name a file the evidence check watches is flagged when it is written, and the builder's brief runs the evidence check | normal | 1 | normal |  | coder-71 |  |
 | [TLS-330](open/TLS-330-a-builder-machine-cannot-hand-in-a-fix-r.md) | tools | engineering | A builder machine cannot hand in a fix round after its first publication | normal | 1 | small |  |  |  |
-| [TLS-340](open/TLS-340-after-the-trainer-limit-is-raised-a-conv.md) | tools | engineering | After the trainer limit is raised: a converter for the tools' saved games, the save-size test and the numbers in the documents | normal | 1 | hard |  |  |  |
+| [TLS-340](open/TLS-340-after-the-trainer-limit-is-raised-a-conv.md) | tools | engineering | After the trainer limit is raised: a converter for the tools' saved games, the save-size test and the numbers in the documents | normal | 1 | hard |  | senior-coder-10 |  |
 | [TXT-050](open/TXT-050-the-mentor-at-gym-5.md) | text | player-experience | The mentor at Gym 5 | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
@@ -131,7 +131,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (14)
+## Discovered (15)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -147,6 +147,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-334](open/TLS-334-mgba-qt-sometimes-crashes-when-it-is-sto.md) | tools | engineering | mgba-qt sometimes crashes when it is stopped (its painter thread): does the saved game survive? | normal | 1 | small |  |  |  |
 | [TLS-338](open/TLS-338-the-new-road-tests-clear-the-made-up-roa.md) | tools | engineering | The new road tests clear the made-up road only when they pass, and one leaves a flag set: a failure spills into later tests | normal | 1 | small |  |  |  |
 | [TLS-339](open/TLS-339-before-a-ninth-gym-the-players-tools-sti.md) | tools | engineering | Before a ninth Gym: the players' tools still hold eight towns and Leaders, a seventh-Badge milestone and 'all Badges' by the eighth flag | normal | 1 | normal |  |  |  |
+| [TLS-342](open/TLS-342-the-machines-briefs-run-the-setup-only-w.md) | tools | engineering | The machines' briefs run the setup only when the emulator's folder is missing, so an old build stays | normal | 1 | small |  |  |  |
 | [TXT-056](open/TXT-056-before-a-ninth-gym-the-exchange-aide-say.md) | text | player-experience | Before a ninth Gym: the exchange aide says 'all nine POKéMON' and tests the eighth Badge's flag | normal | 1 | small |  |  |  |
 | [UI-035](open/UI-035-the-card-s-two-helpers-are-declared-twic.md) | ui | art | The card's two helpers are declared twice: GetMonotypeCardPlace and BufferMonotypeBadgeCount belong in monotype.h | normal | 1 | small |  |  |  |
 

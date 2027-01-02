@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: BAL-055's builder, Jan 2, 2027 (56d9d6cc): tests/unit/save.c 'EXPECT_EQ(15764, 15744) failed'; agents/mcp/saves/*.sav misread (variables moved 18 bytes), tests/play/check_play.py fails (cable car 'Repel wore off'; walk_to stopped in Littleroot). docs/DESIGN.md:41: the next version starts as a new game, today's saved games need not load (the owner, Dec 31).
 depends_on: BAL-055
 paths: agents/mcp/convert_saves.py, agents/mcp/README.md, tests/play/check_convert_saves.py, tests/unit/save.c, app/README.md, app/include/constants/flags.h, agents/sim/check_sets.py, tests/README.md
-assignee: -
+assignee: senior-coder-10
 reviewer: -
 tests: uv run tests/play/check_convert_saves.py; make check -j4; uv run tests/play/check_play.py (on a scratch copy with the converted files); python3 tests/tools_check.py; python3 tests/docs_check.py; python3 tests/evidence_check.py
 tokens: 0
@@ -46,3 +46,4 @@ On BAL-055's build: the five saved games converted into a scratch folder; --chec
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A tool repair that follows from a change the owner approved (BAL-055: 'Raise the limit once, for the whole campaign', a save from before need not load). It changes no rule and loosens no check: the size test keeps pinning the save's size, at the size the approved change gives; no watched file changes here (that is TLS-341, which waits for the owner). The owner's blanket yes of Jan 2, 2027 for tool faults.
+- 2027-01-02, the orchestrator: assignee set to 'senior-coder-10' (it was '-').
