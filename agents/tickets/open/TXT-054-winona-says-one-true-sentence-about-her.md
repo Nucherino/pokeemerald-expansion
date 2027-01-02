@@ -12,7 +12,7 @@ size: small
 seen: 1
 found_by: text.lead
 evidence: agents/work/ideas-1/ledger.md, Jan 2, 2027: Winona's sentence
-depends_on: TXT-053
+depends_on: -
 paths: app/data/maps/FortreeCity_Gym/scripts.inc, app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/boss_text.h
 assignee: -
 reviewer: -
@@ -47,3 +47,5 @@ The box was looked at in the game, whole and inside its frame, with the boxes be
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Option 2 / Option B"
 - 2027-01-02, orchestrator: proposed to approved. The owner, Jan 2, 2027: 'Option 2' to 'Should Winona say something about her Badge?' (one short sentence that is true in this game), then 'Option B' to the three candidates shown.
+- 2027-01-02, the orchestrator: depends_on set to '-' (it was 'TXT-053').
+- 2027-01-02, orchestrator: Built after TXT-053 is merged (both change the boss text script); kept in order by hand, not by depends_on, which would ask for TXT-053 to be complete.
