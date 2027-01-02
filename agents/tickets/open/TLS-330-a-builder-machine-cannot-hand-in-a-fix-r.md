@@ -47,3 +47,4 @@ Both documents say it; docs check clean; test_build_parts passes unchanged; a re
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A document ticket for the tools that changes no rule: it writes down what the tool already enforces.
 - 2027-01-02, the orchestrator: depends_on set to 'TLS-329' (it was '-').
+- 2027-01-02, orchestrator: From the seventeenth landing: after 'scheduler.py add' the orchestrator left out 'scheduler.py plan', so the five parts stayed waiting; all five check machines built, were refused by run_job.py ('not assigned to slot N (it is waiting)') and stopped; the assignment needed a new commit on dev, a new merge commit and the whole gate again (about 45 minutes lost). The landing's script must run add and plan together and refuse to go on while a part is not assigned.

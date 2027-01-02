@@ -27,6 +27,33 @@ its owner team, and the engineering lead leads the documents too ("A proposal ro
 
 The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.png).
 
+## The goal, and what each part does for it
+
+The owner's goal, in their words (Jan 2, 2027): "your goal is to make the best ROM hack ever made, make sure your
+agents and teams understand your goal and how their mission impacts the system." The orchestrator puts the goal
+and the seat's own line from this table into every brief it hands out.
+
+What "best" means here is what a player meets: a game that never breaks, is fair and hard in the right places,
+reads and looks like one game, and gives each of the 18 types a run of its own worth playing to the end. Nobody
+can check that alone, so each seat holds one part of it, and a part that is done carelessly is met by a player.
+
+| Seat or team | What it does for the goal | What a player meets when it is done badly |
+|---|---|---|
+| balance | every boss is a fair fight for every type, at the level a player really has | a wall nobody of one type gets past, or a boss that falls over |
+| bugs, tools | the game never breaks, and the tools tell a game's fault from their own | a crash, a blocked road, or a fix of something that was never broken |
+| story, text | the player knows why they go somewhere, and every line says what is true | a scene that contradicts another, a hint that sends them wrong |
+| ui, sprites, animation, maps (art) | the game looks like one game, and a screen says what it must at a glance | a screen that looks pasted in, a sprite that does not belong |
+| docs | the next builder reads what is true | a change built on a rule that no longer holds |
+| lead, analyst | proposals come from evidence, and the owner gets a clear choice | work on what nobody needed; a decision made on a guess |
+| coder, senior-coder | one ticket, built as written, with the test that fails without it | a fault that comes back, because nothing watches for it |
+| reviewer | the last reader who tries to make the change fail before a player does | the fault the builder could not see in their own work |
+| QA | runs it again, in a checkout of its own, and believes no report | "passed" that was only claimed |
+| inspector | looks at the picture, so that a screen is judged by what it shows | a cut-off word on a screen everyone "checked" |
+| check machine | the whole story is played through before every landing, in parts | a story step that broke three changes ago |
+| player, caretaker | the only evidence of how the game feels to play: levels, walls, what was missed | a game tuned to numbers nobody ever played |
+| release | a patch that works on a visitor's first try | the best game, and a download that does not start |
+| orchestrator | the parts fit: the right work in the right order, the owner's decisions asked once and kept | good parts that do not make one game |
+
 ## Who does what
 
 | Role | Runs as | Does | Never |

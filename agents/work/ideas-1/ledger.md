@@ -747,3 +747,32 @@ The owner's words, whole: "Keep the spin and say how (the usual practice: the ba
 
 - The evolution stays the base game's. The Strawberry Sweet's own text says how: let Milcery hold it and spin
   around, and not in the morning. The exact words are shown to the owner when built.
+
+## Jan 2, 2027, about 10:16 and 10:17 UTC: twelve hours without the owner
+
+Shown before: the plan for after the play test (collect and clean up; read what the players did; simulations at
+the real levels; balance proposals to the owner; part 1 of the campaign built, then the second play test on its
+own yes).
+
+The owner's words, whole, first message: "Go as far as you can in the next 12 hours without me. You have my
+blanket approval to fix any tool issues and bugs found"
+
+Second message, whole: "You can add to build any discussed story changes we've already talked about and draw up
+suggestions for any feedback from the players so I can review it at once when I'm back. Remember your goal is to
+make the best ROM hack ever made, make sure your agents and teams understand your goal and how their mission
+impacts the system."
+
+How the orchestrator reads them (told to the owner at once, for correction):
+
+- Bugs and tool faults found in these twelve hours are fixed without asking, each through builder, reviewer and
+  QA. Read as not covering: a check made looser, a failing run made to pass, or a balance, story, art or public
+  change dressed as a fix.
+- Story changes the owner already decided are built (the picks recorded above in this ledger and the approved
+  story tickets). Story points the owner set aside for later stay proposals, drawn up with options.
+- What the players' games show goes into one paper for the owner: bugs already fixed, and suggestions for
+  balance, text and story with options.
+- The goal is written into `agents/teams/README.md` ("The goal, and what each part does for it") and goes into
+  every brief. The role files under `.claude/agents/` and `agents/config/models.yaml` are not changed: those
+  stay the owner's.
+- Not covered, and not done without the owner: balance changes, new story or text choices, new art, a second
+  play test, anything public.
