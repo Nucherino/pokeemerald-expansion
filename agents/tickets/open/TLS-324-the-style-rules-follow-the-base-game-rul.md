@@ -3,7 +3,7 @@ id: TLS-324
 team: tools
 owner_team: engineering
 title: The style rules follow the base game: rule 3 by its measures, and rules for Pokémon, tiles and maps, screens and animations
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -57,3 +57,4 @@ The Art briefs (sprites.md, maps.md, animation.md, ui.md) point to the rule set 
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Fix rule 3 to match the games pictures, also have the not covered portions be based stylistically off of what has already been implemented in the base game. We can make slightly adjustments to the overall theme later but to start we want all of the art to be the same style and thematically"
 - 2027-01-02, orchestrator: proposed to approved. the owner's words of Jan 2, 2027
 - 2027-01-02, the orchestrator: assignee set to 'coder-61' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
