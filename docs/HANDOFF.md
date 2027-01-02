@@ -8,6 +8,42 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 2, 2027, 15:36 UTC. **The play test is over (twenty games, all at five Badges); its evidence waits at the
+  push gate; the simulations are prepared.** What a new session needs:
+  - *The play test.* The three caretakers are archived (usage in the round's caretakers file). The evidence is on
+    the branch `evidence-play20` in `/home/user/wt/dev` (9988cb4b the evidence, 1003c645 the first gate's records,
+    then TLS-347's repair picked onto it): the games' folders, the two tables' rows, the machines' digests and
+    albums as new files of the round's folder, the bosses and levels tables, the round's record, manifest
+    ("complete: yes; comparable: yes") and digests, and the row in `agents/results/rounds.md`. The first gate
+    failed on one test (`test_aggregate.RoundFour` took every stored game for one of round four): TLS-347 repairs
+    it (built, with its reviewer); the gate is running again. When it passes: commit its records, a qa-release
+    agent gives the approvals word, `--gate`, push `HEAD:dev`, merge `dev` into the session branch. TLS-332 (the
+    play test's spending entry and pins) is still to be built.
+  - *What the players showed.* In the owner's paper (`agents/work/ideas-1/for-the-owner-after-the-12-hours.md`,
+    "From the players": points 6 to 14, each with options). The three analysts' reports are in the session's
+    scratch folder and are summed up there. No bug of the game; two tool tickets (TLS-345 being built, TLS-346
+    after it: they share `tests/play/check_play.py`).
+  - *The simulations* (`play20-sim`, 18 jobs, one a type, eleven bosses, at the players' levels, on this machine
+    under the standing yes; the cloud pool is closed for simulator jobs without a new dated yes and a
+    `spending.rounds` entry). A checkout of their own, `/home/user/wt/sim` on branch `play20-sim` at 9988cb4b, is
+    being built (its ROM must be db867522...). The plan, the round's record and the run script are in the session's
+    scratch folder `simplan/` (made by `make_plan.py` there; to make them again, read the analyst's steps below).
+    Steps once the evidence is on `dev`: put the commit into the plan and `round.json` (`sed s/__COMMIT__/...`),
+    in `/home/user/wt/sim`: `scheduler.py add PLAN`, `scheduler.py plan --dry-run`, then the run script detached
+    (`setsid nohup`), which runs `run_job.py ID --here` for each job and waits for free emulators before each; a
+    job holds all four emulators, so other emulator checks on this machine wait (a file `PAUSE` beside the script
+    holds the next job back). Never build or merge in that checkout once a job has run. Afterwards
+    `aggregate.py play20-sim`, commit the round's folder and the queue on that branch, merge into `dev`.
+    A failed job gets no second try.
+  - *The owner's answer of 15:14 UTC* ("I already said all needed tools are auto approved for your autonomy with
+    in the next 12 hours"; the ledger): TLS-341 is approved. It is built after BUG-031 (they share
+    `tests/evidence_check.py`), on a branch that holds BAL-055 (56d9d6cc), TLS-340 (7d6e8210) and BUG-031; QA
+    then checks the three together. No more questions to the owner about tool tickets in this window.
+  - *Reviewed and waiting for QA or a landing:* TLS-337 (on the session branch), TLS-340 (7d6e8210, branch
+    `tls-340-build`), BAL-053 (18e89d92, `bal-053-build`), BAL-055 (56d9d6cc, `bal-055-build`); TLS-344 (058f8301,
+    `tls-344-build`, on BAL-053) is with its reviewer. QA's second batch (BAL-052, TLS-336, BUG-034 at b07f3fd7,
+    checkout `/home/user/wt/qa20`) is still running; landing 19 follows it (wave 2 and that batch).
+  - *Being built:* BUG-031 (senior-coder-11), TLS-345 (coder-80), TLS-347 (coder-82, its whole-suite run).
 - Jan 2, 2027, 13:46 UTC. **The eighteenth landing is on `dev` (d4058e67 at 13:21 UTC, then its round records
   29c8c990), and the play test is running.** TLS-335 (the emulator's pinned release) is closed. Each caretaker
   took the reviewed script from `dev` as described below and started its two play lines at about 13:22 UTC; the

@@ -220,6 +220,10 @@ seen and not caught, the region map, the Trainer Card); one showed nothing of it
 
 ## 6. Still open from before
 
+- New: when the Mart's battle items land (BAL-053), the showcase's data will hold them, but the page shows them
+  only with new words, which are yours. The smallest: a heading "Battle items", rows like the evolution items',
+  and "One of each." (With eight Badges only the Focus Sash can be bought today.)
+
 - The showcase's wording is out of date in four places ("30–60 families", "47 Pokémon with new types", Aggron
   Steel/Rock, the rival's last fight "six" against "five"). Its data is current; the wording is yours.
 - Older: the style reviewer's effort, TXT-045's words, TLS-318, TLS-264's questions.csv.
