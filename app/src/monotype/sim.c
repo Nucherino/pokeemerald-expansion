@@ -327,9 +327,9 @@ bool32 MonotypeSim_TryStart(void)
     for (u32 i = 0; i < NUM_BADGES; i++)
     {
         if (i < sim->badges)
-            FlagSet(gBadgeFlags[i]);
+            FlagSet(FLAG_BADGE01_GET + i);
         else
-            FlagClear(gBadgeFlags[i]);
+            FlagClear(FLAG_BADGE01_GET + i);
     }
     for (u32 i = 0; i < trainer->partySize; i++)
         level = max(level, trainer->party[i].lvl);
