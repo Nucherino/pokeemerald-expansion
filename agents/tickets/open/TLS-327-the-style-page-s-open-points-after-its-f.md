@@ -3,7 +3,7 @@ id: TLS-327
 team: tools
 owner_team: engineering
 title: The style page's open points after its first review: by-eye judgements marked, the hack's own pictures kept out of comparisons, sheets for Pokémon and base screens made by a script
-status: discovered
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -13,27 +13,47 @@ seen: 1
 found_by: tools.reviewer-29
 evidence: agents/results/builds/TLS-324.from-46871c0c.json, the review's open findings
 depends_on: -
-paths: -
+paths: agents/teams/art-style.md, agents/work/ideas-1/style-rules/
 assignee: -
 reviewer: -
-tests: -
+tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
 
 ## What
-
+The style reviewer's page (TLS-324) was accepted by its reviewer with open points, and QA found it not ready: Animation 6 names two moves (Hydro Pump, Hyper Beam) that neither lunge nor slide; nothing records that three named pictures a rule set were opened and each rule seen; the kinds under 'Not covered yet' are to be judged beside the game's own, but the page no longer says that the reviewer is given pictures. The owner has since decided which look screens follow.
 
 ## Expected outcome
-
+Every rule of the page can be judged from what the reviewer is given, every example shows its rule, and the page states the owner's decision on screens.
 
 ## Proposed change
-
+In agents/teams/art-style.md (and the paper of a kind where the same fault is in it):
+- Animation 6 names moves that do lunge or slide (Tackle is one, unchanged from the base), checked in app/data/battle_anim_scripts.s.
+- A judgement the paper marks 'by eye' is worded as one ('by eye') and not as a measured fact; Pokémon 7's 'at most one new colour' is given as what holds for 95 in 100.
+- Rule 3 says what the cape or hair is an exception to, now that 47 is inside the range.
+- 'What you are given', for each kind: the hack's redrawn Pokémon (IN_GAME in app/dev_scripts/monotype_sprite_looks.py) and changed maps (TotemDen, Route118, MirageTower_2F, the object added on Route110) are kept out of the comparison pictures; the footprint is given where it is judged (Pokémon 1) or the rule no longer judges it; Pokémon 7's timing is given or the rule does not ask for it; Tiles 1's two layers are shown on a sheet that can show them or the rule says how they are checked; tileset pictures that open in greyscale and screen files that open as loose tiles are named as such, with what is given in their place.
+- 'Not covered yet' lists map objects that are not people (overworld Pokémon, item balls, boulders) and says again that the reviewer is given pictures of the new work beside the game's own of the same kind.
+- The sentence that the screens' rules wait for the owner is replaced by the decision of Jan 2, 2027 (docs/DESIGN.md, 'Look'): a new screen is judged by the base's rules beside the base's screens; an addition to a redrawn screen is judged beside that screen.
+- Screens 9: 598 of 619 is the count of icons whose main edge is any dark neutral.
+Not in this ticket: a script that makes the Pokémon sheets or draws the base screens (a ticket of its own when the first such picture is due).
 
 ## Accepted when
-
+- The reviewer of this change opens at least three named pictures or scripts for each of the four rule sets, names them in the verdict, and says for each rule it looked at whether the file shows it; this is written in the report.
+- Both moves Animation 6 names have a lunge or slide command in their script, quoted in the report.
+- docs_check, check_config.py and reference.py --check stay clean; nothing under .claude/agents/ or agents/config/ changes.
+- QA's three points on the brief (footprint, timing, layers) each have an answer in the page.
 
 ## Decided
 
 
 ## Log
 - 2027-01-02, orchestrator: To add: the owner decided on Jan 2, 2027 which look screens follow (ledger; docs/DESIGN.md, 'Look'): the page's sentence that this waits for the owner is replaced by the decision, and the screens' 'What you are given' says which it is for a candidate (a new screen beside the base's; an addition beside the redrawn screen it joins).
+- 2027-01-02, the orchestrator: section 'What' written.
+- 2027-01-02, the orchestrator: section 'Expected outcome' written.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: section 'Accepted when' written.
+- 2027-01-02, the orchestrator: paths set to 'agents/teams/art-style.md, agents/work/ideas-1/style-rules/' (it was '-').
+- 2027-01-02, the orchestrator: tests set to 'python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check' (it was '-').
+- 2027-01-02, orchestrator: discovered to analyzed.
+- 2027-01-02, orchestrator: analyzed to proposed.
+- 2027-01-02, orchestrator: proposed to approved. a repair of a tool's page found by its reviewer and QA; it changes no rule of the game and lets nothing pass that fails today (the owner's standing yes of Jan 1, 2027 for such tool tickets); the decision on screens it writes down is the owner's of Jan 2, 2027

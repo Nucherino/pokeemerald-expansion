@@ -78,3 +78,4 @@ Not covered yet: tiles and maps, a move's animation and screens. The page says s
 - 2027-01-02, tools.reviewer-28: verdict accept for commit 41c58529b5c60650012a29485c179500ba218637: Accept after one fix round (the briefs had ordered the style kit for tiles, maps, screens and animations, which it cannot take). Open: the rules are for people and 'Not covered yet' does not name Pokémon pictures; the brief does not say whether the reviewer may open the pictures the rules name; a fault line asks for a rule's number that maps and screens do not have; docs/NEXT_SESSION.md does not name the new seat.
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit ad7706f0e1ac990b9b16635c45fca11559f4b43b: QA: accepted-when lines hold; 170 tests OK; tried fault named
