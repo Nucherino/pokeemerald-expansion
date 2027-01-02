@@ -15,11 +15,23 @@ the state it started from.
   `agents/saved_runs/*-average-0-p20` and `-p20b`). About 1 h 40 min of the window was lost; STOP_AT is unchanged
   (Jan 3, 09:49 UTC). Look at the machines through their branches
   (`git fetch origin "+refs/heads/claude/p20-*:refs/remotes/origin/claude/p20-*"`), not through their events.
-  **When the games end:** `backup.py restore`, `playthrough.py --report`, `agents/players/bosses.py p20,p20b`,
-  `agents/sim/levels_from_games.py p20`, the caretakers archived after their usage is noted, TLS-332 (the jobs,
-  the round's entry and the pins removed), digests, the row in `agents/results/rounds.md`, the bugs the players
-  hit fixed, ONE paper for the owner (bugs fixed; suggestions with options for balance, text and story), then the
-  League and Gym simulations of all 18 types through the queue, read at the players' levels.
+  **When the games end (corrected at 14:55 UTC by an analyst's reading of the scripts):** NOT `backup.py restore`
+  and `playthrough.py --report`: the report writes both digests and `gym_attempts.csv` again from the local games
+  alone. Never merge a machine's branch or check out its `agents/results` (about 38,000 older lines are gone on
+  those branches). In `/home/user/wt/dev`, on a branch from `origin/dev`: take the twenty folders
+  `agents/saved_runs/*-p20` and `*-p20b` from the three branches with `git checkout BRANCH -- FOLDERS`; add the
+  branches' rows for those games to `playthrough_runs.csv` (kept sorted by its first field) and
+  `gym_attempts.csv` (appended), the older rows untouched; the machines' two digests and album go as NEW files
+  under `agents/results/rounds/play20/mN/` (the stored digests do not change, so the evidence check needs no new
+  line); `agents/players/bosses.py p20,p20b --no-fetch`; `agents/sim/levels_from_games.py p20`; `round.json`
+  shaped like `league-above`'s (games by tag, `jobs` empty, the three machines, the commit the games record:
+  2ed8622f, the ROM db867522); the caretakers archived and their usage in `caretakers.json`;
+  `aggregate.py play20 --from-branch` with the three branches, then `--check`; `digest.py play20`; the row in
+  `agents/results/rounds.md`; the checks; the push gate. Everything under `agents/results` is held to its bytes
+  once on `dev`, so the manifest, the caretakers' rows and the levels are finished first. Then TLS-332 (the jobs,
+  the round's entry and the pins removed), the bugs the players hit fixed, ONE paper for the owner, and the League
+  and Gym simulations of all 18 types through the queue with `--levels agents/results/levels_p20.csv` (the
+  players stopped at the 5th Badge, so Gyms 6 to 8 and the League are read at the built-in levels).
   **Campaign piece 1:** wave 2 (BUG-026, UI-034, TLS-313) is accepted by its reviewers and with QA in
   `/home/user/wt/qa19`; wave 3 is BAL-052 (built, d0fe4339 on `bal-052-build`, with its reviewer; its Bag-full
   picture shows the wrong moment and must be taken again) and BAL-055 (being built; the board still says
