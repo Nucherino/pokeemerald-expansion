@@ -380,7 +380,7 @@ holds:
     three or four under it, where the band asks for 50 to 65; weak types win 50, 37 and 27. She needs another team: a
     proposal with a measurement.
   - The mentor's advice table (`app/src/monotype/data/gym_advice.h`) was not made again for the boss teams of Dec 29. A
-    rerun of its script changes 35 of the 144 rows, which is a balance change: the owner's yes and a new measurement.
+    rerun of its script changed 35 of the 144 rows when this was written (21 on Jan 2, 2027, after the variety and TXT-048), which is a balance change: the owner's yes and a new measurement.
   - Furthest from their bands after the change, besides her: Tate and Liza, Winona and Glacia (above); Wally in Mauville
     (neutral types 92 at his level, above, and 46 three or four under it, below); the rival at Ever Grande and Drake
     (neutral types 76 at their level, 2 under the floor; against Drake strong types are above at every level step).

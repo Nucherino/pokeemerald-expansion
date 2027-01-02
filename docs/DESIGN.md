@@ -117,8 +117,8 @@ the game still waits for the owner's yes.
   sooner for Mudbray's line (the owner), so that Ground's first guardian, Mudsdale, still knows Bulldoze at Lv24 to 27.
   Falinks joins Steel's second stretch; the other three are in Hoenn's own wild tables already. A Steel run can now catch
   38 families. The rows of the mentor's advice that this changes were made again by the script. For Ground before
-  Roxanne it gives Metal Claw for Drilbur and Thief for Sandshrew, which now learns Metal Claw by itself at Lv12, and
-  Oldale's box names both.
+  Roxanne it gives Metal Claw for Drilbur alone: Sandshrew now learns Metal Claw by itself at Lv12, and Oldale's box
+  says so (TXT-048).
 - **A second Fire type for two lines** (owner, Jan 1, 2027, for variety): Cubone and Marowak Ground/Fire (Flame Wheel
   14, Fire Punch 34), Snubbull and Granbull Fairy/Fire (Fire Punch 30; Fire Fang from level 1). Alolan Marowak keeps
   Fire/Ghost and stays on Fire's exchange list beside Cubone, which Hoenn cannot evolve into it (`KEPT` in
@@ -160,7 +160,8 @@ the game still waits for the owner's yes.
   a Gym. One rule for all types in
   `app/dev_scripts/monotype_gym_advice.py`: the type's wild kinds whose places are open (before Roxanne the starters
   too), rated with the damage formula against the team the Leader really sends; no TM the player has for nothing by then, no
-  move the Pokémon learns itself; super effective TMs first. The table is `app/src/monotype/data/gym_advice.h`; the
+  move the Pokémon learns itself; none that takes double or more from the Gym's type where two others can be had
+  (TXT-048); super effective TMs first. The table is `app/src/monotype/data/gym_advice.h`; the
   mentor's words are made from it, and Oldale's hand-written box is checked against it.
 - **A loss teaches** (owner, Dec 26): the Gym's guide adds "Their strongest is Lv N." before the first try. After a
   lost Gym fight the mentor is in the Center where the player wakes and, after the Nurse, gives the Leader's type and
@@ -273,8 +274,9 @@ the game still waits for the owner's yes.
   The mentor's advice before a Gym (`app/src/monotype/data/gym_advice.h`) was not made again as a whole: it is what the
   measured teams followed. For the variety batch (Jan 1, 2027; BAL-039 to 041, 043 to 046) the script,
   `app/dev_scripts/monotype_gym_advice.py`, made again the 17 rows that it changes, and for BAL-038 ten more (eight types
-  before Winona, Water and Ice before Juan). Ground before Roxanne, which it
-  changes too, was kept, because Oldale's hand-written box names it. The rows that had drifted from the script before
+  before Winona, Water and Ice before Juan). For TXT-048 (Jan 2, 2027) it made again 14 more, each for a
+  Pokémon that the Gym's type hits doubly or a TM for a move learnt by level: Ground and Fairy before Roxanne, whose
+  hand-written boxes in Oldale changed with them, and 12 before Gyms 2 to 8 (the list is in the ticket's log). The rows that had drifted from the script before
   that wait for BAL-048.
 - **Win targets (the owner, Dec 28): a band for each of 27 cells**, in `agents/sim/calibration/targets.json`: the
   matchup (strong, neutral, weak: a type 10 points or more above, within 9 of, or 10 or more below that boss's rate
