@@ -46,3 +46,4 @@ Each plan passes the map check's rules, the pictures were looked at, and the own
 - 2027-01-02, the orchestrator: reviewer set to 'maps.inspector-3' (it was '-').
 - 2027-01-02, maps.inspector-3: verdict accept for commit 6466b6d9ceaca656270b9325fa51269e479f8568: Looked at all four pictures twice. After the fixes: A, B and C fit to show, B the clearest; the Route 111 picture now marks the pit with an outline, not tiles. Left: C's ripple patches look pasted, its door is small; B's ladder rails rise above the wall top (may be the game's own).
 - 2027-01-02, the orchestrator: testing to review.
+- 2027-01-02, orchestrator: The owner, Jan 2, 2027: 'Ember Dig option 1 (B), but make the grunts unavoidable battles'. Plan B is picked; MAP-005 holds it.

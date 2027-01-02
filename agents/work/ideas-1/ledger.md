@@ -449,3 +449,24 @@ The owner's words, whole: "Yes as in the calendar, keep the advice rows".
   The calendar is `late-game-gifts-table.md`, "Second version". Simulations come after (the owner, earlier the same
   day).
 - TXT-048's 14 rows stay as built.
+
+## Jan 2, 2027, 01:53 UTC: Brandon's words, and the Ember Dig's plan
+
+Asked, two questions. (1) "Which Ember Dig plan (the four pictures I sent)? 1. B, two sandstone rooms with the
+braille seal (recommended): it is plainly under the tower and shows the seal that held. 2. A, one Magma drill room.
+3. C, the open trench, or none of them." (2) "Which version of Brandon's words, and which Badge name (the file is
+`agents/work/ideas-1/brandon-words.md`)? 1. B, the story's thread, with its four new facts, and MIRAGE BADGE
+(recommended). It alone says why the Gym matters: the sleeper is a lock and you become its keeper. 2. A, the plain
+Leader's lines, with the Badge name you choose. 3. C, the expedition log, with the Badge name you choose."
+
+The owner's words, whole: "Brandon's words option 1 (B)" and "Ember Dig option 1 (B), but make the grunts
+unavoidable battles".
+
+- **Brandon speaks version B** of `brandon-words.md`, with its four new facts (the Pyramid already waits for him;
+  he came because the Gym had no watchman; the sand is running out from under the tower; everyone gets out right
+  behind the player), and the fifth Badge is the **MIRAGE BADGE**. Still to write and to show: his lines about the
+  player's type, during the fight and after a lost first try, in the same voice; the TM's move (the Balance lead's
+  to propose); the Badge's picture.
+- **The Ember Dig is plan B** (`ember-dig/plan-b.png`): two sandstone rooms and the braille seal. **Every grunt is
+  a fight the player cannot walk round.** The plan is drawn again with the five grunts standing so. The pit's tile on
+  Route 111 and Tabitha's words are still to be shown.

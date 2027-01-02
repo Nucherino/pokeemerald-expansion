@@ -42,3 +42,4 @@ Unit tests: the new Badge alone counts as one everywhere; no empty row at nine; 
 ## Log
 - 2027-01-02, the orchestrator: filed as proposed from ideas-1-campaign-part-1.md.
 - 2027-01-02, the orchestrator: depends_on set to 'BUG-025, BUG-026, TLS-313, BAL-053, UI-034, MAP-003' (it was 'BUG-025, BUG-026, TLS-313, BAL-053').
+- 2027-01-02, orchestrator: The owner, Jan 2, 2027: the fifth Badge is the MIRAGE BADGE (with Brandon's words, version B). Its picture is still to be shown.
