@@ -27,13 +27,18 @@ All 864 trainer places are taken. Part 1 needs 20, the whole road 107 (the plan,
 20 new trainers stand ready in the files, not yet placed: 5 in the Underpass, 4 on the tower's floors, 4 of the Gym, Brandon, 5 in the Ember Dig, Tabitha.
 
 ## Proposed change
-Raise the limit once, for the whole campaign (a save from before does not load rightly after it; docs/DESIGN.md allows that). Levels by the plan's model: Underpass and floors 37, Gym trainers 39, Brandon's ace 41, Dig 38, Tabitha 42. Brandon gets a new entry as a Leader; the one he has is the Battle Frontier's. His team, and whether it changes with the player's type, is the owner's pick from the Balance lead's table.
+Raise the limit once, for the whole campaign (a save from before does not load rightly after it; docs/DESIGN.md allows that). The teams are those of agents/work/ideas-1/part-1-balance-tables.md, line for line.
+- Brandon (the owner, Jan 2, 2027: 'The same five with swaps by your type (recommended), Cofagrigus and Sigilyph against Electric included'): a new entry TRAINER_BRANDON_1 with the class of a Leader (the one he has is the Battle Frontier's); five Pokémon, Hippowdon 40, Krookodile 40, Runerigus 38, Vibrava 38, ace Claydol 41 with a Sitrus Berry and Earthquake; one Hyper Potion, AI and IVs as Norman's; the four pairs and the spare of the table in bosses.h, level shifts at zero.
+- The other nineteen (four on the tower's floors and five in the Underpass at 37, four of the Gym at 39, five grunts of the Dig at 38, Tabitha 41 with ace Camerupt 42): three Pokémon each as in the table, none with Self-Destruct. These teams wait for the owner's yes.
 
 ## Accepted when
-A test in tests/unit/monotype/bosses.c finds all 20 with legal teams and the levels above, and Brandon with the class of a Leader and the team the owner picked. It fails without them.
+A test in tests/unit/monotype/bosses.c finds all 20 with legal teams and the table's levels, and Brandon with the class of a Leader, the five of the table and the swap each of the 18 types meets. It fails without them. check_sets.py finds every team legal at its level (no Golurk or Flygon at 41).
 
 ## Decided
 
 
 ## Log
 - 2027-01-02, the orchestrator: filed as proposed from ideas-1-campaign-part-1.md.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: section 'Accepted when' written.
+- 2027-01-02, orchestrator: The owner, Jan 2, 2027: 'The same five with swaps by your type (recommended), Cofagrigus and Sigilyph against Electric included.' That settles Brandon's team. The other nineteen teams of the table are asked next.

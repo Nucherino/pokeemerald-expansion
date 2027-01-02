@@ -3,11 +3,11 @@ id: BUG-029
 team: bugs
 owner_team: engineering
 title: The fifth Badge counts
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-02: Earthquake. / C, the hourglass (recommended): the clearest shape, and it fits Brandon's line that the sand is running out.
 size: hard
 seen: 1
 found_by: The engineering lead, campaign piece 1, final
@@ -24,7 +24,7 @@ tokens: 0
 Brandon's fight gives nothing, and the game counts eight Badges.
 
 ## Expected outcome
-Brandon gives the fifth Badge and a TM. Norman is Gym 6 and his doors open at five Badges, so Brandon comes first. Everything counts nine. The League's door asks for all nine, and as today three legends and four rematches. The aura grows after Wattson and Winona, as today.
+Brandon gives the fifth Badge, the MIRAGE BADGE, and TM Earthquake (the owner, Jan 2, 2027: 'Earthquake'). The Badge's picture is C, the hourglass, of agents/work/ideas-1/mirage-badge/ (badge-c.png; the owner, Jan 2, 2027). Norman is Gym 6 and his doors open at five Badges, so Brandon comes first. Everything counts nine. The League's door asks for all nine, and as today three legends and four rematches. The aura grows after Wattson and Winona, as today.
 
 ## Proposed change
 - One row in the Badge table and in each table the build then asks for. TMs on sale: 22, 33, 50, 77, 85, 85, 90, 98, 100, 100, so each of today's Leaders meets today's shelf. Evolution items keep their counts.
@@ -34,7 +34,7 @@ Brandon gives the fifth Badge and a TM. Norman is Gym 6 and his doors open at fi
 - Correct the lines that say four or eight Badges, and those that send the player from Flannery to Petalburg. BAL-052's story-check stop moves from Ever Grande to Sootopolis.
 
 ## Accepted when
-Unit tests: the new Badge alone counts as one everywhere; no empty row at nine; ten exchanges read "10"; the aura changes at Wattson and Winona; Next Step names the tower, then Norman; the League's door is shut when any one Badge is missing; eight rematches give the Gold Bottle Cap; New Game+ starts with no Badge. Story check: Norman's doors are shut at four Badges and open at five. The Badge's picture has the owner's yes.
+Unit tests: the new Badge alone counts as one everywhere; no empty row at nine; ten exchanges read '10'; the aura changes at Wattson and Winona; Next Step names the tower, then Norman; the League's door is shut when any one Badge is missing; eight rematches give the Gold Bottle Cap; New Game+ starts with no Badge; Brandon's win gives TM Earthquake once. Story check: Norman's doors are shut at four Badges and open at five. The Badge's picture is badge-c.png, drawn in by the card's script and looked at on the card by an inspector. What lies in the Seafloor Cavern, where an Earthquake TM lies today, is not this ticket's.
 
 ## Decided
 
@@ -43,3 +43,8 @@ Unit tests: the new Badge alone counts as one everywhere; no empty row at nine; 
 - 2027-01-02, the orchestrator: filed as proposed from ideas-1-campaign-part-1.md.
 - 2027-01-02, the orchestrator: depends_on set to 'BUG-025, BUG-026, TLS-313, BAL-053, UI-034, MAP-003' (it was 'BUG-025, BUG-026, TLS-313, BAL-053').
 - 2027-01-02, orchestrator: The owner, Jan 2, 2027: the fifth Badge is the MIRAGE BADGE (with Brandon's words, version B). Its picture is still to be shown.
+- 2027-01-02, art.sprite-artist: Three pictures of the Mirage Badge drawn in agents/work/ideas-1/mirage-badge/ (A a stepped sand tower with a doorway; B a fossil claw; C an hourglass with its sand run out), silver like the eight, no new colour. An inspector looked three times: all three may be shown, in the order C, B, A; none says 'mirage' by itself. Not checked on the real screen.
+- 2027-01-02, the orchestrator: section 'Expected outcome' written.
+- 2027-01-02, the orchestrator: section 'Accepted when' written.
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Earthquake. / C, the hourglass (recommended): the clearest shape, and it fits Brandon's line that the sand is running out."
+- 2027-01-02, orchestrator: proposed to approved. The owner, Jan 2, 2027: the TM and the Badge's picture (today's words), the Badge's name (with 'Brandon's words option 1 (B)'), and 'Yes to all nine' for Brandon before Norman and the aura; the shelf's counts are the late gifts' calendar ('Yes as in the calendar'); the exchange count is the owner's placeholder of nine to ten.

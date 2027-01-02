@@ -501,3 +501,41 @@ The owner's words, whole: "Option 1 for the words".
 - Not answered by this, and still open: Brandon's team, his TM, and the levels after Gym 5 with the League's form
   (`part-1-balance-tables.md`); the Trainer Card's three roomier drawings; the Mirage Badge's picture; the pit's
   tile.
+
+## Jan 2, 2027, 02:13 UTC: Brandon's team, his TM, the levels, the Mirage Badge, the pit, the Trainer Card
+
+Seven questions were open, each with three options: the Trainer Card's drawing (B1, B3 recommended, B2 or a mix);
+how many places the card shows in part 1 (nine recommended, fourteen, nine with a hint); the way down into the Ember
+Dig (the game's own cave mouth, the new pit with steps recommended, the ladder with timber); the Mirage Badge's
+picture (C the hourglass recommended, B the fossil claw, A the sand tower); Brandon's team (one for all, the same
+five with swaps by type recommended, his Battle Pyramid team); his TM (Earthquake heavily recommended, Earth Power,
+Sandstorm); and "May everyone after Gym 5 be raised as in the table (Norman 46, Winona 53, Tate and Liza 60, Juan
+65), and where does the League stand?" (today's distance kept, the model recommended, raise up to Juan and simulate
+both). The tables are `part-1-balance-tables.md`.
+
+The owner's words, whole:
+
+> The same five with swaps by your type (recommended), Cofagrigus and Sigilyph against Electric included.
+>
+> Earthquake
+>
+> The model (recommended): 78, 79, 82, 81, 83, measured afterwards.
+>
+> C, the hourglass (recommended): the clearest shape, and it fits Brandon's line that the sand is running out.
+>
+> The game's own cave mouth
+>
+> Option B3 for the badges, but add text for the seals
+
+What follows from them:
+
+- Brandon's team is the five of the table with the swaps by type, Cofagrigus and Sigilyph against Electric.
+- He gives TM Earthquake.
+- Everyone after Gym 5 is raised as in the table, and the League stands at 78, 79, 82, 81, 83; it is measured
+  afterwards.
+- The Mirage Badge is picture C, the hourglass.
+- The way down into the Ember Dig is the game's own cave mouth: no new art.
+- The Trainer Card is drawing B3, with a word for the seals added.
+- Not answered, and still open: how many places the card shows in part 1. Not asked yet: the teams of the eighteen
+  other new trainers and Tabitha (in the table, three Pokémon each), and what lies in Seafloor Cavern where the
+  Earthquake TM lies today.

@@ -24,7 +24,7 @@ tokens: 0
 Eight Badges fill the card's row. A ninth has no place, and a count of ten breaks three other screens.
 
 ## Expected outcome
-The card shows as many places as the game has Gyms, from eight to fourteen, in the layout the owner picks from three pictures. Counts read right at ten and more.
+The card shows as many places as the game has Gyms, from eight to fourteen, in drawing B3 of agents/work/ideas-1/trainer-card/ with a word for the seals added (the owner, Jan 2, 2027: 'Option B3 for the badges, but add text for the seals'): eight places above and the rest below, the title in the header, the ID number off the front. Counts read right at ten and more.
 
 ## Proposed change
 Redraw the card's two sides by their script. The best-times side has one ink colour a Gym: nine fit, fourteen need shared inks (app/src/monotype/trainer_card.c). Widen the count on the Continue screen, in the save window and in the quest log. The layout, and whether part 1 shows nine places or fourteen with five empty, are the owner's pick.
@@ -38,3 +38,6 @@ A test in tests/unit/monotype/screens.c finds a place on the card for 8, 9 and 1
 ## Log
 - 2027-01-02, the orchestrator: filed as proposed from ideas-1-campaign-part-1.md.
 - 2027-01-02, art.art-director: Three options drawn as pictures in agents/work/ideas-1/trainer-card/ (A two rows of seven; B eight and six with the seal marks beside the second row; C two pages) and the side question (nine places or fourteen in part 1). An inspector looked twice: all fit to show after one fix round; B the best card. The draft was wrong on one point: the card has no best-times side with inks; the colours are the front's type chips, and the fullest row needs 11 of 15 colours, so nothing is shared. Not checked: the real screen, the taller card's turn, palette 6, the link card.
+- 2027-01-02, art.art-director: Three roomier drawings of option B in agents/work/ideas-1/trainer-card/ (b1-, b2-, b3-, each at nine, partly, fourteen and with a long name): B1 fills the screen's height and keeps every word; B2 drops the words and the count; B3 moves the title into the header and takes the ID number off the front. An inspector found no overlap, cut text or crooked row in the twelve pictures and ranks B3, B1, B2. Known and not yet fixed: at nine Badges the single seal mark of B2 and B3 stands far from its Badge; B1's title sits 3 px over MONEY. Nothing was built or run.
+- 2027-01-02, the orchestrator: section 'Expected outcome' written.
+- 2027-01-02, orchestrator: The owner, Jan 2, 2027: 'Option B makes the most sense but give me 3 new art choices for option B currently it's too cramped', then 'Option B3 for the badges, but add text for the seals'. Still open: whether part 1 shows nine places or fourteen. B3 is drawn once more with the word and shown before this is approved.
