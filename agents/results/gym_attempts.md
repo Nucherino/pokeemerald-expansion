@@ -10,8 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 6 | 5 | 1.2 | 2.0 | 10.5 |
 | BRAWLY | 6 | 6 | 1.0 | 1.5 | 8.2 |
 | WATTSON | 6 | 5 | 1.2 | 0.7 | 11.5 |
-| FLANNERY | 6 | 2 | 2.4 | 1.8 | 35.2 |
-| NORMAN | 4 | 3 | 1.2 | 1.0 | 10.8 |
+| FLANNERY | 6 | 2 | 2.7 | 2.3 | 40.0 |
+| NORMAN | 6 | 5 | 1.2 | 2.2 | 8.3 |
 
 ## electric-average-0-p20
 
@@ -39,6 +39,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 5: won** (+5 above; before: 10 wild, 0 trainers, 12 min)
   - PAWMOT:38 MANECTRIC:33 PIKACHU:34 JOLTIK:35 MANECTRIC:32 ZEBSTRIKA:31
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (+4 above; before: 2 wild, 10 trainers, 18 min)
+  - PAWMOT:39 MANECTRIC:33 PIKACHU:35 GALVANTULA:36 ZEBSTRIKA:33 MANECTRIC:33
+  - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
 
 ## electric-average-0-p20b
 
@@ -63,6 +66,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 3: lost** (+3 above; before: 0 wild, 4 trainers, 8 min)
   - MANECTRIC:31 PIKACHU:32 DEDENNE:32 JOLTIK:33 TADBULB:31 KLANG:36
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 4: won** (+5 above; before: 21 wild, 0 trainers, 35 min)
+  - TADBULB:34 MANECTRIC:33 DEDENNE:35 KLANG:38 PIKACHU:34 JOLTIK:35
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (+5 above; before: 5 wild, 20 trainers, 34 min)
+  - DEDENNE:37 MANECTRIC:34 TADBULB:36 KLINKLANG:40 GALVANTULA:36 PIKACHU:36
+  - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
 
 ## fire-average-0-p20
 

@@ -1,0 +1,1 @@
+- [6:02, 4 badges] Q:  | A: We have won the Heat Badge from Flannery in Lavaridge, so we now hold four badges (Stone, Knuckle, Dynamo, Heat), and we are heading on toward the next Gym and the League with an Electric team. Flannery told us we battled like Norman, and the next step is the rest of Hoenn's Gyms, chosen by the Quest log.

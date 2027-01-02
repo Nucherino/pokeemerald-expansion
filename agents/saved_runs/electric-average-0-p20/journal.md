@@ -54,3 +54,11 @@
 - [5:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 4. Party: PAWMOT:36 MANECTRIC:31 PIKACHU:33 JOLTIK:34 MANECTRIC:31 ZEBSTRIKA:29. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
 - [5:48, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33. Party: PAWMOT:36 MANECTRIC:31 PIKACHU:33 JOLTIK:34 MANECTRIC:31 ZEBSTRIKA:29.
 - [5:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 5. Party: PAWMOT:38 MANECTRIC:32 PIKACHU:34 JOLTIK:35 MANECTRIC:32 ZEBSTRIKA:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [6:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 5. Party: PAWMOT:38 MANECTRIC:33 PIKACHU:34 JOLTIK:35 MANECTRIC:32 ZEBSTRIKA:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [6:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [6:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PAWMOT:38 MANECTRIC:33 PIKACHU:34 GALVANTULA:36 MANECTRIC:32 ZEBSTRIKA:31.
+- [6:02, 4 badges, LavaridgeTown_Gym_1F] [~6:05, 4 badges (Heat added), LavaridgeTown_Gym_1F] Beat Flannery on try 5. Joltik evolved to Galvantula L36 (Exp Share carried). Kept Electro Ball/Sucker Punch/Thunderbolt/Bug Bite; declined Sticky Web. Team: Pawmot 38, Manectric 32 x2, Pikachu 34, Galvantula 36, Zebstrika 31. Next: check state for quest log, then next Gym.
+- [6:20, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: PAWMOT:39 MANECTRIC:33 PIKACHU:35 GALVANTULA:36 ZEBSTRIKA:33 MANECTRIC:33. Theirs: SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35.
+- [6:23, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [6:23, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: PAWMOT:40 MANECTRIC:34 PIKACHU:36 GALVANTULA:37 ZEBSTRIKA:34 MANECTRIC:34.
+- [6:23, 5 badges, PetalburgCity_WallysHouse] [run over, 6:20, 5 badges (Balance from Norman), Petalburg Wally's House] Run reached its goal. Got Heat Badge (Flannery, on try 5), Balance Badge (Norman), HM03 Surf, TM34 Facade, Vs. Seeker. Team: Pawmot 39, Manectric 33 x2, Pikachu 35, Galvantula 36, Zebstrika 33.

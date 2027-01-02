@@ -1,4 +1,4 @@
-# Agent reports, Jan 2 14:53
+# Agent reports, Jan 2 15:03
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,10 +9,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (8)
 
-### electric-average-0-p20 (4 badges, playing)
+### electric-average-0-p20 (5 badges, done)
 - **5:48 LavaridgeTown_PokemonCenter_1F**: Flannery (Lavaridge Gym) is a wall for an all-Electric team: Camerupt and Numel are Fire/Ground, so Electric does nothing to them, and Camerupt/Numel/Torkoal used Magnitude (5-9) and Lava Plume/Solar Beam that one-shot or nearly one-shot full-HP Zebstrika (91 HP) and Joltik. Pawmot's Rock Tomb and Dig are the only real answers and the gym gives no hint of that before the fight. Lost 4 attempts (Pawmot and Manectric fell to Camerupt; final loss to Torkoal with sun up). Flannery's team sits at Lv31-33 while my team was 29-36.
 
-### electric-average-0-p20b (3 badges, playing)
+### electric-average-0-p20b (5 badges, done)
 - **0:14 LittlerootTown_BrendansHouse_1F**: Lass Tiana on Route 102 (Zigzagoon L4, Shroomish L4) beat my lone starter Pikachu L7 three times. Shroomish is Grass, which resists Electric, so Thunder Shock was weak; Absorb kept healing it, and it put Pikachu to sleep and then poisoned it. With a monotype Electric start and no Electric wild Pokémon on the early routes, the first trainer fights are very hard; I had to heal at home after each loss.
 - **1:03 RustboroCity_PokemonCenter_1F**: Picked up DEVON_PARTS in Rusturf Tunnel, but could not find a 'worker outside in north-east Rustboro' to hand them over; talking to the Devon employees inside Devon Corp and the fat man outside gave only flavour text. The Next line moved on to Mr Briney anyway, and DEVON_PARTS stays in Key Items. Maybe the hand-over should be clearer.
 - **4:06 LavaridgeTown_PokemonCenter_1F**: Flannery's gym (Lavaridge) is a wall for an all-Electric monotype: Camerupt is Fire/Ground, so every Electric move does nothing (Ground immunity), and its Magnitude hits our Electric Pokémon for 2x and one-shots them (Manectric L28 88HP, Joltik L30, Dedenne L29). Ponyta's Flame Wheel also killed Klang L33 from 52 HP. Our only useful coverage was Tadbulb's Mud Shot and Iron Tail, which are too weak. The gym needs a clearer hint or an earlier route to Ground/Water coverage for electric teams.
@@ -25,20 +25,23 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (32)
+## Reviews (35)
 
-### electric-average-0-p20 (4 badges, playing)
+### electric-average-0-p20 (5 badges, done)
 - **1:07 RustboroCity_Gym**: 6/10. The first stretch is fun once it clicks: Pikachu, Electrike and a caught Joltik beat Roxanne with Absorb and Electro Ball coverage, and Electric types make the Route 104 to Rustboro part feel like a real challenge. It dragged on Route 116, where a heal-and-train loop of single wild encounters was slow and Johnson's Shroomish+Lotad beat us once because Electric is resisted by Grass. Roxanne's team (Geodude, Nosepass, Amaura) was beatable but Ground types are immune to Electric, so half the early gym felt like it needed a non-Electric move to cope. The team feels powerful only once it reaches Lv13-14; before that, bosses and Grass-type trainers are hard.
 - **1:07 RustboroCity_Gym**: [story] I started in Littleroot with a Pikachu from Professor Birch, beat my rival May on Route 103, and after losing to Karen and Johnson on the way, I caught Electrikes and a Joltik to build an all-Electric team. I am heading next to Petalburg (Norman's Gym) and the rest of Hoenn for the Badges, now that Roxanne has given me the Stone Badge.
 - **1:46 DewfordTown_Gym**: 6/10 for the Knuckle Badge stretch: Brawly's gym was a fair fight for an all-Electric team, and the gym trainers before him gave decent XP. Rusturf Tunnel's Team Aqua thief and the Devon Parts delivery gave the journey a real story beat, and Mr. Stone's POKéNAV gift felt earned. Electric types have little resistance to Ground and Steel (Diglett, Klink), so Joltik's Bug Bite and Absorb carried more fights than expected. Heal loops between Petalburg and Dewford trainers cost time, and the rival's Diglett/Drilbur team was a hard wall for a pure Electric team.
 - **2:58 MauvilleCity_Gym**: 8/10. Three badges in, the run is fun: the Electric-only team feels strong against Dewford and Mauville trainers, and the Pokémon evolving mid-run (Pawmi to Pawmo) is a nice touch. The Route 110 May rematch was a real test: her Ground team shuts out every Electric move, so Electric-monotype players need a non-Electric answer (Rock Tomb, Dig) by then, which the game never hints at. Wattson's gym was a tough grind: his whole team is Electric, so our Electric-resist setup only works through raw levels. The Route 110 to Mauville stretch is long with many trainers back to back, which drains the party and makes the walk a bit tiring.
 - **6:02 LavaridgeTown_Gym_1F**: 6/10. The Electric-type route was fun: Manectric, Pikachu, Zebstrika and Joltik (now Galvantula) look good and the Exp. Share spreads levels nicely. The Flannery gym dragged: we lost to her five times because her Ponyta/Camerupt/Numel/Slugma/Torkoal team, and her sun, outclassed us, and each retry meant a long walk back from the Pokémon Center. Our team felt powerful in ordinary battles but only just matched the boss; a Gym Leader at level 33 with a level 36 ace should not need that much grinding. The team choice was fine, but the Electric types have few answers to Fire sun except Ground and Rock moves, and we had to learn Rock Tomb mid-run to cope.
+- **6:23 PetalburgCity_WallysHouse**: 6/10. Best: the Electric team is fun to build and Manectric, Pikachu, Zebstrika and Galvantula look good; Norman's father-son scene at the end was a nice touch, and Surf came with it. Worst: Flannery's gym took five tries because her sun-boosted Fire team outclassed our level-31 to 33 team, and every retry meant a walk back to the Center. Against Norman the team felt strong enough (Pawmot carried on auto, 14 turns), but the Electric types have few answers to Fire and Rock, so the Lavaridge fight was the only time the team felt really stretched.
 
-### electric-average-0-p20b (3 badges, playing)
+### electric-average-0-p20b (5 badges, done)
 - **0:42 RustboroCity_Gym**: 8/10 so far. The Electric-only monotype theme is fun, and catching Electric-types (Electrike, Klink, Joltik) on the way is satisfying. Roxanne's team was beatable with auto at L12, so the early gyms feel fair. Pikachu is fragile early: it fainted on Route 104 after a few wild fights, so I had to go back to heal often.
 - **1:27 DewfordTown_Gym**: 6/10. The stretch from Rustboro to Dewford was pleasant: Mr. Briney's boat ride is a nice touch, and Dewford's gym trainers are a fair warm-up. It dragged a little in the middle, though, and the rival loss at Rustboro (Ground types beating our Electric team) felt like a wall with no warning. Klink (Steel/Electric) with Gear Grind carried most of the Brawly fight; Pikachu and Joltik did their part, but an electric team has few answers to Fighting and Ground bosses, so the team felt powerful only when the Steel type was out. Brawly's Fake Out and Force Palm did real damage, so the boss was strong too.
 - **2:56 MauvilleCity_Gym**: 8/10 The Wattson fight was a good one: his Chinchou with Volt Absorb and Confuse Ray made the electric-only team think, and switching to Klink (Steel/Electric) and Electrike for the Manectric and Emolga felt clever. The stretch between Mauville and Route 110 dragged a little because we lost to Wally twice and had to grind, but the catches (Tadbulb, Dedenne, Minun) gave the party some variety. The team felt powerful enough against strong bosses once levels were in the mid-20s, though Pikachu going from 32 HP to fainted in one Quick Attack from Manectric was a surprise.
 - **2:56 MauvilleCity_Mart**: [story] Story so far: we started with an electric-only team, won Stone and Knuckle badges, then lost to Wally and Wattson's Chinchou (Volt Absorb) until we trained up and caught Tadbulb, Dedenne and Minun on Route 110, and now we hold the Dynamo Badge. Next we go for the Rotom guardian on Route 110 that Lt. Surge's message mentioned, and then the Totem Den on Route 118 with three badges, before the road to the Fortree and Lilycove gyms.
+- **5:42 LavaridgeTown_Gym_1F**: 8/10. The stretch since Dynamo was fun once the Electric team found its footing: catching Pawmo and Pincurchin on Route 112 gave the party real variety, and Dig / Water Pulse / Energy Ball coverage made the Flannery fight a puzzle instead of a wall. What dragged was the repeated Flannery losses: Camerupt's Fire/Ground typing plus Magnitude one-shots Electrics, and the only counters were a few off-type TMs, so the fight felt like a tax on Electric-only rules. Confusing: nothing in the gym or town hints which moves answer Camerupt before you buy them. The team felt powerful in the end, with Klang and Dedenne carrying, but Electric-only choices are thin against Ground and Rock bosses. Look and moves of the Electric line are charming; the Flannery battle was the high point once Dedenne finally got Thunderbolt going.
+- **6:19 PetalburgCity_WallysHouse**: 8/10. Best: the electric-only restriction forces real team building, and catching Pincurchin and Pawmo as Electric-type (Pincurchin counts as our type) was a nice surprise. Flannery's Camerupt with Magnitude was the worst wall: it one-shot our Electrics and Dig was no safe answer, so it took four tries and a lot of grinding to get past. Norman was beatable at level 37 with a team around 34-40, and the Balance Badge and Facade TM felt like a fitting reward. The team felt powerful against the later gyms, but the Fire and Ground gym leaders punished a small Electric roster harder than the rest of the game.
 
 ### fire-average-0-p20 (5 badges, done)
 - **0:35 RustboroCity_Gym**: 8/10. Fun stretch: a fire-only team with a fairy-fire Snubbull and a Torkoal that loves sunny weather felt like a real plan, and Roxanne's Nosepass and Amaura were fair fights that needed thought. Rock is the problem type for an all-fire team: Roxanne's rock Pokémon hit every one of us for double damage, so I had to swap in Growlithe and then Torkoal, and Torkoal's Ember under sun was what finished her. Roxanne healing Nosepass with a Potion mid-fight felt harsh but fair. The team looks good and the Exp Share keeps the whole party growing; the bosses felt strong enough that the type choice mattered.
@@ -71,14 +74,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:00 LavaridgeTown_Gym_1F**: [text] Hardest line: "I have to do things my natural way. If I don't, my POKéMON will be confused." I took it to mean Flannery's Fire-type team fights best when she plays her own way, but the "Pokémon will be confused" part didn't link to anything I could see in battle (no confusion happened), so it read as a mechanic hint that doesn't match the game. Flannery's defeat speech and "One left? But FIRE beats STEEL!" were otherwise clear.
 - **4:11 PetalburgCity_WallysHouse**: 6/10. Best: the detours and the flavour of the steel team (Klefki, Wormadam, Ferroseed, Cufant, Perrserker) and Flannery's Heat Badge fight, which rewarded levelling and Rock/Ground coverage. Worst: Norman's fight felt unfair for a Steel team: Klang, Tinkatuff and Perrserker all fainted in a 24-turn auto battle against Girafarig, Bibarel, Kecleon, Linoone and Slaking L35, and Dugtrio dropped to 3 HP from trainers on the way in. Route trainers around Petalburg are strong for this level. The team felt powerful against normal types only when it had high levels; Flannery and Norman both needed grinding and healing. Badge 5 came with Surf and a warm reward from Wally's dad, which was a nice story beat.
 
-## Screens and menus (14)
+## Screens and menus (15)
 
-### electric-average-0-p20 (4 badges, playing)
+### electric-average-0-p20 (5 badges, done)
 - **1:07 RustboroCity_Gym**: Bag screen: the pocket tabs across the top are small unlabelled icons (ball, bag, disc, berry, key), so you only learn which pocket you are in from the title text, and the TMs & HMs pocket is easy to miss. Clearer: a text label under or beside each pocket tab, or the pocket name always shown in the title. Otherwise the white card and the item description box read well.
 - **6:02 LavaridgeTown_Gym_1F**: Not checked the quest log this time; the move-learn prompt for Galvantula's Sticky Web was clear enough (Yes/No with the current four moves listed). Nothing to change there.
 
-### electric-average-0-p20b (3 badges, playing)
+### electric-average-0-p20b (5 badges, done)
 - **2:56 MauvilleCity_Mart**: The Mart's stock list comes up as plain text in the tool, with no screen of its own that I could see: it lists each item and price in one line, and the TM clerk is a separate counter that has to be asked for with item="TM". In the game the counter itself showed just a clerk and the shop panel looked fine, but a clearer list (name, price, how many you own, in a column) would make buying faster. Otherwise the counter looks clean and matches the white-card style.
+- **5:42 LavaridgeTown_Gym_1F**: PokéNav > HOENN MAP (full view). The map is clear and the town name box at the bottom is easy to read, but the coloured markers (red, blue, grey, and the Pokémon-centre/town icons) have no legend, so you cannot tell which are towns, Gyms, or where you can fly. Change: show a small legend in the corner or label the marker under the cursor, and show a dot where the player is.
 
 ### fire-average-0-p20 (5 badges, done)
 - **0:35 RustboroCity_Gym**: QUESTS screen (START, QUESTS). Every entry carries a NEW tag even after I have read it, so the tags stop meaning anything; clear a tag once its entry is opened. The Next Step text is vague: it says "walk by ROXANNE's GYM" right after I beat her, so it should name the next destination (DEWFORD TOWN, by way of what) and show a short route. The list also has no indication of which entries are done. One change: show a checkmark on finished entries and a clear "Go to: X" line for the active one.
@@ -101,10 +105,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (4)
 
-### electric-average-0-p20 (4 badges, playing)
+### electric-average-0-p20 (5 badges, done)
 - **2:01 SlateportCity**: Team Aqua grunts block Slateport Oceanic Museum doors and Route 110 (non-battling, they only speak); how do I get past them to reach Captain Stern and Mauville?
 
-### electric-average-0-p20b (3 badges, playing)
+### electric-average-0-p20b (5 badges, done)
 - **0:42 RustboroCity**: Next says 'There is trouble in RUSTBORO CITY, walk by ROXANNE's GYM before Dewford', but I can't find the trouble event; Dewford needs Surf/ field route I don't have.
 
 ### steel-average-0-p20 (5 badges, done)
