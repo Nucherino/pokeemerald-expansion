@@ -89,11 +89,10 @@ Redrawn by a script in `app/dev_scripts/`, so not used for any number below:
     colour. A header's key hint is a small A or B button picture before the word.
     `types/fire.png`, `interface/status_icons.png`, `fonts/keypad_icons.png`
 
-12. **States and counts have fixed signs.** A count is "×12". Nothing there is "-", "--", "---" or "NONE". An empty
-    slot is a sunken grey shape of the thing that goes there. Pages are a row of small dots, the current one white or
-    bright. An HP bar has two tones per colour (green, then yellow, then red) after an orange "HP" label. A chosen
-    thing changes its frame or colour and does not grow (by eye).
-    `frontier_pass/bg.png`, `battle_interface/ball_display.png`, `bag/menu.bin`
+12. **States and counts have fixed signs.** A count is "×" before the number, as "×12". Nothing there is "-", "--",
+    "---" or "NONE". An empty place still shows the shape of what goes there, hollow or flat. A chosen thing changes
+    its frame or colour and does not grow (by eye).
+    `app/src/strings.c`, `battle_interface/ball_display.png`, `frontier_pass/bg.png`
 
 ## Battle panels
 

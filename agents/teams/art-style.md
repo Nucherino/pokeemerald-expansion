@@ -228,7 +228,8 @@ the `_frlg` ones. Method and what was not measured: [tiles-and-maps.md](../work/
 - For a moving tile (Tiles 7): its frames (the PNG files in the tileset's `anim/` folder) and the lines of
   `app/src/tileset_anims.c` that give their order and speed. No drawing shows them move.
 - Tiles 1's two layers show on no drawing (both map tools paint them as one). For a square a person can walk behind,
-  a screenshot of the running game with a person behind it (the emulator tools, [`agents/mcp/`](../mcp/README.md)).
+  a screenshot of the running game with a person behind it (the emulator tools, [`agents/mcp/`](../mcp/README.md)). A
+  screenshot of a candidate needs a build that contains it; the orchestrator makes it.
   The reviewer does not judge the rule's counts of tiles, squares and layers.
 - No picture beside the candidate is the hack's: not `TotemDen`, `Route118` or `MirageTower_2F`, and on `Route110` not
   the Trial's guardian (the one object the hack added there).
@@ -430,13 +431,15 @@ up). "Emerald moves" are Emerald's own, Pound to Psycho Boost. Moves are named b
 The rules below describe the base game's screens (windows, menus, cards, badges, icons, battle panels). Which look a
 screen follows (the owner, Jan 2, 2027; [`docs/DESIGN.md`](../../docs/DESIGN.md), "Look"): a new screen is judged by
 these rules beside the base's screens; an addition to a screen the hack has redrawn matches that screen and is judged
-beside it. No redrawn screen is redone for this, and no screen mixes the two looks. Method and what was not measured:
-[screens.md](../work/ideas-1/style-rules/screens.md).
+beside it. No redrawn screen is redone for this, and no screen mixes the two looks. An addition keeps a redrawn screen's
+own layout (a row, panel, icon, window or further page of it); a screen with a layout of its own is a new screen,
+whatever menu leads to it. Method and what was not measured: [screens.md](../work/ideas-1/style-rules/screens.md).
 
 ### What you are given
 
 - Which the candidate is: a new screen, or an addition to a redrawn screen.
-- The candidate as the game would show it: 240x160 at 1x and at 3x, with the longest text that can appear.
+- The candidate as the game would show it: 240x160 at 1x and at 3x, with the longest text that can appear. A screenshot
+  of a candidate needs a build that contains it; the orchestrator makes it.
 - For a new screen: beside it one or two base screens of a like kind at the same zoom, taken in the running game from
   those still in Emerald's style (`docs/DESIGN.md`, "Look"): the naming screen (the emulator tools,
   [`agents/mcp/`](../mcp/README.md)), the PC box (`uv run tests/play/screens.py OUT box`), a PokéNav sub-screen or the
@@ -509,11 +512,11 @@ beside it. No redrawn screen is redone for this, and no screen mixes the two loo
   all 26 type files agree. A status is a smaller pill of three or four letters in its own colour. A header's key hint is
   a small button picture before the word. `app/graphics/types/fire.png`, `app/graphics/interface/status_icons.png`,
   `app/graphics/fonts/keypad_icons.png`.
-- **Screens 12. States and counts have fixed signs.** A count is "×12"; where there is nothing to show it is "-", "--",
-  "---" or "NONE". An empty slot is a sunken grey shape of what goes there. Pages are a row of small dots, the current
-  one white or bright. An HP bar has two tones per colour (green, then yellow, then red) after an orange "HP". A chosen
-  thing changes its frame or colour and does not grow (by eye). `app/graphics/frontier_pass/bg.png`,
-  `app/graphics/battle_interface/ball_display.png`, `app/graphics/bag/menu.bin`.
+- **Screens 12. States and counts have fixed signs.** A count is "×" before the number, as "×12"; where there is nothing
+  to show it is "-", "--", "---" or "NONE" (`app/src/strings.c`: `gText_xVar1`, `gText_OneDash`, `gText_TwoDashes`,
+  `gText_ThreeDashes`, `gText_None`). An empty place still shows the shape of what goes there, hollow or flat
+  (`app/graphics/battle_interface/ball_display.png`). A chosen thing changes its frame or colour and does not grow, by
+  eye (`app/graphics/frontier_pass/bg.png`: squares of one size with different frames, CANCEL in grey and in blue).
 - **Screens 13. Battle panels.** A health box is cream (255,255,222) with a dark olive edge (32,57,0), a tan inner band,
   clipped corners and a flat dark teal shape (82,106,90) on one side below: it and the triggers beside it are the one
   place with a cast shadow. Pop-ups and tabs are two flat bands or one pale grey key with dark letters.
