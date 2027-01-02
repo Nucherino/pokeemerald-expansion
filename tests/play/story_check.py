@@ -45,6 +45,7 @@ MENTOR_SPOT = (9, 5)
 SCENE_BADGES = (0, 1, 2, 5, 6, 8)  # sSceneBadges, src/monotype/mentor.c
 VAR_MONOTYPE_MENTOR, VAR_MONOTYPE_TRIALS, VAR_REPEL_STEP_COUNT, VAR_PETALBURG_GYM_STATE = 0x4091, 0x409B, 0x4021, 0x4085
 VAR_BIRCH_LAB_STATE = 0x4084
+VAR_MIRAGE_TOWER_STATE = 0x40CB
 VAR_DAYS = 0x4040  # the day the daily events last ran for
 VAR_ABNORMAL_WEATHER_LOCATION, VAR_WEATHER_INSTITUTE_STATE = 0x4037, 0x40B3  # the storm's place: 0 none, 1-8 land, 9-16 sea
 VAR_SHOULD_END_ABNORMAL_WEATHER, STORM_ROUTE_118_WEST = 0x4039, 8
@@ -71,6 +72,7 @@ WATER_GUN = int(re.search(r"MOVE_WATER_GUN = (\d+),", source("include/constants/
 SPLASH = int(re.search(r"MOVE_SPLASH = (\d+),", source("include/constants/moves.h")).group(1))
 TACKLE, TELEPORT, DRAGON_TAIL = (int(re.search(rf"MOVE_{name} = (\d+),", source("include/constants/moves.h")).group(1))
                                  for name in ("TACKLE", "TELEPORT", "DRAGON_TAIL"))
+CRACKED_FLOOR = re.findall(r"^\s+(MB_\w+)", source("include/constants/metatile_behaviors.h"), re.M).index("MB_CRACKED_FLOOR")
 MON_LEFT = (6, 10)  # B_OUTCOME_MON_FLED, B_OUTCOME_MON_TELEPORTED
 VAR_MONOTYPE_GYM_TIPS, VAR_MONOTYPE_BEATEN_BY_1 = 0x40A1, 0x40F7
 SUICIDE_MOVES = {int(n) for n in re.findall(r"MOVE_(?:SELF_DESTRUCT|EXPLOSION|MISTY_EXPLOSION|FINAL_GAMBIT|MIND_BLOWN|STEEL_BEAM) = (\d+),", source("include/constants/moves.h"))}
@@ -233,13 +235,17 @@ class MapData:
 
     def water(self, x: int, y: int) -> bool:
         """Whether the tile takes Surf (metatile behaviours MB_POND_WATER to MB_OCEAN_WATER)."""
+        return 16 <= self.behaviour(x, y) <= 21
+
+    def behaviour(self, x: int, y: int) -> int:
         metatile = struct.unpack_from("<H", self.blocks, 2 * (y * self.width + x))[0] & 0x3FF
-        return 16 <= self.behaviours[metatile >= 512][2 * (metatile % 512)] <= 21
+        return self.behaviours[metatile >= 512][2 * (metatile % 512)]
 
     def walkable(self, x: int, y: int) -> bool:
         if not (0 <= x < self.width and 0 <= y < self.height) or (x, y) in self.objects:
             return False
-        return (struct.unpack_from("<H", self.blocks, 2 * (y * self.width + x))[0] >> 10) & 3 == 0 and not self.water(x, y)
+        return ((struct.unpack_from("<H", self.blocks, 2 * (y * self.width + x))[0] >> 10) & 3 == 0 and not self.water(x, y)
+                and self.behaviour(x, y) != CRACKED_FLOOR)  # it gives way under anyone on foot
 
     def path(self, start: tuple[int, int], target: tuple[int, int]) -> tuple[list[str], str] | None:
         """Steps from start to a tile next to target, and the direction to face it from there."""
@@ -381,10 +387,11 @@ class Run:
         self.emu.command("wait 200")
         self.var(VAR_REPEL_STEP_COUNT, 250)  # no wild battles on the way
 
-    def walk_to(self, folder: str, target: tuple[int, int]) -> bool:
-        """Walk next to target and face it. Checks every step against the game's own position."""
+    def walk_to(self, folder: str, target: tuple[int, int], gone: tuple = ()) -> bool:
+        """Walk next to target and face it. Checks every step against the game's own position.
+        `gone`: the tiles of things of the map that are there no more (a smashed rock)."""
         area = MapData(folder)
-        area.objects.discard(self.position())
+        area.objects.difference_update({self.position(), *gone})
         for _ in range(60):
             here = self.position()
             found = area.path(here, target)
@@ -1874,6 +1881,47 @@ class Run:
         if label in NEXT_STEP:
             self.next_step(label)
 
+    def mirage_tower(self) -> None:
+        """MAP-001: the Mirage Tower stands in Route 111's desert, and is walked on foot: in at its door, over the
+        solid path of the second floor, past a rock on the third and one on the fourth, to the fossils."""
+        self.var(VAR_MIRAGE_TOWER_STATE, 0)  # it has not fallen
+        door = next((w["x"], w["y"]) for w in json.loads(source("data/maps/Route111/map.json"))["warp_events"]
+                    if w["dest_map"] == "MAP_MIRAGE_TOWER_1F")
+        self.warp("ROUTE111", (door[0], door[1] + 1))
+        self.shot("tower-desert")
+        self.press("UP", hold=16, release=10)
+        self.press("UP", hold=16, release=200)
+        # each floor: the rock in the way, and the way up
+        for floor, rock, up in (("1F", None, (15, 2)), ("2F", None, (18, 12)), ("3F", (3, 7), (2, 4)), ("4F", (6, 7), None)):
+            folder = f"MirageTower_{floor}"
+            if self.map() != MAPS[f"MIRAGE_TOWER_{floor}"]:
+                self.problems.append(f"mirage tower: not on {floor} but on map {self.map()} at {self.position()}")
+                return
+            self.shot(f"tower-{floor}")
+            if rock:
+                if not self.walk_to(folder, rock):
+                    return
+                for _ in range(4):  # the question, YES, who uses Rock Smash
+                    self.press("A", release=60)
+                self.finish_scene(f"mirage tower: the rock on {floor}")
+            if up:
+                if not self.walk_to(folder, up, gone=(rock,)):
+                    return
+                # The turn toward the ladder can be a step onto it already (the player looked that way): then no more.
+                x, y = self.position()
+                if (x, y) != up:
+                    step = {(0, -1): "UP", (0, 1): "DOWN", (-1, 0): "LEFT", (1, 0): "RIGHT"}[up[0] - x, up[1] - y]
+                    self.press(step, hold=16, release=10)
+                self.emu.command("wait 200")
+        fossil = next((o["x"], o["y"]) for o in json.loads(source("data/maps/MirageTower_4F/map.json"))["object_events"]
+                      if o["script"] == "MirageTower_4F_EventScript_RootFossil")
+        if self.walk_to("MirageTower_4F", fossil, gone=((6, 7),)):
+            self.shot("tower-fossils")
+            self.press("A", release=60)
+            if not self.emu.read(FIELD_LOCK, 1)[0]:
+                self.problems.append("mirage tower: the fossil does not answer")
+            self.finish_scene("mirage tower: the fossil, left alone")  # B answers NO
+
     def money(self) -> int:
         word = lambda block, at: struct.unpack("<I", self.emu.read(self.u32(block) + at, 4))[0]
         return word("gSaveBlock1Ptr", self.money_at) ^ word("gSaveBlock2Ptr", self.key_at)
@@ -2068,6 +2116,7 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
                 case.encounter(*encounter)
         if "x" in scenes:
             case.systems()
+            case.mirage_tower()
         if "l" in scenes:
             case.league_road()
         if "d" in scenes:
@@ -2102,7 +2151,7 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def arguments(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mqtsprxldbn", help="n: New Game+ (last), m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange), l: the road to the League (official, legendary spots, Maxie and Archie), r: rival and Wally, d: lost fights (the mentor, Rustboro again), b: boss lines")
+    parser.add_argument("--scenes", default="mqtsprxldbn", help="n: New Game+ (last), m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange, the Mirage Tower), l: the road to the League (official, legendary spots, Maxie and Archie), r: rival and Wally, d: lost fights (the mentor, Rustboro again), b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args(argv)
