@@ -3,7 +3,7 @@ id: BUG-025
 team: bugs
 owner_team: engineering
 title: Every count of Badges reads one list, in road order
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The engineering lead, campaign piece 1
 evidence: agents/work/ideas-1/campaign-piece-1.md, part 2 and CAMP-1; agents/work/ideas-1/reviews/story-1-v4-second-reading.md, "Wrong", 1
 depends_on: -
 paths: app/include/constants/flags.h, app/include/event_data.h, app/include/monotype.h, app/src/event_data.c, app/src/field_move.c, app/src/shop_criteria.c, app/src/menu.c, app/src/main_menu.c, app/src/trainer_card.c, app/src/tv.c, app/src/battle_script_commands.c, app/src/monotype/aura.c, app/src/monotype/mentor.c, app/src/monotype/monotype.c, app/src/monotype/quest_log.c, app/src/monotype/sim.c, app/src/monotype/trials.c, app/src/monotype/data/bosses.h, app/src/monotype/data/places.h, tests/unit/battle/capture.c, tests/unit/monotype/monotype_test.h, tests/unit/monotype/rules.c, tests/unit/monotype/exchange.c, tests/unit/monotype/mentor.c, tests/unit/monotype/quests.c, tests/unit/monotype/screens.c, tests/unit/monotype/shops.c, tests/unit/monotype/trials.c, tests/unit/monotype/wild.c, docs/ARCHITECTURE.md
-assignee: -
+assignee: senior-coder-7
 reviewer: -
 tests: make check -j4 TESTS="test/monotype/rules.c"; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -56,3 +56,5 @@ One table says which Badge is which. One function counts them, one finds the fir
 - 2027-01-01, the orchestrator: filed as proposed from campaign-piece-1-first-four.md.
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes build those tickets of campaign piece 1 that a player cannot see and that need no choice, art, map or words from you [the owner's own words, Jan 1, 2027, about 18:00 UTC; which tickets those are was taken from the corrected table of agents/work/ideas-1/campaign-piece-1.md]"
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-02, the orchestrator: assignee set to 'senior-coder-7' (it was '-').
+- 2027-01-02, the orchestrator: approved to implementing.
