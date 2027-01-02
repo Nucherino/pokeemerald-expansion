@@ -3,7 +3,7 @@ id: BUG-031
 team: bugs
 owner_team: engineering
 title: Places that hold one entry a Gym with no guard, to be closed before a ninth Badge: the mentor's advice bits, the boss rows, the simulator's count, the loss and revenge variables
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: qa-release
 evidence: QA's third look at 71477640: inside BUG-025's paths mentor.c:273 (a ninth collides), data/bosses.h:22 with monotype.c:635 and 760, sim.c:380 (< 8); outside: caps.c:12-19 and 89-96 (caps off), vars.h:273-280 with loss.c:139, revenge.c:75 (a ninth overwrites BEATEN_BY_OTHER), loss.c:445
 depends_on: BUG-025
 paths: app/src/monotype/data/bosses.h, app/src/monotype/monotype.c, app/src/monotype/sim.c, tests/evidence_check.py, tests/unit/monotype/rules.c, docs/ARCHITECTURE.md
-assignee: -
+assignee: senior-coder-11
 reviewer: -
 tests: -
 tokens: 0
@@ -58,3 +58,5 @@ A ninth Badge can be added without a table, a bit field or a variable silently r
 - 2027-01-02, bugs.analyst: Brought up to date against the session branch (which holds BUG-025, BUG-026, UI-034, TLS-313), before a builder is briefed. DONE by BUG-026, not to be built again: the mentor's advice bits (revenge.c:60-82, vars.h:108) and the loss and revenge variables (vars.h:111-121; revenge.c:24-30, 52-57; loss.c:139, 447). STILL OPEN as written: the boss rows (data/bosses.h:22 has no guard on the Gym rows; monotype.c:687, 812-822: without a ninth row Sidney is read as Gym 9); sim.c:380 compares with 8; sim.c:327-333 sets Badge flags by number over NUM_BADGES, so a ninth would be FLAG_VISITED_LITTLEROOT_TOWN; tests/evidence_check.py (today's tables suffice: an ALLOWED 'differs' line plus a PINNED id for sim.c; only if that fails, the smallest addition to the check with a test); rules.c's test; ARCHITECTURE.md:37-39 drops the exception. The level caps: the list of eight Badge flags is in app/src/caps.c (10-21, 87-98), a path this ticket does not hold (it names app/src/monotype/caps.c, which does not exist): that part goes to a ticket of its own. BUG-025's grep finds 3 lines today (sim.c:330, 332; flags_frlg.h:1337) and must find one (flags_frlg.h) afterwards. A builder's note: C cannot assert a value inside sMonotypeBosses at build time; the Gym rows need a count of their own. The brief for the builder is this line plus the ticket's text.
 - 2027-01-02, the orchestrator: paths set to 'app/src/monotype/data/bosses.h, app/src/monotype/monotype.c, app/src/monotype/sim.c, tests/evidence_check.py, tests/unit/monotype/rules.c, docs/ARCHITECTURE.md' (it was 'app/src/monotype/mentor.c, app/src/monotype/data/bosses.h, app/src/monotype/monotype.c, app/src/monotype/sim.c, app/src/monotype/caps.c, app/src/monotype/loss.c, app/src/monotype/revenge.c, app/include/constants/vars.h, tests/evidence_check.py, tests/unit/monotype/rules.c, docs/ARCHITECTURE.md').
 - 2027-01-02, orchestrator: From BAL-055's review (Jan 2): sim.c:173 and 181 treat any Leader below eight Badges as the next Gym; before Brandon is simulated this must follow the road. It is in this ticket's file and in its sense (the simulator reads the list); the builder says whether it fits the ticket's words or needs a ticket of its own.
+- 2027-01-02, the orchestrator: assignee set to 'senior-coder-11' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
