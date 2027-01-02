@@ -1,0 +1,5 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CHARMANDER:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: TORKOAL:3. Party: CHARMANDER:6.
+- [0:09, 0 badges, LittlerootTown_ProfessorBirchsLab] Fire monotype run. Got Pokedex, 5 Poke Balls, Exp Share from Birch/May. Beat rival May on Route 103 (she has Nacli). Team: Charmander L6. Plan: catch fire-type wilds (Growlithe on Route 103, Snubbull is FAIRY/FIRE), then Petalburg Gym (Norman) via Route 102. Ember is weak vs Rock/Fire/Water/Dragon; Torkoal (pure fire) resists Ember.
+- [0:11, 0 badges, Route103] (auto) Caught: GROWLITHE:4. Party: CHARMANDER:7 GROWLITHE:4.
+- [0:12, 0 badges, Route103] (auto) Caught: SNUBBULL:4. Party: CHARMANDER:7 GROWLITHE:4 SNUBBULL:4.
