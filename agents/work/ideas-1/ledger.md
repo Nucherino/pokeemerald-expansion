@@ -649,3 +649,19 @@ Keep it with the note"
   redrawn screen is redone for this, and no screen mixes the two looks.
 - The Porytiles result stays in the trial's paper, with the note on how the file was got. The rule itself is
   unchanged, and the builder's brief is made stricter (TLS-326).
+
+## Jan 2, 2027, about 05:45 UTC: the simulator's watched file and the evidence check's table
+
+Shown: the sixteenth landing's first candidate failed the check `evidence`, because BUG-025 had changed two lines of
+`app/src/monotype/sim.c`, a file whose bytes that check watches. The fix under way restores the file to `dev`'s
+bytes. "The simulator moves to the Badge list later, with the ticket that first needs a ninth Badge there, and that
+change will come to you for a yes, because it touches the evidence check's table." Also told: a ticket is being filed
+so that a ticket whose paths name a watched file is flagged when it is written.
+
+The owner's words, whole: "Give that ticket my approval to touch the evidence tables check"
+
+- Read as: the ticket that moves the simulator onto the Badge list (BUG-031) may change `app/src/monotype/sim.c` and
+  add the matching entry to the table of `tests/evidence_check.py`, so that the check accepts that one intended
+  change and goes on watching the file. The owner was told this reading and asked to say if another ticket was
+  meant.
+- The landing under way keeps the simple fix (BUG-032: the file as `dev` holds it).
