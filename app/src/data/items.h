@@ -4611,10 +4611,11 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Strawberry Sweet"),
         .price = 500 * TREASURE_FACTOR,
+        // Not the base's text: nothing else in the game says how Milcery evolves, and the clerk sells this one (TXT-055).
         .description = COMPOUND_STRING(
-            "Strawberry-shaped\n"
-            "sweet. When held by\n"
-            "Milcery, it's happy."),
+            "Let Milcery hold\n"
+            "it and spin around,\n"
+            "not in the morning."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
