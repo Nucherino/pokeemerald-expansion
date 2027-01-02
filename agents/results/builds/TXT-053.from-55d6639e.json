@@ -1,0 +1,58 @@
+{
+ "ticket": "TXT-053",
+ "slot": 2,
+ "from": "55d6639e78fa332759f72dd61d5ea3234fd9cff4",
+ "commit": "2c43b5a52b294b89726d9c809b3da6346e096d4a",
+ "summary": "Juan's obedience box is gone and 'also' is gone from the box after it; with that, no Gym's Badge text says 'obey' or 'obedience'. monotype_boss_text.py now holds Norman's text as the map's file does.\nJUAN, old beside new (' / ' is a line break, '||' the next box):\n  old: [1] Having the RAIN BADGE shall assure you / the full obedience of all your POK\u00e9MON / to your every command.  ||  [2] The RAIN BADGE also allows the use / of the HM move WATERFALL to scale / walls of cascading water.  ||  [3] And, so that you never forget the / battle we shared, take this\u2026\n  new: [1] The RAIN BADGE allows the use / of the HM move WATERFALL to scale / walls of cascading water.  ||  [2] And, so that you never forget the / battle we shared, take this\u2026\nGYM TEXTS THE SCRIPT WRITES (SCENES): FortreeCity_Gym WinonaPreRematch, SootopolisCity_Gym_1F JuanLeagueAsks, PetalburgCity_Gym ExplainBalanceBadgeTakeThis. Only the last is a Badge text. Juan's Badge text is written by hand in the map's file, not by the script. On the start commit a run of the script changed one file only, PetalburgCity_Gym/scripts.inc (Norman's old line came back).\nAFTER a run of the script on the last commit, `git status --short` printed nothing.\nboss_text.h is in the ticket's paths and did not need a change.",
+ "checks": [
+  {
+   "command": "python3 app/dev_scripts/monotype_boss_text.py (scratch worktree of the start commit, before the change), then git status --short",
+   "exit_code": 0,
+   "result": "M app/data/maps/PetalburgCity_Gym/scripts.inc (the fault, seen)"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_boss_text.py (last commit), then git status --short",
+   "exit_code": 0,
+   "result": "nothing printed"
+  },
+  {
+   "command": "make -j4 (last commit)",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\" (last commit)",
+   "exit_code": 0,
+   "result": "Tests PASSED: 188, TOTAL: 188"
+  },
+  {
+   "command": "uv run tests/play/smoke.py -j 4 (last commit)",
+   "exit_code": 0,
+   "result": "55/55 passed"
+  },
+  {
+   "command": "a scratch script on story_check.py's Run: as FIRE, beat Juan and screenshot every box after the win (last commit)",
+   "exit_code": 0,
+   "result": "problems: [] ; looked at: the two WATERFALL screens whole and inside their frame, 'received the RAIN BADGE' before them and 'so that you never forget' after"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "2c43b5a52b294b89726d9c809b3da6346e096d4a",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "A townsperson in Rustboro City (RustboroCity_Text_TradePokemonGrowFast) still says a Pok\u00e9mon may not obey without certain Badges. Not a Gym's or a Badge-giving text, so not this ticket's; whether 'all gyms' should reach it is the orchestrator's or the owner's call.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's Log has no builder line, its status is still implementing and its tokens 0: the orchestrator's to write, from this report.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No test added: tests/ is outside the ticket's paths and no test reads these strings; the script run and the pictures are the proof. The full make check and the full story check were not run. Norman's Badge scene was not played (his map file is unchanged). The other dev_scripts generators were not run. The pictures are not on the branch; no separate inspector. The emulator started in the builder's checkout without TMPDIR; in the reviewer's scratch worktree it did not ('harness.lua never answered') and ran with TMPDIR set to a folder elsewhere, which the reviewer removed.",
+ "minutes": 17
+}

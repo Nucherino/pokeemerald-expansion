@@ -673,7 +673,7 @@ SCENES = {
   "ArchieSorry": "ARCHIE: Don't look at me like that, kid. I know.|I wanted to give the sea's POKéMON a bigger home. I nearly took everyone else's to do it.|TEAM AQUA is done with all that. We'll find another way to help the sea. A slower one.|…Thanks. For stopping us.",
  },
  "PetalburgCity_Gym": {
-  "ExplainBalanceBadgeTakeThis": "DAD: With that BADGE, the DEFENSE of all your POKéMON will increase.|It also lets your POKéMON carry you over water. The BADGE is all they need: they don't have to learn SURF.|This is my gift to you. {PLAYER}, I'm sure you can use it correctly.",
+  "ExplainBalanceBadgeTakeThis": "DAD: That BADGE lets your POKéMON carry you over water. The BADGE is all they need: they don't have to learn SURF.|This is my gift to you. {PLAYER}, I'm sure you can use it correctly.",
  },
  "RustboroCity_CuttersHouse": {
   "ExplainCut": "That HIDDEN MACHINE, or HM for short, is CUT.|An HM move is one that POKéMON can use outside of battle.|Once you have the STONE BADGE, any of your POKéMON can chop down thin trees. It doesn't even have to learn CUT.|Teach it only if you want the move in battle.",
