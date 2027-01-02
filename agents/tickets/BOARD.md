@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (17)
+## Review (18)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -22,15 +22,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-307](open/TLS-307-builders-work-on-cloud-machines-of-their.md) | tools | engineering | Builders work on cloud machines of their own, five at once from the pool the check machines use | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-1 | tools.reviewer-2 |
 | [TLS-319](open/TLS-319-the-seat-probe-passes-a-seat-that-has-no.md) | tools | engineering | The seat probe passes a seat that has no tool search, and says so | normal | 1 | small | **yes** 2027-01-01 | coder-47 | tools.reviewer-28 |
+| [TLS-325](open/TLS-325-the-ticket-tool-records-a-yes-on-a-ticke.md) | tools | engineering | The ticket tool records a yes on a ticket it then cannot move, change or take the yes from | normal | 1 | small |  | coder-66 | tools.reviewer-32 |
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 
-## Implementing (4)
+## Implementing (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-047](open/BAL-047-milcery-a-fairy-exchange-pick-cannot-evo.md) | balance | balance | Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had | normal | 1 | small | **yes** 2027-01-01 | coder-64 |  |
 | [TLS-322](open/TLS-322-the-smoke-test-counts-a-first-battle-tha.md) | tools | engineering | The smoke test counts a first battle that the wild Pokémon flees as a fault | normal | 1 | small | **yes** 2027-01-02 | coder-65 |  |
-| [TLS-325](open/TLS-325-the-ticket-tool-records-a-yes-on-a-ticke.md) | tools | engineering | The ticket tool records a yes on a ticket it then cannot move, change or take the yes from | normal | 1 | small |  | coder-66 |  |
 | [TLS-326](open/TLS-326-the-builder-s-brief-says-that-a-refusal.md) | tools | engineering | The builder's brief says that a refusal covers every address of the host's repository, and that a site's robots file is read before any of its pages | normal | 1 | small |  | coder-67 |  |
 
 ## Approved (41)

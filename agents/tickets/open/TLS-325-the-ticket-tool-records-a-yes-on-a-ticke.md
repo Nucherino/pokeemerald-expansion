@@ -3,7 +3,7 @@ id: TLS-325
 team: tools
 owner_team: engineering
 title: The ticket tool records a yes on a ticket it then cannot move, change or take the yes from
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: TLS-323: 'yes' was accepted while the ticket was analyzed with nothing
 depends_on: -
 paths: agents/tickets/ticket.py, agents/tickets/README.md, agents/orchestrator/tests/test_tickets.py
 assignee: coder-66
-reviewer: -
+reviewer: tools.reviewer-32
 tests: python3 -m unittest agents.orchestrator.tests.test_tickets; python3 agents/tickets/ticket.py check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -49,3 +49,7 @@ A test in agents/orchestrator/tests/test_tickets.py plays TLS-323's steps (new, 
 - 2027-01-02, the orchestrator: assignee set to 'coder-66' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
 - 2027-01-02, coder-66: Built in a worktree of its own (15ce9df6, cherry-picked). 'yes' is refused unless the ticket is proposed or later with all four sections; the line says what to write and to move first. Tests: 95 pass; six new ones fail on the old tool. Existing tests that recorded a yes at 'discovered' got their sections or the move first. ticket check 633 tickets, 0 faults; docs check, reference check, test_reference 48, test_workflows 28 pass. Noted: real yeses were taken at 'discovered' before (BAL-047, BAL-051) and one with an empty section (TLS-320); such a yes is refused from now on. Not edited, outside the paths: how-to pages 03 and 14 do not mention the order.
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-32' (it was '-').
+- 2027-01-02, tools.reviewer-32: verdict accept for commit 31228239f14b25168ecc40b1e23370d70bf72c48: Accept, no must-fix. TLS-323's steps are refused at 'yes', and section and move then work; yes is refused at discovered, analyzed and proposed with an empty section, accepted at proposed and later; no state was found that a ticket cannot leave; approved still asks a needs_owner ticket for its yes; no changed test lost an assertion; 95 tests pass and the new ones fail on the old tool; check 0 faults. Notes: two how-to pages (03, 14) show an order that is now refused; real tickets with an earlier yes stay valid.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.

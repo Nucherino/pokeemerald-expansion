@@ -98,8 +98,9 @@ python3 agents/tickets/ticket.py move ID blocked --why TEXT
 ```
 
 6. After the owner has answered yes, **the orchestrator** records the day and the owner's own words, then moves
-   the ticket back to the state it was in (its `resume` field). Never before the answer. `yes` is refused on a
-   ticket with nothing under "Accepted when" ([move a ticket](03-move-a-ticket.md), "If it fails"). Set the
+   the ticket back to the state it was in (its `resume` field). Never before the answer. `yes` is taken only on a
+   ticket that is `proposed` or later with all four sections written ([move a ticket](03-move-a-ticket.md), "If
+   it fails"). Set the
    ticket's `paths` and `tests` before `yes` (`ticket.py set`, which writes): under the recorded yes `tests`
    cannot be changed and `paths` only loses entries.
 

@@ -44,8 +44,10 @@ empty.
 ```sh
 python3 agents/tickets/ticket.py move <ID> analyzed
 python3 agents/tickets/ticket.py section <ID> What "<what is wrong>"                # `proposed` needs it; if empty
-python3 agents/tickets/ticket.py move <ID> proposed
+python3 agents/tickets/ticket.py section <ID> "Expected outcome" "<what is true afterwards>"   # `yes` needs all four; if empty
+python3 agents/tickets/ticket.py section <ID> "Proposed change" "<what is changed, and where>" # if empty
 python3 agents/tickets/ticket.py section <ID> "Accepted when" "<what must be true>" # `approved` needs it; if empty
+python3 agents/tickets/ticket.py move <ID> proposed                                 # `yes` is taken from here on
 python3 agents/tickets/ticket.py set <ID> paths "<path>, <path>"                    # what the builder may change
 python3 agents/tickets/ticket.py set <ID> tests "<the checks the change needs>"
 python3 agents/tickets/ticket.py yes <ID> <DATE> "<the owner's own words>"       # only if needs_owner is yes
@@ -117,6 +119,9 @@ For QA's `ready` at `complete`: the class `ClosingAsksForQa`.
 - ``refused: <ID> has nothing under 'Accepted when', which cannot be written under a recorded yes: add it first
   (`section <ID> "Accepted when" "..."`), then record the yes`` (from `yes`)
   Write the section, then record the yes. `section` is taken only before `approved`.
+- ``refused: <ID> is <state>: a yes is recorded on a ticket that is `proposed` or later. First write what is empty
+  of What, Expected outcome, Proposed change, Accepted when ..., then `move <ID> proposed`, then record the yes``
+  (from `yes`) Do that, in that order: a yes on an earlier state would lock a ticket that cannot go on.
 - `refused: <ID> has nothing under 'Accepted when' and is <state>: the section is written only before a ticket is approved, so this ticket takes no yes as it is; put the work into a new ticket` (from `yes`)
   Only a ticket from the old form can say this. Open the new ticket ([guide 02](02-create-a-ticket.md)).
 - ``refused: <ID> needs the owner's yes, and none is recorded (`yes <ID> DATE "WORDS"`)``
