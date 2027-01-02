@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (29)
+## Review (30)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -10,6 +10,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-039](open/BAL-039-thirteen-decided-additions-for-fighting.md) | balance | balance | Thirteen decided additions for Fighting, Steel, Ice, Dark and Fairy | high | 1 | hard | **yes** 2026-12-31 | senior-coder-3 | balance.reviewer-27 |
 | [BAL-040](open/BAL-040-dragon-variety-dondozo-ekans-clauncher-a.md) | balance | balance | Dragon variety: Dondozo, Ekans, Clauncher and Tynamo | high | 1 | normal | **yes** 2027-01-01 | coder-13 | balance.reviewer-21 |
 | [BAL-041](open/BAL-041-ice-variety-six-water-lines-take-ice-as.md) | balance | balance | Ice variety: six Water lines take Ice as a second type | high | 1 | normal | **yes** 2027-01-01 | coder-14 | balance.reviewer-22 |
+| [TLS-316](open/TLS-316-a-style-reviewer-on-opus-sends-a-picture.md) | tools | engineering | A style reviewer on Opus sends a picture back before the owner sees it | high | 1 | normal | **yes** 2027-01-01 | coder-59 | tools.reviewer-28 |
 | [BAL-042](open/BAL-042-poison-variety-shelmet-and-tangela-as-se.md) | balance | balance | Poison variety: Shelmet and Tangela as second Poison types | normal | 1 | normal | **yes** 2027-01-01 | coder-37 | balance.reviewer-27 |
 | [BAL-043](open/BAL-043-bug-variety-fomantis-and-zangoose-as-sec.md) | balance | balance | Bug variety: Fomantis and Zangoose as second Bug types | normal | 1 | normal | **yes** 2027-01-01 | coder-17 | balance.reviewer-23 |
 | [BAL-044](open/BAL-044-steel-variety-sandshrew-mudbray-falinks.md) | balance | balance | Steel variety: Sandshrew, Mudbray, Falinks and Phanpy as second Steel types | normal | 1 | normal | **yes** 2027-01-01 | coder-39 | balance.reviewer-29 |
@@ -36,11 +37,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-053](open/TXT-053-juan-s-badge-line-still-speaks-of-obedie.md) | text | player-experience | Juan's Badge line still speaks of obedience, and the boss text script would write Norman's old line back | normal | 1 | small |  | coder-57 | text.reviewer-17 |
 | [TXT-054](open/TXT-054-winona-says-one-true-sentence-about-her.md) | text | player-experience | Winona says one true sentence about her Badge | normal | 1 | small | **yes** 2027-01-02 | coder-58 | text.reviewer-18 |
 
-## Implementing (2)
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-316](open/TLS-316-a-style-reviewer-on-opus-sends-a-picture.md) | tools | engineering | A style reviewer on Opus sends a picture back before the owner sees it | high | 1 | normal | **yes** 2027-01-01 | coder-59 |  |
 | [TLS-317](open/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  | coder-60 |  |
 
 ## Approved (37)

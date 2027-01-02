@@ -3,7 +3,7 @@ id: TLS-316
 team: tools
 owner_team: engineering
 title: A style reviewer on Opus sends a picture back before the owner sees it
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/ledger.md, "Jan 1, 2027, 18:30 UTC: the Art team's
 depends_on: TLS-315
 paths: agents/config/models.yaml, agents/teams/README.md, agents/teams/art-style.md, agents/teams/sprites.md, agents/teams/animation.md, agents/teams/maps.md, agents/teams/ui.md, agents/orchestrator/tests/test_seat_probe.py, agents/orchestrator/tests/test_check_config.py, docs/ops/reference/seats-and-models.md, docs/ops/reference/teams.md
 assignee: coder-59
-reviewer: -
+reviewer: tools.reviewer-28
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest agents/orchestrator/tests/test_check_config.py agents/orchestrator/tests/test_seat_probe.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -73,3 +73,8 @@ Not covered yet: tiles and maps, a move's animation and screens. The page says s
 - 2027-01-01, the orchestrator: assignee set to 'coder-43' (it was '-').
 - 2027-01-02, the orchestrator: assignee set to 'coder-59' (it was 'coder-43').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-28' (it was '-').
+- 2027-01-02, coder-59: Built on a builder machine (slot 1) in 10 minutes: the seat art.style-reviewer (Opus, medium) in models.yaml, served by the inspector's role file, which is unchanged; the page agents/teams/art-style.md with the brief, the ten rules, three rounds and what is not covered; one step in 'A round' and in 'A proposal round' with no step number moved; one line in each Art brief; the generated seats page. check_config.py 0 faults on each line, 170 tests pass, reference.py 0 differ, docs check clean; a tried fault (another model in the guide's table) is named. No style reviewer was started: the brief is untried. Note: rule 3's 'a quarter to a third of the frame' against the measured 20 to 36 in 100. Report: agents/results/builds/TLS-316.from-12433f12.json.
+- 2027-01-02, tools.reviewer-28: verdict accept for commit 41c58529b5c60650012a29485c179500ba218637: Accept after one fix round (the briefs had ordered the style kit for tiles, maps, screens and animations, which it cannot take). Open: the rules are for people and 'Not covered yet' does not name Pokémon pictures; the brief does not say whether the reviewer may open the pictures the rules name; a fault line asks for a rule's number that maps and screens do not have; docs/NEXT_SESSION.md does not name the new seat.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
