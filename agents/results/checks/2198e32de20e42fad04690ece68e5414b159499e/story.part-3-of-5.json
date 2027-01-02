@@ -1,0 +1,56 @@
+{
+ "check": "story",
+ "commit": "2198e32de20e42fad04690ece68e5414b159499e",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/story_check.py",
+  "-j",
+  "4",
+  "DRAGON",
+  "FLYING",
+  "NORMAL",
+  "WATER"
+ ],
+ "kind": "story-check",
+ "exit_code": 0,
+ "started": "2027-01-02T10:59:10Z",
+ "ended": "2027-01-02T11:16:00Z",
+ "seconds": 1009.8,
+ "tree_clean": true,
+ "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3",
+ "judged_on": [
+  "4/4 types clean in 1007s; sheets in tests/play/results/story/"
+ ],
+ "last_lines": [
+  "warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.",
+  "Downloading pillow (7.3MiB)",
+  " Downloaded pillow",
+  "Installed 29 packages in 9ms",
+  "NORMAL credits: 168s to THE END watched, 5.7s with START",
+  "FLYING credits: 168s to THE END watched, 5.7s with START",
+  "WATER credits: 168s to THE END watched, 5.7s with START",
+  "DRAGON credits: 168s to THE END watched, 5.7s with START",
+  "DRAGON played, 1007s: ['party: RAYQUAZA Lv95 HP 345/345 DRAGON/FLYING; FRAXURE Lv52 HP 139/139 DRAGON; DRAGALGE Lv60 HP 173/173 POISON/DRAGON; GARCHOMP Lv58 HP 217/217 DRAGON/GROUND; DRAGAPULT Lv58 HP 194/194 DRAGON/GHOST; (egg) JANGMO_O']",
+  "FLYING played, 1007s: ['party: LUGIA Lv95 HP 346/346 PSYCHIC/FLYING; STARAVIA Lv56 HP 133/133 NORMAL/FLYING; SKARMORY Lv58 HP 167/167 STEEL/FLYING; PIDGEOT Lv59 HP 191/191 NORMAL/FLYING; TOGEKISS Lv62 HP 202/202 FAIRY/FLYING; (egg) ARCHEN']",
+  "NORMAL played, 1007s: ['party: ARCEUS_NORMAL Lv95 HP 377/377 NORMAL; URSARING Lv55 HP 181/181 NORMAL; FURFROU_NATURAL Lv60 HP 185/185 NORMAL; KANGASKHAN Lv60 HP 221/221 NORMAL; FARIGIRAF Lv60 HP 239/239 NORMAL/PSYCHIC; (egg) TAUROS']",
+  "WATER played, 1007s: ['party: PALKIA Lv95 HP 315/315 WATER/DRAGON; MARSHTOMP Lv56 HP 165/165 WATER/GROUND; AZUMARILL Lv62 HP 233/233 WATER/FAIRY; BARBARACLE Lv60 HP 181/181 ROCK/WATER; GRENINJA Lv60 HP 181/181 WATER/DARK; (egg) TIRTOUGA']",
+  "DRAGON    ok   party: RAYQUAZA Lv95 HP 345/345 DRAGON/FLYING; FRAXURE Lv52 HP 139/139 DRAGON; DRAGALGE Lv60 HP 173/173 POISON/DRAGON; GARCHOMP Lv58 HP 217/217 DRAGON/GROUND; DRAGAPULT Lv58 HP 194/194 DRAGON/GHOST; (egg) JANGMO_O",
+  "FLYING    ok   party: LUGIA Lv95 HP 346/346 PSYCHIC/FLYING; STARAVIA Lv56 HP 133/133 NORMAL/FLYING; SKARMORY Lv58 HP 167/167 STEEL/FLYING; PIDGEOT Lv59 HP 191/191 NORMAL/FLYING; TOGEKISS Lv62 HP 202/202 FAIRY/FLYING; (egg) ARCHEN",
+  "NORMAL    ok   party: ARCEUS_NORMAL Lv95 HP 377/377 NORMAL; URSARING Lv55 HP 181/181 NORMAL; FURFROU_NATURAL Lv60 HP 185/185 NORMAL; KANGASKHAN Lv60 HP 221/221 NORMAL; FARIGIRAF Lv60 HP 239/239 NORMAL/PSYCHIC; (egg) TAUROS",
+  "WATER     ok   party: PALKIA Lv95 HP 315/315 WATER/DRAGON; MARSHTOMP Lv56 HP 165/165 WATER/GROUND; AZUMARILL Lv62 HP 233/233 WATER/FAIRY; BARBARACLE Lv60 HP 181/181 ROCK/WATER; GRENINJA Lv60 HP 181/181 WATER/DARK; (egg) TIRTOUGA",
+  "4/4 types clean in 1007s; sheets in tests/play/results/story/"
+ ],
+ "part": {
+  "k": 3,
+  "n": 5,
+  "words": [
+   "DRAGON",
+   "FLYING",
+   "NORMAL",
+   "WATER"
+  ]
+ }
+}
