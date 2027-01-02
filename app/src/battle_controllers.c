@@ -22,6 +22,7 @@
 #include "party_menu.h"
 #include "pokemon_animation.h"
 #include "recorded_battle.h"
+#include "script_pokemon_util.h"
 #include "string_util.h"
 #include "sound.h"
 #include "task.h"
@@ -165,7 +166,8 @@ void SetUpBattleVarsAndBirchZigzagoon(void)
     BattleAI_SetupFlags();
 
     if (!IS_FRLG && HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
-        CreateWildMon(GetMonotypeFirstBattleMon(), 2);
+        // Monotype: not CreateWildMon, which raises the level to the team's: Birch's first battle stays Lv 2 (BUG-030).
+        CreateScriptedWildMon(GetMonotypeFirstBattleMon(), 2, ITEM_NONE);
 }
 
 void InitBattleControllers(void)

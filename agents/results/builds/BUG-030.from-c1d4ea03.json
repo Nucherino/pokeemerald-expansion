@@ -1,0 +1,58 @@
+{
+ "ticket": "BUG-030",
+ "slot": 5,
+ "from": "c1d4ea037f0ceac2bbf2aac364d6b4d49d3ff8c2",
+ "commit": "9862a0ce7355cd820cfa4d4425e6ec99a41cd7f8",
+ "summary": "The first battle's wild Pokemon is Lv 2 again: app/src/battle_controllers.c creates it with CreateScriptedWildMon, which the wild level rule does not raise, instead of CreateWildMon. New test tests/unit/monotype/first_battle.c (every type; the next ordinary wild one is still raised to Lv 3); one sentence in docs/DESIGN.md. The rule itself is unchanged.\nOther scripted or story encounters that go through the rule and changed level with BAL-051 at no Badge: none.\n- Through the rule: grass, cave, surf, rock and fishing wild ones, Feebas, DexNav and mass outbreaks (ordinary wild ones, meant to change); the totem den (CreateMonotypePoolMon), closed under 3 Badges, so unchanged at no Badge; the mentor's naming of a wild form (GetMonotypeWildForm), which starts no battle.\n- Not through the rule: setwildbattle (Voltorb, Electrode, Kecleon, Sudowoodo), seteventmon, the Sky Pillar legendary, the six spots, the trials, the practice battle, exchange gifts, berry pests, and Wally's catching lesson (CreateMaleMon, Lv 5).\nWhy not a check of the first battle's flag inside CreateWildMon: the flag stays set until the next battle, so the next wild one would have been left out of the rule too. This list comes from reading the callers, not from playing them.",
+ "checks": [
+  {
+   "command": "make check -j4 TESTS=\"Monotype: the first battle\" (the new test before the fix, to see it fail)",
+   "exit_code": 2,
+   "result": "expected failure: first_battle.c:26: EXPECT_EQ(3, 2) failed"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 187, TOTAL: 187"
+  },
+  {
+   "command": "uv run tests/play/smoke.py -j 4 (first full run)",
+   "exit_code": 0,
+   "result": "55/55 passed in 45s"
+  },
+  {
+   "command": "uv run tests/play/smoke.py -j 4 (second full run)",
+   "exit_code": 0,
+   "result": "55/55 passed in 44s"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "9862a0ce7355cd820cfa4d4425e6ec99a41cd7f8",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "The list of other encounters the ticket asks for was in neither the ticket's Log nor the commit message; it is in this report's summary. The reviewer read the callers too and found no other story encounter that needs the change.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "CreateScriptedWildMon differs from CreateWildMon beyond the level: no Pokeblock feeder nature check (which draws one random number even outside the Safari Zone) and the static-encounter origin for Synchronize and Cute Charm. With today's config nature and gender are spread the same; only the random sequence in the first battle shifts.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The test is in tests/unit/monotype/first_battle.c as the ticket's Log says, while 'Accepted when' still says wild.c. app/src/wild_encounter.c was allowed and not needed.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The whole of make check and the story check were not run (the ticket's tests line names neither); only the Monotype tests and the smoke test. QA's smoke failures were not reproduced on the start commit. No FireRed/LeafGreen build.",
+ "minutes": 17
+}

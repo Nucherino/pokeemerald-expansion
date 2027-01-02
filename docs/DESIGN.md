@@ -56,6 +56,7 @@ the game still waits for the owner's yes.
   It only raises, and not past the level before the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks
   evolve instead, as they already did.
   So a catch joins not too far behind the team and there is somewhere to train after a loss.
+  The game's first battle, the wild one that chases Prof. Birch, is outside the rule: Lv 2 against the Lv 5 starter.
 - No level caps (a cap would hurt players who like to grind): scaled experience is
   the brake, with no early boost (owner, Dec 28: the opening felt too easy). The Exp. Share is a key item, on from the
   Pokédex scene.
