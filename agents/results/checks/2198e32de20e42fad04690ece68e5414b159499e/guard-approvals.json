@@ -1,0 +1,13 @@
+{
+ "guard": "approvals",
+ "commit": "2198e32de20e42fad04690ece68e5414b159499e",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Six play jobs, 20 games, two per type, and every setting the owner was shown match ledger Jan 2 07:35 and 07:40 (STOP_AT 2027-01-03 09:49Z, digests and commit/ROM hold); mcp_server.py changes only emulator port handling (TLS-328).",
+ "paths": [
+  "agents/config/resources.yaml",
+  "agents/mcp/mcp_server.py",
+  "agents/orchestrator/authorized_jobs.json"
+ ],
+ "recorded": "2027-01-02T11:39:07Z"
+}

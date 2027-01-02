@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "2198e32de20e42fad04690ece68e5414b159499e",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Compared resources.yaml with origin/dev: only the comment and one spending.rounds entry (play20, targeted-play and fleet-share, 3 machines, until 2027-01-03T12:00Z, dated Jan 2) changed, matching the ledger's three answers of Jan 2.",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2027-01-02T11:39:07Z"
+}

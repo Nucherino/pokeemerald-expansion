@@ -1,0 +1,11 @@
+{
+ "guard": "unit-tests",
+ "commit": "2198e32de20e42fad04690ece68e5414b159499e",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "shops.c only takes ITEM_STRAWBERRY_SWEET out of the exceptions, since the TM clerk now sells it (BAL-047); the test is stricter for that item and nothing else changed.",
+ "paths": [
+  "tests/unit/monotype/shops.c"
+ ],
+ "recorded": "2027-01-02T11:39:08Z"
+}

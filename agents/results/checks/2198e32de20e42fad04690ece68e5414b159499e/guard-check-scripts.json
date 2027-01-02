@@ -1,0 +1,14 @@
+{
+ "guard": "check-scripts",
+ "commit": "2198e32de20e42fad04690ece68e5414b159499e",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "ticket.py only refuses more and check_server.py only adds cases; smoke.py newly passes only outcome 6 at floor HP 20% or less (owner's words, ledger Jan 2 06:25); tools_check.py swaps the empty-list pin for the six-job pin (TLS-331, owner's yes).",
+ "paths": [
+  "agents/tickets/ticket.py",
+  "tests/play/check_server.py",
+  "tests/play/smoke.py",
+  "tests/tools_check.py"
+ ],
+ "recorded": "2027-01-02T11:39:07Z"
+}

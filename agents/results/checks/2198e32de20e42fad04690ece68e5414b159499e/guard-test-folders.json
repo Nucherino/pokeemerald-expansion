@@ -1,0 +1,15 @@
+{
+ "guard": "test-folders",
+ "commit": "2198e32de20e42fad04690ece68e5414b159499e",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Compared the five files: no test or assertion removed or weakened; dates and fixtures moved for the recorded round, the no-round pin became an exact round pin, and cases were added; locks, scheduler, build_parts and tickets pass when rerun.",
+ "paths": [
+  "agents/orchestrator/tests/test_build_parts.py",
+  "agents/orchestrator/tests/test_locks.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_sim_jobs.py",
+  "agents/orchestrator/tests/test_tickets.py"
+ ],
+ "recorded": "2027-01-02T11:39:07Z"
+}
