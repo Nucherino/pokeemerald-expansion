@@ -11,10 +11,12 @@ would have saved it, and prints what it compared. It never writes over a file.
 
 Where the layouts come from. A build holds no list of the save's members, so the project's compiler is asked: it
 compiles the save's structs and the flags' numbers from the headers beside the .elf (its folder's include/), and the
-debug information it writes names every member with its place. What the .elf itself holds must say the same, or the
-headers are not those it was built from and the file is refused: sSaveSlotLayout (the size of each sector's part),
-gBadgeFlags (the Badges' numbers), gMonotypeHarnessInfo (where the variables, the flags, the Pokédex, the bag and four
-more lie). Needs arm-none-eabi-gcc and readelf, as `make` does; no emulator, no ROM.
+debug information it writes names every member with its place. These headers must be the ones the .elf was built from:
+that is for you to see to, and only partly checked. The .elf confirms the size of each sector's part (sSaveSlotLayout),
+the Badges' flag numbers (gBadgeFlags) and eight places (gMonotypeHarnessInfo: SaveBlock1's money, bag, flags, vars and
+dexCaught, SaveBlock2's encryptionKey and playTimeHours, PokemonStorage's boxes); where one differs, the build is refused.
+Headers changed after the build in another way, such as two members of one size swapped, are not noticed. Needs
+arm-none-eabi-gcc and readelf, as `make` does; no emulator, no ROM.
 
 What is carried. Only a raised trainer limit: where another member is gone, new or of another size, or a flag, a
 variable or a trainer has another number for another reason, it stops and names it. A number of a flag that is saved as
@@ -403,7 +405,11 @@ def main(args: list[str]) -> int:
             if not report(str(target), before, after, old, new):
                 raise Refused("not written")
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(after)
+            with open(target, "xb") as file:  # only a new name: a link that leads nowhere is not seen by exists()
+                file.write(after)
+        except FileExistsError:
+            print(f"{path}: refused: {target} is there already; nothing is written over", file=sys.stderr)
+            bad = 1
         except (Refused, OSError) as why:
             print(f"{path}: refused: {why}", file=sys.stderr)
             bad = 1

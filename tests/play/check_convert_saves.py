@@ -150,6 +150,10 @@ def check_made_up() -> None:
         assert [p.name for p in (folder / "out").iterdir()] == ["game.sav"] and (folder / "out/game.sav").read_bytes() == new
         code, out = run(*builds, folder, folder / "game.sav")
         assert code == 1 and "nothing is written over" in out and (folder / "game.sav").read_bytes() == old, out
+        (folder / "links").mkdir()
+        (folder / "links/game.sav").symlink_to(folder / "elsewhere.sav")  # a link that leads nowhere is a name in use too
+        code, out = run(*builds, folder / "links", folder / "game.sav")
+        assert code == 1 and "nothing is written over" in out and not (folder / "elsewhere.sav").exists(), out
         assert run(*builds, "--check", folder / "game.sav", folder / "out/game.sav")[0] == 0
         (folder / "wrong.sav").write_bytes(resigned(lambda file: file.__setitem__(80 + 20, 0)))
         code, out = run(*builds, "--check", folder / "game.sav", folder / "wrong.sav")

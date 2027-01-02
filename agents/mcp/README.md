@@ -17,6 +17,9 @@ everything the game saves after the flags. The new game then misreads the files 
 `check_play.py` fails, and the simulator would measure a game that is not the game. So:
 
 1. Before the change is built, keep the old build's layout: `python3 agents/mcp/convert_saves.py --layout app/pokeemerald.elf > old.json`.
+   The members' places come from the headers in `app/include/`, so they must be the ones that build was made from: no
+   change to them, no other branch since. The `.elf` confirms only the blocks' sizes, the Badges' flags and eight places
+   (the script's head names them); it would not notice two members of one size swapped.
 2. Build, then convert into a folder of its own:
    `python3 agents/mcp/convert_saves.py old.json app/pokeemerald.elf OUT agents/mcp/saves/*.sav`. It writes over nothing, and a
    file is written only when every value in it is where the new game reads it; `--check OLD.sav NEW.sav` in the place
