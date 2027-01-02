@@ -32,6 +32,10 @@ a refusal, and the robots file of `old.reddit.com` allows no automated reader at
 through search only. Nobody gets round a refusal: no made-up browser name, no login, no password kept anywhere. A
 page that matters and cannot be read is named in the report; the owner can read it in their own browser.
 
+**Refusals, robots files, downloads.** The three rules under "Reading the web" in
+[the builder's brief](../orchestrator/BUILDER.md) hold for everyone who reads the web here. Reading through search
+only, as above, stays open.
+
 **Art from outside** (sprites, tiles, pieces of screens, frames of animation). That a piece can be seen on the
 web is no permission. Each piece a proposal names gets one row in the round's `rights.csv`: `team`, `piece`,
 `maker`, `source_url`, `license` (its words, or "none stated"), `may_change`, `may_pass_on`, `credit_asked`,
