@@ -3,36 +3,48 @@ id: TXT-055
 team: text
 owner_team: player-experience
 title: Nothing in the game says how Milcery evolves: the Sweet held and a spin in place, and not in the morning
-status: discovered
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-02: Keep the spin and say how (the usual practice: the base mechanic with a hint)
 size: small
 seen: 1
 found_by: balance.reviewer-41
 evidence: the review of BAL-047 at 3daee4b1: EVO_SPIN with the Sweet held; no Strawberry form has a morning condition; the item's text is 'When held by Milcery, it's happy'
 depends_on: -
-paths: -
-assignee: -
+paths: app/src/data/items.h, tests/unit/monotype/shops.c
+assignee: coder-70
 reviewer: -
-tests: -
+tests: make -j4; make check -j4 TESTS="Monotype"; the base test of item descriptions; python3 tests/evidence_check.py
 tokens: 0
 ---
 
 ## What
-
+BAL-047 put the Strawberry Sweet into the shop. Milcery evolves only while it holds the Sweet and the player spins in place, and no Strawberry form has a condition for the morning. Nothing in the game says so: the item's text is 'Strawberry-shaped sweet. When held by Milcery, it's happy.' A player who does not know the trick buys the Sweet and is stuck.
 
 ## Expected outcome
-
+A player who reads the Sweet's text in the shop or the Bag knows what to do: let Milcery hold it, spin around, and not in the morning.
 
 ## Proposed change
-
+The Strawberry Sweet's description in app/src/data/items.h says how, in the three lines the box has, for example 'Let Milcery hold it / and spin around, but / not in the morning.' The builder checks the evolution's conditions in the species' data first and words the line so that it is true (which times of day work; whether a short spin is enough at each). The evolution itself is not changed. A comment says why the base's text was changed. The other six Sweets are not sold and keep their text.
 
 ## Accepted when
-
+The text fits the description box of the Bag and of the shop (the base's test of item descriptions passes, and a picture of each box was looked at by an inspector); what it says is true of the evolution's conditions as the species' data has them; Monotype tests pass; the evidence check ends with '0 changed or missing'.
 
 ## Decided
 
 
 ## Log
+- 2027-01-02, the orchestrator: section 'What' written.
+- 2027-01-02, the orchestrator: section 'Expected outcome' written.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: section 'Accepted when' written.
+- 2027-01-02, the orchestrator: paths set to 'app/src/data/items.h, tests/unit/monotype/shops.c' (it was '-').
+- 2027-01-02, the orchestrator: tests set to 'make -j4; make check -j4 TESTS="Monotype"; the base test of item descriptions; python3 tests/evidence_check.py' (it was '-').
+- 2027-01-02, orchestrator: discovered to analyzed.
+- 2027-01-02, orchestrator: analyzed to proposed.
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Keep the spin and say how (the usual practice: the base mechanic with a hint)"
+- 2027-01-02, orchestrator: proposed to approved. The owner's answer of Jan 2, 2027, about 08:00 UTC (ledger).
+- 2027-01-02, the orchestrator: assignee set to 'coder-70' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

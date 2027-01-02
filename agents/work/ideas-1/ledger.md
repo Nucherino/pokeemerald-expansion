@@ -734,3 +734,16 @@ The owner's words, whole, in two paragraphs: "Two a type, twenty games" and "The
 - The Dec 31 trial counts as the measured run of players on a cloud machine.
 - Open, the orchestrator's to settle inside these words and to tell the owner: what makes a type's two games
   differ when both take the first starter (the kind of player or the temper).
+
+## Jan 2, 2027, about 08:00 UTC: how Milcery evolves (TXT-055)
+
+Shown: Milcery evolves only while it holds the Sweet and the player spins in place, and for the Strawberry forms
+nothing happens in the morning; nothing in the game says so (the item's text is "When held by Milcery, it's
+happy"). Asked: "How should Milcery evolve in this hack: 1. The Sweet works like a stone: use it on Milcery and it
+evolves (best fit). 2. Keep the spin and say how (the usual practice: the base mechanic with a hint). The item's
+text or the clerk says to let Milcery hold it and spin around, not in the morning. 3. Leave it as it is."
+
+The owner's words, whole: "Keep the spin and say how (the usual practice: the base mechanic with a hint)"
+
+- The evolution stays the base game's. The Strawberry Sweet's own text says how: let Milcery hold it and spin
+  around, and not in the morning. The exact words are shown to the owner when built.
