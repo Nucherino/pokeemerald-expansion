@@ -3,6 +3,82 @@
 *For the owner. Decision D of the campaign (draft ticket CAMP-6). Pictures only: nothing in the game has changed.
 `needs_owner: yes`. Made on Jan 2, 2027.*
 
+## B, three roomier drawings
+
+*Your word: "Option B makes the most sense but give me 3 new art choices, currently it's too cramped."*
+
+**What made the first B cramped, measured:** the word BADGES had 1 pixel above it and 1 below, SEALS stood 2 pixels
+under BADGES and 1 over its marks, and the first row of Badges began 2 pixels under the TIME line.
+
+All three keep B's arrangement: Hoenn's eight in their row, the six reopened Gyms in a second row, the seal marks
+with them, no Badge ever moves. They differ in where the room comes from. In each, things that do not belong
+together are at least 4 pixels apart (measured by the script). The fourth picture of each has the longest name,
+money, Pokédex, time and title the game allows, and four stars.
+
+### B1. The card grows to the full height of the screen
+
+![B1, part 1](b1-9-3x.png)
+![B1, in the middle](b1-partly-3x.png)
+![B1, the end](b1-14-3x.png)
+![B1, longest values](b1-long-3x.png)
+
+- **Room:** BADGES has a line of its own, 4 pixels under TIME. The rows are 16 pixels apart. The seal marks have
+  their own line between the rows, with their word, 4 pixels from each row.
+- **Cost:** the card's frame is 20 pixels taller than today's (12 more than the first B) and its rim 2 pixels
+  thinner; the Badge area gains 16 pixels over the first B. Three new edge tiles, used turned over for the lower
+  edge; a letter L for SEALS. The header moves up 8 pixels against today, the lines and the picture 16 to 17. The
+  back and the card shown over a link need the same edges. The turn-over needs no change by the code: it squeezes
+  the whole screen.
+- **You lose:** the strip of page above and below the card. The card touches the screen's upper and lower edge.
+
+### B2. No words
+
+![B2, part 1](b2-9-3x.png)
+![B2, in the middle](b2-partly-3x.png)
+![B2, the end](b2-14-3x.png)
+![B2, longest values](b2-long-3x.png)
+
+- **Room:** the row between the two rows of Badges is empty, 8 clear pixels. The first row is 4 pixels under TIME.
+  The seal marks stand at the left of the second row, 9 pixels from the Badges.
+- **Cost:** the least. The same card as the first B (8 pixels taller than today's), no new tile. The lines are
+  printed 2 pixels higher than in the first B, and the stars stand after the name.
+- **You lose:** the word BADGES and the count ("6/14"), which you picked in UI-022. The marks have no word either.
+
+### B3. The upper half gives up a row
+
+![B3, part 1](b3-9-3x.png)
+![B3, in the middle](b3-partly-3x.png)
+![B3, the end](b3-14-3x.png)
+![B3, longest values](b3-long-3x.png)
+
+- **Room:** BADGES has a line of its own, 4 pixels under TIME. The rows are 8 clear pixels apart. The seal marks
+  stand at the left of the second row, 9 pixels from the Badges.
+- **Cost:** the same card height as the first B, no new tile. The title ("Fire Master") moves into the header, in
+  the large letters. The ID number leaves the front and needs a place on the back. The circle behind the trainer
+  loses its lowest 5 pixels. The stars stand after the name.
+- **You lose:** the ID number on the front. The marks have no word.
+
+### My pick: B1
+
+It is the only one that keeps every word and number and still gives each thing its own line. B3 is the one to take
+if the card must keep its page margin. B2 is the cheapest, but it takes back the count.
+
+**Still tight in B1:** BADGES stands 1 pixel over its row (they belong together). The title stands 3 pixels over
+MONEY. The seal marks have exactly 4 pixels above and below, so they are 8 pixels high, not 9. The second row ends
+2 pixels above the card's rim.
+**Still loose in B2 and B3:** in part 1 the one seal mark stands 49 pixels left of the one new Badge.
+
+**The side question, on B1** (nine places in part 1, or fourteen with five empty): see "The side question" below.
+My answer stays nine.
+
+**Not checked:** no build and no emulator, so not the real screen, and not the turn-over with a card of the full
+height. The back and the link card are not drawn. The letter L, the figure 9, the discs and the seal marks are
+stand-ins.
+
+---
+
+*Below: the first round, as you saw it (A, the first B, C).*
+
 Today the card has one row of eight Badges. The story needs room for fourteen, and for six seal marks. Each option is
 shown in three states: part 1 (nine Gyms, all beaten), a game in the middle (fourteen Gyms, six beaten) and the end.
 An empty place shows its Gym's type, as you picked in UI-022.
@@ -59,7 +135,8 @@ I kept "two pages" as the third option because your paper names it. I found no t
 
 ## The side question: nine places in part 1, or fourteen with five empty?
 
-The two are named on the picture. The seal marks differ too: one place above, six below (five of them empty).
+The two are named on the picture, which is drawn on B1. The seal marks differ too: one place above, six below
+(five of them empty). The same question on the first B is `b-side-question-3x.png`.
 
 ![nine places, or fourteen with five empty](side-question-3x.png)
 
@@ -124,6 +201,8 @@ Not checked:
 
 `a-9`, `a-partly`, `a-14`, and the same for `b-` and `c-`: each as `.png` (240 by 160, the game's size) and
 `-3x.png`. For C the picture is both pages, 240 by 320; `c-*-front` and `c-*-page` are the single pages.
-`side-question` (two cards with their labels, 240 by 352), `today`. Made by `make_cards.py` with `cardlib.py`:
+`side-question` and `b-side-question` (two cards with their labels, 240 by 352), `today`. `b1-`, `b2-`, `b3-`, each
+with `9`, `partly`, `14` and `long`. Made by `make_cards.py` and `make_roomy.py` with `cardlib.py`:
 
     uv run --with pillow python3 -B agents/work/ideas-1/trainer-card/make_cards.py
+    uv run --with pillow python3 -B agents/work/ideas-1/trainer-card/make_roomy.py

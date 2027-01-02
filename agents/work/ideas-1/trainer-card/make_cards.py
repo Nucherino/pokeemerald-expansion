@@ -355,7 +355,7 @@ def main():
     fourteen, w2 = tall_front("b", STATES["part1-14places"])
     report.append(verify(fourteen, w2, "side-question (lower half)"))
     save(lambda scale: labelled([("Top: nine places.", nine), ("Bottom: fourteen places, five empty.", fourteen)], scale),
-         "side-question")
+         "b-side-question")  # make_roomy.py draws side-question.png, on the owner's later pick
     # Today's card, to compare with.
     today, w = todays_front(dict(places=HOENN, won=HOENN, seals=(0, 0)), as_today=True)
     report.append(verify(today, w, "today"))

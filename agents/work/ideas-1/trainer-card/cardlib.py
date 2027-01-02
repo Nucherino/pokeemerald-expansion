@@ -78,6 +78,7 @@ class Card:
         self.px = [[0] * W for _ in range(H)]
         self.owner = [[None] * W for _ in range(H)]  # what drew each pixel, for the overlap check
         self.clashes = set()
+        self.things = {}  # what was drawn -> its box [left, top, right, bottom], for measuring the room between things
         self.pal = [(0, 0, 0)] * 256
         self.load(0, jasc("graphics/trainer_card/green.pal"))           # 0 to 2: the card with no stars
         self.load(3 * 16, png_pal("graphics/trainer_card/badges.png"))  # 3: the Badges
@@ -106,6 +107,8 @@ class Card:
                 if self.owner[y][x] not in (None, who):
                     self.clashes.add((self.owner[y][x], who))  # two things on one pixel
                 self.owner[y][x] = who
+                box = self.things.setdefault(who, [x, y, x, y])
+                box[0], box[1], box[2], box[3] = min(box[0], x), min(box[1], y), max(box[2], x), max(box[3], y)
         elif who is not None:
             self.clashes.add(("outside the screen", who))
 
@@ -119,6 +122,12 @@ class Card:
                 v = sheet.getpixel((sx + (7 - x if hflip else x), sy + (7 - y if vflip else y))) & 15
                 if v:
                     self.put(8 * col + x, 8 * row + y, 16 * pal + v, who)
+
+    def claim(self, who, x, y, width, height):
+        """Names a box that tiles drew (a slot's frame, the word BADGES), so that it is measured too."""
+        box = self.things.setdefault(who, [x, y, x + width - 1, y + height - 1])
+        box[0], box[1] = min(box[0], x), min(box[1], y)
+        box[2], box[3] = max(box[2], x + width - 1), max(box[3], y + height - 1)
 
     def tilemap(self, entries, sheet=None):
         for i, entry in enumerate(entries):
@@ -154,6 +163,14 @@ class Card:
         im = Image.new("RGB", (W, H))
         im.putdata([tuple((v << 3) | (v >> 2) for v in self.pal[e]) for row in self.px for e in row])
         return im.resize((W * scale, H * scale), Image.NEAREST) if scale > 1 else im
+
+
+def room(a, b):
+    """Clear pixels between two boxes: across if they stand side by side, down if one is above the other (the larger
+    of the two when both). 0 when they touch, below 0 when they overlap."""
+    dx = max(a[0] - b[2], b[0] - a[2]) - 1
+    dy = max(a[1] - b[3], b[1] - a[3]) - 1
+    return max(dx, dy)
 
 
 def check(card, name):
