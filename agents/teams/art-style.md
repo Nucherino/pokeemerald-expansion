@@ -8,7 +8,8 @@ picture belongs.
 
 ## A round
 
-1. **The kit.** The orchestrator runs it ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "The look"):
+1. **The kit,** for a person (a battle picture or a map figure; "Not covered yet" says what the reviewer gets for
+   the rest). The orchestrator runs it ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "The look"):
    `python3 agents/orchestrator/style_kit.py score FILE --kind battle` (or `--kind map`) for the text, with the
    candidate's `--head` and `--eyes` boxes where they apply, and
    `python3 agents/orchestrator/style_kit.py sheet OUT.png FILE --beside NAME NAME NAME` for the sheet: the
@@ -30,6 +31,9 @@ You are given:
 - the text the kit printed;
 - the description of the person, in two sentences;
 - from the second round on, your own earlier list of faults.
+
+For tiles and maps, a move's animation and screens there is no sheet and no text of the kit: you are given pictures of
+the new work beside the game's own of the same kind.
 
 You are not given the artist's reasons. You need no shell: the orchestrator runs the kit.
 
@@ -79,3 +83,7 @@ Each can be seen in the game's pictures of the eight Leaders, the Elite Four and
 Tiles and maps, a move's animation and screens have no rules here. Their rules are written from the game's own the
 first time such work goes to the owner. Until then the reviewer judges those only on "does it look like the game
 beside it" and says that it had no rules.
+
+The kit does not take them either. In place of its sheet and text, the orchestrator gives the reviewer pictures of the
+new work beside the game's own of the same kind, made with the scripts of that team's brief ([`maps.md`](maps.md),
+[`animation.md`](animation.md), [`ui.md`](ui.md)).

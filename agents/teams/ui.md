@@ -20,7 +20,7 @@ a wish many players share (give the count in `seen`).
 the owner three options as pictures, as for the TM shop. The script that drew them for old tickets
 (`monotype_ui_options.py`) went on Dec 27 with DOC-002, so a new option needs a drawing of its own.
 
-**A new picture** goes to the owner only after the style kit and a style reviewer: [art-style.md](art-style.md), which has no rules for screens yet.
+**A new picture** goes to the owner only after a style reviewer: [art-style.md](art-style.md), which has no kit and no rules for screens yet.
 
 **How screens are changed.** The redrawn art comes from scripts in `app/dev_scripts/monotype_*_gfx.py` that read the
 original art from git: a coder changes the script and runs it (on a ticket), never the picture. A change is done when a new picture of the
