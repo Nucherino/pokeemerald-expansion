@@ -49,3 +49,4 @@ app/src/monotype/sim.c is restored to dev's bytes and nothing else in it changes
 - 2027-01-02, orchestrator: proposed to approved. a bug fix that puts a red check right; it restores a file to dev's bytes and changes no rule
 - 2027-01-02, the orchestrator: assignee set to 'coder-62' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, coder-62: Built in a worktree of its own: app/src/monotype/sim.c is dev's bytes again (the diff with dev for sim.c and monotype_sim.h is empty) and docs/ARCHITECTURE.md names the exception. make builds (ROM sha1 f32374f2); Monotype tests 192 of 192; evidence check '0 changed or missing'; docs check clean; smoke 55 of 55. Nothing depended on the changed lines. Not run: the whole suite, the story check. Note: BUG-025's own grep for FLAG_BADGE01_GET + i now finds sim.c's two lines again.
