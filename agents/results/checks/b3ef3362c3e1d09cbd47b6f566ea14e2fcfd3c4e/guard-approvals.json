@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "b3ef3362c3e1d09cbd47b6f566ea14e2fcfd3c4e",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "queue.json only adds five gate-part story jobs for 35464f37 from 88678a8c on slots 6 to 10, each with the dated 2026-12-30 splitting yes and a matching digest, and no simulation or player job; the five check records of b3ef3362 passed on a clean tree.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T06:13:32Z"
+}
