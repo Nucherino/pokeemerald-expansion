@@ -3952,6 +3952,32 @@
    "assigned": "2027-01-02T04:12:09Z",
    "started": "2027-01-02T04:12:39Z",
    "heartbeat": "2027-01-02T04:12:39Z"
+  },
+  {
+   "id": "build-tls-324",
+   "kind": "ticket-build",
+   "where": "pool",
+   "commit": "46871c0c8d340abb105f2314751ba5f47ed43238",
+   "rom_sha1": "71343b6db1ae8f8db18d9100de84b029ffcb3ca4",
+   "command": [],
+   "key": "ticket-build TLS-324 from 46871c0c8d340abb105f2314751ba5f47ed43238",
+   "owner_yes": {
+    "date": "2027-01-01",
+    "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.] You have free rein to as manyVMs as you need [The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side. The orchestrator then told the owner it would raise the pool from five to ten.]",
+    "digest": "263efc50626aa874c2827fcc18c719b26c2ea806c1cddda7397ab6d3ccf8eaa2"
+   },
+   "state": "running",
+   "tries": 0,
+   "slot": 1,
+   "added": "2027-01-02T04:39:19Z",
+   "history": [
+    "2027-01-02T04:39:19Z queued",
+    "2027-01-02T04:39:19Z assigned to slot 1",
+    "2027-01-02T04:39:39Z started on slot 1"
+   ],
+   "assigned": "2027-01-02T04:39:19Z",
+   "started": "2027-01-02T04:39:39Z",
+   "heartbeat": "2027-01-02T04:39:39Z"
   }
  ]
 }
