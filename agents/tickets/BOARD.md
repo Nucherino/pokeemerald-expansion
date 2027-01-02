@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (22)
+## Review (23)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -26,14 +26,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-313](open/TLS-313-the-players-tools-and-the-play-checks-re.md) | tools | engineering | The players' tools and the play checks read the Badges from the built game | normal | 1 | normal | **yes** 2027-01-01 | coder-72 | tools.reviewer-38 |
 | [TLS-319](open/TLS-319-the-seat-probe-passes-a-seat-that-has-no.md) | tools | engineering | The seat probe passes a seat that has no tool search, and says so | normal | 1 | small | **yes** 2027-01-01 | coder-47 | tools.reviewer-28 |
 | [TLS-336](open/TLS-336-setup-sh-a-half-unpacked-emulator-is-tak.md) | tools | engineering | setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word | normal | 1 | small |  | coder-77 | tools.reviewer-39 |
+| [TLS-337](open/TLS-337-finished-worktrees-and-scratch-checkouts.md) | tools | engineering | Finished worktrees and scratch checkouts pile up until the disk is full, and nothing warns before a build or a landing | normal | 1 | small |  | coder-76 | tools.reviewer-40 |
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 | [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** 2027-01-02 | senior-coder-9 | ui.reviewer-1 |
-
-## Implementing (1)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-337](open/TLS-337-finished-worktrees-and-scratch-checkouts.md) | tools | engineering | Finished worktrees and scratch checkouts pile up until the disk is full, and nothing warns before a build or a landing | normal | 1 | small |  | coder-76 |  |
 
 ## Approved (38)
 

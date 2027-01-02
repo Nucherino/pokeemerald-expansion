@@ -3,7 +3,7 @@ id: TLS-337
 team: tools
 owner_team: engineering
 title: Finished worktrees and scratch checkouts pile up until the disk is full, and nothing warns before a build or a landing
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: Jan 2, 2027, about 11:55 UTC: the session's disk allowance was spent (
 depends_on: -
 paths: agents/orchestrator/worktrees.py, agents/orchestrator/tests/test_worktrees.py, docs/WORKFLOWS.md, docs/ops/reference/commands.md, agents/README.md
 assignee: coder-76
-reviewer: -
+reviewer: tools.reviewer-40
 tests: python3 -m unittest discover agents/orchestrator/tests -p 'test_worktrees.py'; python3 tests/docs_check.py; python3 tests/tools_check.py
 tokens: 0
 ---
@@ -48,3 +48,7 @@ On a scratch repository with four worktrees (one landed and clean, one landed wi
 - 2027-01-02, the orchestrator: paths set to 'agents/orchestrator/worktrees.py, agents/orchestrator/tests/test_worktrees.py, docs/WORKFLOWS.md, docs/ops/reference/commands.md, agents/README.md' (it was 'agents/orchestrator/worktrees.py, agents/orchestrator/tests/test_worktrees.py, docs/WORKFLOWS.md, docs/ops/reference/orchestrator-scripts.md, agents/README.md').
 - 2027-01-02, the orchestrator: assignee set to 'coder-76' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, coder-76: Built in a worktree (8ce394b6 on tls-337-build, on origin/dev 29c8c990). The four-worktree case under --dry-run and --remove-landed, the main checkout never removed, sizes, the free room, the WARNING with a limit that can be set (--limit-gb or WORKTREES_LIMIT_GB): all tested; also kept: a locked worktree, one with a nested worktree inside, one with a lost .git, a missing folder. test_worktrees 18 OK; the orchestrator's tests 1137 OK in 1050 s; docs check clean; tools_check 275 OK; reference --check 6 pages, 0 differ; check_config 0 faults. On this repository (read only): --dry-run would remove 9 of 15 (4.5 GB), /home/user/wt/dev among them (lock it, or the script must keep the lasting branches' checkouts); free room 31.4 GB. Ignored files (sim.csv, agents/runs/) go with a removed folder. The builder's call to check: a process whose folder cannot be read (process 1) is passed over, since here even root cannot read it and nothing could ever be removed otherwise. Outside the paths: agents/orchestrator/README.md needs a row for the script.
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-40' (it was '-').
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
