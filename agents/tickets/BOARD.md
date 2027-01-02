@@ -42,7 +42,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-051](open/BAL-051-wild-levels-the-gap-to-the-team-grows-2.md) | balance | balance | Wild levels: the gap to the team grows 2 levels a Badge | normal | 1 | normal | **yes** 2027-01-02 | coder-49 |  |
 | [BUG-028](open/BUG-028-the-order-up-test-allows-2-points-of-rou.md) | bugs | engineering | The Order Up test allows 2 points of rounding since Dondozo's retype; make it exact again | normal | 1 | small |  | coder-50 |  |
-| [TXT-047](open/TXT-047-fairy-s-mentor-suggests-snubbull-against.md) | text | player-experience | The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull | normal | 1 | small |  | coder-51 |  |
+| [TXT-048](open/TXT-048-the-first-advice-after-the-retypes-clay.md) | text | player-experience | The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull | normal | 1 | normal |  | coder-51 |  |
 
 ## Approved (26)
 
@@ -141,4 +141,4 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 ## Closed
 
 - Complete: 466, in [CLOSED.md](CLOSED.md)
-- Rejected: 22, in [CLOSED.md](CLOSED.md)
+- Rejected: 23, in [CLOSED.md](CLOSED.md)

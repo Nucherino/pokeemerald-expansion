@@ -3,7 +3,7 @@ id: TXT-047
 team: text
 owner_team: player-experience
 title: The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull
-status: implementing
+status: rejected
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ The advice script (app/dev_scripts/monotype_gym_advice.py) no longer picks, for 
 The mentor script's own assertions pass for all 18 types; a unit test in tests/unit/monotype/ says that no first advice row holds a Pokémon doubly weak to Roxanne's type where the type has another pick, and fails on today's row; the mentor scene of the story check passes for FAIRY; an inspector has looked at the box's picture.
 
 ## Decided
+2027-01-02: rejected. Nothing was built. Its sections could not be widened once approved; TXT-048 takes its place and holds both boxes, Valerie's and Clay's second round
 
 
 ## Log
@@ -50,3 +51,5 @@ The mentor script's own assertions pass for all 18 types; a unit test in tests/u
 - 2027-01-02, orchestrator: Clay's second round is built here, not under TXT-046, whose first round is on dev and in review: one builder, one script, one rule for both boxes. The owner's word for Clay: 'Say what helps the player' (Jan 1, 2027, recorded on TXT-046 and in the ledger). Valerie's part is a text fault and needs no yes; both boxes are shown to the owner.
 - 2027-01-02, the orchestrator: assignee set to 'coder-51' (it was '-').
 - 2027-01-02, the orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: implementing to approved. To write the sections for the widened scope
+- 2027-01-02, the orchestrator: approved to rejected. Nothing was built. Its sections could not be widened once approved; TXT-048 takes its place and holds both boxes, Valerie's and Clay's second round
