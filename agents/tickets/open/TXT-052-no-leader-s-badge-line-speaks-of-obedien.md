@@ -54,3 +54,4 @@ No Gym's script says 'obey' in its Badge-giving text. Each changed box was looke
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit 714776401b2818053574364479414a91d94dfc1c: QA: no Gym script says obey; Badge boxes captured
+- 2027-01-02, text.inspector: An inspector read all eight Badge scenes from QA's third look (37 boxes): no Leader speaks of obedience or promises a stat, nothing is cut off or repeated; Winona's new box is there, whole and inside the frame. Its one remark, Tate's 'You should also take this, too.', is the base game's own line.

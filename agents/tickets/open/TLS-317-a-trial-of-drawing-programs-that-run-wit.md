@@ -57,3 +57,4 @@ For each program, in a scratch folder of its own on the cloud machine: read its 
 - 2027-01-01, the orchestrator: depends_on set to 'TLS-315' (it was '-').
 - 2027-01-02, the orchestrator: assignee set to 'coder-60' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, orchestrator: The owner decided on Jan 2, 2027: the Porytiles result stays in the paper with the note on how its file was got (ledger).

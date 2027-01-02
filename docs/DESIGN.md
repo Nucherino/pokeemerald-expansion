@@ -391,6 +391,10 @@ an earlier or later stage, and never while Illusion hides it. The Leaders' memor
 last of them to beat the player is remembered.
 
 ## Look
+Which look a screen follows (the owner, Jan 2, 2027): a new screen follows the base game's look
+([`agents/teams/art-style.md`](../agents/teams/art-style.md), the rules for screens); an addition to a screen the
+hack has redrawn matches that screen; no redrawn screen is redone for this, and no screen mixes the two looks.
+
 One style everywhere it was redrawn: white cards on a flat page, dark text, the player's type colour as the
 accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each can be rerun:
 `app/dev_scripts/monotype_font.py` (letters one pixel taller; m, w, M and W five pixels wide in every font), `monotype_dex_gfx.py` (Pokédex, DexNav, maps),

@@ -36,3 +36,4 @@ tokens: 0
 
 
 ## Log
+- 2027-01-02, orchestrator: To add: the owner decided on Jan 2, 2027 which look screens follow (ledger; docs/DESIGN.md, 'Look'): the page's sentence that this waits for the owner is replaced by the decision, and the screens' 'What you are given' says which it is for a candidate (a new screen beside the base's; an addition beside the redrawn screen it joins).

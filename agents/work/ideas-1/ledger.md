@@ -625,3 +625,27 @@ overall theme later but to start we want all of the art to be the same style and
   game already holds.
 - The standard for all art is the base game's look and theme; a change to the overall theme comes later and on the
   owner's word. Ticket TLS-324 (TLS-323 was filed in the wrong order and is replaced by it).
+
+## Jan 2, 2027, 04:58 UTC: which look screens follow; the Porytiles result
+
+Shown, first question: the study of the base game's screens found that the hack's redrawn screens (white cards on a
+flat page, `docs/DESIGN.md`, "Look") would fail three of the base's rules for screens (panels, grounds, colour).
+Asked: "Which look do screens follow? 1. New screens follow the base; an addition to a redrawn screen matches that
+screen (heavily recommended; it is both the usual practice and the best fit): nothing already built is redone, and
+no screen mixes two looks. 2. Redrawn screens go back to the base's look. 3. All screens move to the card look."
+
+Shown, second question: the builder of the drawing programs trial (TLS-317) downloaded Porytiles' release file by a
+direct address after GitHub had refused that repository's page for the session; nothing was imported. Asked: "Does
+the Porytiles result stand? 1. Strike it and try again properly (recommended, and what the project's rule asks).
+2. Keep it with a note (the usual practice elsewhere): the program is public and open source, nothing was imported,
+and the paper says how the file was got. 3. Strike it and drop Porytiles."
+
+The owner's words, whole, in two paragraphs: "New screens follow the base; an addition to a redrawn screen matches
+that screen (heavily recommended;" and "Keep it with the note"
+
+Keep it with the note"
+
+- A new screen follows the base game's look. An addition to a screen the hack has redrawn matches that screen. No
+  redrawn screen is redone for this, and no screen mixes the two looks.
+- The Porytiles result stays in the trial's paper, with the note on how the file was got. The rule itself is
+  unchanged, and the builder's brief is made stricter (TLS-326).
