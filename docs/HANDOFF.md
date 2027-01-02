@@ -8,6 +8,32 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 2, 2027, 12:30 UTC. **The seventeenth landing is on `dev` (2ed8622f, then its round records); the play
+  test has NOT started a game yet.** The three caretaker sessions were started at 11:40 UTC (`claude/p20-m1` to
+  `m3`), and all three stopped before any game: a fresh machine had no emulator, because the download link in
+  `agents/mcp/setup.sh` is dead (the mGBA project moved its builds). The caretakers rightly refused a one-off
+  download line and asked for a reviewed change of the tracked script. That is TLS-335 (the pinned release 0.11.0
+  from the project's GitHub, with its checksum; built, accepted by its reviewer, with QA): the eighteenth landing
+  carries it and is under way (candidate e85c07a5, the ROM unchanged, checkout `/home/user/wt/land18`). **When it
+  is on `dev`:** tell each caretaker by message to fetch `dev` and install the emulator with that reviewed script
+  WITHOUT changing its checkout (`git show origin/dev:agents/mcp/setup.sh | (cd agents/mcp && bash -s)`: the six
+  jobs are tied to the sources of their commit, so the machine's files under `app/`, `agents/mcp`, `agents/players`
+  and `agents/sim` stay those of 2ed8622f), to make its branch `claude/p20-mN` at 2ed8622f where it is still on
+  `dev`, then the smoke test and the two start lines. STOP_AT stays Jan 3, 09:49 UTC: the lost hours are not given
+  back, and a replacement machine needs the owner's new yes. **The owner's words of 10:16 and 10:17 UTC (ledger):**
+  twelve hours without them; bugs and tool faults are fixed without asking (builder, reviewer, QA as always);
+  story changes they already decided are built; what the players show goes into ONE paper with bugs fixed and
+  suggestions with options; every team hears the goal, "make the best ROM hack ever made" (now in
+  `agents/teams/README.md`, "The goal, and what each part does for it", and in every brief). **Being built, each in
+  a worktree (wave 2 of campaign piece 1):** BUG-026, UI-034, TLS-313. They and the next waves
+  (`agents/work/ideas-1/campaign-piece-1-final.md`, "4. Waves") gather on the session branch and land after the
+  play test: while play jobs are authorized nothing under `app/`, `agents/players` or `agents/sim` reaches `dev`.
+  **Closed since 08:30:** BAL-047, TXT-055, TLS-322, TLS-325, TLS-328, TLS-331. **Filed:** TLS-332 (take `play20`'s
+  entry, jobs and pins out afterwards), TLS-333, TLS-334, TLS-336 (a half-unpacked emulator passes for ready),
+  TLS-337 (the disk filled with finished worktrees at 11:55 UTC: a build and a builder stopped; six worktrees and
+  seven scratch folders were removed, nothing of the repository was lost). **Lessons:** after `scheduler.py add`
+  always `scheduler.py plan` (leaving it out cost landing 17 its first five check machines); remove a landing's
+  and QA's worktrees when the landing is closed.
 - Jan 2, 2027, 08:30 UTC. **The seventeenth landing is being put together; the play test starts on its build.**
   The sixteenth landing's sixteen tickets are closed, its queue records and round are on `dev`, and the showcase's
   data is updated. The owner decided the play test (ledger, Jan 2, 07:15 to 07:40; TLS-331): twenty games of the
