@@ -14,7 +14,7 @@ found_by: balance.lead
 evidence: agents/work/ideas-1/late-game-gifts-table.md
 depends_on: BUG-025
 paths: app/src/monotype/power_ups.c, app/src/monotype/data/power_ups.h, app/src/monotype/mentor.c, app/include/monotype.h, app/include/constants/vars.h, app/data/specials.inc, app/data/scripts/monotype_mentor.inc, app/data/scripts/monotype_trials.inc, tests/unit/monotype/power_ups.c, tests/play/story_check.py, agents/mcp/play/story.py, docs/DESIGN.md, docs/STORY.md
-assignee: -
+assignee: coder-74
 reviewer: -
 tests: make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -52,3 +52,4 @@ tests/unit/monotype/power_ups.c fails without the change. For all 18 types and t
 - 2027-01-02, the orchestrator: section 'Accepted when' written.
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Yes as in the calendar, keep the advice rows [the owner's own words, Jan 2, 2027, to the question: May I approve BAL-052, BAL-053 and TLS-320 with the calendar I sent (the mentor gives a Mega Stone at Badges 8 and 14, a third is won in the Totem Den from Badge 10, and the battle items go on sale at Badges 7, 9, 11, 13 and 14)? Option 1: Yes, as in the calendar.]"
 - 2027-01-02, the orchestrator: proposed to approved.
+- 2027-01-02, the orchestrator: assignee set to 'coder-74' (it was '-').
