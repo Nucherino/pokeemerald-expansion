@@ -19,6 +19,8 @@ u32 GetCurrentLevelCap(void)
         {FLAG_BADGE08_GET, 46},
         {FLAG_IS_CHAMPION, 58},
     };
+    // One entry per Badge and one for the Champion: a ninth Badge must not find this list one short.
+    _Static_assert(ARRAY_COUNT(sLevelCapFlagMap) == NUM_BADGES + 1, "app/src/caps.c: sLevelCapFlagMap needs one entry per Badge and one for the Champion");
 
     u32 i;
 
@@ -96,6 +98,8 @@ u32 GetCurrentEVCap(void)
         {FLAG_BADGE08_GET, MAX_TOTAL_EVS * 15 / 17},
         {FLAG_IS_CHAMPION, MAX_TOTAL_EVS},
     };
+    // The same guard as on sLevelCapFlagMap above.
+    _Static_assert(ARRAY_COUNT(sEvCapFlagMap) == NUM_BADGES + 1, "app/src/caps.c: sEvCapFlagMap needs one entry per Badge and one for the Champion");
 
     if (B_EV_CAP_TYPE == EV_CAP_FLAG_LIST)
     {
