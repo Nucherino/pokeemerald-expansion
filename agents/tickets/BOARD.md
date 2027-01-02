@@ -44,7 +44,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [BAL-053](open/BAL-053-the-mart-sells-battle-items-from-the-sev.md) | balance | balance | The Mart sells battle items from the seventh Badge on, one of each | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [BAL-054](open/BAL-054-everyone-after-gym-5-is-raised.md) | balance | balance | Everyone after Gym 5 is raised | normal | 1 | normal | **yes** 2027-01-02 |  |  |
-| [BAL-055](open/BAL-055-room-for-the-new-trainers-and-their-team.md) | balance | balance | Room for the new trainers, and their teams | normal | 1 | normal | **yes** 2027-01-02 | coder-75 |  |
+| [BAL-055](open/BAL-055-room-for-the-new-trainers-and-their-team.md) | balance | balance | Room for the new trainers, and their teams | normal | 1 | normal | **yes** 2027-01-02 | coder-75 | balance.reviewer-43 |
 | [BAL-056](open/BAL-056-the-seafloor-cavern-s-tm-is-stone-edge.md) | balance | balance | The Seafloor Cavern's TM is Stone Edge | normal | 1 | small | **yes** 2027-01-02 |  |  |
 | [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
 | [BUG-029](open/BUG-029-the-fifth-badge-counts.md) | bugs | engineering | The fifth Badge counts | normal | 1 | hard | **yes** 2027-01-02 |  |  |

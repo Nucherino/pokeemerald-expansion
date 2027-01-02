@@ -83,6 +83,20 @@ With today's eight Gyms a player sees only BAL-052's gift; the rest prepares the
    - Best fit: the same (heavily recommended), with the older text back once the gift is taken.
    - Other: join them in one sentence.
 
+3. **Amara's Nidoqueen (one of the Gym's four trainers, level 39).** The table gives species and levels and says
+   moves come "by level"; for Nidoqueen that is Growl, Poison Sting, Scratch, Tail Whip, which is a silly fight at
+   39. The reviewer suggests written moves.
+   - Usual practice: leave it as the level gives (the base game has such trainers too).
+   - Best fit: write four moves it can have at 39 in this game (for example Earth Power, Sludge Bomb, Crunch,
+     Toxic Spikes; the balance team proposes the exact four).
+   - Other: swap the species for one whose level moves are sound.
+4. **Five of the thirteen invented trainer names are taken elsewhere.** ROWAN (Sinnoh's professor), PIERS (a Galar
+   Leader); AMARA, THEO and GIDEON are Battle Frontier names in this game already. The others: Idris, Tansy,
+   Nadir, Pelham, Holt, Emil, Sable, Lazar.
+   - Usual practice: avoid names of known characters; a repeat of a Frontier name is harmless.
+   - Best fit: replace ROWAN and PIERS only (two new names of the same length).
+   - Other: replace all five.
+
 ### From the players
 
 (Written when the games have ended.)
