@@ -1,0 +1,73 @@
+{
+ "ticket": "TXT-049",
+ "slot": 3,
+ "from": "102687fff0e8d4785c58f05215f8ffad2173af9a",
+ "commit": "33d2280af51e01cfb83208cfb8b10243a7023d5e",
+ "summary": "Confirmed in the code: no Badge raises a stat. B_BADGE_BOOST is GEN_LATEST (app/include/config/battle.h:24); ShouldGetStatBadgeBoost (app/src/battle_util.c, about line 9186) says no unless the setting is GEN_3 or older, and nothing changes the setting while the game runs.\nIn each of the four texts only the sentence about the stat changed. Old and new, box by box (' / ' is the line break):\n\nROXANNE\n  old: The STONE BADGE heightens the ATTACK / power of your POK\u00e9MON.\n  new: With the STONE BADGE, even traded / POK\u00e9MON will obey you up to LV 20.\n  (next box, unchanged: It also enables them to use the HM move / CUT outside of battle.)\nWATTSON\n  old: And, it will make your POK\u00e9MON a little / bit faster, too.\n  new: And no POK\u00e9MON has to learn those / moves. The BADGE is plenty, it is!\nNORMAN\n  old: DAD: With that BADGE, the DEFENSE / of all your POK\u00e9MON will increase.\n  new: DAD: With that BADGE, traded / POK\u00e9MON obey you up to LV 60.\nTATE AND LIZA\n  old: TATE: The MIND BADGE enhances the / SP. ATK and SP. DEF of POK\u00e9MON.\n  new: TATE: With the MIND BADGE, traded / POK\u00e9MON obey you up to LV 80.\n\nWhy these words: each field move was already said in a sentence that stays. Obedience is what else the Badge really does: your own catches always obey (B_OBEDIENCE_MECHANICS is GEN_7), traded ones up to LV 20, 40, 60 and 80 with these four Badges (GetAttackerObedienceForAction), and Brawly, Flannery and Winona speak of it in the same place. Wattson instead says what the hack ties to the field moves: Rock Smash and Fly need no learned move (checked in ScrCmd_checkfieldmove and the party menu). Norman already says that of Surf.\nThe same promise elsewhere: none found. Searched app/data (every text that names a BADGE together with a stat word; the ticket's phrases near BADGE, Gym guides included) and the Badge mentions in app/src/data (item and menu names only). The game has no Badge case.\nUnsure: the words and the voices are a matter of taste, for the owner. Roxanne's next box says 'them', which now can be read as the traded ones only (finding 1).",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 186, TOTAL: 186"
+  },
+  {
+   "command": "uv run tests/play/smoke.py -j 4",
+   "exit_code": 0,
+   "result": "55/55 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"TMPWIDTH\" (a temporary test, not committed: TextFits, the game's own 208-pixel measure, on the four whole texts, and one line too long that must be caught)",
+   "exit_code": 0,
+   "result": "Tests PASSED: 5, TOTAL: 5"
+  },
+  {
+   "command": "a scratch script on story_check.py: as FIRE, beat the four Leaders and screenshot every box after each win",
+   "exit_code": 0,
+   "result": "problems: [] ; the four changed boxes were looked at, whole and inside the box"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "33d2280af51e01cfb83208cfb8b10243a7023d5e",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "RustboroCity_Gym/scripts.inc: after the new sentence, the unchanged 'It also enables them to use the HM move CUT' can read as meaning the traded POK\u00e9MON only. The reviewer's wording, not seen on screen: 'With the STONE BADGE, POK\u00e9MON obey / you up to LV 20, even traded ones.' (34 characters a line).",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Wattson's new lines do not say that traded POK\u00e9MON obey up to LV 40 with the Dynamo Badge, while the other three Leaders now give their level. The ticket allows it.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "'The repository's text check' of 'Accepted when' does not exist for text in a map's script (TXT-036, which proposes one, is not built). Widths were measured by hand instead.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "No test reads these four strings, so none of the ticket's tests would fail on the old text. The pictures are the proof.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The old and new lines side by side, which the reviewer could not check: they are in this summary.",
+    "must_fix": false,
+    "fixed": true
+   },
+   {
+    "finding": "Tool, not this change: smoke.py in a worktree under the system's temporary folder stops with 'harness.lua never answered' (mGBA asks about a ROM in a temporary directory); it passed with TMPDIR set elsewhere. May be worth a tool ticket.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No test added (tests/ is outside the ticket's paths). The full make check and the full story check were not run. No separate inspector: a builder may start only the reviewer, so the builder and the reviewer looked at the pictures; the pictures are not on the branch. Obedience was read in the code, not tried in a fight. No document was made untrue.",
+ "minutes": 24
+}

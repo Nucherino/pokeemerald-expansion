@@ -368,8 +368,8 @@ MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
 	.string "use ROCK SMASH out of battle.\p"
 	.string "And they can FLY you to any town\n"
 	.string "you have visited. Wahahah!\p"
-	.string "And, it will make your POKéMON a little\n"
-	.string "bit faster, too.\p"
+	.string "And no POKéMON has to learn those\n"
+	.string "moves. The BADGE is plenty, it is!\p"
 	.string "Hmm…\n"
 	.string "You should take this, too!$"
 
