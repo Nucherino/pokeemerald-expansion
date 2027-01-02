@@ -37,7 +37,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [BUG-031](open/BUG-031-places-that-hold-one-entry-a-gym-with-no.md) | bugs | engineering | Places that hold one entry a Gym with no guard, to be closed before a ninth Badge: the mentor's advice bits, the boss rows, the simulator's count, the loss and revenge variables | normal | 1 | hard |  | senior-coder-11 |  |
 
-## Approved (36)
+## Approved (37)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -68,6 +68,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-329](open/TLS-329-a-ticket-whose-paths-name-a-file-the-evi.md) | tools | engineering | A ticket whose paths name a file the evidence check watches is flagged when it is written, and the builder's brief runs the evidence check | normal | 1 | normal |  | coder-71 |  |
 | [TLS-330](open/TLS-330-a-builder-machine-cannot-hand-in-a-fix-r.md) | tools | engineering | A builder machine cannot hand in a fix round after its first publication | normal | 1 | small |  |  |  |
 | [TLS-340](open/TLS-340-after-the-trainer-limit-is-raised-a-conv.md) | tools | engineering | After the trainer limit is raised: a converter for the tools' saved games, the save-size test and the numbers in the documents | normal | 1 | hard |  | senior-coder-10 | tools.reviewer-41 |
+| [TLS-344](open/TLS-344-the-showcase-s-data-lists-the-mart-s-bat.md) | tools | engineering | The showcase's data lists the Mart's battle items as evolution items at 0 Badges | normal | 1 | small |  |  |  |
 | [TXT-050](open/TXT-050-the-mentor-at-gym-5.md) | text | player-experience | The mentor at Gym 5 | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
@@ -130,12 +131,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-301](open/TLS-301-the-audit-s-four-workflow-scripts-become.md) | tools | engineering | The audit's four workflow scripts become tools of the repository | low | 1 | normal | **yes** |  |  |
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
-
-## Analyzed (1)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-344](open/TLS-344-the-showcase-s-data-lists-the-mart-s-bat.md) | tools | engineering | The showcase's data lists the Mart's battle items as evolution items at 0 Badges | normal | 1 | small |  |  |  |
 
 ## Discovered (16)
 
