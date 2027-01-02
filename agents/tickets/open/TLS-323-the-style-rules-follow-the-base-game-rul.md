@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: agents/results/builds/TLS-316.from-12433f12.json (the builder's note on rule 3 and the reviewer's open findings); agents/teams/art-measures.csv; the owner's words of Jan 2, 2027 in agents/work/ideas-1/ledger.md
 depends_on: -
 paths: agents/teams/art-style.md, agents/teams/sprites.md, agents/teams/maps.md, agents/teams/animation.md, agents/teams/ui.md, agents/work/ideas-1/style-rules/
-assignee: -
+assignee: coder-61
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -53,3 +53,5 @@ The Art briefs (sprites.md, maps.md, animation.md, ui.md) point to the rule set 
 - 2027-01-02, the orchestrator: tests set to 'python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check' (it was '-').
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Fix rule 3 to match the games pictures, also have the not covered portions be based stylistically off of what has already been implemented in the base game. We can make slightly adjustments to the overall theme later but to start we want all of the art to be the same style and thematically"
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Fix rule 3 to match the games pictures, also have the not covered portions be based stylistically off of what has already been implemented in the base game. We can make slightly adjustments to the overall theme later but to start we want all of the art to be the same style and thematically"
+- 2027-01-02, the orchestrator: assignee set to 'coder-61' (it was '-').
