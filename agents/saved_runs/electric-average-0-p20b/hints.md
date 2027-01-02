@@ -1,0 +1,1 @@
+- [0:42, 1 badges, RustboroCity] Next says 'There is trouble in RUSTBORO CITY, walk by ROXANNE's GYM before Dewford', but I can't find the trouble event; Dewford needs Surf/ field route I don't have.

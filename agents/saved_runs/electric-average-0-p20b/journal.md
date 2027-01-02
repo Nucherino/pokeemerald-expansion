@@ -4,3 +4,19 @@
 - [0:14, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to TIANA: ZIGZAGOON:4 SHROOMISH:4. Party: PIKACHU:7.
 - [0:15, 0 badges, Route101] (auto) Caught: RALTS:5. Party: PIKACHU:7.
 - [0:16, 0 badges, Route101] (auto) Caught: JOLTIK:5. Party: PIKACHU:8 JOLTIK:5.
+- [0:24, 0 badges, Route104] (auto) Caught: KLINK:7. Party: JOLTIK:8 PIKACHU:9 KLINK:7.
+- [0:25, 0 badges, Route104] (auto) Caught: ELECTRIKE:7. Party: PIKACHU:9 JOLTIK:8 KLINK:8 ELECTRIKE:7.
+- [0:28, 0 badges, PetalburgCity_Mart] Petalburg, 0 badges. Team: Pikachu L9, Joltik L9, Klink L8 (caught Route 104), Electrike L7 (caught Route 104). Wally got his tutorial catch (Electrike taken by Wally). Next: Rustboro via Route 104 + Petalburg Woods; Roxanne is the first gym. Heal often: Pikachu faints easily.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: KLINK:12 JOLTIK:11 ELECTRIKE:9 PIKACHU:11. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: KLINK:13 JOLTIK:11 ELECTRIKE:9 PIKACHU:11.
+- [0:42, 1 badges, RustboroCity_Gym] Got STONE BADGE (Roxanne, Rustboro) at ~0:45. Team: Klink L12, Joltik L11, Electrike L9, Pikachu L11. Next: Dewford/Mauville/Petalburg gym (Norman is father). Story: Team Aqua in Rustboro. Next Next says Rustboro -> Petalburg gym? Check state.
+- [0:58, 1 badges, RustboroCity] Recovered DEVON_PARTS from Grunt in Rusturf Tunnel (Mr. Briney's Peeko saved). Next: return parts to Devon worker NE of Rustboro, then Mr Stone's sailor to Dewford. Healed at Rustboro PC.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: DIGLETT:15 DRILBUR:17. Party: KLINK:14 JOLTIK:13 PIKACHU:13 ELECTRIKE:11.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY at Rustboro Pokemon Center area (Diglett L15, Drilbur L17, Treecko?) - Ground types beat electric. Plan: train party to ~Lv17+ on Route 104/Petalburg Woods, then Briney boat to Dewford (Brawly). Joltik (bug) and Klink (steel) good. Devon parts: employee outside not found; state moved on to Briney anyway.
+- [1:16, 1 badges, PetalburgCity_PokemonCenter_1F] Took over at 1:16, 1 badge (Stone). Team: Klink L17, Joltik L15, Pikachu L14, Electrike L12. At Mr. Briney's house, Route 104. Plan: Briney boat to Dewford, Brawly gym. Train a bit on the way.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PIKACHU:15 JOLTIK:15 ELECTRIKE:13 KLINK:17. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: PIKACHU:15 JOLTIK:16 ELECTRIKE:13 KLINK:18.
+- [1:27, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly, Dewford) won at ~1:20. Team: Klink L18 (Gear Grind MVP), Joltik L16 (learned Thunder Wave, forgot Absorb), Pikachu L15, Electrike L13. Got TM44 Bulk Up. Next: Mr. Briney/Mauville or Petalburg gym (Norman); check state Next.
+- [1:41, 2 badges, SlateportCity_OceanicMuseum_2F] [1:41, 2 badges, Slateport] Took Briney boat Dewford->Route109->Slateport. Delivered Devon parts to Capt Stern in Oceanic Museum (Team Aqua grunts/Archie tried to steal them; beat grunt Carvanha). Team: Klink L19, Joltik L17, Electrike L15, Pikachu L17. Next: Route 110 north to Mauville (Wattson gym, electric). Also: PC holds only RALTS (other type), Prof aide needs 3.

@@ -27,3 +27,13 @@
 - [3:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BRONZOR:23 SKARMORY:23 KLINK:25 MEOWTH_GALAR:24 ARON:22 TINKATUFF:28.
 - [3:04, 3 badges, MauvilleCity_Gym] Got 3rd badge (Dynamo, Wattson) at ~3:00. Team: Tinkatuff L28 (lead, Rock Smash 4x vs Pawniard), Skarmory L23, Klink L25, Meowth Galar L23, Bronzor L23, Aron L22. Next: Wally's Pawniard rematch in Mauville/route, then Roxanne (Rustboro). Note: go(to='WALLY') routes to Wally's house in Petalburg, not to the trainer.
 - [3:14, 3 badges, Route112] (auto) Caught: KLEFKI:23. Party: TINKATUFF:29 SKARMORY:24 KLINK:26 MEOWTH_GALAR:25 ARON:23 BRONZOR:23.
+- [3:31, 3 badges, FallarborTown_PokemonCenter_1F] Took over at 3:31, 3 badges, Fallarbor Town Pokemon Center. Team: Klink L27, Skarmory L26, Aron L24, Bronzor L24, Tinkatuff L30, Meowth Galar L25. Klefki caught (in PC or box). Next: follow Team Magma to Meteor Falls via Route 114.
+- [3:58, 3 badges, MtChimney] Beat Maxie on Mt Chimney (4:00ish). Klink evolved to Klang, Meowth evolved to Perrserker (L28). Party: Klang L30, Skarmory L28, Aron L27, Bronzor L27, Tinkatuff L32, Perrserker L28. Next: Lavaridge gym (Flannery).
+- [4:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KLANG:31 SKARMORY:29 ARON:27 BRONZOR:28 PERRSERKER:29 TINKATUFF:32. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [4:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KLANG:31 SKARMORY:29 ARON:28 BRONZOR:28 PERRSERKER:29 TINKATUFF:32.
+- [4:14, 4 badges, LavaridgeTown_PokemonCenter_1F] Got HEAT badge (4 badges) from Flannery at ~4:10, Lavaridge. Team nearly wiped vs Flannery (Torkoal/Numel). Heal at Lavaridge. Next: Route 118/Mossdeep? Check state Next.
+- [4:32, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: KLANG:32 SKARMORY:30 ARON:29 BRONZOR:29 TINKATUFF:34 PERRSERKER:32. Theirs: GIRAFARIG:33 BIBAREL:33 KECLEON:33 LINOONE:34 SLAKING:35.
+- [4:37, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:37, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: KLANG:32 SKARMORY:32 ARON:29 BRONZOR:30 TINKATUFF:34 PERRSERKER:32.
+- [4:38, 5 badges, PetalburgCity_WallysHouse] RUN OVER at ~4:35 play time, 5 badges (Stone, Knuckle, Dynamo, Heat, Balance). Team: Klang L32, Skarmory L30, Aron L29, Bronzor L29, Tinkatuff L34, Perrserker L32. Got Surf and Strength.

@@ -7,11 +7,29 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 4 | 3 | 1.2 | 2.2 | 8.8 |
-| BRAWLY | 4 | 4 | 1.0 | 2.0 | 7.8 |
+| ROXANNE | 6 | 5 | 1.2 | 2.0 | 10.5 |
+| BRAWLY | 6 | 6 | 1.0 | 1.5 | 8.2 |
 | WATTSON | 4 | 4 | 1.0 | 1.0 | 9.0 |
 | FLANNERY | 4 | 2 | 1.8 | 1.0 | 27.0 |
-| NORMAN | 3 | 2 | 1.0 | 1.0 | 1.0 |
+| NORMAN | 4 | 3 | 1.2 | 1.0 | 10.8 |
+
+## electric-average-0-p20
+
+- **ROXANNE, try 1: won** (+2 above; before: 16 wild, 22 trainers, 66 min)
+  - JOLTIK:12 PIKACHU:13 ELECTRIKE:10 ELECTRIKE:11
+  - against GEODUDE:8 AMAURA:9 NOSEPASS:11
+- **BRAWLY, try 1: won** (+0 above; before: 5 wild, 15 trainers, 36 min)
+  - JOLTIK:16 ELECTRIKE:13 PIKACHU:16 ELECTRIKE:13
+  - against MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16
+
+## electric-average-0-p20b
+
+- **ROXANNE, try 1: won** (+1 above; before: 12 wild, 18 trainers, 40 min)
+  - KLINK:12 JOLTIK:11 ELECTRIKE:9 PIKACHU:11
+  - against GEODUDE:8 AMAURA:9 NOSEPASS:11
+- **BRAWLY, try 1: won** (+1 above; before: 13 wild, 16 trainers, 42 min)
+  - PIKACHU:15 JOLTIK:15 ELECTRIKE:13 KLINK:17
+  - against MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16
 
 ## fire-average-0-p20
 
@@ -54,6 +72,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: lost** (+1 above; before: 0 wild, 3 trainers, 4 min)
   - CENTISKORCH:33 GROWLITHE:31 CHARMELEON:35 BRAIXEN:35 GROWLITHE:30 NUMEL:32
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
+- **NORMAN, try 2: won** (+3 above; before: 40 wild, 0 trainers, 20 min)
+  - CHARIZARD:37 GROWLITHE:33 CENTISKORCH:35 DELPHOX:37 GROWLITHE:32 CAMERUPT:34
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
 
 ## steel-average-0-p20
 
@@ -69,6 +90,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-1 above; before: 7 wild, 39 trainers, 65 min)
   - KLANG:31 SKARMORY:29 ARON:27 BRONZOR:28 PERRSERKER:29 TINKATUFF:32
   - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (-1 above; before: 1 wild, 12 trainers, 18 min)
+  - KLANG:32 SKARMORY:30 ARON:29 BRONZOR:29 TINKATUFF:34 PERRSERKER:32
+  - against GIRAFARIG:33 BIBAREL:33 KECLEON:33 LINOONE:34 SLAKING:35
 
 ## steel-average-0-p20b
 

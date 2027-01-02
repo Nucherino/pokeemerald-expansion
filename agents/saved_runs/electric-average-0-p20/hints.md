@@ -1,0 +1,1 @@
+- [2:01, 2 badges, SlateportCity] Team Aqua grunts block Slateport Oceanic Museum doors and Route 110 (non-battling, they only speak); how do I get past them to reach Captain Stern and Mauville?

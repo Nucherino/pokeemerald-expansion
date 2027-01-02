@@ -8,3 +8,20 @@
 - [0:38, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to CLARK: GEODUDE:8. Party: ELECTRIKE:7 PIKACHU:11.
 - [0:43, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:9. Party: PIKACHU:11 ELECTRIKE:8.
 - [0:44, 0 badges, Route116] (auto) Caught: ELECTRIKE:9. Party: PIKACHU:11 ELECTRIKE:8 ELECTRIKE:9.
+- [0:45, 0 badges, RustboroCity_PokemonCenter_1F] [0:44, Route116] Party: PIKACHU L11, ELECTRIKE L8, ELECTRIKE L9. Heading to Rustboro for the first Gym (Roxanne). Karen (Shroomish) beat us earlier; Clark remains on Route 116.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOHNSON: SHROOMISH:8 LOTAD:8. Party: PIKACHU:11 ELECTRIKE:8 ELECTRIKE:9.
+- [0:50, 0 badges, Route116] (auto) Caught: JOLTIK:10. Party: PIKACHU:12 ELECTRIKE:9 ELECTRIKE:9 JOLTIK:10.
+- [0:58, 0 badges, RustboroCity_PokemonCenter_1F] [0:60, Rustboro] Caught JOLTIK (Bug/Electric) L10. Team: ELECTRIKE L10, PIKACHU L13, ELECTRIKE L10, JOLTIK L11. Johnson (Shroomish+Lotad) beat us once on Route 116. Training on Route 116 wild is slow (heal loop). Next: Roxanne gym.
+- [1:05, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:12 PIKACHU:13 ELECTRIKE:10 ELECTRIKE:11. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [1:07, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:07, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:12 PIKACHU:14 ELECTRIKE:11 ELECTRIKE:11.
+- [1:07, 1 badges, RustboroCity_Gym] [0:75, Rustboro] BADGE 1 (Stone, Roxanne) earned. Team: PIKACHU L14, ELECTRIKE L11, ELECTRIKE L10, JOLTIK L12. Got TM06 Rock Tomb. Roxanne's Nosepass/Geodude (Rock/Ground) were handled with Absorb (grass, from Joltik) and Electro Ball. Filed review 6/10 and ui bag note. Next: Route 104 / Petalburg gym (Norman); Karen still beats us (Grass).
+- [1:37, 1 badges, DewfordTown] [1:35, 1 badge, DewfordTown] Recovered Devon Parts from Team Aqua grunt in Rusturf Tunnel, got POKéNAV + Letter from Mr Stone, sailed with Briney to Dewford. Team: JOLTIK L15, PIKACHU L15, ELECTRIKE L13, ELECTRIKE L12. Next: Brawly gym (Dewford). Letter for Steven to deliver later.
+- [1:43, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: JOLTIK:16 ELECTRIKE:13 PIKACHU:16 ELECTRIKE:13. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: JOLTIK:16 ELECTRIKE:14 PIKACHU:16 ELECTRIKE:13.
+- [1:46, 2 badges, DewfordTown_PokemonCenter_1F] [1:46, 2 badges, DewfordTown] BADGE 2 (Knuckle, Brawly) won with Joltik/Pikachu/Electrike. Team: JOLTIK L16, PIKACHU L16, ELECTRIKE L14, ELECTRIKE L13. TM44 Bulk Up. Next: deliver Mr Stone's letter to STEVEN in Granite Cave (Route 106). Need more Electric catches (Shinx/Voltorb/Pichu/Elekid).
+- [1:52, 2 badges, GraniteCave_B1F] (auto) Caught: MORPEKO_FULL_BELLY:12. Party: JOLTIK:16 ELECTRIKE:14 PIKACHU:17 ELECTRIKE:14 MORPEKO_FULL_BELLY:12.
+- [1:53, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven in Granite Cave (got TM30 Thunder Wave, Steven in POKéNAV). Caught Morpeko (Electric/Dark) L12 in Granite Cave B1F. Team: JOLTIK L16, ELECTRIKE L14 x2, PIKACHU L17, MORPEKO L12. Next: Mauville gym (Wattson, electric gym, beware electric-resists).
+- [2:12, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: NINCADA:18 DIGLETT:18 DRILBUR:20. Party: MORPEKO_FULL_BELLY:15 ELECTRIKE:16 PIKACHU:18 ELECTRIKE:16 JOLTIK:19.
+- [2:13, 2 badges, DewfordTown_PokemonCenter_1F] LOST to rival MAY (Route110 boss: Nincada/Diglett/Drilbur, all Ground -> Electric moves immune). Fix: Joltik got TM06 Rock Tomb (replaced Electroweb). Plan: train to ~Lv20+, then rematch May. Route110 Aqua grunts cleared after Stern (Devon parts delivered). Morpeko L15 caught. Next: Mauville gym Wattson (Electric gym: use Joltik Bug/Absorb/Rock Tomb).
