@@ -399,3 +399,19 @@ it was. The owner's words are given whole where they decide something.
   (2 under before the first Badge and with one, 16 with eight, 28 with fourteen), in place of 4 under at every
   point; the ceiling under the next Gym's ace stays; it only raises, and not past the level before the wild one's
   own evolution. A change of experience gain is asked again if the play test calls for it.
+
+## Jan 2, 2027, 00:49 UTC: late-game power-ups
+
+The owner's words, whole: "Option 1 and 3, we can wait on 3 and wait on balance simulation for option 1. Just
+implement option 1 and then later when the tools are better implement option 3, option 3 must also have the ability
+to utilize option 1 so it makes sense logically". The options as asked (`late-game-power-ups.md`): 1, more Mega
+Stones and battle items ("a stone for a line of your type at Badges 8, 10 and 12, and a battle item at 7, 9, 11 and
+13"); 3, a fourth stage with new art, with a third type as part of it, as its own project for when the sprite tools
+are much better.
+
+- **Option 1 is built now; its simulations may come after.** The table (which stone and which item at which Badge,
+  for each type, and who hands them over) is worked out by the Balance lead and built as a ticket on these words.
+  Today's game has eight Badges, so the steps at Badges 7 and 8 work at once and the later ones as each part of
+  The Fourteen adds its Badge.
+- **Option 3 waits** for better art tools. When it comes, a fourth stage must be able to use what option 1 gives
+  (its line's Mega Stone and the battle items), so that the two fit together.
