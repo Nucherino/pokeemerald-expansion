@@ -48,3 +48,4 @@ Tests in tests/unit/monotype/shops.c fail without the change: each item's Badge 
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Yes as in the calendar, keep the advice rows [the owner's own words, Jan 2, 2027, to the question: May I approve BAL-052, BAL-053 and TLS-320 with the calendar I sent (the mentor gives a Mega Stone at Badges 8 and 14, a third is won in the Totem Den from Badge 10, and the battle items go on sale at Badges 7, 9, 11, 13 and 14)? Option 1: Yes, as in the calendar.]"
 - 2027-01-02, the orchestrator: proposed to approved.
 - 2027-01-02, the orchestrator: assignee set to 'coder-78' (it was '-').
+- 2027-01-02, orchestrator: Being built by coder-78 on the session branch at d7e223ff, which holds BAL-052 as accepted by its reviewer; the tool keeps the state at approved until BAL-052 is complete (landing 19). The orchestrator's choice, to use the hours the owner is away.
