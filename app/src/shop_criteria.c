@@ -3,7 +3,10 @@
 #include "script.h"
 #include "event_data.h"
 #include "malloc.h"
+#include "pokemon.h"
+#include "pokemon_storage_system.h"
 #include "shop_criteria.h"
+#include "constants/items.h"
 
 static EWRAM_DATA const u16 *sDynamicShopItemListRef = NULL;
 
@@ -106,6 +109,78 @@ u32 GetEvoItemShopBadges(enum Item itemId)
 bool32 ShopCriteria_EvoItemUnlocked(enum Item itemId)
 {
     return ShopCriteriaByBadgeCount(GetEvoItemShopBadges(itemId));
+}
+
+// Monotype (BAL-053): the late battle items the TM counter sells, one of each, at the Badge counts the owner chose
+// (Jan 2, 2027). The counts above the Badges the game has wait for its later Gyms.
+u32 GetBattleItemShopBadges(enum Item itemId)
+{
+    switch (itemId)
+    {
+    case ITEM_FOCUS_SASH:
+        return 7;
+    case ITEM_ASSAULT_VEST:
+        return 9;
+    case ITEM_LIFE_ORB:
+        return 11;
+    case ITEM_CHOICE_SCARF:
+        return 13;
+    case ITEM_CHOICE_BAND:
+    case ITEM_CHOICE_SPECS:
+        return 14;
+    default:
+        return 0;
+    }
+}
+
+bool32 IsBattleItemOnSale(enum Item itemId, u32 badges)
+{
+    u32 needed = GetBattleItemShopBadges(itemId);
+
+    return needed != 0 && badges >= needed;
+}
+
+bool32 ShopCriteria_BattleItemUnlocked(enum Item itemId)
+{
+    return IsBattleItemOnSale(itemId, CountBadges());
+}
+
+static bool32 IsHeldBy(struct BoxPokemon *mon, enum Item itemId)
+{
+    return GetBoxMonData(mon, MON_DATA_SANITY_HAS_SPECIES) // an empty place is not worth decrypting
+        && GetBoxMonData(mon, MON_DATA_HELD_ITEM) == itemId;
+}
+
+// Anywhere: the Bag, the PC's items, or held by a Pokémon in the party, a box, the Day Care or a fusion. (An item's
+// importance field, which sells a TM once, does not see a held one.)
+bool32 IsBattleItemOwned(enum Item itemId)
+{
+    if (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1))
+        return TRUE;
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        if (IsHeldBy(&gParties[B_TRAINER_PLAYER][i].box, itemId))
+            return TRUE;
+    }
+    for (u32 box = 0; box < TOTAL_BOXES_COUNT; box++)
+    {
+        for (u32 i = 0; i < IN_BOX_COUNT; i++)
+        {
+            if (IsHeldBy(&gPokemonStoragePtr->boxes[box][i], itemId))
+                return TRUE;
+        }
+    }
+    for (u32 i = 0; i < DAYCARE_MON_COUNT; i++)
+    {
+        if (IsHeldBy(&gSaveBlock1Ptr->daycare.mons[i].mon, itemId))
+            return TRUE;
+    }
+    for (u32 i = 0; i < MAX_FUSION_STORAGE; i++)
+    {
+        if (IsHeldBy(&gPokemonStoragePtr->fusions[i].box, itemId))
+            return TRUE;
+    }
+    return FALSE;
 }
 
 static bool32 ShopCriteriaByBadgeCount(u32 count)

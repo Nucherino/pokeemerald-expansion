@@ -158,7 +158,8 @@ the game still waits for the owner's yes.
   type, then up to three Pokémon of the type the player can catch by then (one where no other fits: Ground
   before Roxanne), with the place where the grass has them, and
   for each a TM the Mart sells at that Badge count, for the player to buy (1000 to 5000 a TM; Dewford has no Mart, so
-  Petalburg's is named, the nearest to Mr. Briney's cottage). Where a TM is not super effective the mentor says so. Once
+  Petalburg's is named, the nearest to Mr. Briney's cottage). Where a TM is not super effective the mentor says so. At
+  seven Badges a last box says that the Mart now sells the Focus Sash (the late goods above). Once
   a Gym. One rule for all types in
   `app/dev_scripts/monotype_gym_advice.py`: the type's wild kinds whose places are open (before Roxanne the starters
   too), rated with the damage formula against the team the Leader really sends; no TM the player has for nothing by then, no
@@ -202,6 +203,12 @@ the game still waits for the owner's yes.
   families, none the second guardian's, each to be had by its Badge count. The middle one, from the tenth Badge, is for
   the Totem Den and nothing gives it yet; with eight Gyms today, only the first of the mentor's two can be had. The
   mentor gives no battle item.
+- **Late goods: battle items** (owner, Jan 2, 2027): the Marts' TM clerk sells the Focus Sash from 7 Badges, the Assault
+  Vest from 9, the Life Orb from 11, the Choice Scarf from 13, and the Choice Band and Choice Specs from 14, at the items'
+  own prices (50,000 for the first three, 100,000 for the Choice items). One of each: an item is sold out ("OWNED") while
+  the player has it in the Bag, in the PC, or held by a Pokémon in the party, a box or the Day Care
+  (`app/src/shop_criteria.c`). The mentor's advice before a Gym names the item that is new at that Badge count. With eight
+  Gyms today only the Focus Sash is ever sold.
 - **Start menu:** an icon by each line; QUESTS and CARD (the Trainer Card) are lines of it, and each time it opens the
   cursor is on POKéMON. One tile wider than Emerald's, with its own palette (`app/src/monotype/start_menu.c`).
 - **Quest log** (QUESTS in the start menu, or SELECT there): Next Step (a line for each step of the story and after the
@@ -221,7 +228,8 @@ the game still waits for the owner's yes.
   in colour who can learn the TM under the cursor, washed out who can't or knows it already
   (`app/src/monotype/tm_facts.c`, shared with the Mart).
 - **Mart** (`app/src/shop.c`): a page too. The list on the left, one card on the right: a TM's type, power, accuracy,
-  text and who in the party can learn it; other goods show how many are in the Bag. The card wraps every text itself (three lines at most
+  text and who in the party can learn it; other goods show how many are in the Bag. A TM or a late battle item is bought
+  one at a time and shows "OWNED" once the player has it. The card wraps every text itself (three lines at most
   for a TM). `uv run tests/play/screens.py OUT cards --run RUN` puts every card on one sheet: look at it after changing a TM or its text.
 - **Exchange aides** in every Center: the player picks any line of the type from a list, legendaries
   excepted, for three off-type Pokémon. Lv5, or the evolution level if only the evolved form has the type. One

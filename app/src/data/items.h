@@ -9352,6 +9352,7 @@ const struct ItemInfo gItemsInfo[] =
     #else
         .price = 100,
     #endif
+        .shopCriteriaFunc = ShopCriteria_BattleItemUnlocked, // Monotype (BAL-053): sold late, one of each
         .holdEffect = HOLD_EFFECT_CHOICE_BAND,
         .description = COMPOUND_STRING(
             "Boosts Attack,\n"
@@ -9377,6 +9378,7 @@ const struct ItemInfo gItemsInfo[] =
     #else
         .price = 100,
     #endif
+        .shopCriteriaFunc = ShopCriteria_BattleItemUnlocked, // Monotype (BAL-053): sold late, one of each
         .holdEffect = HOLD_EFFECT_CHOICE_SPECS,
         .description = COMPOUND_STRING(
             "Boosts Sp. Atk,\n"
@@ -9402,6 +9404,7 @@ const struct ItemInfo gItemsInfo[] =
     #else
         .price = 100,
     #endif
+        .shopCriteriaFunc = ShopCriteria_BattleItemUnlocked, // Monotype (BAL-053): sold late, one of each
         .holdEffect = HOLD_EFFECT_CHOICE_SCARF,
         .description = COMPOUND_STRING(
             "Boosts Speed,\n"
@@ -10264,6 +10267,7 @@ const struct ItemInfo gItemsInfo[] =
     #else
         .price = 200,
     #endif
+        .shopCriteriaFunc = ShopCriteria_BattleItemUnlocked, // Monotype (BAL-053): sold late, one of each
         .holdEffect = HOLD_EFFECT_LIFE_ORB,
         .description = COMPOUND_STRING(
             "Boosts moves, but\n"
@@ -10313,6 +10317,7 @@ const struct ItemInfo gItemsInfo[] =
     #else
         .price = 200,
     #endif
+        .shopCriteriaFunc = ShopCriteria_BattleItemUnlocked, // Monotype (BAL-053): sold late, one of each
         .holdEffect = HOLD_EFFECT_FOCUS_SASH,
         .description = COMPOUND_STRING(
             "If the holder has\n"
@@ -10846,6 +10851,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Assault Vest"),
         .price = (I_PRICE >= GEN_9) ? 50000 : 1000,
+        .shopCriteriaFunc = ShopCriteria_BattleItemUnlocked, // Monotype (BAL-053): sold late, one of each
         .holdEffect = HOLD_EFFECT_ASSAULT_VEST,
         .holdEffectParam = 50,
         .description = COMPOUND_STRING(

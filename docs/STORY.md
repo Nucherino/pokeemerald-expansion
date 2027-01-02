@@ -109,7 +109,8 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
     their Wailmer bars the sea until it is beaten. [b p]
 21. **Mossdeep.** The Gym guide explains the switches. Wally rests in the Center; a type quest. Third trial. [p t] Next Step names the Space Center (Steven against
     Maxie), then Steven's house (HM Dive), and only then the Seafloor Cavern: a grunt bars its door until both are done. For the Cavern it says to come up beside
-    the sunken submarine, and inside its rooms that Archie is in the farthest one.
+    the sunken submarine, and inside its rooms that Archie is in the farthest one. From the seventh Badge the Marts' TM
+    clerk also sells the [Focus Sash](DESIGN.md#systems), one only, and the mentor's advice before Juan says so.
 22. **Seafloor Cavern.** No Strength boulder can block a room any more (two floor tiles, two Rock Smash rocks).
     Archie's speech rewritten. [b]
 23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. Next Step says where to dive

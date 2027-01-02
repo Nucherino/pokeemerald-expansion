@@ -20,6 +20,7 @@
 #include "constants/monotype_quests.h"
 #include "constants/characters.h"
 #include "script.h"
+#include "shop_criteria.h"
 #include "line_break.h"
 #include "malloc.h"
 #include "text.h"
@@ -336,6 +337,26 @@ static u8 *CopyAdvisedName(u8 *dest, enum Species species)
     return dest + StringLength(dest);
 }
 
+// The battle item the Mart's TM counter first sells at this Badge count (shop_criteria.c), if there is one.
+static void AppendNewBattleItem(u32 badges)
+{
+    u8 *end = gStringVar1;
+
+    for (u32 item = ITEM_NONE + 1; item < ITEMS_COUNT; item++)
+    {
+        u32 needed = GetBattleItemShopBadges(item);
+
+        if (needed == 0 || needed != badges)
+            continue;
+        if (end != gStringVar1)
+            end = StringCopy(end, COMPOUND_STRING(" and the "));
+        BufferMonotypeCapitals(end, GetItemName(item));
+        end += StringLength(end);
+    }
+    if (end != gStringVar1)
+        AppendBox(COMPOUND_STRING("Oh, and one more thing: the POKé MART sells the {STR_VAR_1} now."));
+}
+
 // Special (VAR_0x8004: the Leader): the mentor's advice to gStringVar4, made from the generated table: the Leader's type, then
 // a box for each Pokémon (the form the grass shows now) and its TM, and where the TMs are sold.
 void BufferMonotypeGymTip(void)
@@ -386,6 +407,7 @@ void BufferMonotypeGymTip(void)
         ? COMPOUND_STRING("DEWFORD has no POKé MART. The one in PETALBURG sells {STR_VAR_1}.")
         : COMPOUND_STRING("The POKé MART sells {STR_VAR_1}."));
     AppendBox(COMPOUND_STRING("It won't win the BADGE for you, but it evens the odds. Good luck!"));
+    AppendNewBattleItem(CountBadges());
 }
 
 // Special (VAR_0x8004: the Leader): the advice for this Gym is heard.

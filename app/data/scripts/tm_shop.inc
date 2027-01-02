@@ -1,4 +1,4 @@
-@ Monotype (S6, S7): the TM clerk in every Poké Mart, also selling evolution items.
+@ Monotype (S6, S7): the TM clerk in every Poké Mart, also selling evolution items and, late, battle items (BAL-053).
 @ Shop criteria hide each until you have the badges for it.
 Common_EventScript_TMClerk::
 	lock
@@ -149,8 +149,14 @@ Common_TMShop_AllTMs:: @ global for tests/unit/monotype/shops.c
 	.2byte ITEM_UPGRADE
 	.2byte ITEM_DUBIOUS_DISC
 	.2byte ITEM_DRAGON_SCALE
+	.2byte ITEM_FOCUS_SASH
+	.2byte ITEM_ASSAULT_VEST
+	.2byte ITEM_LIFE_ORB
+	.2byte ITEM_CHOICE_SCARF
+	.2byte ITEM_CHOICE_BAND
+	.2byte ITEM_CHOICE_SPECS
 	pokemartlistend
 
-Common_Text_TMClerkWelcome:
-	.string "Welcome! TMs and evolution items\n"
-	.string "arrive with each BADGE.$"
+Common_Text_TMClerkWelcome:: @ global for tests/unit/monotype/shops.c
+	.string "Welcome! TMs, evolution items and\n"
+	.string "battle items arrive with BADGES.$"

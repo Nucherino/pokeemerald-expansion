@@ -548,6 +548,45 @@ TEST("Monotype: the mentor's words before a Gym name the table's Pokémon, place
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
+// BAL-053: the Mart's new battle item has a box of its own, from the Badge count it is first sold at.
+TEST("Monotype: the mentor names the Focus Sash before a Gym at 7 Badges, not at 6, in every mentor's advice")
+{
+    void BufferMonotypeGymTip(void);
+    u32 first = 0;
+    u8 *text;
+
+    PARAMETRIZE { first = 0; } // in halves: all types at once passes the test's time limit
+    PARAMETRIZE { first = 12; }
+    text = Alloc(1000);
+    StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("WWWWWWW"));
+    ZeroPlayerPartyMons();
+    for (u32 type = first; type < min(first + 12, NUMBER_OF_MON_TYPES); type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 badges = 6; badges <= 7; badges++)
+        {
+            SetBadges(badges);
+            gSpecialVar_0x8004 = badges; // the Gym that is next
+            BufferMonotypeGymTip();
+            EXPECT_LT(StringLength(gStringVar4), 1000);
+            StringCopy(text, gStringVar4);
+            EXPECT(TextFits(text));
+            for (u8 *c = text; *c != EOS; c++)
+            {
+                if (*c == CHAR_NEWLINE || *c == CHAR_PROMPT_SCROLL || *c == CHAR_PROMPT_CLEAR)
+                    *c = CHAR_SPACE;
+            }
+            EXPECT_EQ(TextContains(text, COMPOUND_STRING("the POKé MART sells the FOCUS SASH now.")), badges == 7);
+            EXPECT_EQ(TextContains(text, COMPOUND_STRING("FOCUS SASH")), badges == 7);
+        }
+    }
+    Free(text);
+    SetBadges(0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 // BUG-026: a made-up road with one more Gym between Flannery and Norman.
 static const struct MonotypeRoadGym sLongerRoad[] =
 {

@@ -53,6 +53,110 @@ TEST("Monotype: every evolution item the TM clerk sells can be used from the bag
 // The TM clerk's list (data/scripts/tm_shop.inc).
 extern const u16 Common_TMShop_AllTMs[];
 
+// BAL-053: the battle items, with the Badge count each is sold from (the owner, Jan 2, 2027).
+static const struct { u16 item; u8 badges; } sBattleItems[] =
+{
+    {ITEM_FOCUS_SASH, 7}, {ITEM_ASSAULT_VEST, 9}, {ITEM_LIFE_ORB, 11},
+    {ITEM_CHOICE_SCARF, 13}, {ITEM_CHOICE_BAND, 14}, {ITEM_CHOICE_SPECS, 14},
+};
+
+extern const u8 Common_Text_TMClerkWelcome[];
+
+TEST("Monotype: the TM clerk sells each battle item from its Badge count, the Focus Sash alone at 7 and 8")
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sBattleItems); i++)
+    {
+        EXPECT_EQ(GetBattleItemShopBadges(sBattleItems[i].item), sBattleItems[i].badges);
+        for (u32 badges = 0; badges <= 14; badges++) // the game has eight Badges today
+            EXPECT_EQ(IsBattleItemOnSale(sBattleItems[i].item, badges), badges >= sBattleItems[i].badges);
+    }
+    EXPECT(!IsBattleItemOnSale(ITEM_POTION, 14));
+
+    for (u32 badges = 0; badges <= NUM_BADGES; badges++) // the clerk's list as the shop builds it
+    {
+        const u16 *list = Common_TMShop_AllTMs;
+        u16 count = 0;
+        u32 sold = 0;
+
+        while (list[count] != ITEM_NONE)
+            count++;
+        SetBadges(badges);
+        TryBuildDynamicShopItemList(&list, &count);
+        for (u32 i = 0; i < count; i++)
+        {
+            if (GetBattleItemShopBadges(list[i]) == 0)
+                continue;
+            EXPECT_EQ(list[i], ITEM_FOCUS_SASH);
+            sold++;
+        }
+        EXPECT_EQ(sold, badges >= 7 ? 1 : 0);
+        TryFreeDynamicShopItemList(&list);
+    }
+    SetBadges(0);
+
+    for (u32 i = 0; i < ARRAY_COUNT(sBattleItems); i++)
+    {
+        u32 listed = 0;
+
+        for (u32 j = 0; Common_TMShop_AllTMs[j] != ITEM_NONE; j++)
+            listed += Common_TMShop_AllTMs[j] == sBattleItems[i].item;
+        EXPECT_EQ(listed, 1);
+    }
+
+    EXPECT(TextFits(Common_Text_TMClerkWelcome));
+    EXPECT(TextContains(Common_Text_TMClerkWelcome, COMPOUND_STRING("battle items")));
+}
+
+TEST("Monotype: a battle item is sold out while the player has it anywhere")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    enum Item item = ITEM_NONE;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sBattleItems); i++)
+        PARAMETRIZE { item = sBattleItems[i].item; }
+
+    ClearBag();
+    memset(gSaveBlock1Ptr->pcItems, 0, sizeof(gSaveBlock1Ptr->pcItems));
+    memset(&gSaveBlock1Ptr->daycare, 0, sizeof(gSaveBlock1Ptr->daycare));
+    ResetPokemonStorageSystem();
+    ZeroPlayerPartyMons();
+    EXPECT(!IsBattleItemOwned(item));
+
+    EXPECT(AddBagItem(item, 1));
+    EXPECT(IsBattleItemOwned(item));
+    ClearBag();
+
+    EXPECT(AddPCItem(item, 1));
+    EXPECT(IsBattleItemOwned(item));
+    memset(gSaveBlock1Ptr->pcItems, 0, sizeof(gSaveBlock1Ptr->pcItems));
+    EXPECT(!IsBattleItemOwned(item));
+
+    CreateMon(mon, SPECIES_WOBBUFFET, 50, 0, OTID_STRUCT_PLAYER_ID);
+    SetMonData(mon, MON_DATA_HELD_ITEM, &item);
+    EXPECT(IsBattleItemOwned(item)); // held in the party
+
+    // The other places, one at a time: the holder leaves the party for each.
+    struct Pokemon holder = *mon;
+
+    ZeroPlayerPartyMons();
+    EXPECT(!IsBattleItemOwned(item));
+
+    gPokemonStoragePtr->boxes[TOTAL_BOXES_COUNT - 1][IN_BOX_COUNT - 1] = holder.box;
+    EXPECT(IsBattleItemOwned(item)); // in the last box's last place
+    ZeroBoxMonData(&gPokemonStoragePtr->boxes[TOTAL_BOXES_COUNT - 1][IN_BOX_COUNT - 1]);
+    EXPECT(!IsBattleItemOwned(item));
+
+    gSaveBlock1Ptr->daycare.mons[DAYCARE_MON_COUNT - 1].mon = holder.box;
+    EXPECT(IsBattleItemOwned(item)); // at the Day Care
+    memset(&gSaveBlock1Ptr->daycare, 0, sizeof(gSaveBlock1Ptr->daycare));
+    EXPECT(!IsBattleItemOwned(item));
+
+    gPokemonStoragePtr->fusions[MAX_FUSION_STORAGE - 1] = holder;
+    EXPECT(IsBattleItemOwned(item)); // fused away
+    ZeroMonData(&gPokemonStoragePtr->fusions[MAX_FUSION_STORAGE - 1]);
+    EXPECT(!IsBattleItemOwned(item));
+}
+
 // Evolution items and partners that the clerk doesn't have to sell, each with the other way to the evolution. A test
 // can't look through maps and scripts, so this list is kept by hand. An item's entry is the item, a partner's the
 // species that has to be in the party.

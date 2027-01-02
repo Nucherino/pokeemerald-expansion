@@ -9,5 +9,9 @@ extern const u8 gTMsForSaleByBadges[];
 bool32 ShopCriteria_TMUnlocked(enum Item itemId);
 u32 GetEvoItemShopBadges(enum Item itemId);
 bool32 ShopCriteria_EvoItemUnlocked(enum Item itemId);
+u32 GetBattleItemShopBadges(enum Item itemId);
+bool32 IsBattleItemOnSale(enum Item itemId, u32 badges);
+bool32 ShopCriteria_BattleItemUnlocked(enum Item itemId);
+bool32 IsBattleItemOwned(enum Item itemId);
 
 #endif // GUARD_SHOP_CRITERIA_H
