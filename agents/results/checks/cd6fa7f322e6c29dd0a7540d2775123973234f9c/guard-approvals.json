@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "cd6fa7f322e6c29dd0a7540d2775123973234f9c",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Checked that origin/dev..c33ab6d0 changes queue.json only by adding five waiting gate-part story jobs (slots 6-10, candidate 05c5ea14, ROM db86752205 as its build record, digests matching, owner's yes of Dec 30, 2026 worded as on earlier parts) besides five passed gate records, with no player or simulator job and no config or authorized_jobs change.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T10:04:08Z"
+}
