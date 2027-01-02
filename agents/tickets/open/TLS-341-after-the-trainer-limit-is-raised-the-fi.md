@@ -3,11 +3,11 @@ id: TLS-341
 team: tools
 owner_team: engineering
 title: After the trainer limit is raised: the five converted saved games in place, with their lines in the evidence check
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-02: I already said all needed tools are auto approved for your autonomy with in the next 12 hours [the owner's answer, Jan 2, 2027, about 15:14 UTC, to the question 'May I replace the five guarded saved games with the converter's output once its proof has passed review and QA?'; agents/work/ideas-1/ledger.md]
 size: small
 seen: 1
 found_by: orchestrator
@@ -44,3 +44,5 @@ The evidence check passes with the five new files and fails again when one byte 
 - 2027-01-02, the orchestrator: depends_on set to 'BAL-055, TLS-340' (it was '-').
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "I already said all needed tools are auto approved for your autonomy with in the next 12 hours [the owner's answer, Jan 2, 2027, about 15:14 UTC, to the question 'May I replace the five guarded saved games with the converter's output once its proof has passed review and QA?'; agents/work/ideas-1/ledger.md]"
+- 2027-01-02, orchestrator: proposed to approved. The owner's yes of Jan 2, 2027 (recorded on the ticket and in agents/work/ideas-1/ledger.md). Built after TLS-340 has passed review and QA.
