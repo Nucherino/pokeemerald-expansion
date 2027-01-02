@@ -85,7 +85,10 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
     and calls out to press START. Where the place is New Mauville, the quest log says that Wattson has its key. The quest
     log names the place of the next trial, and so does Wallace (Cave of Origin, Sky Pillar) while one is missing. A
     passed trial says "TRIAL PASSED!", with the count and the reward. [t]
-15. **Mt. Chimney.** Maxie's speech rewritten. [b]
+15. **Mt. Chimney.** Maxie's speech rewritten. [b] In Route 111's desert, which Flannery's Badge opens with the
+    Go-Goggles, **the Mirage Tower** always stands until a fossil is taken from it (Emerald: a coin toss at each visit).
+    Its floors need no Mach Bike, for a solid way crosses the second floor's cracks; the third and fourth need Rock
+    Smash. The hiker's line no longer says that the tower comes and goes. [x]
 
 ## Badges 5 to 7
 16. **Badge 5 (Norman).** With one to three Badges he only talks, and ends on his doors opening at four (with
