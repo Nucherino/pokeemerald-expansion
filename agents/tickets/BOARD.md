@@ -45,7 +45,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-032](open/BUG-032-the-badge-counter-changed-the-simulator.md) | bugs | engineering | The Badge counter changed the simulator's watched file, and the evidence check fails | normal | 1 | small |  | coder-62 |  |
 | [TLS-317](open/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  | coder-60 |  |
 
-## Approved (38)
+## Approved (39)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -61,6 +61,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
 | [BUG-026](open/BUG-026-what-follows-a-leader-today-keeps-follow.md) | bugs | engineering | What follows a Leader today keeps following that Leader when a Gym is added | normal | 1 | hard | **yes** 2027-01-01 |  |  |
 | [BUG-029](open/BUG-029-the-fifth-badge-counts.md) | bugs | engineering | The fifth Badge counts | normal | 1 | hard | **yes** 2027-01-02 |  |  |
+| [BUG-031](open/BUG-031-places-that-hold-one-entry-a-gym-with-no.md) | bugs | engineering | Places that hold one entry a Gym with no guard, to be closed before a ninth Badge: the mentor's advice bits, the boss rows, the simulator's count, the loss and revenge variables | normal | 1 | hard |  |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [DOC-065](open/DOC-065-the-design-page-says-two-things-the-code.md) | docs | documentation | The design page says two things the code does not do: two TMs against the rival's type for Ground, and the one that beat you for Maxie's and Archie's cave fights | normal | 1 | small |  |  |  |
 | [DOC-067](open/DOC-067-the-art-briefs-name-the-order-of-sources.md) | docs | documentation | The Art briefs name the order of sources: a person's piece with verified rights, then an edit of the game's own, then a drawing from nothing | normal | 1 | small | **yes** 2027-01-01 |  |  |
@@ -140,14 +141,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (13)
+## Discovered (12)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TXT-045](open/TXT-045-four-more-places-call-the-type-s-legenda.md) | text | player-experience | Four more places call the type's legendary flying or of the sky (Fortree, a rival's call, Mt. Pyre's summit, the Sky Pillar) | normal | 2 | small | **yes** |  |  |
 | [BAL-048](open/BAL-048-the-gym-advice-table-no-longer-matches-i.md) | balance | balance | The Gym advice table no longer matches its script: about 35 rows at the start of the variety batch, 14 more after it | normal | 1 | small |  |  |  |
 | [BAL-049](open/BAL-049-a-rival-s-lead-does-not-always-come-out.md) | balance | balance | A rival's lead does not always come out last, though the rivals' table says it does | normal | 1 | small |  |  |  |
-| [BUG-031](open/BUG-031-places-that-hold-one-entry-a-gym-with-no.md) | bugs | engineering | Places that hold one entry a Gym with no guard, to be closed before a ninth Badge: the mentor's advice bits, the boss rows, the simulator's count, the loss and revenge variables | normal | 1 | normal |  |  |  |
 | [DOC-066](open/DOC-066-three-pages-say-a-holder-that-is-only-ou.md) | docs | documentation | Three pages say a holder that is only outlived is stopped or reported in a way the lock script no longer does | normal | 1 | small |  |  |  |
 | [TLS-308](open/TLS-308-a-check-machine-gave-its-job-a-ten-minut.md) | tools | engineering | A check machine gave its job a ten-minute limit and the part was lost; the briefs give the limit as a number | normal | 1 | small |  |  |  |
 | [TLS-318](open/TLS-318-a-lock-test-counts-a-shell-s-child-befor.md) | tools | engineering | A lock test counts a shell's child before it has become sleep | normal | 1 | small | **yes** |  |  |
