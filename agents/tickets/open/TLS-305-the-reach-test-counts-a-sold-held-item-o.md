@@ -3,7 +3,7 @@ id: TLS-305
 team: tools
 owner_team: engineering
 title: The reach test counts a sold held item on a trade evolution as a way
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: balance.reviewer
 evidence: -
 depends_on: -
 paths: tests/unit/monotype/shops.c
-assignee: -
+assignee: coder-91
 reviewer: -
 tests: make check -j4 TESTS="test/monotype/shops.c", make check -j4
 tokens: 0
@@ -63,3 +63,5 @@ The first two give 0 with the old rule. The test "every evolution of a pick that
 - 2027-01-01, the orchestrator: discovered to analyzed.
 - 2027-01-01, the orchestrator: analyzed to proposed.
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-02, the orchestrator: assignee set to 'coder-91' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
