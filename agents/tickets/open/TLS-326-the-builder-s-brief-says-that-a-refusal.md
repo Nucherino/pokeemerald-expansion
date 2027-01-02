@@ -13,7 +13,7 @@ seen: 1
 found_by: orchestrator
 evidence: agents/results/builds/TLS-317.from-12433f12.json on claude/build-slot-2: a release file of another GitHub repository was downloaded by its direct address after that repository's release page had answered 403 in the session; three pages of a maker's site were fetched before its robots file was read
 depends_on: -
-paths: agents/orchestrator/BUILDER.md, agents/teams/README.md
+paths: agents/orchestrator/BUILDER.md, agents/teams/README.md, agents/teams/research.md
 assignee: coder-67
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 -m unittest agents.orchestrator.tests.test_build_parts
@@ -49,3 +49,5 @@ The three sentences are in the brief; the docs check and the config check pass; 
 - 2027-01-02, the orchestrator: assignee set to 'coder-67' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
 - 2027-01-02, coder-67: Built in a worktree of its own (901a2d68, cherry-picked). BUILDER.md had no rules for the web: a new block 'Reading the web, at every step' with the three sentences; the third says that what the brief's commands and the ticket's tests fetch by themselves is not meant. agents/teams/research.md points there. Both cases of TLS-317 are forbidden by it. docs check, config check, test_build_parts (16) and reference check pass. Unsure, for the reviewer: read strictly, one Disallow line closes a whole site. Not done: .claude/agents unchanged (the team lead's role file has web tools and no web rules: the owner's).
+- 2027-01-02, the orchestrator: paths set to 'agents/orchestrator/BUILDER.md, agents/teams/README.md, agents/teams/research.md' (it was 'agents/orchestrator/BUILDER.md, agents/teams/README.md').
+- 2027-01-02, tools.reviewer-33: verdict fix for commit 2393dba3bfddc0470b0ef0d0db1444364fb63322: First read at 2393dba3: fix. Must-fix: (1) the first case can still be read as allowed: the 403 was recorded in the ticket on an earlier day, so the builder 'was not refused', and rule 3 allows the download because the ticket names the program; (2) one Disallow line closes a whole site under the first rule and only a page under the second. Not must-fix: the exception for what tests fetch lets a builder add a download to a test. Held: the second case is forbidden; research.md points without repeating; the checks pass.
