@@ -35,7 +35,7 @@ in-game trades), `trials.c` (trials, practice fight), `screens.c` (party grid, c
 | `lag_survey.py` | measures slow frames on every outdoor map; ends with 1 when a map could not be measured (a slow map is a result, not a fault) | after a change to the map engine | |
 
 All but `check_save.py` and `check_smoke.py` start with `uv run`, for example `uv run tests/play/smoke.py`. They need the built ROM (`make -j4`) and
-mGBA (`bash agents/mcp/setup.sh`, once). **Never rebuild the ROM while one of them runs**: the emulators load it.
+mGBA 0.11.0 (`bash agents/mcp/setup.sh`, once). **Never rebuild the ROM while one of them runs**: the emulators load it.
 
 Which checks a change needs: [`docs/WORKFLOWS.md`](../docs/WORKFLOWS.md), "Which checks for which change". As a file a
 script reads: `agents/config/test-routing.yaml`; `python3 agents/orchestrator/pre_push.py --list` names the checks for
