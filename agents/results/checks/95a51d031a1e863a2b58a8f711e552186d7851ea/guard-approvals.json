@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "95a51d031a1e863a2b58a8f711e552186d7851ea",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Checked the queue diff against origin/dev: only five new script-only gate-part story parts (e85c07a5 from 2f2c631a, slots 6 to 10) with digests that fit and the owner's split-checks yes of 2026-12-30, no other job, config or authorized_jobs change.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T12:39:07Z"
+}

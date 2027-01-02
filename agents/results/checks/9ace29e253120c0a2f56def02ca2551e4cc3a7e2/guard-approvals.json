@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "9ace29e253120c0a2f56def02ca2551e4cc3a7e2",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Checked that queue.json only moves the five story-part jobs of 05c5ea14 from assigned to done, freeing slots 6-10, each matching a landing-17 record with exit code 0, with no job added and no change to agents/config or authorized_jobs.json, and that the five gate records for 9ace29e2 show passed.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T11:55:49Z"
+}
