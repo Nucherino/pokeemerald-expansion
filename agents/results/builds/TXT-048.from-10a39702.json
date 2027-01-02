@@ -1,0 +1,78 @@
+{
+ "ticket": "TXT-048",
+ "slot": 2,
+ "from": "10a39702fea1abcdab4d8a7fce61c55e5fb79b81",
+ "commit": "c56f367eef298e8048fc55df053dcbed5f80932d",
+ "summary": "Advice script: none that takes double from the Gym's type where two others can be had; no TM learnt below the Leader's ace level (this changes no row by itself: the script already skipped moves learnt by the arrival level); before the first Gym one pick is enough where the next would learn the first one's TM move itself and its own TM adds nothing (a third rule the ticket did not name, needed to drop Thief for Sandshrew). Boxes: Clay and Valerie, below. Clay's 'Her LILEEP's part GRASS, though.' is gone: Roxanne sends no Lileep against Ground in the first fight, and it did not fit.\n\nCLAY, OLD:\nThen ROXANNE's GYM in RUSTBORO.\nROCK types. Your GROUND moves eat\nrock for breakfast. Her LILEEP's\npart GRASS, though. METAL CLAW on\nDRILBUR, THIEF on SANDSHREW. POK\u00e9\nMART's got both.\nCLAY, NEW:\nThen ROXANNE's GYM in RUSTBORO.\nROCK types. Your GROUND moves eat\nrock for breakfast. Teach DRILBUR\nMETAL CLAW. POK\u00e9 MART's got it.\nSANDSHREW learns it by itself by\nlevel 12. Free of charge.\n\nVALERIE, OLD:\nThen ROXANNE's GYM in RUSTBORO.\nROCK types, unyielding. MAGICAL\nLEAF for a FLAB\u00e9B\u00e9, WATER PULSE\nfor a CLEFFA or a SNUBBULL. The\nPOK\u00e9 MART sells both. Petals and\nrain wear down stone.\nVALERIE, NEW:\nThen ROXANNE's GYM in RUSTBORO.\nROCK types, unyielding. MAGICAL\nLEAF for a FLAB\u00e9B\u00e9, WATER PULSE\nfor a CLEFFA. The POK\u00e9 MART sells\nboth. Petals and rain wear\ndown stone.\n\nKEPT ROWS of gym_advice.h (14, each the script's own output; by the Leader they come before):\n1 Ground, Roxanne: Drilbur Metal Claw alone. Sandshrew Thief gone (the ticket; the third rule).\n2 Fairy, Roxanne: Cleffa, Flabebe. Snubbull takes double from Rock.\n3 Ground, Brawly: Cubone, Diglett. Sandshrew takes double from Fighting.\n4 Steel, Brawly: Skarmory, Bronzor Hex. Galarian Meowth takes double from Fighting.\n5 Fire, Brawly: Growlithe, Vulpix Hex. Litleo takes double from Fighting.\n6 Flying, Wattson: Emolga, Hoppip. Hawlucha and Squawkabilly take double from Electric.\n7 Water, Wattson: Surskit, Tatsugiri Icy Wind. Krabby takes double from Electric (Surskit does too, kept as there is only one other).\n8 Flying, Flannery: Ducklett, Bombirdier. Delibird takes double from Fire.\n9 Psychic, Flannery: Lunatone, Inkay. Smoochum takes double from Fire.\n10 Ice, Flannery: Remoraid, Arrokuda. Smoochum and Eiscue take double from Fire.\n11 Fighting, Winona: Falinks, Pawmo. Throh and Pancham take double from Flying.\n12 Grass, Winona: Lileep, Voltorb (Hisui). Pumpkaboo, Phantump and Skiddo take double from Flying.\n13 Ground, Juan: Toedscool, Torterra. Ursaluna takes double from Water.\n14 Fire, Juan: Litwick, Turtonator. Heatmor and Vulpix take double from Water (Litwick does too, kept as there is only one other).\nPlus the header's comment, which the script writes.\nNOT TAKEN: every other row the script prints differently is the older drift (BAL-048). Ice before Roxanne keeps Sentret and Swinub: Swinub is the only one Rock does not hit doubly, and today's Cubchoo is no better.\n\nFOR THE OWNER: rows 3 to 14 change what the mentor says before Gyms 2 to 8, not only the two boxes, and what the simulator builds advised teams from; an advised Ground player is also no longer made to bring Sandshrew to Roxanne. Not simulated. 'Another pick' is read as 'two others', so Fire still names Charmander and Ice Sentret before Roxanne.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "pokeemerald.gba built from the committed work"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 185, TOTAL: 185"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: before Roxanne\" (gym_advice.h of the starting commit: must fail)",
+   "exit_code": 2,
+   "result": "FAILED 2 of 2 (mentor.c:450 and 488), as wanted"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: the mentor's advice before a Gym\" (same old header: must fail)",
+   "exit_code": 2,
+   "result": "FAILED 1 of 1 (mentor.c:402, Ground's second pick), as wanted"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_mentor_text.py | cmp - app/src/monotype/data/mentor_text.h",
+   "exit_code": 0,
+   "result": "no difference; the script's assertions passed for all 18 types"
+  },
+  {
+   "command": "uv run tests/play/story_check.py GROUND FAIRY",
+   "exit_code": 0,
+   "result": "2/2 types clean in 569s"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "c56f367eef298e8048fc55df053dcbed5f80932d",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "The list of changed rows was not in the commits or the ticket; it is in this report's summary.",
+    "must_fix": false,
+    "fixed": true
+   },
+   {
+    "finding": "'Another pick' is read as 'two others': Fire before Roxanne still names Charmander and Ice still names Sentret, as do some later rows; read literally the acceptance line is not met for those two.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The unit test 'no TM for a move the Pok\u00e9mon learns by itself' is stricter than the script (any TM of the row, not only its own): a later regeneration could fail it. The stricter form is why it fails on the old rows.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "12 rows at Gyms 2 to 8 change in game and in the simulator's advised teams, while the approval line speaks only of text faults: tell the owner with the boxes.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/DESIGN.md lines 117-119, 155-162 and 271-277 are now false or stale; docs/HANDOFF.md line 351 counts 35 drifting rows, the reviewer counts 21 against this header. Outside the ticket's paths.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Older fault, for a follow-up: Misty's Oldale box (Water) warns about 'her LILEEP', which Roxanne does not send in the first fight.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No simulation. Not the whole of make check, smoke.py or the other 16 types of the story check. No inspector (a builder starts only the reviewer): the builder and the reviewer each looked at both boxes in the built game. The generated advice at Gyms 2 to 8 was not seen on screen beyond what the two story checks read. DESIGN.md not edited (outside the paths). Test (a) of 'Accepted when' existed from TXT-046 and passed on the old rows; it was made stricter so that it fails on them.",
+ "minutes": 45
+}
