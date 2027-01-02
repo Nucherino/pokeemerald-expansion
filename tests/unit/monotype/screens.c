@@ -264,25 +264,44 @@ TEST("Monotype: a National Dex number stands for your type's form where there is
     EXPECT_EQ(GetMonotypeDexSpecies(NATIONAL_DEX_CHARIZARD), SPECIES_CHARIZARD);
 }
 
-// UI-034: the lists the game gets, in road order. The Trainer Card's drawings are agents/work/ideas-1/trainer-card/b3a-*.
-static const u16 sNineBadges[] = {
-    FLAG_BADGE01_GET, FLAG_BADGE02_GET, FLAG_BADGE03_GET, FLAG_BADGE04_GET, FLAG_BADGE09_GET, FLAG_BADGE05_GET,
-    FLAG_BADGE06_GET, FLAG_BADGE07_GET, FLAG_BADGE08_GET,
-};
+// UI-034: the list the game gets, in road order. The Trainer Card's drawings are agents/work/ideas-1/trainer-card/b3a-*.
 static const u16 sFourteenBadges[] = {
     FLAG_BADGE01_GET, FLAG_BADGE02_GET, FLAG_BADGE03_GET, FLAG_BADGE04_GET, FLAG_BADGE09_GET, FLAG_BADGE05_GET,
     FLAG_BADGE10_GET, FLAG_BADGE06_GET, FLAG_BADGE11_GET, FLAG_BADGE12_GET, FLAG_BADGE07_GET, FLAG_BADGE13_GET,
     FLAG_BADGE08_GET, FLAG_BADGE14_GET,
 };
 
-TEST("Monotype: the Trainer Card has a place for 8, 9 and 14 Badges, each its own and inside the card")
+// The road while only the first new Gyms are there: Hoenn's eight, and as many more as `count` asks for.
+static u32 ListBadges(u16 *flags, u32 count)
 {
-    const u16 *flags;
-    u32 count;
+    u32 listed = 0;
 
-    PARAMETRIZE { flags = gBadgeFlags; count = NUM_BADGES; }
-    PARAMETRIZE { flags = sNineBadges; count = ARRAY_COUNT(sNineBadges); }
-    PARAMETRIZE { flags = sFourteenBadges; count = ARRAY_COUNT(sFourteenBadges); }
+    for (u32 i = 0; i < ARRAY_COUNT(sFourteenBadges); i++)
+    {
+        if (sFourteenBadges[i] <= FLAG_BADGE08_GET || sFourteenBadges[i] < FLAG_BADGE09_GET + count - 8)
+            flags[listed++] = sFourteenBadges[i];
+    }
+    return listed;
+}
+
+TEST("Monotype: the Trainer Card has a place for 8 to 14 Badges, each its own and inside the card")
+{
+    u16 list[ARRAY_COUNT(sFourteenBadges)];
+    const u16 *flags = list;
+    u32 count = 0;
+
+    PARAMETRIZE { count = 0; } // the game's own list
+    for (u32 gyms = 8; gyms <= ARRAY_COUNT(sFourteenBadges); gyms++)
+        PARAMETRIZE { count = gyms; }
+    if (count == 0)
+    {
+        flags = gBadgeFlags;
+        count = NUM_BADGES;
+    }
+    else
+    {
+        EXPECT_EQ(ListBadges(list, count), count);
+    }
     for (u32 i = 0; i < count; i++)
     {
         struct Coords8 place = GetMonotypeCardPlace(flags, count, i);

@@ -502,8 +502,9 @@ one (Galarian Zapdos on a Fighting run); the narrow capital X no longer reads as
 `agents/work/ideas-1/trainer-card/`). With eight Gyms, as the game has today, it is one row of Badges, the ID number in the
 header and the title beside the count. From nine to fourteen the card is one tile row taller: Hoenn's eight keep their row
 and order, the other Gyms' Badges fill a second row in road order, at its left stands the word SEALS over the seal marks
-(one place at nine Gyms, six at fourteen; held ones fill from the left), the title stands in the header and the ID number
-is not on the front. The back and a friend's card get the same taller frame.
+(one place at nine Gyms, six at fourteen). A seal counts as held for each Badge of the second row held, and held ones fill
+from the left. The title stands in the header, and the ID number moves to the back, at the left of its header. The back
+and a friend's card get the same taller frame.
 
 **Still in Emerald's style:** the PC's box wallpapers and data panel, the naming screen, the PokéNav's
 sub-screens, the Frontier Pass, contest and minigame screens, the city pictures in the map's zoom view, the Safari

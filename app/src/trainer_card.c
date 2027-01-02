@@ -135,7 +135,7 @@ static void SetUpTrainerCardTask(void);
 static void InitTrainerCardData(void);
 static u8 GetSetCardType(void);
 static void PrintNameOnCardFront(void);
-static void PrintIdOnCard(void);
+static void PrintIdOnCard(bool32 back);
 static void PrintMoneyOnCard(void);
 static void PrintPokedexOnCard(void);
 static void PrintProfilePhraseOnCard(void);
@@ -1001,7 +1001,7 @@ static bool8 PrintAllOnCardFront(void)
         PrintNameOnCardFront();
         break;
     case 1:
-        PrintIdOnCard();
+        PrintIdOnCard(FALSE);
         break;
     case 2:
         PrintMoneyOnCard();
@@ -1029,6 +1029,7 @@ static bool8 PrintAllOnCardBack(void)
     {
     case 0:
         PrintNameOnCardBack();
+        PrintIdOnCard(TRUE);
         break;
     case 1:
         PrintHofDebutTimeOnCard();
@@ -1090,14 +1091,14 @@ static void PrintNameOnCardFront(void)
         PrintMonotypeAuraTitle(WIN_CARD_TEXT, sTrainerCardTextColors);
 }
 
-static void PrintIdOnCard(void)
+static void PrintIdOnCard(bool32 back)
 {
     u8 buffer[32];
     u8 *txtPtr;
     s32 xPos;
     u32 top;
 
-    if (HasTwoBadgeRows()) // Monotype: the title stands there
+    if (back != HasTwoBadgeRows()) // Monotype: with two rows of Badges the title stands there, and the number on the back
         return;
     txtPtr = StringCopy(buffer, gText_TrainerCardIDNo);
     ConvertIntToDecimalStringN(txtPtr, sData->trainerCard.trainerId, STR_CONV_MODE_LEADING_ZEROS, 5);
@@ -1108,7 +1109,7 @@ static void PrintIdOnCard(void)
     }
     else
     {
-        xPos = GetStringCenterAlignXOffset(FONT_NORMAL, buffer, 96) + 120;
+        xPos = back ? 16 : GetStringCenterAlignXOffset(FONT_NORMAL, buffer, 96) + 120; // on the back: over its lines
         top = 9;
     }
 
