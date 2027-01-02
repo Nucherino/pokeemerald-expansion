@@ -126,7 +126,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (15)
+## Discovered (16)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -143,6 +143,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-338](open/TLS-338-the-new-road-tests-clear-the-made-up-roa.md) | tools | engineering | The new road tests clear the made-up road only when they pass, and one leaves a flag set: a failure spills into later tests | normal | 1 | small |  |  |  |
 | [TLS-339](open/TLS-339-before-a-ninth-gym-the-players-tools-sti.md) | tools | engineering | Before a ninth Gym: the players' tools still hold eight towns and Leaders, a seventh-Badge milestone and 'all Badges' by the eighth flag | normal | 1 | normal |  |  |  |
 | [TLS-342](open/TLS-342-the-machines-briefs-run-the-setup-only-w.md) | tools | engineering | The machines' briefs run the setup only when the emulator's folder is missing, so an old build stays | normal | 1 | small |  |  |  |
+| [TLS-343](open/TLS-343-tests-test-monotype-finds-no-tests-and-e.md) | tools | engineering | TESTS="test/monotype/*" finds no tests and ends 0: the tickets' test lines that use it check nothing | normal | 1 | small |  |  |  |
 | [TXT-056](open/TXT-056-before-a-ninth-gym-the-exchange-aide-say.md) | text | player-experience | Before a ninth Gym: the exchange aide says 'all nine POKéMON' and tests the eighth Badge's flag | normal | 1 | small |  |  |  |
 | [UI-035](open/UI-035-the-card-s-two-helpers-are-declared-twic.md) | ui | art | The card's two helpers are declared twice: GetMonotypeCardPlace and BufferMonotypeBadgeCount belong in monotype.h | normal | 1 | small |  |  |  |
 
