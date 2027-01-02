@@ -47,7 +47,7 @@ Each seat's model, effort and role file: [Seats and models](seats-and-models.md)
 |---|---|---|---|
 | `G-BAL` | balance | 5 | `S-SIM`, `S-CAL`, `S-ROUND`, `S-TICKETS`; `G-ORC` starts every member |
 | `G-PX` | player-experience | 6 | `S-PLAYERS`, `S-MCP`, `S-ROUND`, `S-APPROVAL`, `S-TICKETS` |
-| `G-ART` | art | 6 | `S-PLAY` (sheets), `S-GEN`, `S-TICKETS`; an inspector |
+| `G-ART` | art | 7 | `S-PLAY` (sheets), `S-GEN`, `S-TICKETS`; an inspector |
 | `G-ENG` | engineering | 7 | `S-GATE`, `S-LOCKS`, `S-QUEUE`, `S-TICKETS`, `S-CONFIG`, every check |
 | `G-DOC` | documentation | 2 | `S-DOCS`; every subsystem it describes |
 | `G-QA` | qa-release | 1 | every check; `S-REL`, `S-SHOW` |
@@ -123,5 +123,6 @@ Each one's files, test method and tickets: the registry, section 4. Its state on
 | `agents/results/audit-dec30/audit/leads.json` | the audits of balance, player experience and art |
 
 Four seats have no role file and were not probed: the orchestrator, the player, the interviewer, the caretaker.
+`art.style-reviewer`, added on Jan 2, 2027, has one and is not in that result.
 What a seat is offered in another kind of session, or after the runtime changes, is [UNVERIFIED]: the probe is
 one day's result ([`WORKFLOWS.md`](../../WORKFLOWS.md), "The seat probe").

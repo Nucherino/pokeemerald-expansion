@@ -18,6 +18,8 @@ propose it as a wish with a reference and leave the drawing to the owner or an a
 
 **A fault's fix needs no yes. New or changed art does.**
 
+**A new picture** goes to the owner only after the style kit and a style reviewer: [art-style.md](art-style.md).
+
 ## Places to look for Pokémon and character sprites
 
 The owner named these on Jan 1, 2027, as places to look for other sprites of Pokémon and of people (the three new

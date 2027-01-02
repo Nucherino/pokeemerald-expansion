@@ -36,7 +36,7 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 | Team lead | `team-lead`: Opus, high effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them); in a proposal round it leads all the teams of one of the owner's teams | changes the game, starts players, a simulator run or other agents, runs `ticket.py` |
 | Analyst | `analyst`: Sonnet, high effort; some seats differ ("The seats") | analyses stored evidence for one team, returns findings and proposals; as a team's researcher in a proposal round it also reads the web ([research.md](research.md)) | changes anything, starts a simulator run or a player |
 | Artist | `artist`: Sonnet, high effort; the art director differs ("The seats") | proposes and validates art; as a team's researcher in a proposal round it also reads the web ([research.md](research.md)) | puts new art into the game |
-| Inspector | `inspector`: Sonnet, low effort | looks at pictures for a lead (the orchestrator starts it), returns a short list | files tickets itself |
+| Inspector | `inspector`: Sonnet, low effort; the style reviewer differs ("The seats") | looks at pictures for a lead (the orchestrator starts it), returns a short list; as the style reviewer it accepts a new picture or sends it back ([art-style.md](art-style.md)) | files tickets itself; as the style reviewer, draws |
 | Coder | `coder`: Sonnet, high effort | builds one small or normal ticket and runs its checks | commits to `dev` or `master` |
 | Senior coder | `senior-coder`: Opus, medium effort | builds a hard ticket, or one a coder could not finish | |
 | Doc-keeper | `doc-keeper`: Haiku, medium effort; more for the architecture's documents ("The seats") | fixes documents after a merge | changes the game |
@@ -103,7 +103,7 @@ orchestrator starts those; say so in the brief.
   every lead, inspector, coder and reviewer itself.
 - The tools that start cloud sessions and scheduled tasks: an agent started from a role file is not offered them.
   Measured on a scratch project, and on Dec 30 with the real tools: one cloud session, begun after the role files had
-  got the line that withholds them, started each of the 25 seats that have a role file once. For each, the runtime's
+  got the line that withholds them, started each of the 25 seats that had a role file then once. For each, the runtime's
   own list of withheld tools held all six names (five tools and the server that starts cloud sessions), and none of
   them was loadable, came back from the seat's tool search or was named by the seat as one it has
   ([the probe's result](../results/audit-dec30/probe/README.md)).
@@ -158,6 +158,7 @@ The owner moved the balance lead and the engineering lead to Opus on Jan 1, 2027
 | art.art-director | Fable, high effort | `artist` |
 | art.sprite-artist, art.animation-artist, art.environment-artist | Sonnet, high effort | `artist` |
 | art.visual-qa | Sonnet, low effort | `inspector` |
+| art.style-reviewer | Opus, medium effort | `inspector` |
 | engineering.gameplay-programmer, engineering.infrastructure-programmer, engineering.graphics-programmer | Sonnet, high effort | `coder` |
 | engineering.senior-coder | Opus, medium effort | `senior-coder` |
 | engineering.code-reviewer | Sonnet, medium effort | `code-reviewer` |
@@ -178,6 +179,7 @@ number for it (the owner, Dec 30, 2026). This starts no round: a round starts on
 2. The orchestrator starts one `team-lead` with the team's name and the round's question.
 3. The lead works through its brief, cheapest source first, and ends its report with a proposals file (`agents/tickets/README.md`); the orchestrator saves it and files it with `ticket.py propose`, which numbers the tickets. If it needs players, it says how many and why; the orchestrator asks the owner.
 4. The orchestrator checks the proposed tickets (real? a duplicate? already known not to be a fault?), brings the owner those marked **Owner** and records each yes with its day and words (`ticket.py yes`); a ticket that needs one does not become `approved` without it. For the animation team, before the owner picks, each proposal gets a trial build: an artist the orchestrator starts makes it in a worktree of its own, and it is never merged; it is not the ticket's build (the owner, Dec 30, 2026; [animation.md](animation.md), "Before the pick").
+   **A new picture: kit, reviewer, owner.** Before the owner sees one, the orchestrator runs the style kit on it and starts a style reviewer on what the kit made; one that is sent back goes to the artist again, three rounds at most ([art-style.md](art-style.md)).
 5. Approved tickets go to coders: one ticket to a coder. The standard is a cloud machine for each builder, ten at once at most, counted in one pool of ten machines with the check machines (the owner's standing yes of Jan 1, 2027, with no end day: "set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me"; raised from five to ten later that day, after the owner's "You have free rein to as manyVMs as you need"). A builder's machine runs the ticket's builder and its reviewer, two different agents, and the ticket's own tests; the whole test suite runs once for the batch, at QA and at the landing, and QA stays a third agent on the merged batch. The first run is one machine, then five. The machine's brief is [`BUILDER.md`](../orchestrator/BUILDER.md); the order of the steps is in [`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Builders on machines of their own". Until that first run has passed, and whenever a ticket is built on the orchestrator's machine, builders work as follows. There each coder has its own git worktree. Several coders work at once only when the paths their tickets name do not overlap, three at most on one machine (the build needs its four cores). A coder that puts a review's findings right takes one of those three places, and so does an artist's trial build. Writers of documents (the doc-keeper seat) work beside them, each in a worktree of its own, while no file of a writer's is a coder's or another writer's (the owner's decision, Dec 30). The documents of one batch have one writer at a time, and one reviewer reads them (the owner, Dec 30, 2026). Reviewers and QA change nothing and are not counted. The orchestrator keeps the count.
    `sh agents/teams/worktree.sh ID` makes the folder with the finished build in it. It refuses when that build is not of
    the commit (a change or a new file under `app/` not committed, a file there newer than the ROM, a file taken out
@@ -231,6 +233,7 @@ Anything else such a run would add is written as a request to the owner.
 6. **Review.** An agent that took no part reads each proposals file, checks its evidence and its sources, and looks
    for what was not considered, with research of its own. A proposal of story, maps or balance that changes the
    campaign gets two reviews, one of them by the research lead of another owner team.
+   **A new picture: kit, reviewer, owner.** A picture a proposal would show the owner goes through the style kit and a style reviewer first ([art-style.md](art-style.md)).
 7. **QA** (`qa-release`) reads the reviewed proposals: are they true to the repository, complete, sourced, able to
    be tested, and do they fit each other? For each major proposal it also does research of its own
    ([research.md](research.md)): one other approach, and what another part of the community says, neither one

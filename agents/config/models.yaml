@@ -28,6 +28,7 @@ seats:
   art.animation-artist: [sonnet, high]
   art.environment-artist: [sonnet, high]
   art.visual-qa: [sonnet, low]
+  art.style-reviewer: [opus, medium]
   engineering.lead: [opus, high]
   engineering.architect: [fable, high]
   engineering.gameplay-programmer: [sonnet, high]
@@ -58,7 +59,7 @@ role_files:
     effort: high
     max_turns: 80
   .claude/agents/inspector.md:
-    seats: [art.visual-qa]
+    seats: [art.visual-qa, art.style-reviewer]
     model: sonnet
     effort: low
     max_turns: 30

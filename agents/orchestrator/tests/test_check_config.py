@@ -375,9 +375,9 @@ class Seats(unittest.TestCase):
              "the seat art.new-artist has no role file and is not listed under no_role_file"),
             ("agents/config/models.yaml", swap(", engineering.architect]", "]"), "the seat engineering.architect has no role file"),
             ("agents/config/models.yaml", swap("  caretaker:                #", "  caretakers:                #"), "the seat caretaker has no role file"),
-            ("agents/config/models.yaml", swap("seats: [art.visual-qa]", "seats: [art.visual-qa, engineering.senior-coder]"),
+            ("agents/config/models.yaml", swap("seats: [art.visual-qa, art.style-reviewer]", "seats: [art.visual-qa, art.style-reviewer, engineering.senior-coder]"),
              "the seat engineering.senior-coder is served 2 times, not once"),
-            ("agents/config/models.yaml", swap("seats: [art.visual-qa]", "seats: [art.visual-qa, art.ghost]"), "art.ghost is given a role file or listed without one, and is not a seat"),
+            ("agents/config/models.yaml", swap("seats: [art.visual-qa, art.style-reviewer]", "seats: [art.visual-qa, art.style-reviewer, art.ghost]"), "art.ghost is given a role file or listed without one, and is not a seat"),
             ("agents/config/models.yaml", swap("seats: [qa-release]", "seats: []"), "the role file .claude/agents/qa-release.md serves no seat"),
             ("agents/config/models.yaml", swap("  qa-release: [sonnet, high]\n", "  qa-release: sonnet\n"), "models.yaml cannot be used")))
 

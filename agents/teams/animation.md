@@ -15,6 +15,8 @@ report nothing about them. Start the list with `--list-shared`.
 
 **Every change needs the owner's yes**: this is taste.
 
+**A new picture** goes to the owner only after the style kit and a style reviewer: [art-style.md](art-style.md), which has no rules for a move's animation yet.
+
 **Before the pick**, each proposal gets a trial build (the owner, Dec 30, 2026). It is not yours to make: a lead never changes the game and starts no agent. For each proposal the orchestrator starts an agent of the animation artist's seat (`art.animation-artist`), which works in a git worktree made for that proposal alone (`sh agents/teams/worktree.sh NAME`, a new name each time), so that one proposal's sheet "after" never shows another proposal. A trial build is never merged and never pushed, so it reaches no lasting branch. In that worktree the proposal gets only the cheap checks, in this order:
 1. The sheet of the move before the change, from the ROM built before it: `uv run tests/play/anim_sheet.py MOVE --before DIR`, `DIR` a new folder for this proposal (a "before" already there is compared with, not replaced). The run keeps the move's "before" in it ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "The look").
 2. The change, then the build (`make -j4`, [`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Build").

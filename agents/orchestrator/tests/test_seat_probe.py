@@ -161,15 +161,15 @@ class Case(unittest.TestCase):
 
 
 class Plan(Case):
-    def test_today_has_25_seats_and_8_with_model_and_effort_to_give(self):
+    def test_today_has_26_seats_and_9_with_model_and_effort_to_give(self):
         code, out, _ = self.run_it("plan", "--json")
         self.assertEqual(code, 0)
         plan = json.loads(out)
-        self.assertEqual(len(plan["seats"]), 25)
+        self.assertEqual(len(plan["seats"]), 26)
         self.assertEqual(sorted(seat["seat"] for seat in plan["seats"] if seat["give_at_start"]),
-                         ["art.art-director", "art.lead", "balance.research-lead", "balance.simulation-analyst",
-                          "documentation-architectural", "engineering.architect", "player-experience.lead",
-                          "player-experience.research-lead"])
+                         ["art.art-director", "art.lead", "art.style-reviewer", "balance.research-lead",
+                          "balance.simulation-analyst", "documentation-architectural", "engineering.architect",
+                          "player-experience.lead", "player-experience.research-lead"])
         for name in ("CronCreate", "CronDelete", "CronList", "ScheduleWakeup", "RemoteTrigger", f"{SERVER}__create_session",
                      f"{SERVER}__create_trigger", f"{SERVER}__send_message"):
             self.assertIn(name, plan["question"].split("select:")[1].split("\n")[0].split(","))
@@ -180,8 +180,8 @@ class Plan(Case):
     def test_the_command_prints_a_line_a_seat_and_the_question(self):
         ran = subprocess.run([sys.executable, str(HERE / "seat_probe.py"), "plan"], capture_output=True, text=True, timeout=60)
         self.assertEqual(ran.returncode, 0, ran.stderr)
-        self.assertEqual(sum(".claude/agents/" in line for line in ran.stdout.split("\n")), 25)
-        self.assertIn("25 seats, 8 with model and effort to give at the start", ran.stdout)
+        self.assertEqual(sum(".claude/agents/" in line for line in ran.stdout.split("\n")), 26)
+        self.assertIn("26 seats, 9 with model and effort to give at the start", ran.stdout)
         self.assertIn(seat_probe.QUESTION, ran.stdout)
 
 
@@ -273,7 +273,7 @@ class Collect(Case):
             entry.update(passed=True, faults=[])
         (self.out / "seats.json").write_text(json.dumps(result))
         code, out, _ = self.run_it("check", self.out)
-        self.assertEqual((code, out), (1, f"{SEAT}: {sentence}\n24 of 25 planned seats pass, 1 faults\n"))
+        self.assertEqual((code, out), (1, f"{SEAT}: {sentence}\n25 of 26 planned seats pass, 1 faults\n"))
 
     def test_a_seat_that_made_no_search(self):
         sentence = "the search was not made as asked: it made no call of the tool search"
@@ -318,7 +318,7 @@ class Collect(Case):
         self.probe(**changes)
         self.assertEqual(self.fails_with(sentence)["faults"], [sentence])
         code, out, _ = self.run_it("check", self.out)
-        self.assertEqual((code, out), (1, f"{SEAT}: {sentence}\n24 of 25 planned seats pass, 1 faults\n"))
+        self.assertEqual((code, out), (1, f"{SEAT}: {sentence}\n25 of 26 planned seats pass, 1 faults\n"))
 
     def test_a_search_that_answered_with_an_error(self):
         error = {"is_error": True, "content": "<tool_use_error>the search failed</tool_use_error>"}
@@ -463,7 +463,7 @@ class Collect(Case):
         self.probe()
         self.agent(PLAN[0], description="seat probe: balance.someone-else")
         code, out, _ = self.run_it("collect", self.folder, "--out", self.out)
-        self.assertEqual((code, out), (1, f"{sentence}\n25 of 25 planned seats pass, 1 faults\n"))
+        self.assertEqual((code, out), (1, f"{sentence}\n26 of 26 planned seats pass, 1 faults\n"))
         self.assertIn(f"- {sentence}", (self.out / "README.md").read_text())
         self.assertEqual(self.run_it("check", self.out)[:2], (code, out))
 
@@ -482,7 +482,7 @@ class Collect(Case):
                 self.probe()
                 self.agent(PLAN[0], description="a helper of something else", **changes)
                 code, out, _ = self.run_it("collect", self.folder, "--out", self.out)
-                self.assertEqual((code, out), (1, f"{sentence}\n25 of 25 planned seats pass, 1 faults\n"))
+                self.assertEqual((code, out), (1, f"{sentence}\n26 of 26 planned seats pass, 1 faults\n"))
                 self.assertEqual(self.run_it("check", self.out)[:2], (code, out))
 
     def test_an_unplanned_agent_without_the_object_raises_nothing(self):
@@ -492,7 +492,7 @@ class Collect(Case):
                 self.probe()
                 self.agent(PLAN[0], description="a helper of something else", text=text)
                 code, out, _ = self.run_it("collect", self.folder, "--out", self.out)
-                self.assertEqual((code, out), (0, "25 of 25 planned seats pass, 0 faults\n"))
+                self.assertEqual((code, out), (0, "26 of 26 planned seats pass, 0 faults\n"))
 
     def test_a_message_two_transcripts_of_a_seat_hold_is_counted_once(self):
         self.probe()
@@ -654,7 +654,7 @@ class NoToolSearch(Case):
                 shutil.rmtree(self.folder, ignore_errors=True)
                 self.probe(BARE, **bare(**changes))
                 code, out, _ = self.run_it("collect", self.folder, "--out", self.out)
-                said_so = f"{BARE}: passes, no tool search\n25 of 25 planned seats pass, 0 faults\n"
+                said_so = f"{BARE}: passes, no tool search\n26 of 26 planned seats pass, 0 faults\n"
                 self.assertEqual((code, out), (0, said_so))
                 self.assertEqual(self.run_it("check", self.out)[:2], (0, said_so))
                 entries = {one["seat"]: one for one in json.loads((self.out / "seats.json").read_text())["seats"]}
@@ -729,7 +729,7 @@ class AskedAgain(Case):
         self.twice({"calls": ()})
         self.assertEqual(self.fails_with("2 agents' descriptions name this seat")["agents"], 2)
         code, out, entries = self.newest()
-        self.assertEqual((code, out), (0, f"{SEAT}: passes, the newest of 2 agents was judged\n25 of 25 planned seats pass, 0 faults\n"))
+        self.assertEqual((code, out), (0, f"{SEAT}: passes, the newest of 2 agents was judged\n26 of 26 planned seats pass, 0 faults\n"))
         entry = entries[SEAT]
         self.assertEqual((entry["agents"], entry["faults"]), (1, []))
         self.assertEqual([one["faults"] for one in entry["earlier"]], [[NONE_MADE]])
@@ -805,7 +805,7 @@ class AskedAgain(Case):
     def test_a_seat_without_a_tool_search_may_be_asked_again(self):
         code, out = self.bare_twice({"text": "Here are my tools."})
         self.assertEqual((code, out), (0, f"{BARE}: passes, no tool search, the newest of 2 agents was judged\n"
-                                          "25 of 25 planned seats pass, 0 faults\n"))
+                                          "26 of 26 planned seats pass, 0 faults\n"))
 
     def test_times_or_a_transcript_that_cannot_say_which_is_newest(self):
         for case, first, second in (("no time", {"at": None}, None), ("one time for both", {"at": 2}, None),
@@ -846,7 +846,7 @@ class Check(Case):
         self.assertEqual(self.collect()[0], 0)
         stored = (self.out / "seats.json").read_bytes()
         code, out, _ = self.run_it("check", self.out)
-        self.assertEqual((code, out), (0, "25 of 25 planned seats pass, 0 faults\n"))
+        self.assertEqual((code, out), (0, "26 of 26 planned seats pass, 0 faults\n"))
         root = self.settings(f"{SEAT}: [sonnet, high]", f"{SEAT}: [opus, high]")
         code, out, _ = self.run_it("check", self.out, root=root)
         self.assertEqual(code, 1)

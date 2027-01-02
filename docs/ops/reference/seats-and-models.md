@@ -29,6 +29,7 @@ An effort of `session` is the main session's own.
 | `art.animation-artist` | sonnet | high | `.claude/agents/artist.md` |
 | `art.environment-artist` | sonnet | high | `.claude/agents/artist.md` |
 | `art.visual-qa` | sonnet | low | `.claude/agents/inspector.md` |
+| `art.style-reviewer` | opus | medium | `.claude/agents/inspector.md` |
 | `engineering.lead` | opus | high | `.claude/agents/team-lead.md` |
 | `engineering.architect` | fable | high | `.claude/agents/analyst.md` |
 | `engineering.gameplay-programmer` | sonnet | high | `.claude/agents/coder.md` |
