@@ -3,7 +3,7 @@ id: TLS-335
 team: tools
 owner_team: engineering
 title: The emulator's download link in agents/mcp/setup.sh is dead: the mGBA project moved its builds
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,7 +13,7 @@ seen: 1
 found_by: orchestrator
 evidence: Jan 2, 2027, the play test play20: on two of three fresh machines setup.sh ended with curl 22 (403, S3 AccessDenied) for s3.amazonaws.com/mgba/mGBA-build-latest-appimage-x64.appimage; mgba.io/downloads.html names f001.backblazeb2.com/file/mgba-dl/ for the same file and a release 0.11.0 on GitHub; machines with a cached setup still had the emulator
 depends_on: -
-paths: agents/mcp/setup.sh, agents/mcp/README.md, tests/README.md
+paths: agents/mcp/setup.sh, agents/mcp/README.md
 assignee: coder-73
 reviewer: -
 tests: bash agents/mcp/setup.sh on a checkout without the emulator; uv run tests/play/check_harness.py; uv run tests/play/check_server.py; uv run tests/play/smoke.py
@@ -47,3 +47,5 @@ On a machine without agents/mcp/mgba, setup.sh ends with 0 and the harness check
 - 2027-01-02, orchestrator: proposed to approved. A tool repair (CLAUDE.md, Who decides; the owner's blanket yes of Jan 2, 2027 for tool faults found in these twelve hours).
 - 2027-01-02, the orchestrator: assignee set to 'coder-73' (it was '-').
 - 2027-01-02, coder-73: Built in the main checkout (92d10148). setup.sh takes the release 0.11.0 from the project's GitHub, with link and sha256 in two variables; after the download the sum is compared, and a mismatch or a failed download ends with a message naming the link (and both sums) and a code other than 0; an emulator already there is left alone. Shown on a scratch copy: a fresh run ends with 0 and leaves the emulator; a second run downloads nothing; a wrong sum ends with 1 and leaves nothing behind; a wrong link ends with 1 and names it. The harness check passes with the scratch install; docs check, evidence check clean; tools_check 275. The sum was confirmed by the builder's own download. agents/mcp/README.md and tests/README.md name the build. Before the build the orchestrator ran the harness check, the server check and the whole smoke test (55 of 55) on that release.
+- 2027-01-02, the orchestrator: paths set to 'agents/mcp/setup.sh, agents/mcp/README.md' (it was 'agents/mcp/setup.sh, agents/mcp/README.md, tests/README.md').
+- 2027-01-02, orchestrator: approved to implementing.
