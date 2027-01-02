@@ -609,3 +609,19 @@ The owner's words, whole: "Option B".
 
 - Winona says, in one box before "And this… / This is a gift from me.": "This BADGE is proof that you soared /
   higher than my bird POKéMON." Ticket TXT-054.
+
+## Jan 2, 2027, 04:25 UTC: the style rules follow the base game
+
+Shown: the style reviewer's seat and ten rules for people's pictures are built (TLS-316); rule 3 says a figure fills
+"a quarter to a third" of the frame while the game's own Leaders measure 20 to 36 in 100; Pokémon pictures, tiles,
+maps, screens and animations have no written rules yet.
+
+The owner's words, whole: "Fix rule 3 to match the games pictures, also have the not covered portions be based
+stylistically off of what has already been implemented in the base game. We can make slightly adjustments to the
+overall theme later but to start we want all of the art to be the same style and thematically"
+
+- Rule 3's numbers are those measured on the game's own pictures.
+- Pokémon pictures, tiles and maps, screens and a move's animation get written rules, each taken from what the base
+  game already holds.
+- The standard for all art is the base game's look and theme; a change to the overall theme comes later and on the
+  owner's word. Ticket TLS-323.
