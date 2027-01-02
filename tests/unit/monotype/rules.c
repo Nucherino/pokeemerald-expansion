@@ -646,7 +646,8 @@ static u32 WildLevelAt(u32 level)
     return GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL);
 }
 
-// BUG-025: every counter reads gBadgeFlags, so a Badge whose flag lies elsewhere counts like the others.
+// BUG-025. While the flags lie in a row this cannot tell a count from the first flag from one of the list; it can once
+// a Badge has its flag elsewhere.
 TEST("Monotype: each Badge of the list alone counts as one, wherever Badges are counted")
 {
     u8 text[32];

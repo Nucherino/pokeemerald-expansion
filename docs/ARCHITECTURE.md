@@ -31,9 +31,11 @@ its other new files are named `monotype*`. It changes the base where it must.
   `mentor.c`, `trials.c`, `lines.c` in `app/src/monotype/`. Dialogue for 18 types is generated: Python scripts in
   `app/dev_scripts/` write headers in `app/src/monotype/data/` and rewrite lines in the map scripts.
 - **Badges**: `gBadgeFlags` (`app/src/event_data.c`) lists their flags in road order; a flag's own number says nothing
-  about its place. `CountBadges` and `GetFirstMissingBadge` (`app/include/event_data.h`) read it, and so does every rule
-  that asks how far the player is. The two differ when Badges are won out of order. A table with a row a Badge stops the
-  build when one is missing, or a test in `tests/unit/monotype/rules.c` finds it. A new Gym starts with a row there.
+  about its place. Whatever counts Badges, or looks for the first one missing, reads it, mostly through `CountBadges` and
+  `GetFirstMissingBadge` (`app/include/event_data.h`): the two differ when Badges are won out of order. A field move names
+  its Badge's place in the list. What asks for one certain Badge (the quest log's steps, map scripts) names its flag.
+  A new Gym is a row there, a place in `enum BadgePlace` and one more in `NUM_BADGES`; the build then stops at most
+  tables that need a row for it, and `tests/unit/monotype/rules.c` checks those that go by type first.
 - **Look**: scripts in `app/dev_scripts/monotype_*_gfx.py` read the original art from git and write the redrawn
   screens, so they can be rerun. The accent colour is the type's (`MonotypeTypeColor`).
 - **The simulator** (`app/src/monotype/sim.c`) builds a player team of a given type and level and fights a boss
