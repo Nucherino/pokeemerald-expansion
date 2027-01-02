@@ -711,7 +711,7 @@ The owner's words, whole: "To the 5th Badge (Norman) now; the late game is measu
   built, on its own yes.
 - Not yet answered, and nothing starts before it is: the number of games and the rest of the settings.
 
-## Jan 2, 2027, about 07:45 UTC: the play test's size and settings
+## Jan 2, 2027, about 07:40 UTC: the play test's size and settings
 
 Shown (twice, whole): "Question 2: how many games? 1. Two a type, twenty games (best fit): each type gets its own
 level at each boss. 2. Three a type, thirty games (the usual practice in earlier rounds): steadier numbers, half as
