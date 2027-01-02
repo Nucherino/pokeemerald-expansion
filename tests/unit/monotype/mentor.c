@@ -373,6 +373,18 @@ static bool32 IsAdvisedMonOfType(u32 type, u32 gym, enum Species species)
     return FALSE;
 }
 
+static bool32 LearnsBy(enum Species species, enum Move move, u32 level)
+{
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
+
+    for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+    {
+        if (learnset[i].level <= level && learnset[i].move == move)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 TEST("Monotype: the mentor's advice before a Gym holds for every type: catchable by then, on sale by then, learnable")
 {
     for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
@@ -384,7 +396,16 @@ TEST("Monotype: the mentor's advice before a Gym holds for every type: catchable
         {
             const struct MonotypeGymAdvice *advice = GetMonotypeGymAdvice(type, gym);
 
-            EXPECT_NE(advice[1].species, SPECIES_NONE); // two or three
+            // Two or three. But before ROXANNE Clay names one to buy for (TXT-048): SANDSHREW learns its move by itself.
+            if (gym == 0 && type == TYPE_GROUND)
+            {
+                EXPECT_EQ(advice[1].species, SPECIES_NONE);
+                EXPECT(LearnsBy(SPECIES_SANDSHREW, GetItemTMHMMoveId(advice[0].tm), 12));
+            }
+            else
+            {
+                EXPECT_NE(advice[1].species, SPECIES_NONE);
+            }
             for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
             {
                 enum Move move = GetItemTMHMMoveId(advice[i].tm);
@@ -411,8 +432,9 @@ TEST("Monotype: the mentor's advice before a Gym holds for every type: catchable
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
-// TXT-046: Sandshrew learns Metal Claw by level at 12, the level players reach ROXANNE with (monotype_gym_advice.py,
-// ARRIVE), so the mentor no longer sends anyone to buy it.
+// TXT-046, TXT-048: Sandshrew learns Metal Claw by level at 12, the level players reach ROXANNE with
+// (monotype_gym_advice.py, ARRIVE), so the mentor neither sends anyone to buy it nor sells it another TM instead: no
+// Pokémon of a row learns by itself by then any TM of that row.
 TEST("Monotype: before Roxanne the mentor advises no TM for a move the Pokémon learns by itself by then")
 {
     for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
@@ -424,14 +446,46 @@ TEST("Monotype: before Roxanne the mentor advises no TM for a move the Pokémon 
 
         for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
         {
-            const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(advice[i].species);
+            for (u32 j = 0; j < MONOTYPE_ADVICE_PICKS && advice[j].species != SPECIES_NONE; j++)
+                EXPECT(!LearnsBy(advice[i].species, GetItemTMHMMoveId(advice[j].tm), 12));
+        }
+    }
+}
 
-            for (u32 j = 0; learnset[j].move != LEVEL_UP_MOVE_END; j++)
+static bool32 TakesDoubleFromRock(enum Species species)
+{
+    enum Type first = GetSpeciesType(species, 0), second = GetSpeciesType(species, 1);
+    uq4_12_t modifier = GetTypeModifier(TYPE_ROCK, first);
+
+    if (second != first)
+        modifier = uq4_12_multiply(modifier, GetTypeModifier(TYPE_ROCK, second));
+    return modifier >= UQ_4_12(2.0);
+}
+
+// TXT-048: BAL-045 made Snubbull Fairy/Fire, and the Fairy mentor still sent it against ROXANNE. "Another pick": two
+// that Rock doesn't hit doubly can be had by then, from the grass and the three starters (only one of those).
+TEST("Monotype: before Roxanne the mentor advises no Pokémon that Rock hits doubly where the type has two others")
+{
+    for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+
+        const struct MonotypeGymAdvice *advice = GetMonotypeGymAdvice(type, 0);
+        u32 others = 0;
+
+        for (u32 i = 0; i < MONOTYPE_EARLY_PICKS; i++)
+            others += gMonotypeEarlyWildMons[type][i] != SPECIES_NONE && !TakesDoubleFromRock(gMonotypeEarlyWildMons[type][i]);
+        for (u32 i = 0; i < 3; i++)
+        {
+            if (!TakesDoubleFromRock(gMonotypeStarters[type][i]))
             {
-                if (learnset[j].level <= 12)
-                    EXPECT_NE(learnset[j].move, GetItemTMHMMoveId(advice[i].tm));
+                others++;
+                break;
             }
         }
+        for (u32 i = 0; others >= 2 && i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+            EXPECT(!TakesDoubleFromRock(advice[i].species));
     }
 }
 
