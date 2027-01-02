@@ -41,10 +41,11 @@ Each went through a builder, a reviewer and QA, three different agents.
 | Ticket | What it was | State |
 |---|---|---|
 | TLS-335 | The emulator's download link was dead | On `dev` |
-| TLS-337 | Nothing warns before the disk fills | Being built |
-| TLS-336 | A half-unpacked or older emulator is taken for ready | Being built |
-| BUG-033, BUG-034 | Before a ninth Gym: three places read a Leader's number as a Badge count; the level caps list eight Badge flags | Approved; wait for free files |
-| TLS-340 | A converter for the tools' saved games after the trainer limit is raised | Approved; next free builder |
+| TLS-337 | Nothing warns before the disk fills | Built; with its reviewer |
+| TLS-336 | A half-unpacked or older emulator is taken for ready | Reviewed; waits for QA |
+| BUG-033 | Before a ninth Gym: three places read a Leader's number as a Badge count | Approved; waits for free files |
+| BUG-034 | Before a ninth Gym: the level caps list eight Badge flags | Being built |
+| TLS-340 | A converter for the tools' saved games after the trainer limit is raised | Being built |
 
 ## 3. Story changes already decided, built
 
@@ -53,7 +54,8 @@ Each went through a builder, a reviewer and QA, three different agents.
 | BUG-026 | What follows a Leader (rematch, advice, revenge) keeps following that Leader when Gyms are added | Reviewed; with QA |
 | UI-034 | The Trainer Card for nine to fourteen Badges, as drawn (B3, with the seals' text) | Reviewed; with QA |
 | TLS-313 | The tools read the Badges from the built game | Reviewed; with QA |
-| BAL-052 | The mentor's Mega Stone after the eighth Badge (the approved table) | Built; with its reviewer |
+| BAL-052 | The mentor's Mega Stone after the eighth Badge (the approved table) | Reviewed (54 of 54 cells as the table); waits for QA |
+| BAL-053 | The Mart's battle items from the seventh Badge on, one of each | Being built |
 | BAL-055 | Brandon and the nineteen new trainers (room for them; they stand nowhere yet) | Built; with its reviewer; waits for section 0 |
 
 With today's eight Gyms a player sees only BAL-052's gift; the rest prepares the ninth Gym.
@@ -96,6 +98,13 @@ With today's eight Gyms a player sees only BAL-052's gift; the rest prepares the
    - Usual practice: avoid names of known characters; a repeat of a Frontier name is harmless.
    - Best fit: replace ROWAN and PIERS only (two new names of the same length).
    - Other: replace all five.
+
+5. **The full-Bag moment of the Mega Stone gift.** As built it says the game's own "Too bad! The BAG is full..." and
+   the mentor goes on with his usual line; the quest log then says a gift waits. The moment itself does not say what
+   was being given or that it still waits.
+   - Usual practice: the game's own line, as built.
+   - Best fit: one more box from the mentor, for example "Make room in your BAG, then come and see me."
+   - Other: leave the talk and say it only in the quest log (as today).
 
 ### From the players
 
