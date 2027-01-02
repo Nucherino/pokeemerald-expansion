@@ -1,0 +1,103 @@
+{
+ "ticket": "TLS-324",
+ "slot": 1,
+ "from": "46871c0c8d340abb105f2314751ba5f47ed43238",
+ "commit": "eb9032d1fb745a6c79a1b2f393649a32070169c3",
+ "summary": "agents/teams/art-style.md: one sentence that the base game's look and theme is the standard; rule 3 now gives 20 to 47 in 100 (Roxanne to Wallace) and names the kit's narrower usual range, 21 to 36; four new rule sets from the four papers (Pok\u00e9mon 1-12, Tiles 1-12, Animation 1-12, Screens 1-13), each with its measured numbers, base-game files, theme, what the reviewer is given and a link to its paper; the brief covers every kind and the form of a fault line; 'Not covered yet' keeps only what no paper covers. The four Art briefs point to their rules in one line each. The papers are not changed; no path fault was found in them. To know: (1) the two font files that Screens 4 and 5 name are the base's with the hack's lower case letters and wide M and W; the page says so. (2) A Pok\u00e9mon's back.png opened alone can show other colours than the game's (Machamp's opens green); the brief warns the reviewer. (3) Screen rules leave how they apply to the redrawn screens to the owner, in one sentence.",
+ "checks": [
+  {
+   "command": "make -j4 (on the start commit, step 3)",
+   "exit_code": 0,
+   "result": "rc=0; ROM: 27419368 B of 32 MB"
+  },
+  {
+   "command": "python3 tests/docs_check.py (on the last commit)",
+   "exit_code": 0,
+   "result": "260 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py (on the last commit)",
+   "exit_code": 0,
+   "result": "every line of it ends '0 faults'"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check (on the last commit)",
+   "exit_code": 0,
+   "result": "6 reference pages checked, 0 differ"
+  },
+  {
+   "command": "python3 -c \"import csv;f=sorted((int(r['value']),r['name']) for r in csv.DictReader(open('agents/teams/art-measures.csv')) if r['kind']=='battle' and r['measure']=='filled' and r['value']);print(len(f),'pictures; lowest',f[0],'highest',f[-1])\"",
+   "exit_code": 0,
+   "result": "13 pictures; lowest (20, 'roxanne') highest (47, 'wallace')"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "eb9032d1fb745a6c79a1b2f393649a32070169c3",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "art-style.md, Screens 'What you are given': it sent the reviewer to all frames of text_window/, three of them redrawn by the hack, and nothing kept redrawn files out of the comparison",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "art-style.md, Animation 6: the counts of moves that lunge or slide read as the counts of moves that end where they began",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "art-style.md, Screens 9: 598 of 619 is the count of icons whose main edge is any dark neutral, not of (49,49,49) alone",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, brief: tileset PNGs open in greyscale and shop/menu.png, naming_screen/menu.png and easy_chat/window.png open as strips of loose tiles, so Tiles 2 and 5 and Screens 6 and 7 can hardly be judged from them; Tiles 3, 4 and 8-10 name only maps, layouts or events, which a reviewer without a shell cannot see; the orchestrator would have to draw them",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, Animation 6: neither named move (Hydro Pump, Hyper Beam) lunges or slides; the paper has the same gap",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, Pok\u00e9mon and tiles 'What you are given': unlike screens, they do not keep the hack's redrawn Pok\u00e9mon (IN_GAME in monotype_sprite_looks.py) or its maps (TotemDen, Route118, MirageTower_2F) out of the comparison pictures",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md: the papers' 'by eye' judgements (such as Tiles 2's 3 to 5 steps, Tiles 3's 1 pixel edge, Screens 6 and 12) are stated as facts",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, Pok\u00e9mon 7: 'At most one new colour' reads as a hard limit; the paper says it holds for 95 in 100",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, rule 3: with 47 now inside the range it is unclear what the wide cape or hair is an exception to",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, Tiles 11 and 12: Route110/map.json has one object the hack added; MauvilleCity_Gym uses the tileset the paper avoided as an example (its layout is the base's); where the guide and Leader stand is in map events, not in the map.bin files named",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, 'Not covered yet': map objects that are not people (overworld Pok\u00e9mon, item balls, boulders) are missing from the list",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "no script makes the Pok\u00e9mon sheets or draws the base screens, so they are made by hand for each round",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No unit test, story check or tools check was run: documents only, and the ticket names three checks. The reviewer did not open every named file, run the kit or anim_sheet.py, start an emulator or measure the papers' statistics again (but the item icons' outline colour). The open findings above are not worked on.",
+ "minutes": 12
+}
