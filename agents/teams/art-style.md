@@ -335,10 +335,10 @@ up). "Emerald moves" are Emerald's own, Pound to Psycho Boost. Moves are named b
   `AnimTask_ShakeMon, ANIM_TARGET, 3, 0, 6, 1` (80 uses, 12 frames). Physical moves mostly add the hit splash (64 in 100
   of Emerald's; 240 moves in all), which lives 8 frames. `gBattleAnimMove_Pound`, `gBattleAnimMove_Crunch`,
   `app/graphics/battle_anims/sprites/impact.png`.
-- **Animation 6. The bodies move a little, and come back.** A contact move's attacker lunges (about 20 pixels, 4 frames
-  out and 4 back) or slides (about 24 pixels in 3 to 6 frames); a special move may shake or scale the attacker instead.
-  Both end where they began (it is done in 107 of 330 physical moves, 13 of 214 special, 8 of 269 status).
-  `gBattleAnimMove_HydroPump`, `gBattleAnimMove_HyperBeam`.
+- **Animation 6. The bodies move a little, and come back.** The attacker of a contact move lunges or slides (107 of 330
+  physical moves, 13 of 214 special, 8 of 269 status): a lunge is about 20 pixels, 4 frames out and 4 back, a slide
+  about 24 pixels in 3 to 6 frames. A special move may shake or scale the attacker instead. Both bodies end where they
+  began. `gBattleAnimMove_HydroPump`, `gBattleAnimMove_HyperBeam`.
 - **Animation 7. Length: one to four seconds of the move itself,** near 2.5 in the middle (from the announcement to the
   end of the HP bar, 33 base damaging moves ran 169 to 499 frames, median 313, of which about 160 are the name and the
   bar; those moves were picked as weak or slow, so the figures lean long). The script's own `delay` frames, a lower
@@ -410,8 +410,11 @@ what was not measured: [screens.md](../work/ideas-1/style-rules/screens.md).
 - The candidate as the game would show it: 240x160 at 1x and at 3x, with the longest text that can appear.
 - Beside it, one or two base screens of the same kind at the same zoom. The repository holds no pictures of the base's
   screens: they are drawn for the round from tiles, tilemap and palette (list or shop: `app/graphics/shop/`,
-  `app/graphics/bag/`; entry: `app/graphics/naming_screen/`; card or pass: `app/graphics/frontier_pass/`).
-- A window: the candidate beside frames of `app/graphics/text_window/`, each drawn as one 12x6 tile box, at 3x.
+  `app/graphics/bag/`; entry: `app/graphics/naming_screen/`; card or pass: `app/graphics/frontier_pass/`). Nothing the
+  hack redrew goes beside the candidate, here or below: leave out every file that
+  [screens.md](../work/ideas-1/style-rules/screens.md) lists under "Left out as a standard".
+- A window: the candidate beside base frames, `2.png` to `20.png` or `std.png` of `app/graphics/text_window/` (its
+  `1.png`, `message_box.png` and `signpost.png` are the hack's), each drawn as one 12x6 tile box, at 3x.
 - An icon: at 1x and 6x on the panel colour it will sit on, between three base icons of its kind.
 - A battle panel: at 4x beside a base health box or pop-up.
 - Numbers: size and whether it is a multiple of 8; colours per bank, slot 0 and how many banks the screen uses; for an
