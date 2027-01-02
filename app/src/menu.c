@@ -28,6 +28,8 @@
 #include "window.h"
 #include "constants/songs.h"
 
+u8 *BufferMonotypeBadgeCount(u8 *dest, u32 count); // monotype/trainer_card.c
+
 struct MenuInfoIcon
 {
     u8 width;
@@ -1858,8 +1860,7 @@ void BufferSaveMenuText(u8 textId, u8 *dest, u8 color)
         GetMapNameGeneric(string, gMapHeader.regionMapSectionId);
         break;
     case SAVE_MENU_BADGES:
-        *(string++) = CountBadges() + CHAR_0;
-        *string = EOS;
+        BufferMonotypeBadgeCount(string, CountBadges()); // Monotype: two figures from ten on
         break;
     }
 }

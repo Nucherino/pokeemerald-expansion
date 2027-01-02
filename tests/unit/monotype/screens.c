@@ -1,5 +1,10 @@
 // Monotype tests, screens: the party grid, colours, what menus show.
 #include "monotype_test.h"
+#include "menu.h"
+
+// monotype/trainer_card.c
+struct Coords8 GetMonotypeCardPlace(const u16 *flags, u32 count, u32 badge);
+u8 *BufferMonotypeBadgeCount(u8 *dest, u32 count);
 
 TEST("Monotype: the menus show Raging Bull as its user's type")
 {
@@ -257,4 +262,79 @@ TEST("Monotype: a National Dex number stands for your type's form where there is
     EXPECT_EQ(GetMonotypeDexSpecies(NATIONAL_DEX_ZAPDOS), SPECIES_ZAPDOS);
     VarSet(VAR_MONOTYPE, TYPE_DRAGON); // never a Mega Evolution
     EXPECT_EQ(GetMonotypeDexSpecies(NATIONAL_DEX_CHARIZARD), SPECIES_CHARIZARD);
+}
+
+// UI-034: the lists the game gets, in road order. The Trainer Card's drawings are agents/work/ideas-1/trainer-card/b3a-*.
+static const u16 sNineBadges[] = {
+    FLAG_BADGE01_GET, FLAG_BADGE02_GET, FLAG_BADGE03_GET, FLAG_BADGE04_GET, FLAG_BADGE09_GET, FLAG_BADGE05_GET,
+    FLAG_BADGE06_GET, FLAG_BADGE07_GET, FLAG_BADGE08_GET,
+};
+static const u16 sFourteenBadges[] = {
+    FLAG_BADGE01_GET, FLAG_BADGE02_GET, FLAG_BADGE03_GET, FLAG_BADGE04_GET, FLAG_BADGE09_GET, FLAG_BADGE05_GET,
+    FLAG_BADGE10_GET, FLAG_BADGE06_GET, FLAG_BADGE11_GET, FLAG_BADGE12_GET, FLAG_BADGE07_GET, FLAG_BADGE13_GET,
+    FLAG_BADGE08_GET, FLAG_BADGE14_GET,
+};
+
+TEST("Monotype: the Trainer Card has a place for 8, 9 and 14 Badges, each its own and inside the card")
+{
+    const u16 *flags;
+    u32 count;
+
+    PARAMETRIZE { flags = gBadgeFlags; count = NUM_BADGES; }
+    PARAMETRIZE { flags = sNineBadges; count = ARRAY_COUNT(sNineBadges); }
+    PARAMETRIZE { flags = sFourteenBadges; count = ARRAY_COUNT(sFourteenBadges); }
+    for (u32 i = 0; i < count; i++)
+    {
+        struct Coords8 place = GetMonotypeCardPlace(flags, count, i);
+
+        // The card's band, in tiles: from column 3 to 27 and from the row under the word BADGES to the rim. A chip starts
+        // a pixel left of its place.
+        EXPECT_GE(place.x, 4);
+        EXPECT_LE(place.x + 2, 28);
+        EXPECT_GE(place.y, 13);
+        EXPECT_LE(place.y + 2, count > 8 ? 18 : 17);
+        for (u32 j = 0; j < i; j++) // two tiles each, and a clear one between two in a row
+        {
+            struct Coords8 other = GetMonotypeCardPlace(flags, count, j);
+            EXPECT(abs(place.x - other.x) >= 3 || abs(place.y - other.y) >= 3);
+        }
+    }
+}
+
+// Drawing B3a: eight above, the rest below from under the third on. A Gym that comes between two moves none of the eight.
+TEST("Monotype: the Trainer Card's second row takes the new Gyms' Badges in road order")
+{
+    u32 above = 0, below = 0;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sFourteenBadges); i++)
+    {
+        struct Coords8 place = GetMonotypeCardPlace(sFourteenBadges, ARRAY_COUNT(sFourteenBadges), i);
+        bool32 old = sFourteenBadges[i] <= FLAG_BADGE08_GET;
+
+        EXPECT_EQ(place.x, old ? 4 + 3 * above++ : 10 + 3 * below++);
+        EXPECT_EQ(place.y, old ? 13 : 16);
+    }
+    EXPECT_EQ(above, 8);
+    EXPECT_EQ(below, 6);
+}
+
+// The Continue screen, the save window, the quest log and the card write it.
+TEST("Monotype: a count of Badges reads right at ten and more")
+{
+    static const struct { u8 count; u8 text[3]; } sCounts[] = {
+        {0, _("0")}, {8, _("8")}, {9, _("9")}, {10, _("10")}, {14, _("14")},
+    };
+    u8 text[16];
+
+    for (u32 i = 0; i < ARRAY_COUNT(sCounts); i++)
+    {
+        u8 *end = BufferMonotypeBadgeCount(text, sCounts[i].count);
+
+        EXPECT_EQ(StringCompare(text, sCounts[i].text), 0);
+        EXPECT_EQ(end - text, StringLength(sCounts[i].text));
+    }
+    SetBadges(NUM_BADGES);
+    BufferSaveMenuText(SAVE_MENU_BADGES, text, TEXT_COLOR_BLUE);
+    EXPECT(TextContains(text, COMPOUND_STRING("8")));
+    SetBadges(0);
 }

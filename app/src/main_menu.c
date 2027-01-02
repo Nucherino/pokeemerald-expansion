@@ -43,6 +43,8 @@
 #include "mystery_gift_menu.h"
 #include "battle_main.h"
 
+u8 *BufferMonotypeBadgeCount(u8 *dest, u32 count); // monotype/trainer_card.c
+
 /*
  * Main menu state machine
  * -----------------------
@@ -2280,7 +2282,7 @@ static void MainMenu_FormatSavegameBadges(void)
 
     StringExpandPlaceholders(gStringVar4, gText_ContinueMenuBadges);
     AddTextPrinterParameterized3(2, FONT_NORMAL, 0x6C, 33, sTextColor_MenuInfo, TEXT_SKIP_DRAW, gStringVar4);
-    ConvertIntToDecimalStringN(str, CountBadges(), STR_CONV_MODE_LEADING_ZEROS, 1);
+    BufferMonotypeBadgeCount(str, CountBadges()); // Monotype: two figures from ten on
     AddTextPrinterParameterized3(2, FONT_NORMAL, GetStringRightAlignXOffset(FONT_NORMAL, str, 0xD0), 33, sTextColor_MenuInfo, TEXT_SKIP_DRAW, str);
 }
 

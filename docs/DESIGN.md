@@ -404,7 +404,8 @@ own Pokémon (no one else's) wear a solid one-pixel rim in the team type's colou
 `app/src/monotype/data/rim_colors.h`, off with `MONOTYPE_TEAM_RIM`).
 
 **The aura grows with the Badges** (`app/src/monotype/aura.c`; the owner's pick, off together with the rim). The stage's
-name stands on the player's own Trainer Card, to the right of the Badge count:
+name stands on the player's own Trainer Card, to the right of the Badge count (in the header once there are more than
+eight Gyms, see below):
 
 | Badges | Name | In battle |
 |---|---|---|
@@ -486,8 +487,8 @@ The PokéNav menu is white cards with the chosen line in the
 accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and never opens on an empty one
 (`monotype_bag_gfx.py`); the summary's labels are centred, a move's text shows at once and arrows mark the nature's
 stats (`monotype_summary_gfx.py`); learning a fifth move says what A and B do; the trainer card counts caught out of all
-and Badges out of eight, and an empty Badge slot shows its Gym's type (`monotype_card_gfx.py`,
-`app/src/monotype/trainer_card.c`); the Pokédex list's header says the type's count is of Pokémon caught ("Ground caught 18/78";
+and Badges out of all there are, and an empty Badge slot shows its Gym's type (`monotype_card_gfx.py`,
+`app/src/monotype/trainer_card.c`; its layout is described below); the Pokédex list's header says the type's count is of Pokémon caught ("Ground caught 18/78";
 a search's results drop the Seen and Own totals if the line would not fit beside the title), and in the list the numbers
 of the player's type, seen or not, stand on a filled chip in the type's colour (`app/src/monotype/dex_chip.c`); the town map and the
 PokéNav map's full view show the places not visited yet in the FLY map's grey (`CreateRegionMapUnvisitedIcons`,
@@ -496,6 +497,13 @@ the PC?", and No picks who goes instead, with a second question; START, or B hel
 THE END (the Hall of Fame is saved before they start); the credits'
 Pokémon no longer sit on Emerald's coloured squares, and are shown in the form of the player's type where the species has
 one (Galarian Zapdos on a Fighting run); the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT --run RUN` takes pictures of all of these from a saved run (`agents/saved_runs/`).
+
+**The Trainer Card goes by the number of Gyms** (`gBadgeFlags`; the owner's pick, Jan 2, 2027: drawing B3a of
+`agents/work/ideas-1/trainer-card/`). With eight Gyms, as the game has today, it is one row of Badges, the ID number in the
+header and the title beside the count. From nine to fourteen the card is one tile row taller: Hoenn's eight keep their row
+and order, the other Gyms' Badges fill a second row in road order, at its left stands the word SEALS over the seal marks
+(one place at nine Gyms, six at fourteen; held ones fill from the left), the title stands in the header and the ID number
+is not on the front. The back and a friend's card get the same taller frame.
 
 **Still in Emerald's style:** the PC's box wallpapers and data panel, the naming screen, the PokéNav's
 sub-screens, the Frontier Pass, contest and minigame screens, the city pictures in the map's zoom view, the Safari

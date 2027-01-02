@@ -19,6 +19,8 @@
 #include "constants/rgb.h"
 #include "constants/songs.h"
 
+u8 *BufferMonotypeBadgeCount(u8 *dest, u32 count); // monotype/trainer_card.c
+
 // The quest log, from QUESTS in the start menu: one page. The list is on top, with what there is to
 // collect first, then what is open, then what is done, each with its mark; what to do for the entry under the
 // cursor is written below it, so nothing has to be opened. A turns that text's page if it is longer than the box.
@@ -328,9 +330,9 @@ static void DrawHeader(void)
 {
     u8 text[32], *at = StringCopy(text, COMPOUND_STRING("Badges "));
 
-    at = ConvertIntToDecimalStringN(at, CountBadges(), STR_CONV_MODE_LEFT_ALIGN, 1);
+    at = BufferMonotypeBadgeCount(at, CountBadges());
     *at++ = CHAR_SLASH;
-    ConvertIntToDecimalStringN(at, NUM_BADGES, STR_CONV_MODE_LEFT_ALIGN, 1);
+    BufferMonotypeBadgeCount(at, NUM_BADGES);
     FillWindowPixelRect(0, PIXEL_FILL(INK_ACCENT), 0, 0, 240, 15);
     Print(FONT_NORMAL, 6, 0, INK_WHITE, INK_DEEP, COMPOUND_STRING("QUESTS"));
     Print(FONT_SMALL_NARROW, 234 - GetStringWidth(FONT_SMALL_NARROW, text, 0), 1, INK_WHITE, INK_DEEP, text);

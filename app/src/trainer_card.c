@@ -42,6 +42,9 @@ enum {
     WIN_BADGE_SLOTS, // Monotype
 };
 
+// Monotype: more than eight Gyms need a second row of Badges and a card one tile row taller (monotype/trainer_card.c)
+#define TWO_BADGE_ROWS (NUM_BADGES > 8)
+
 struct TrainerCardData
 {
     u8 mainState;
@@ -97,6 +100,8 @@ struct TrainerCardData
 // EWRAM
 EWRAM_DATA struct TrainerCard gTrainerCards[4] = {0};
 EWRAM_DATA static struct TrainerCardData *sData = NULL;
+
+struct Coords8 GetMonotypeCardPlace(const u16 *flags, u32 count, u32 badge); // monotype/trainer_card.c
 
 //this file's functions
 static void VblankCb_TrainerCard(void);
@@ -192,6 +197,11 @@ static const u16 sTrainerCardSticker4_Pal[]      = INCGFX_U16("graphics/trainer_
 static const u32 sHoennTrainerCardBadges_Gfx[]   = INCGFX_U32("graphics/trainer_card/badges.png", ".4bpp.smol");
 static const u32 sKantoTrainerCardBadges_Gfx[]   = INCGFX_U32("graphics/trainer_card/frlg/badges.png", ".4bpp.smol");
 
+// Monotype: dev_scripts/monotype_card_gfx.py puts them together from the Hoenn card's own
+static const u32 sTwoRowsFront_Tilemap[]         = INCGFX_U32("graphics/trainer_card/two_rows.bin", ".smolTM");
+static const u32 sTwoRowsBack_Tilemap[]          = INCGFX_U32("graphics/trainer_card/two_rows_back.bin", ".smolTM");
+static const u32 sTwoRowsFrontLink_Tilemap[]     = INCGFX_U32("graphics/trainer_card/two_rows_link.bin", ".smolTM");
+
 static const struct BgTemplate sTrainerCardBgTemplates[4] =
 {
     {
@@ -264,10 +274,10 @@ static const struct WindowTemplate sTrainerCardWindowTemplates[] =
     [WIN_BADGE_SLOTS] = { // Monotype: the Badge count and the empty slots (monotype/trainer_card.c), over blank rows of the picture
         .bg = 3,
         .tilemapLeft = 3,
-        .tilemapTop = 14,
+        .tilemapTop = TWO_BADGE_ROWS ? 12 : 14,
         .width = 25,
-        .height = 4,
-        .paletteNum = 5, // FireRed's card back uses it, the Hoenn card doesn't
+        .height = TWO_BADGE_ROWS ? 6 : 4,
+        .paletteNum = 5, // and 6 for a second row: FireRed's card back uses them, the Hoenn card doesn't
         .baseBlock = 0x1B0,
     },
     DUMMY_WIN_TEMPLATE
@@ -337,6 +347,33 @@ static bool8 (*const sTrainerCardFlipTasks[])(struct Task *) =
     Task_AnimateCardFlipUp,
     Task_EndCardFlip,
 };
+
+// Monotype: the front's lines, in WIN_CARD_TEXT, and its stars, in tiles.
+struct HoennCardLines
+{
+    u8 name;
+    u8 money;
+    u8 pokedex;
+    u8 time;
+    struct Coords8 stars;
+};
+
+// Monotype: your own card with two rows of Badges; a friend's shows none and keeps its lines.
+static bool32 HasTwoBadgeRows(void)
+{
+    return TWO_BADGE_ROWS && sData->isHoenn && !sData->isLink;
+}
+
+static const struct HoennCardLines *GetHoennCardLines(void)
+{
+    static const struct HoennCardLines sLines[] =
+    {
+        {.name = 33, .money = 57, .pokedex = 73, .time = 89, .stars = {15, 7}},
+        {.name = 24, .money = 40, .pokedex = 56, .time = 71, .stars = {14, 5}}, // two rows of Badges
+    };
+
+    return &sLines[HasTwoBadgeRows()];
+}
 
 static void VblankCb_TrainerCard(void)
 {
@@ -552,7 +589,7 @@ static bool8 LoadCardGfx(void)
         break;
     case 1:
         if (sData->cardType != CARD_TYPE_FRLG)
-            DecompressDataWithHeaderWram(gHoennTrainerCardBack_Tilemap, sData->backTilemap);
+            DecompressDataWithHeaderWram(TWO_BADGE_ROWS ? sTwoRowsBack_Tilemap : gHoennTrainerCardBack_Tilemap, sData->backTilemap);
         else
             DecompressDataWithHeaderWram(gKantoTrainerCardBack_Tilemap, sData->backTilemap);
         break;
@@ -560,14 +597,14 @@ static bool8 LoadCardGfx(void)
         if (!sData->isLink)
         {
             if (sData->cardType != CARD_TYPE_FRLG)
-                DecompressDataWithHeaderWram(gHoennTrainerCardFront_Tilemap, sData->frontTilemap);
+                DecompressDataWithHeaderWram(TWO_BADGE_ROWS ? sTwoRowsFront_Tilemap : gHoennTrainerCardFront_Tilemap, sData->frontTilemap);
             else
                 DecompressDataWithHeaderWram(gKantoTrainerCardFront_Tilemap, sData->frontTilemap);
         }
         else
         {
             if (sData->cardType != CARD_TYPE_FRLG)
-                DecompressDataWithHeaderWram(gHoennTrainerCardFrontLink_Tilemap, sData->frontTilemap);
+                DecompressDataWithHeaderWram(TWO_BADGE_ROWS ? sTwoRowsFrontLink_Tilemap : gHoennTrainerCardFrontLink_Tilemap, sData->frontTilemap);
             else
                 DecompressDataWithHeaderWram(gKantoTrainerCardFrontLink_Tilemap, sData->frontTilemap);
         }
@@ -590,7 +627,7 @@ static bool8 LoadCardGfx(void)
         break;
     default:
         sData->gfxLoadState = 0;
-        if (!sData->isLink && sData->isHoenn) // Monotype: empty slots lose their frame and number
+        if (!sData->isLink && sData->isHoenn) // Monotype: only a won Badge has a frame
             ClearMonotypeBadgeSlots(sData->frontTilemap, sData->badgeCount);
         return TRUE;
     }
@@ -936,6 +973,8 @@ static void InitBgsAndWindows(void)
     ChangeBgX(3, 0, BG_COORD_SET);
     ChangeBgY(3, 0, BG_COORD_SET);
     InitWindows(sTrainerCardWindowTemplates);
+    if (HasTwoBadgeRows()) // Monotype: the picture stands a tile row higher
+        SetWindowAttribute(WIN_TRAINER_PIC, WINDOW_TILEMAP_TOP, 4);
     DeactivateAllTextPrinters();
     LoadMessageBoxAndBorderGfx();
 }
@@ -1046,7 +1085,7 @@ static void PrintNameOnCardFront(void)
     if (sData->cardType == CARD_TYPE_FRLG)
         AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 20, 28, sTrainerCardTextColors, TEXT_SKIP_DRAW, buffer);
     else
-        AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 16, 33, sTrainerCardTextColors, TEXT_SKIP_DRAW, buffer);
+        AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 16, GetHoennCardLines()->name, sTrainerCardTextColors, TEXT_SKIP_DRAW, buffer);
     if (!sData->isLink) // Monotype: a friend's card doesn't say which type they play
         PrintMonotypeAuraTitle(WIN_CARD_TEXT, sTrainerCardTextColors);
 }
@@ -1057,6 +1096,9 @@ static void PrintIdOnCard(void)
     u8 *txtPtr;
     s32 xPos;
     u32 top;
+
+    if (HasTwoBadgeRows()) // Monotype: the title stands there
+        return;
     txtPtr = StringCopy(buffer, gText_TrainerCardIDNo);
     ConvertIntToDecimalStringN(txtPtr, sData->trainerCard.trainerId, STR_CONV_MODE_LEADING_ZEROS, 5);
     if (sData->cardType == CARD_TYPE_FRLG)
@@ -1081,7 +1123,7 @@ static void PrintMoneyOnCard(void)
     if (!sData->isHoenn)
         AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 20, 56, sTrainerCardTextColors, TEXT_SKIP_DRAW, gText_TrainerCardMoney);
     else
-        AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 16, 57, sTrainerCardTextColors, TEXT_SKIP_DRAW, gText_TrainerCardMoney);
+        AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 16, GetHoennCardLines()->money, sTrainerCardTextColors, TEXT_SKIP_DRAW, gText_TrainerCardMoney);
 
     ConvertIntToDecimalStringN(gStringVar1, sData->trainerCard.money, STR_CONV_MODE_LEFT_ALIGN, MAX_MONEY_DIGITS);
     StringExpandPlaceholders(gStringVar4, gText_PokedollarVar1);
@@ -1093,7 +1135,7 @@ static void PrintMoneyOnCard(void)
     else
     {
         xOffset = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 128);
-        top = 57;
+        top = GetHoennCardLines()->money;
     }
     AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, xOffset, top, sTrainerCardTextColors, TEXT_SKIP_DRAW, gStringVar4);
 }
@@ -1115,7 +1157,7 @@ static void PrintPokedexOnCard(void)
         if (!sData->isHoenn)
             AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 20, 72, sTrainerCardTextColors, TEXT_SKIP_DRAW, gText_TrainerCardPokedex);
         else
-            AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 16, 73, sTrainerCardTextColors, TEXT_SKIP_DRAW, gText_TrainerCardPokedex);
+            AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 16, GetHoennCardLines()->pokedex, sTrainerCardTextColors, TEXT_SKIP_DRAW, gText_TrainerCardPokedex);
         u8 *end = ConvertIntToDecimalStringN(gStringVar4, sData->trainerCard.caughtMonsCount, STR_CONV_MODE_LEFT_ALIGN, 4);
         if (!sData->isLink) // Monotype (user, Dec 24): out of how many; a friend's POKéDEX may be the other one
         {
@@ -1130,7 +1172,7 @@ static void PrintPokedexOnCard(void)
         else
         {
             xOffset = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 128);
-            top = 73;
+            top = GetHoennCardLines()->pokedex;
         }
         AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, xOffset, top, sTrainerCardTextColors, TEXT_SKIP_DRAW, gStringVar4);
     }
@@ -1148,7 +1190,7 @@ static void PrintTimeOnCard(void)
     if (!sData->isHoenn)
         AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 20, 88, sTrainerCardTextColors, TEXT_SKIP_DRAW, gText_TrainerCardTime);
     else
-        AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 16, 89, sTrainerCardTextColors, TEXT_SKIP_DRAW, gText_TrainerCardTime);
+        AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 16, GetHoennCardLines()->time, sTrainerCardTextColors, TEXT_SKIP_DRAW, gText_TrainerCardTime);
 
     if (sData->isLink)
     {
@@ -1175,7 +1217,7 @@ static void PrintTimeOnCard(void)
     else
     {
         x = 128;
-        y = 89;
+        y = GetHoennCardLines()->time;
     }
     totalWidth = width + 30;
     x -= totalWidth;
@@ -1570,23 +1612,24 @@ static void DrawCardFrontOrBack(u16 *ptr)
 
 static void DrawStarsAndBadgesOnCard(void)
 {
-    static const u8 yOffsets[] = {7, 7};
-
-    s16 i, x, y;
-    u16 tileNum = 192;
+    struct Coords8 stars = sData->isHoenn ? GetHoennCardLines()->stars : (struct Coords8){15, 7};
+    u32 i;
     u8 palNum = 3;
 
-    FillBgTilemapBufferRect(3, 143, 15, yOffsets[sData->isHoenn], sData->trainerCard.stars, 1, 4);
+    FillBgTilemapBufferRect(3, 143, stars.x, stars.y, sData->trainerCard.stars, 1, 4);
     if (!sData->isLink)
     {
         if (sData->isHoenn) // Monotype: the count and each empty slot's type
             DrawMonotypeBadgeSlots(WIN_BADGE_SLOTS, sData->badgeCount);
-        x = 4;
-        y = IS_FRLG ? 16 : 15;
-        for (i = 0; i < NUM_BADGES; i++, tileNum += 2, x += 3)
+        for (i = 0; i < NUM_BADGES; i++)
         {
-            if (sData->badgeCount[i])
+            // Monotype: badges.png has the first eight flags' Badges, and a place comes from the list of all
+            u32 picture = gBadgeFlags[i] - FLAG_BADGE01_GET;
+            if (sData->badgeCount[i] && picture < 8)
             {
+                struct Coords8 place = GetMonotypeCardPlace(gBadgeFlags, NUM_BADGES, i);
+                u32 x = place.x, y = IS_FRLG ? 16 : place.y, tileNum = 192 + 2 * picture;
+
                 FillBgTilemapBufferRect(3, tileNum, x, y, 1, 1, palNum);
                 FillBgTilemapBufferRect(3, tileNum + 1, x + 1, y, 1, 1, palNum);
                 FillBgTilemapBufferRect(3, tileNum + 16, x, y + 1, 1, 1, palNum);
