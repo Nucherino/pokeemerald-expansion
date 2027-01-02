@@ -55,7 +55,7 @@ M["POISON"] = ("JANINE", [
  ["JANINE: The LEAGUE. My father stood in a hall like this one.", "Your rival is at the door with five POKéMON and a MEGA STONE. No more hiding.", "I said I'd surpass my father. I think you'll get there first, {PLAYER}.", "I'm not jealous! Take these and go! Fwahaha!"],
 ])
 M["GROUND"] = ("CLAY", [
- ["You {PLAYER}? BIRCH said you'd be along. Ain't much to look at, are ya.", "Name's CLAY. I run mines. I dig things up and I sell 'em. That's about it.", "GROUND types are like good dirt. Folks walk all over 'em, till the day it shakes.", "Your rival's on ROUTE 103. Friendly match. Don't make a mess of it.", "Then ROXANNE's GYM in RUSTBORO. ROCK types. Your GROUND moves eat rock for breakfast. Her LILEEP's part GRASS, though. METAL CLAW on DRILBUR, THIEF on SANDSHREW. POKé MART's got both.", "I don't pay for dawdlin', so go look at TEXT SPEED and BATTLE SPEED in OPTION.", "Here. TM for MUD SHOT. Slows 'em down. Time's money, kid."],
+ ["You {PLAYER}? BIRCH said you'd be along. Ain't much to look at, are ya.", "Name's CLAY. I run mines. I dig things up and I sell 'em. That's about it.", "GROUND types are like good dirt. Folks walk all over 'em, till the day it shakes.", "Your rival's on ROUTE 103. Friendly match. Don't make a mess of it.", "Then ROXANNE's GYM in RUSTBORO. ROCK types. Your GROUND moves eat rock for breakfast. Teach DRILBUR METAL CLAW. POKé MART's got it. SANDSHREW learns it by itself by level 12. Free of charge.", "I don't pay for dawdlin', so go look at TEXT SPEED and BATTLE SPEED in OPTION.", "Here. TM for MUD SHOT. Slows 'em down. Time's money, kid."],
  ["CLAY: A BADGE. Hrmph. That's one.", "That BADGE ain't just shiny. Any of your POKéMON can CUT now, no learnin' required. Every BADGE works that way.", "Now here's the rub. Your rival went and picked WATER types.", "Water turns good ground to mud. Always has. Ain't no use cryin' about it.", "So hit 'em before it rains. This SOFT SAND puts weight behind GROUND moves."],
  ["CLAY: {PLAYER}. You're still standin'. Good.", "Your rival's up ROUTE 110, and playtime's over.", "In my line of work, when somethin' won't budge, you go under it.", "TM for DIG. Go under, come up swingin'. Simple. I like simple."],
  ["CLAY: Five BADGES. You're turnin' a profit, kid.", "Rival's on ROUTE 119 with them WATER types. I'll be straight with ya.", "I dug through every TM I own. Ain't one a GROUND type can learn that beats WATER.", "So take ROCK SLIDE. Hits hard, makes 'em flinch. When you can't outsmart 'em, bury 'em."],
@@ -159,7 +159,7 @@ M["DARK"] = ("KAREN", [
  ["KAREN: The POKéMON LEAGUE. I've stood on the other side of that door.", "Your rival's waiting. Five POKéMON, one MEGA STONE. They mean it.", "Strong POKéMON, weak POKéMON. Truly skilled TRAINERS win with their favorites.", "You did, all the way here. I like that. Take these, {PLAYER}. Go get them."],
 ])
 M["FAIRY"] = ("VALERIE", [
- ["Oh, if it isn't {PLAYER}. PROF. BIRCH said a young TRAINER would come fluttering along.", "I am VALERIE. I make kimono. I have always wished to be a POKéMON myself.", "The FAIRY types are elusive. They look fluffy and tender. The DRAGONS know better.", "Your rival waits on ROUTE 103. A friendly match. How charming.", "Then ROXANNE's GYM in RUSTBORO. ROCK types, unyielding. MAGICAL LEAF for a FLABéBé, WATER PULSE for a CLEFFA or a SNUBBULL. The POKé MART sells both. Petals and rain wear down stone.", "If the hours drift too slowly, TEXT SPEED and BATTLE SPEED are tucked away under OPTION.", "A gift. DRAINING KISS. It takes their strength and makes it yours. Delicate, no?"],
+ ["Oh, if it isn't {PLAYER}. PROF. BIRCH said a young TRAINER would come fluttering along.", "I am VALERIE. I make kimono. I have always wished to be a POKéMON myself.", "The FAIRY types are elusive. They look fluffy and tender. The DRAGONS know better.", "Your rival waits on ROUTE 103. A friendly match. How charming.", "Then ROXANNE's GYM in RUSTBORO. ROCK types, unyielding. MAGICAL LEAF for a FLABéBé, WATER PULSE for a CLEFFA. The POKé MART sells both. Petals and rain wear down stone.", "If the hours drift too slowly, TEXT SPEED and BATTLE SPEED are tucked away under OPTION.", "A gift. DRAINING KISS. It takes their strength and makes it yours. Delicate, no?"],
  ["VALERIE: A BADGE. It suits you.", "That BADGE lets any of your POKéMON use CUT, without learning it. Every BADGE is like that.", "Ah, but a small cloud. Your rival has chosen POISON types.", "Poison wilts every flower. Even I find them difficult to love.", "A little light, then. DAZZLING GLEAM. Poison shrugs it off, but BRAWLY's FIGHTING types will not."],
  ["VALERIE: {PLAYER}. You arrived like a petal on the wind.", "Your rival is on ROUTE 110, and has stopped being gentle.", "When I design, the smallest charm is the one I save for last.", "This FAIRY FEATHER. Let it lift your FAIRY moves."],
  ["VALERIE: Five BADGES. You are becoming something lovely.", "Your rival's POISON types wait on ROUTE 119. FAIRY moves will not trouble them.", "The mind is stronger than any venom. I am almost sure I read that.", "PSYCHIC. Many FAIRY types can learn it. A most refined answer."],
@@ -199,13 +199,19 @@ def wrap_box(box: str) -> str:
         out += ("\\n" if i == 1 else "\\l") + line
     return out
 
+# Named in Oldale's box for learning the row's TM move by itself: the table has nothing to sell for it (TXT-048).
+# tests/unit/monotype/mentor.c holds the level and the move against the learnset.
+LEARNS_ITSELF = {"GROUND": {"SANDSHREW"}}
+
+
 def check_roxanne(type_name: str, box: str) -> None:
     """Oldale's box about ROXANNE names exactly the Pokémon and the TMs of the generated table (data/gym_advice.h,
-    monotype_gym_advice.py). A Pokémon of hers is written "her LILEEP" and doesn't count."""
+    monotype_gym_advice.py), and the type's LEARNS_ITSELF. A Pokémon of hers is written "her LILEEP" and doesn't count."""
     here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
     read = lambda path: open(os.path.join(here, path), encoding="utf-8").read()
     row = re.search(r"\[TYPE_%s\] =\n    \{\n(.*)" % type_name, read("src/monotype/data/gym_advice.h"))[1]
     table = {name for pick in re.findall(r"SPECIES_(\w+), ITEM_TM_(\w+)", row) for name in pick}
+    table |= LEARNS_ITSELF.get(type_name, set())
     known = set(re.findall(r"SPECIES_(\w+)", read("include/constants/species.h"))) | set(re.findall(r"F\((\w+)\)", read("include/constants/tms_hms.h")))
     text = re.sub(r"\bher [A-Z]+", "", box, flags=re.I).replace("é", "E").replace("♀", "_F").replace("♂", "_M")
     words = re.findall(r"\w+", text)
