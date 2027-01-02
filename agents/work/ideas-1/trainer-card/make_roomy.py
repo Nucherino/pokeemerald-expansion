@@ -7,6 +7,8 @@ six reopened Gyms stand in a second row, the seal marks are with them, and no Ba
   b2  the words BADGES and SEALS and the count are dropped
   b3  the upper half gives a row: the title moves into the header, the ID number to the back of the card
 
+  b3a  the owner's pick, b3, with the word SEALS over the marks; the marks end beside the first new Badge
+
 Each in the states 9 (part 1), partly (six of fourteen) and 14, and once with the longest values the fields allow.
 Every thing drawn is measured against every other: 4 clear pixels at least between two that do not belong together.
 
@@ -61,7 +63,13 @@ def label_word(card, word, x, y, entry, who):
         x += 7
 
 
+CAPS_OFF = False  # a trial for b3a, b3b: the circle behind the trainer without its upper cap too (see README)
+
+
 def roomy(variant, state, values=USUAL):
+    """variant: b1, b2, b3, or the owner's pick drawn again with a word for the seal marks: b3a (the word over the
+    marks) and b3b (under them)."""
+    variant, sub = variant[:2], variant[2:]
     card = Card("ELECTRIC" if values is LONG else mc.PLAYER_TYPE)
     places, won = sorted(state["places"]), state["won"]
     old = card.front
@@ -80,6 +88,8 @@ def roomy(variant, state, values=USUAL):
         text_top, band_top, lines = 31, 13, "eight air six"
     else:  # b3: as b2, and the row of the title goes too (left of the picture; the picture's circle keeps its rows)
         body = [row(a)[:19] + row(b)[19:] for a, b in zip((5, 6, 8, 9, 10, 11, 12, 13), range(5, 13))]
+        if sub and CAPS_OFF:
+            body[0] = body[0][:19] + [0x0001] * 9 + body[0][28:]
         rows = [row(r) for r in (0, 1, 2, 3)] + body + [list(BAND) for _ in range(6)] + [row(17), row(18)]
         text_top, band_top, lines = 32, 12, "label eight air six"
     tilemap = [entry for line in rows for entry in line]
@@ -98,16 +108,17 @@ def roomy(variant, state, values=USUAL):
     six_col = 4 if variant == "b1" else 10  # b2, b3: the marks stand at the row's left, the Gyms under Hoenn's third on
     spots = {g: (4 + 3 * hoenn.index(g), where["eight"]) if g in hoenn else (six_col + 3 * new.index(g), where["six"])
              for g in places}
+    label_top = 0 if sub else 1  # b3a, b3b: the word at the top of its line, 2 pixels over its row
     if "label" in where:
         for i in range(6):
             tilemap[30 * where["label"] + 3 + i] = 0x0006 + i
-        card.claim(("label",), 25, 8 * where["label"] + 1, 41, 6)
+        card.claim(("label",), 25, 8 * where["label"] + label_top, 41, 6)
     for gym, (col, r) in spots.items():
         if gym in won:
             frame(tilemap, col, r)
             card.claim(("place", gym), 8 * col, 8 * r, 16, 16)
     card.tilemap(card.bg)
-    card.tilemap(tilemap, edge_sheet(card))
+    card.tilemap(tilemap, edge_sheet(card, label_top))
     windows = {where["eight"]: Inks(card, 5), where["six"]: Inks(card, 6)}
     for gym, (col, r) in spots.items():
         if gym in won:
@@ -118,12 +129,16 @@ def roomy(variant, state, values=USUAL):
             card.things[("place", gym)] = card.things.pop(("chip", gym))
     have, held = state["seals"]
     if "label" in where:
-        count(card, windows[where["eight"]], len(won), len(places), 72, 8 * where["label"] + 1)
+        count(card, windows[where["eight"]], len(won), len(places), 72, 8 * where["label"] + label_top)
     if variant == "b1":  # a line of their own between the rows, with their word
         inks = windows[where["eight"]]
         y = 8 * where["seals"]
         label_word(card, "SEALS", 25, y + 5, inks.label, ("word", "SEALS"))
         seals(card, inks, SEAL_8, 64, y + 4, 12, have, held)
+    elif sub:  # at the left of the second row, ending beside the first Badge; earned marks fill from the left
+        inks, y = windows[where["six"]], 8 * where["six"] - 2  # word, 2 clear, marks: 16 high, 2 clear above the rim
+        label_word(card, "SEALS", 37, y + (0 if sub == "a" else 10), inks.label, ("word", "SEALS"))
+        seals(card, inks, SEAL_8, 64 - 8 * (have - 1), y + (8 if sub == "a" else 0), 8, have, held)
     else:  # at the left of the second row
         seals(card, windows[where["six"]], mc.SEAL, 24, 8 * where["six"] + 4, 8, have, held)
 
@@ -144,8 +159,9 @@ def roomy(variant, state, values=USUAL):
     if variant != "b3":
         card.text("small", title, 24, text_top + 11, who=("line", "name"))
     for i, (word, value) in enumerate((("MONEY", values["money"]), ("POKéDEX", values["dex"]), ("TIME", values["time"]))):
-        card.text("normal", word, 24, stats_top + 16 * i, who=("line", word))
-        card.text_right("normal", value, 136, stats_top + 16 * i, who=("line", word))
+        y = stats_top + 16 * i - (1 if sub and word == "TIME" else 0)  # b3a, b3b: TIME one pixel up, for the word BADGES
+        card.text("normal", word, 24, y, who=("line", word))
+        card.text_right("normal", value, 136, y, who=("line", word))
     star_col, star_row = (15, body_top + 2) if variant == "b1" else (14, body_top + 1)  # b2, b3: after the name
     for i in range(values["stars"]):
         card.tile(0x4000 | 143, star_col + i, star_row, who=("star", i))
@@ -192,6 +208,10 @@ def measure(card, where, name):
         return room(boxes[a], boxes[b]) if a in boxes and b in boxes else "-"
 
     under = min(room(boxes["TIME"], boxes[g]) for g in ("BADGES", OLD) if g in boxes)
+    word = card.things.get(("word", "SEALS"))
+    marks = [box for who, box in card.things.items() if who[0] == "seal"]
+    if word and marks:
+        name += f": SEALS to its marks {min(room(word, m) for m in marks)}"
     return f"{name}: least {least} ({pair[0]} / {pair[1]}); TIME to what is under it {under}; BADGES to its row " \
         f"{gap('BADGES', OLD)}; row to row {gap(OLD, REOPENED)}; marks to Hoenn's row {gap('the seal marks', OLD)}, to the " \
         f"reopened row {gap('the seal marks', REOPENED)}; name and title to MONEY {gap('name', 'MONEY')}; {colors} colours"
@@ -204,7 +224,7 @@ def main():
         for scale, suffix in ((1, ""), (3, "-3x")):
             image_of(scale).save(os.path.join(HERE, f"{name}{suffix}.png"))
 
-    for variant in ("b1", "b2", "b3"):
+    for variant in ("b1", "b2", "b3", "b3a"):  # b3b (the word under the marks) was drawn and dropped
         for key in ("9", "partly", "14"):
             card, windows, where = roomy(variant, STATES[key])
             report.append(measure(card, where, f"{variant}-{key}"))
@@ -217,7 +237,7 @@ def main():
     return report
 
 
-PICK = "b1"
+PICK = "b3a"  # the owner's: "Option B3 for the badges, but add text for the seals"
 
 
 def side_question():

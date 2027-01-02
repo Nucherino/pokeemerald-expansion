@@ -3,6 +3,48 @@
 *For the owner. Decision D of the campaign (draft ticket CAMP-6). Pictures only: nothing in the game has changed.
 `needs_owner: yes`. Made on Jan 2, 2027.*
 
+## B3 with a word for the seal marks
+
+*Your word: "Option B3 for the badges, but add text for the seals".*
+
+B3a is B3 with the word over the marks, as BADGES stands over its row. Otherwise it is B3: the title in the
+header, the ID number off the front, the same card and margins.
+
+![B3a, part 1](b3a-9-3x.png)
+![B3a, in the middle](b3a-partly-3x.png)
+![B3a, the end](b3a-14-3x.png)
+![B3a, longest values](b3a-long-3x.png)
+
+B3b, the word under the marks, was drawn too and dropped after the inspection.
+
+**What changed against B3:**
+
+- The word SEALS, in the lettering and ink of BADGES. No count: "SEALS 6/6" is 60 pixels wide and the place
+  beside the six Badges is 48. The marks count themselves: six outlines, filled as they are won.
+- The marks' places end beside the first new Badge, and earned marks fill them from the left. In part 1, with one
+  place, the mark stands right beside Brandon's Badge and nothing looks stray.
+- BADGES stands 2 pixels over its row, not 1. To pay for it the TIME line is printed 1 pixel higher.
+
+**Measured:** SEALS to its marks 2 pixels. Marks to the Badges 9. Marks and word to Hoenn's row 6. BADGES to its
+row 2. TIME to the band 4. Rows 8 apart. Margins as in B3.
+
+
+**What I could not do:**
+
+- **A mark under or beside its own Badge.** Two of the six marks are given by Hoenn's own Leaders (Tate and Liza,
+  Juan), not by reopened Gyms. A mark beside its Badge needs 27 pixels a place and the Badges stand 24 apart; a
+  mark under its Badge needs a free line under each row, and B3 has none. So the marks stay one group. In part 1
+  the one mark is Brandon's, and it does stand beside his Badge.
+- **The circle behind the trainer** still loses its lowest 5 pixels. It is 72 pixels high and B3's upper half is
+  64. Cutting the upper cap too, to match, looked worse.
+- **Still tight:** BADGES, 2 pixels over its row; SEALS, 2 pixels from its marks.
+
+The side question below is now drawn on B3a. Not checked, as before: the real screen (no build, no emulator).
+
+---
+
+*Below: the round before, as you saw it (B1, B2, B3).*
+
 ## B, three roomier drawings
 
 *Your word: "Option B makes the most sense but give me 3 new art choices, currently it's too cramped."*
@@ -68,8 +110,8 @@ MONEY. The seal marks have exactly 4 pixels above and below, so they are 8 pixel
 2 pixels above the card's rim.
 **Still loose in B2 and B3:** in part 1 the one seal mark stands 49 pixels left of the one new Badge.
 
-**The side question, on B1** (nine places in part 1, or fourteen with five empty): see "The side question" below.
-My answer stays nine.
+**The side question** (nine places in part 1, or fourteen with five empty): see "The side question" below. My
+answer stays nine.
 
 **Not checked:** no build and no emulator, so not the real screen, and not the turn-over with a card of the full
 height. The back and the link card are not drawn. The letter L, the figure 9, the discs and the seal marks are
@@ -135,7 +177,7 @@ I kept "two pages" as the third option because your paper names it. I found no t
 
 ## The side question: nine places in part 1, or fourteen with five empty?
 
-The two are named on the picture, which is drawn on B1. The seal marks differ too: one place above, six below
+The two are named on the picture, which is drawn on B3a. The seal marks differ too: one place above, six below
 (five of them empty). The same question on the first B is `b-side-question-3x.png`.
 
 ![nine places, or fourteen with five empty](side-question-3x.png)
@@ -201,8 +243,8 @@ Not checked:
 
 `a-9`, `a-partly`, `a-14`, and the same for `b-` and `c-`: each as `.png` (240 by 160, the game's size) and
 `-3x.png`. For C the picture is both pages, 240 by 320; `c-*-front` and `c-*-page` are the single pages.
-`side-question` and `b-side-question` (two cards with their labels, 240 by 352), `today`. `b1-`, `b2-`, `b3-`, each
-with `9`, `partly`, `14` and `long`. Made by `make_cards.py` and `make_roomy.py` with `cardlib.py`:
+`side-question` and `b-side-question` (two cards with their labels, 240 by 352), `today`. `b1-`, `b2-`, `b3-`,
+`b3a-`, each with `9`, `partly`, `14` and `long`. Made by `make_cards.py` and `make_roomy.py` with `cardlib.py`:
 
     uv run --with pillow python3 -B agents/work/ideas-1/trainer-card/make_cards.py
     uv run --with pillow python3 -B agents/work/ideas-1/trainer-card/make_roomy.py
