@@ -1,0 +1,1 @@
+- [4:09, 4 badges] Q:  | A: I am a Dragon-type trainer who has taken Stone, Knuckle, Dynamo and Heat badges, after a Dragalge trial at Meteor Falls and a Turtonator catch. The story takes me next toward Mt. Chimney, Team Magma, and then on toward Fortree and the rest of Hoenn, to beat the remaining Gyms and reach the League.

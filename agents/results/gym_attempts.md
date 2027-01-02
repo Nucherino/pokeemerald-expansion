@@ -9,7 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 4 | 3 | 1.2 | 2.5 | 24.8 |
 | BRAWLY | 4 | 4 | 1.0 | 1.2 | 4.2 |
-| WATTSON | 4 | 1 | 1.7 | 2.3 | 24.7 |
+| WATTSON | 4 | 1 | 2.0 | 2.8 | 37.0 |
+| FLANNERY | 4 | 0 | 2.2 | 2.5 | 33.5 |
+| NORMAN | 2 | 2 | 1.0 | 3.0 | 1.5 |
 
 ## dragon-average-0-p20
 
@@ -25,6 +27,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: lost** (+0 above; before: 18 wild, 4 trainers, 15 min)
   - DRUDDIGON:25 GOOMY:21 ARBOK:22 DRATINI:21 NOIBAT:23 ARON:19
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 3: won** (+4 above; before: 50 wild, 9 trainers, 36 min)
+  - ARBOK:27 GOOMY:25 DRUDDIGON:29 DRATINI:25 NOIBAT:26 ARON:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+0 above; before: 6 wild, 37 trainers, 59 min)
+  - ARBOK:32 DRUDDIGON:33 NOIBAT:31 DRAMPA:26 ARON:28 GOOMY:29
+  - against VULPIX:33 TURTONATOR:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: won** (+4 above; before: 21 wild, 0 trainers, 19 min)
+  - DRUDDIGON:37 ARBOK:35 NOIBAT:34 DRAMPA:31 ARON:31 SLIGGOO:31
+  - against VULPIX:33 TURTONATOR:33 NUMEL:31 SLUGMA:31 TORKOAL:33
 
 ## dragon-average-0-p20b
 
@@ -40,6 +51,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+3 above; before: 33 wild, 9 trainers, 33 min)
   - DRUDDIGON:28 APPLIN:22 DRACOZOLT:24 NOIBAT:25 DRATINI:24 CYCLIZAR:27
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+0 above; before: 5 wild, 42 trainers, 60 min)
+  - DRATINI:28 APPLIN:28 DRACOZOLT:29 NOIBAT:29 CYCLIZAR:33 DRUDDIGON:32
+  - against VULPIX:33 TURTONATOR:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: won** (+4 above; before: 29 wild, 0 trainers, 30 min)
+  - DRUDDIGON:37 APPLIN:31 DRAGONAIR:32 NOIBAT:33 DRACOZOLT:31 CYCLIZAR:36
+  - against VULPIX:33 TURTONATOR:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 11 trainers, 17 min)
+  - DRUDDIGON:38 APPLIN:32 DRAGONAIR:33 NOIBAT:34 DRACOZOLT:32 CYCLIZAR:37
+  - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
 
 ## ice-average-0-p20
 
@@ -58,6 +78,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+2 above; before: 3 wild, 9 trainers, 15 min)
   - FURRET:23 CRYOGONAL:24 SNORUNT:22 CUBCHOO:22 VANILLITE:20 MINUN:20
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: lost** (-2 above; before: 5 wild, 43 trainers, 58 min)
+  - CRABOMINABLE:26 CRYOGONAL:31 MINUN:27 FURRET:29 SNORUNT:29 CUBCHOO:28
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: lost** (+0 above; before: 13 wild, 4 trainers, 16 min)
+  - CRYOGONAL:33 CRABOMINABLE:28 MINUN:29 FURRET:30 SNORUNT:30 CUBCHOO:30
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 3: won** (+3 above; before: 27 wild, 0 trainers, 20 min)
+  - CRYOGONAL:36 CRABOMINABLE:31 MINUN:32 FURRET:33 SNORUNT:33 CUBCHOO:32
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 2 wild, 11 trainers, 16 min)
+  - CRYOGONAL:37 CRABOMINABLE:33 MINUN:33 FURRET:34 CUBCHOO:34 SNORUNT:34
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
 
 ## ice-average-0-p20b
 
@@ -70,3 +102,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 31 wild, 26 trainers, 77 min)
   - BERGMITE:21 SNORUNT:23 CUBCHOO:22 VANILLITE:21 LAPRAS:24 FURRET:23
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: lost** (-1 above; before: 22 wild, 43 trainers, 83 min)
+  - BERGMITE:28 SNORUNT:30 CUBCHOO:30 VANILLITE:28 LAPRAS:30 FURRET:32
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: won** (-1 above; before: 6 wild, 4 trainers, 14 min)
+  - SNORUNT:32 LAPRAS:31 CUBCHOO:31 BERGMITE:29 FURRET:32 GLACEON:31
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
