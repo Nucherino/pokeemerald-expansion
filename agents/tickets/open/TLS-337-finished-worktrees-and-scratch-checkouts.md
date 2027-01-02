@@ -13,7 +13,7 @@ seen: 1
 found_by: orchestrator
 evidence: Jan 2, 2027, about 11:55 UTC: the session's disk allowance was spent (54 MB free): a landing's build failed, one builder's build stopped; six finished worktrees under /home/user/wt (qa15, qa16, qa17, batch11, batch12, variety: 28 GB) and seven scratch folders (8 GB) were the cause; removing them freed 37 GB
 depends_on: -
-paths: agents/orchestrator/worktrees.py, agents/orchestrator/tests/test_worktrees.py, docs/WORKFLOWS.md, docs/ops/reference/orchestrator-scripts.md, agents/README.md
+paths: agents/orchestrator/worktrees.py, agents/orchestrator/tests/test_worktrees.py, docs/WORKFLOWS.md, docs/ops/reference/commands.md, agents/README.md
 assignee: -
 reviewer: -
 tests: python3 -m unittest discover agents/orchestrator/tests -p 'test_worktrees.py'; python3 tests/docs_check.py; python3 tests/tools_check.py
@@ -45,3 +45,4 @@ On a scratch repository with four worktrees (one landed and clean, one landed wi
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A tool repair that changes no rule and no check (CLAUDE.md, Who decides; the owner's blanket yes of Jan 2, 2027 for tool faults found in these twelve hours).
+- 2027-01-02, the orchestrator: paths set to 'agents/orchestrator/worktrees.py, agents/orchestrator/tests/test_worktrees.py, docs/WORKFLOWS.md, docs/ops/reference/commands.md, agents/README.md' (it was 'agents/orchestrator/worktrees.py, agents/orchestrator/tests/test_worktrees.py, docs/WORKFLOWS.md, docs/ops/reference/orchestrator-scripts.md, agents/README.md').
