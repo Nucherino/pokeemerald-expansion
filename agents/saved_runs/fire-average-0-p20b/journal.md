@@ -15,3 +15,7 @@
 - [1:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NUMEL:16 GROWLITHE:15 CHARMELEON:20 GROWLITHE:14.
 - [1:11, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) earned at Dewford. Team: Charmeleon L19 (Fire Fang), Growlithe L14 x2, Numel L16 (Fire/Ground). Got Pokenav, Great Ball, TM44 Bulk Up. Next: Steven's letter in Dewford/Granite area? Story: deliver LETTER to STEVEN; Wattson in Mauville (check road: Route 110/117 rocks). Catch fire types only; have 11 Poke Balls, 2 Great Balls.
+- [1:15, 2 badges, GraniteCave_1F] (auto) Caught: BRAIXEN:16. Party: GROWLITHE:15 GROWLITHE:15 CHARMELEON:20 NUMEL:17 BRAIXEN:16.
+- [1:17, 2 badges, DewfordTown_PokemonCenter_1F] [Granite Cave/Dewford] Delivered Stone's letter to Steven (got TM27 Fire Fang). Caught wild BRAIXEN L16 (fire). Party: Growlithe x2 L15, Charmeleon L20, Numel L17, Braixen L16. Healed at Dewford. Next: Wattson in Mauville (badge 3). Balls: 6 Poke, 0 Great.
+- [1:41, 2 badges, Route110] (auto) Caught: SIZZLIPEDE:18. Party: GROWLITHE:18 GROWLITHE:18 CHARMELEON:22 BRAIXEN:20 NUMEL:19 SIZZLIPEDE:18.
+- [1:46, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SIZZLIPEDE:20 ARCANINE:20 NINETALES:22. Party: GROWLITHE:18 GROWLITHE:18 CHARMELEON:23 BRAIXEN:21 NUMEL:20 SIZZLIPEDE:18.

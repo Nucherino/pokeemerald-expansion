@@ -1,0 +1,1 @@
+loop 5086 Route110 {'index': 0, 'local': 255, 'x': 16, 'y': 89, 'elevation': 3, 'facing': 1, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='WATTSON' target=('person', 'MauvilleCity_Gym', 0, 'WATTSON_1') party=[('NUMEL', 50), ('GROWLITHE', 47), ('CHARMELEON', 55), ('BRAIXEN', 6), ('GROWLITHE', 0)]

@@ -9,3 +9,16 @@
 - [0:44, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: CUBONE:14 CHARMELEON:16. Party: TINKATINK:16 KLINK:14 SKARMORY:11 PAWNIARD:12.
 - [0:44, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY at Route 104 (Cubone+Charmeleon, Fire beats our Steel). Healed in Rustboro PC. Got Pokenav, Devon Parts returned, Letter. Plan: train to ~L18-20, catch a Steel/Rock or Steel type (Aron, Magnemite, Bronzor, Ferroseed, Beldum) and avoid Fire weakness; then ride Briney to Dewford for Brawly.
 - [0:52, 1 badges, Route116] Took over run at Route116 (0:52). Badge 1 (Stone). Team: Klink L16, Tinkatink L17, Skarmory L13, Pawniard L13. Next: Mr. Briney ferry to Dewford, Brawly gym. Heal before gym.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SKARMORY:14 TINKATINK:18 PAWNIARD:15 KLINK:18. Theirs: SCRAGGY:14 CROAGUNK:14 MACHOP:13 MAKUHITA:16.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SKARMORY:14 TINKATINK:18 PAWNIARD:15 KLINK:18.
+- [1:07, 2 badges, DewfordTown_PokemonCenter_1F] [Dewford, 1:07] Won Knuckle Badge (2) vs Brawly auto; Skarmory fainted but won. Team: Skarmory L14, Tinkatink L18, Pawniard L15, Klink L18. Got TM44 Bulk Up. Next: deliver Letter to Steven in Granite Cave (Route 106). Aide needs 3 non-Steel catches in PC (none yet). Consider training Skarmory (L14 weak).
+- [1:09, 2 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:14. Party: SKARMORY:15 TINKATINK:19 PAWNIARD:15 KLINK:18 MEOWTH_GALAR:14.
+- [1:32, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:17. Party: KLINK:20 TINKATINK:21 PAWNIARD:18 MEOWTH_GALAR:17 SKARMORY:17 DIGLETT_ALOLA:17.
+- [1:40, 2 badges, Route110] (auto) Caught: BRONZOR:18. Party: MEOWTH_GALAR:18 TINKATINK:22 PAWNIARD:18 KLINK:21 SKARMORY:18 DIGLETT_ALOLA:18.
+- [1:41, 2 badges, MauvilleCity] [1:4x, 2 badges, MauvilleCity] Healed at Mauville PC. Team: Meowth Galar L18, Tinkatink L22, Pawniard L18, Klink L21, Skarmory L18, Diglett Alola L18. Next: Wattson gym in Mauville (Electric). Steel resists many; Ground moves (Bulldoze, Diglett) good vs Electric.
+- [1:52, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ANGELO: ILLUMISE:21 VOLBEAT:21. Party: SKARMORY:19 TINKATUFF:24 PAWNIARD:20 KLINK:22 DIGLETT_ALOLA:19 MEOWTH_GALAR:18.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PAWNIARD:21 TINKATUFF:24 KLINK:23 SKARMORY:19 DIGLETT_ALOLA:20 MEOWTH_GALAR:18. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PAWNIARD:21 TINKATUFF:25 KLINK:24 SKARMORY:20 DIGLETT_ALOLA:21 MEOWTH_GALAR:20.
+- [2:05, 3 badges, MauvilleCity_Mart] [2:05, 3 badges, MauvilleCity_Mart] Badge 3 (Dynamo, Wattson) won. Team: Pawniard L21, Tinkatuff L25 (evolved, Charcoal), Klink L24 (Flash Cannon replaced Thunder Shock), Skarmory L20, Diglett Alola L21 (Sucker Punch), Meowth Galar L20. Bought 5 Super Potions, TM62 Flash Cannon. Next: Jasmine's Klefki in Rusturf Tunnel (Route 116) and Totem Den on Route 118 (bottle cap to Jasmine). Team Magma shuts Lavaridge road; route via 111/112 to Fallarbor. Angelo's Bug team beat us once when weakened.

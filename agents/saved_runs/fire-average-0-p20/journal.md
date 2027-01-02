@@ -17,3 +17,19 @@
 - [1:02, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NUMEL:13 GROWLITHE:14 SNUBBULL:15 TORKOAL:14 HEATMOR:14 CHARMELEON:18.
 - [1:03, 2 badges, DewfordTown_Gym] [Dewford Gym] Beat Brawly, Knuckle Badge (2 badges). Won with auto; Numel, Snubbull, Heatmor fainted in the fight. Next: heal, then Mauville/Slateport route toward Wattson (Mauville) — check state for next step.
 - [1:06, 2 badges, GraniteCave_B1F] (auto) Caught: LITLEO:14. Party: NUMEL:14 GROWLITHE:14 SNUBBULL:15 TORKOAL:14 HEATMOR:14 CHARMELEON:18.
+- [1:16, 2 badges, SlateportCity_OceanicMuseum_1F] Resumed run fire-average-0-p20 at 2 badges, Slateport Oceanic Museum. Next: deliver Devon's Goods to Capt. Stern upstairs to unblock Route 110. Team: Charmeleon 19, Growlithe 15, Snubbull 16, Torkoal 15, Heatmor 15, Numel 14, Litleo 14 caught in Granite Cave (check party).
+- [1:18, 2 badges, SlateportCity_PokemonCenter_1F] Delivered Devon parts to Capt. Stern in Slateport (beat Team Aqua grunts, Archie warned off). Route 110 open. Next: Mauville, Wattson gym (electric; Numel is Ground so immune). Litleo caught in Granite Cave is not in party — check PC.
+- [1:29, 2 badges, Route110] (auto) Caught: SIZZLIPEDE:18. Party: CHARMELEON:22 GROWLITHE:18 SNUBBULL:19 TORKOAL:18 HEATMOR:18 NUMEL:17.
+- [1:30, 2 badges, SlateportCity_PokemonCenter_1F] Caught SIZZLIPEDE (Fire/Bug) on Route 110 — it's in PC box1 (party full). Beat May's rival fight on R110 (rock Bonsly/Nacli; Numel Bulldoze good). Party now ~L17-22. Next: Mauville, Wattson.
+- [1:35, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SIZZLIPEDE:20 ARCANINE:20 NINETALES:22. Party: CHARMELEON:23 GROWLITHE:18 SNUBBULL:19 TORKOAL:18 HEATMOR:19 NUMEL:17.
+- [1:49, 2 badges, Route117] (auto) Caught: ORICORIO_BAILE:21. Party: TORKOAL:22 GROWLITHE:20 SNUBBULL:22 NUMEL:20 HEATMOR:21 CHARMELEON:25.
+- [2:03, 2 badges, MauvilleCity_PokemonCenter_1F] Beat Wally's Ninetales (Torkoal Clear Smog). Healed at Mauville PC. Party: Numel22 Growlithe22 Granbull24 Torkoal23 Heatmor22 Charmeleon26. Next: Wattson gym (Mauville). Numel Bulldoze / Torkoal vs electric.
+- [2:09, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HEATMOR:23 GROWLITHE:22 GRANBULL:25 TORKOAL:24 CHARMELEON:27 NUMEL:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HEATMOR:24 GROWLITHE:23 GRANBULL:26 TORKOAL:25 CHARMELEON:28 NUMEL:22.
+- [2:12, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Dynamo, Wattson) won in Mauville. Healed. Next: Blaine's guardian Talonflame on Fiery Path (Route 112) — beat/catch it; then Totem Den Route 118 (bottle cap for Blaine). Then Lavaridge/Fortree routes for Winona etc.
+- [2:22, 3 badges, Route112] (auto) Caught: PANSEAR:22. Party: CHARMELEON:29 GROWLITHE:24 GRANBULL:26 TORKOAL:26 NUMEL:23 HEATMOR:25.
+- [2:24, 3 badges, FieryPath] (auto) Caught: SLUGMA:23. Party: CHARMELEON:29 GROWLITHE:24 GRANBULL:26 TORKOAL:26 NUMEL:23 HEATMOR:25.
+- [2:26, 3 badges, FieryPath] (auto) Caught: TALONFLAME:26. Party: CHARMELEON:29 GROWLITHE:24 GRANBULL:26 TORKOAL:26 NUMEL:23 HEATMOR:25.
+- [2:27, 3 badges, FieryPath] Fiery Path guardian Talonflame caught (in PC box1, party full) — trial 1 of 3 passed; reward Flame Plate + Master Ball. Slugma also in PC box1, Pansear in PC box1. Plan: at next PC swap Heatmor/Numel for Talonflame. Granbull/Torkoal did the work.
+- [2:29, 3 badges, FieryPath] (auto) Caught: HOUNDOUR:23. Party: CHARMELEON:29 GROWLITHE:24 GRANBULL:27 TORKOAL:26 NUMEL:24 TALONFLAME:26.

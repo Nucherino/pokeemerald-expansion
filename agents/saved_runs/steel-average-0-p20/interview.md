@@ -1,0 +1,1 @@
+- [1:17, 2 badges] Q:  | A: I started with Tinkatink from Professor Birch's region, beat May and Roxanne in Rustboro for Stone Badge, then went to Granite Cave for Flash and steel catches, and now took the Knuckle Badge from Brawly in Dewford. Next I am heading for Wattson in Mauville and the rest of Hoenn's gyms, with a steel-only team.
