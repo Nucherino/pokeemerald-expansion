@@ -8,6 +8,32 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 2, 2027, 13:46 UTC. **The eighteenth landing is on `dev` (d4058e67 at 13:21 UTC, then its round records
+  29c8c990), and the play test is running.** TLS-335 (the emulator's pinned release) is closed. Each caretaker
+  took the reviewed script from `dev` as described below and started its two play lines at about 13:22 UTC; the
+  first backups are on `claude/p20-m1`, `m2` and `m3` (13:38 UTC: games of Fighting, Poison and the others under
+  `agents/saved_runs/*-average-0-p20` and `-p20b`). About 1 h 40 min of the window was lost; STOP_AT is unchanged
+  (Jan 3, 09:49 UTC). Look at the machines through their branches
+  (`git fetch origin "+refs/heads/claude/p20-*:refs/remotes/origin/claude/p20-*"`), not through their events.
+  **When the games end:** `backup.py restore`, `playthrough.py --report`, `agents/players/bosses.py p20,p20b`,
+  `agents/sim/levels_from_games.py p20`, the caretakers archived after their usage is noted, TLS-332 (the jobs,
+  the round's entry and the pins removed), digests, the row in `agents/results/rounds.md`, the bugs the players
+  hit fixed, ONE paper for the owner (bugs fixed; suggestions with options for balance, text and story), then the
+  League and Gym simulations of all 18 types through the queue, read at the players' levels.
+  **Campaign piece 1:** wave 2 (BUG-026, UI-034, TLS-313) is accepted by its reviewers and with QA in
+  `/home/user/wt/qa19`; wave 3 is BAL-052 (built, d0fe4339 on `bal-052-build`, with its reviewer; its Bag-full
+  picture shows the wrong moment and must be taken again) and BAL-055 (being built; the board still says
+  `approved` because the ticket tool waits for TLS-313 to be complete: the note is in its Log). All of it gathers
+  on the session branch and lands as the nineteenth landing; TLS-313 asks for the story check of all 18 types.
+  **Tool tickets being built beside them:** TLS-337 (a look at the disk's room and the worktrees that can go) and
+  TLS-336 (the setup installs the pinned emulator whole). BUG-031 and BUG-033 are with an analyst who brings them
+  up to date before a builder is briefed (BUG-026 already fixed part of BUG-031).
+  **Lessons of this stretch:** `gate_parts.py collect` takes ONE `--from` followed by all five branches (a
+  repeated `--from` keeps only the last); the ticket tool refuses a new path on a ticket that holds the owner's
+  yes, refuses `implementing` while a path is shared with a ticket being built, and refuses it while a dependency
+  is not complete; finished worktrees fill the disk (at 11:55 UTC a build failed on it: remove a landing's and
+  QA's checkout when they are closed); a check machine's cost is read from `archive_session`'s answer (its
+  `usage` block), not from its list of events.
 - Jan 2, 2027, 12:25 UTC. **The seventeenth landing is on `dev` (2ed8622f, then its round records); the play
   test has NOT started a game yet.** The three caretaker sessions were started at 11:40 UTC (`claude/p20-m1` to
   `m3`), and all three stopped before any game: a fresh machine had no emulator, because the download link in
