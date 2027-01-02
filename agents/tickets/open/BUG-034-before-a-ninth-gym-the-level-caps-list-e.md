@@ -3,7 +3,7 @@ id: BUG-034
 team: bugs
 owner_team: engineering
 title: Before a ninth Gym: the level caps list eight Badge flags (app/src/caps.c)
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: bugs.analyst
 evidence: BUG-031's refresh of Jan 2, 2027: app/src/caps.c:10-21 and 87-98 list eight Badge flags; BUG-031 named the file under app/src/monotype/, where it is not. Caps are off in this game, so nothing is wrong for a player today.
 depends_on: BUG-025
 paths: app/src/caps.c
-assignee: -
+assignee: coder-79
 reviewer: -
 tests: make -j4; make check -j4
 tokens: 0
@@ -46,3 +46,5 @@ The build passes today and stops, with a message that names the list, when NUM_B
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A part of BUG-031 (which holds the owner's yes) under its right path; a guard that changes no rule and nothing a player sees.
+- 2027-01-02, the orchestrator: assignee set to 'coder-79' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
