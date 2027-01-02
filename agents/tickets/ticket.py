@@ -617,12 +617,23 @@ def owner_yes(ticket_id: str, date: str, words: str, by: str = "the orchestrator
         raise No("the owner's yes is recorded with the owner's own words, on one line")
     if t["status"] in CLOSED:
         raise No(f"{ticket_id} is {t['status']}")
-    if not section(body_of(path), "Accepted when"):  # `section` is refused under a yes: it could never be written
-        if approved_or_later(t):  # only a ticket from the old form: `section` is refused there too, so it is not advised
-            raise No(f"{ticket_id} has nothing under 'Accepted when' and is {t['status']}: the section is written only before "
+    # A yes holds the sections still, so it is recorded only on a ticket that can go on from there (TLS-325).
+    state = t["resume"] if t["status"] in HELD else t["status"]
+    if state in ORDER[:ORDER.index("proposed")]:
+        steps = ([state] if t["status"] in HELD else []) + ORDER[ORDER.index(state) + 1:ORDER.index("proposed") + 1]
+        raise No(f"{ticket_id} is {t['status']}: a yes is recorded on a ticket that is `proposed` or later. First write what "
+                 f"is empty of {', '.join(PROPOSAL_SECTIONS)} (`section {ticket_id} NAME \"...\"`), then "
+                 + ", then ".join(f"`move {ticket_id} {step}" + (" --why ...`" if step in NEEDS_WHY else "`") for step in steps)
+                 + ", then record the yes")
+    body = body_of(path)
+    empty = next((name for name in ("Accepted when", *PROPOSAL_SECTIONS) if not section(body, name)), None)
+    if empty:  # `section` is refused under a yes: it could never be written
+        if approved_or_later(t):  # `section` is refused here, so it is not advised
+            raise No(f"{ticket_id} has nothing under '{empty}' and is {t['status']}: the section is written only before "
                      "a ticket is approved, so this ticket takes no yes as it is; put the work into a new ticket")
-        raise No(f"{ticket_id} has nothing under 'Accepted when', which cannot be written under a recorded yes: add it first "
-                 f"(`section {ticket_id} \"Accepted when\" \"...\"`), then record the yes")
+        back = f"take the yes back (`unyes {ticket_id} --why ...`), " if t["owner_yes"] not in (NONE, UNKNOWN) else ""
+        raise No(f"{ticket_id} has nothing under '{empty}', which cannot be written under a recorded yes: {back}add it first "
+                 f"(`section {ticket_id} \"{empty}\" \"...\"`), then record the yes")
     t["owner_yes"] = f"{date}: {words.strip()}"
     write(path, t, add_to(body_of(path), "Log", log_line(by, f"the owner's yes of {date} recorded: \"{words.strip()}\"")))
 

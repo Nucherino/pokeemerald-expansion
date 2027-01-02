@@ -60,11 +60,11 @@ only gains lines. A line of the text does not start a heading (`#`). `--by` is o
 dots, dashes and underscores (so `new --by` takes no comma; `propose` names the finder from the file's title).
 `log`, `set`, `move`, `yes`, `unyes` and `section` refuse an id that two files share, and name both.
 
-`yes` is refused on a ticket with nothing under Accepted when: the move to `approved` asks for that section, and
-under a recorded yes it could not be written. Write it first (`section ID "Accepted when" "..."`), then record the
-yes. On a ticket that is `approved` or further (a held one: by its `resume` state), which only one from the old form
-can be with that section empty, the refusal says instead that the section is written only before a ticket is
-approved, so this ticket takes no yes as it is; put the work into a new ticket.
+The order is: write What, Expected outcome, Proposed change and Accepted when, move the ticket to `proposed`, then
+record the yes. `yes` is refused before `proposed`, and while one of the four is empty (under a recorded yes none
+could be written), with one line that says what to do first. A held ticket counts by its `resume` state. On a ticket
+that is `approved` or further with one of the four empty, the refusal says instead that the section is written only
+before a ticket is approved, so this ticket takes no yes as it is; put the work into a new ticket.
 
 A yes of the owner is for the ticket as the owner saw it. On a ticket that has one recorded, `section`,
 `set ID title` and `set ID tests` are refused, and `set ID paths` is taken only where the list is not empty and

@@ -118,6 +118,15 @@ class Made(unittest.TestCase):
     def body(self, ticket_id: str) -> str:
         return self.t.body_of(self.t.find(ticket_id)[0])
 
+    def fill(self, ticket_id: str) -> None:
+        """Writes what is empty of the four sections, which a yes asks for; `new` here writes What only."""
+        path, t = self.t.find(ticket_id)
+        body = self.t.body_of(path)
+        for name in self.t.PROPOSAL_SECTIONS:
+            if not self.t.section(body, name):
+                body = self.t.add_to(body, name, "- the check passes")
+        self.t.write(path, t, body)
+
     def to(self, ticket_id: str, state: str) -> None:
         """Along the legal way to `state`, giving each step what it needs. A ticket it closes gets a document's paths: it
         closes on the reviewer's word, and no QA verdict can be logged where there is no repository."""
@@ -204,8 +213,7 @@ class States(Made):
         one = self.new(owner=True)
         self.t.move(one, "analyzed")
         self.t.move(one, "proposed")
-        path, t = self.t.find(one)
-        self.t.write(path, t, self.t.add_to(self.t.body_of(path), "Accepted when", "- the check passes"))
+        self.fill(one)
         with self.refused("needs the owner's yes, and none is recorded"):
             self.t.move(one, "approved")
         for date, words, why in (("2026-12-30", "yes", "not a day up to today"), ("2026-13-01", "yes", "not a day"), ("Dec 29", "yes", "not a day"),
@@ -1019,7 +1027,7 @@ class Audit(Made):
         one = self.new(owner=True)
         self.t.move(one, "analyzed")
         self.t.move(one, "proposed")
-        self.t.set_section(one, "Accepted when", "- the check passes")
+        self.fill(one)
         self.t.owner_yes(one, "2026-12-29", "Yes, as it stands.")
         path = self.t.find(one)[0]
         before = path.read_bytes()
@@ -1037,10 +1045,14 @@ class Audit(Made):
         self.t.move(one, "discovered", why="to be asked again")
         self.assertEqual(self.get(one)["owner_yes"], "-")
         self.t.set_section(one, "What", "Other words.")
+        self.t.move(one, "analyzed")
+        self.t.move(one, "proposed")
         self.t.owner_yes(one, "2026-12-29", "Yes, with the other words.")
         self.assertEqual(self.t.faults(), [])
         two = self.new("No yes needed")  # a yes that is recorded holds the text also where none was needed
-        self.t.set_section(two, "Accepted when", "- the check passes")
+        self.fill(two)
+        self.t.move(two, "analyzed")
+        self.t.move(two, "proposed")
         self.t.owner_yes(two, "2026-12-29", "Yes.")
         with self.refused("has the owner's yes recorded"):
             self.t.set_section(two, "What", "Other words.")
@@ -1546,9 +1558,56 @@ class NothingStuckAndNothingUnseen(History):
         self.refuses(f"{one} has nothing under 'Accepted when'.*add it first \\(`section {one} \"Accepted when\" ",
                      "yes", one, "2026-12-29", "Yes.")
         self.assertEqual(path.read_bytes(), before)
+        for name in ("Expected outcome", "Proposed change"):
+            self.t.set_section(one, name, "Something.")
         for words in (("section", one, "Accepted when", "- the check passes"), ("yes", one, "2026-12-29", "Yes."), ("move", one, "approved")):
             self.assertEqual(self.command(*words)[0], 0)  # the way the refusal names leads on
         self.assertEqual(self.t.faults(), [])
+
+    def test_a_yes_is_taken_only_on_a_ticket_that_can_go_on(self) -> None:
+        one = self.t.read(self.t.new("tools", "Nothing said yet", owner=True))["id"]  # TLS-323's steps
+        self.t.move(one, "analyzed")
+        path = self.t.find(one)[0]
+        before = path.read_bytes()
+        code, _, line = self.command("yes", one, "2026-12-29", "Yes.")
+        self.assertEqual((code, line), (1, f"refused: {one} is analyzed: a yes is recorded on a ticket that is `proposed` or later. "
+                                           "First write what is empty of What, Expected outcome, Proposed change, Accepted when "
+                                           f"(`section {one} NAME \"...\"`), then `move {one} proposed`, then record the yes"))
+        self.assertEqual(path.read_bytes(), before)
+        for name in self.t.PROPOSAL_SECTIONS:
+            self.assertEqual(self.command("section", one, name, "Something.")[0], 0)
+        for words in (("move", one, "proposed"), ("yes", one, "2026-12-29", "Yes."), ("move", one, "approved")):
+            self.assertEqual(self.command(*words)[0], 0)
+        self.assertEqual(self.t.faults(), [])
+
+    def test_a_yes_before_proposed_names_the_way_there(self) -> None:
+        one = self.new(owner=True)
+        self.fill(one)  # the sections alone are not enough
+        self.refuses(f"{one} is discovered: .*then `move {one} analyzed`, then `move {one} proposed`, then record the yes$",
+                     "yes", one, "2026-12-29", "Yes.")
+        self.t.move(one, "blocked", why="the owner is asked")
+        self.refuses(f"{one} is blocked: .*then `move {one} discovered --why ...`, then `move {one} analyzed`, then `move {one} proposed`, ",
+                     "yes", one, "2026-12-29", "Yes.")
+        for state in ("discovered", "analyzed", "proposed"):  # the way the line names
+            self.t.move(one, state, why="answered")
+        self.t.move(one, "blocked", why="the owner is asked")
+        self.assertEqual(self.command("yes", one, "2026-12-29", "Yes.")[0], 0)  # held from `proposed`: taken
+
+    def test_a_yes_asks_for_each_of_the_four_sections(self) -> None:
+        one = self.new(owner=True)
+        self.t.move(one, "analyzed")
+        self.t.move(one, "proposed")
+        self.fill(one)
+        path, t = self.t.find(one)
+        full = self.t.body_of(path)
+        for name in self.t.PROPOSAL_SECTIONS:
+            said = self.t.section(full, name)
+            self.t.write(path, t, full.replace(f"## {name}\n{said}\n", f"## {name}\n"))
+            with self.subTest(name=name):
+                self.refuses(f"{one} has nothing under '{name}'.*add it first \\(`section {one} \"{name}\" ",
+                             "yes", one, "2026-12-29", "Yes.")
+        self.t.write(path, {**t, "owner_yes": "2026-12-29: Yes."}, self.t.body_of(path))  # recorded before this rule
+        self.refuses(f"take the yes back \\(`unyes {one} --why ...`\\), add it first", "yes", one, "2026-12-29", "Again.")
 
     def test_a_yes_refused_past_approval_does_not_advise_a_section_that_cannot_be_written(self) -> None:
         one = self.new()
@@ -1668,7 +1727,7 @@ class UnderAYes(History):
         one = self.new(f"Ticket {len(self.t.tickets())}", owner=True)
         self.t.move(one, "analyzed")
         self.t.move(one, "proposed")
-        self.t.set_section(one, "Accepted when", "- the check passes")
+        self.fill(one)
         self.t.set_field(one, "paths", self.PATHS)
         self.t.set_field(one, "tests", "make check")
         self.t.owner_yes(one, "2026-12-28", words)
@@ -1787,8 +1846,8 @@ class UnderAYes(History):
         self.t.move(one, "rejected", why="not wanted")
         self.refuses(f"{one} is rejected: a closed ticket keeps its yes", "unyes", one, "--why", "x")
         early = self.new("A yes before it was proposed")
-        self.t.set_section(early, "Accepted when", "- the check passes")
-        self.t.owner_yes(early, "2026-12-28", "Yes.")
+        path, t = self.t.find(early)  # past the tool, which takes no yes there: one recorded before it refused that
+        self.t.write(path, {**t, "owner_yes": "2026-12-28: Yes."}, self.t.body_of(path))
         for state, after in (("discovered", "analyzed"), ("analyzed", "proposed")):
             with self.subTest(state=state):
                 self.refuses(f"{early} is {state}: .*\\(`move {early} {after}`\\)", "unyes", early, "--why", "x")
@@ -1893,12 +1952,14 @@ class RealDay(Made):
     def test_a_yes_dated_tomorrow_is_refused_and_one_dated_today_accepted(self) -> None:
         self.t = load(self.here, fixed_day=None)
         one = self.new(owner=True)
+        self.t.move(one, "analyzed")
+        self.t.move(one, "proposed")
         now = datetime.datetime.now(datetime.timezone.utc).date()  # not the tool's today(): that is what is tried here
         today, tomorrow = now.isoformat(), (now + datetime.timedelta(days=1)).isoformat()
         with self.refused("not a day up to today"):
             self.t.owner_yes(one, tomorrow, "Yes.")
         self.assertEqual(self.get(one)["owner_yes"], "-")
-        self.t.set_section(one, "Accepted when", "- the check passes")
+        self.fill(one)
         self.t.owner_yes(one, today, "Yes.")
         self.assertEqual(self.get(one)["owner_yes"], f"{today}: Yes.")
         self.assertEqual(self.t.faults(), [])
