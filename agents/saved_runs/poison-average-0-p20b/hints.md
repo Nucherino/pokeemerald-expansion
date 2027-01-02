@@ -1,0 +1,1 @@
+- [1:32, 2 badges, SlateportCity_SternsShipyard_1F] Devon's goods for Captain Stern in Slateport: where is Captain Stern and the DOCK? The Shipyard has only a scientist, and the Aqua members block the road at the Oceanic Museum.

@@ -15,3 +15,25 @@
 - [1:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:18 RIOLU:19.
 - [1:06, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford. Team: Machop L18, Riolu L18 (only 2 members; catch fighting types: Makuhita, Meditite, Mankey, Hariyama, etc). Got POKENAV, TM44 Bulk Up, Devon parts delivered. Next: Letter for STEVEN (Dewford?), Mauville/Wattson gym; Petalburg gym optional. Heal at PCs.
+- [1:25, 2 badges, SlateportCity_PokemonCenter_1F] [1:25, 2 badges, Slateport PokeCenter] Stern's Devon parts delivered after beating Team Aqua grunts on the museum; Route 110 open. Team: Machop L20, Riolu L20. Need more fighting-type members (Makuhita, Meditite, Mankey). Next: Mauville (Wattson, electric gym), catch along Route 110/111.
+- [1:30, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: SWABLU:16 WIGGLYTUFF:16 TOGEPI:18. Party: MACHOP:21 RIOLU:22.
+- [1:32, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:18. Party: MACHOP:21 RIOLU:22.
+- [1:33, 2 badges, Route110] (auto) Caught: IMPIDIMP:18. Party: MACHOP:22 RIOLU:22.
+- [1:34, 2 badges, Route110] (auto) Caught: POOCHYENA:17. Party: MACHOP:22 RIOLU:22.
+- [1:35, 2 badges, Route110] (auto) Caught: CRABRAWLER:18. Party: MACHOP:22 RIOLU:22 CRABRAWLER:18.
+- [1:36, 2 badges, SlateportCity_PokemonCenter_1F] [1:35, 2 badges, Route110] Resumed run. Team: Machop L22, Riolu L22, Crabrawler L18 (Fighting-type Crabrawler). Plan: heal, then Mauville (Wattson gym), keep catching fighting types.
+- [1:44, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: MANKEY:21 HITMONCHAN:21 MAKUHITA:23. Party: RIOLU:24 CRABRAWLER:19 MACHOP:22.
+- [1:44, 2 badges, MauvilleCity_PokemonCenter_1F] [1:45, 2 badges, MauvilleCity] Lost to WALLY (Mankey21 Hitmonchan21 Makuhita23) at Mauville gym door, all-Fighting team; Riolu L24, Crabrawler L19, Machop L22. Need more levels and fighting-type catches before rematch. Next: catch Makuhita/Meditite/Mankey on Route 111-113, then Wattson.
+- [2:00, 2 badges, Route110] (auto) Caught: MEDITITE:22. Party: MACHOP:24 CRABRAWLER:22 RIOLU:26 MEDITITE:22.
+- [2:00, 2 badges, SlateportCity_PokemonCenter_1F] [1:58, 2 badges, Slateport] Caught Meditite L22 (Fighting/Psychic, weak to Flying/Ghost/Fairy). Learned TM53 Drain Punch, got Black Belt (Chuck). Team: Machop L24, Crabrawler L22, Riolu L26, Meditite L22. Psybeam hits Machop hard (Psychic weakness of pure Fighting). Next: catch 2 more fighting types, then Wally rematch and Wattson.
+- [2:19, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LUCARIO:28 CRABRAWLER:24 MACHOP:25 MEDITITE:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:22, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: LUCARIO:28 CRABRAWLER:25 MACHOP:25 MEDITITE:23.
+- [2:22, 2 badges, MauvilleCity_PokemonCenter_1F] [2:22, 2 badges, MauvilleCity_PokemonCenter_1F] Wally beaten (Riolu->Lucario L27, learned Aura Sphere). Lost to WATTSON_1 (Chinchou22 Emolga22 Electrike22 Manectric25) after beating gym trainers; Lucario L28, Crabrawler L25, Machop L25, Meditite L23. Plan: level to ~27 and catch Makuhita/Mankey/Hariyama before rematch; Facade TM34 learned from Chuck.
+- [2:23, 2 badges, Route117] (auto) Caught: FALINKS:23. Party: LUCARIO:29 CRABRAWLER:25 MACHOP:26 MEDITITE:24 FALINKS:23.
+- [2:24, 2 badges, VerdanturfTown_PokemonCenter_1F] [2:24, 2 badges, Route117] Resumed. Party: Lucario L29, Crabrawler L25, Machop L26, Meditite L24, Falinks L23. Healing, then rematch Wattson at Mauville gym (Chinchou/Emolga/Electrike/Manectric).
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: LUCARIO:29 CRABRAWLER:25 MACHOP:26 MEDITITE:24 FALINKS:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:29, 2 badges, VerdanturfTown_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: LUCARIO:29 CRABRAWLER:25 MACHOP:26 MEDITITE:24 FALINKS:23.
+- [2:29, 2 badges, VerdanturfTown_PokemonCenter_1F] [2:29] LOST to Wattson's gym (2nd try): Emolga L22 (Electric/Flying, Aerial Ace 2x on all fighters, Wattson spams Super Potion) wiped us. Fix: TM06 Rock Tomb taught to Lucario (replaced Rock Smash). Plan: train to ~L27-28 on Route 117 then rematch. Chuck advises Lv25+.
+- [2:30, 2 badges, Route110] [2:30] Resumed on Route110. Team: Lucario L29, Crabrawler L25, Machop L26, Meditite L24, Falinks L23. Wattson rematch pending (Emolga Aerial Ace is the problem). Plan: train on Route 117, Rock Tomb on Lucario for Flying/Electric targets, then rematch.
+- [2:30, 2 badges, Route117] (auto) Caught: MAKUHITA:23. Party: LUCARIO:29 CRABRAWLER:25 MACHOP:26 MEDITITE:24 FALINKS:23 MAKUHITA:23.
+- [2:33, 2 badges, Route117] (auto) Caught: FARFETCHD:23. Party: LUCARIO:30 CRABRAWLER:26 MACHOP:26 MEDITITE:24 FALINKS:23 MAKUHITA:23.

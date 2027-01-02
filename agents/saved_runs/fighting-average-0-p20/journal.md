@@ -19,3 +19,18 @@
 - [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RIOLU:18 MACHOP:17.
 - [1:15, 2 badges, DewfordTown_PokemonCenter_1F] [Badge 2, Knuckle, Dewford] Beat Brawly with Riolu L18 (learned TM03 Aerial Ace, replacing Endure): flying is super effective on all his Fighting team. Now Riolu: Aerial Ace, Quick Attack, Feint, Metal Claw. Machop L17: Low Kick, Low Sweep, Focus Energy, Revenge. Next: Mossdeep/Slateport/Wattson route; keep training, and a wild L16 Machop beat our L17s once, so don't trust auto.
 - [1:17, 2 badges, GraniteCave_1F] (auto) Caught: TYROGUE:15. Party: RIOLU:19 MACHOP:18 TYROGUE:15.
+- [1:27, 2 badges, SlateportCity_OceanicMuseum_2F] [1:30, 2 badges, Slateport] Delivered Steven's letter (got TM23 Brick Break), Devon parts to Capt Stern after beating Team Aqua grunts at the Oceanic Museum. Team: Riolu L20, Machop L19, Tyrogue L16. Riolu Rock Smash is good vs Water/Dark. Next: Mauville Gym (Wattson).
+- [1:37, 2 badges, Route110] (auto) Caught: CRABRAWLER:19. Party: TYROGUE:18 MACHOP:22 RIOLU:23 CRABRAWLER:19.
+- [1:51, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ANGELO: ILLUMISE:21 VOLBEAT:21. Party: RIOLU:25 CRABRAWLER:20 TYROGUE:19 MACHOP:23.
+- [1:54, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ANGELO: ILLUMISE:21 VOLBEAT:21. Party: RIOLU:26 CRABRAWLER:21 HITMONLEE:20 MACHOP:23.
+- [1:57, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ANGELO: ILLUMISE:21 VOLBEAT:21. Party: RIOLU:26 CRABRAWLER:21 HITMONLEE:20 MACHOP:23.
+- [2:01, 2 badges, MauvilleCity_PokemonCenter_1F] [1:58+, 2 badges, MauvilleCity] Beat ANGELO (Bug Maniac, Illumise/Volbeat L21) after two losses, with Hitmonlee/Machop. Volbeat's Shock Wave and Confuse Ray hit hard; Riolu/Crabrawler died quickly. Next: heal, SHAWN, then WATTSON gym (third badge).
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: RIOLU:27 CRABRAWLER:21 HITMONLEE:21 MACHOP:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:05, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: RIOLU:27 CRABRAWLER:21 HITMONLEE:21 MACHOP:24.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: RIOLU:27 CRABRAWLER:22 HITMONLEE:21 MACHOP:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: RIOLU:27 CRABRAWLER:22 HITMONLEE:21 MACHOP:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:12, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: RIOLU:27 CRABRAWLER:22 HITMONLEE:21 MACHOP:25.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 3. Party: LUCARIO:28 CRABRAWLER:23 HITMONLEE:23 MACHOP:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LUCARIO:29 CRABRAWLER:24 HITMONLEE:23 MACHOP:26.
+- [2:25, 3 badges, MauvilleCity_Gym] [2:30, 3 badges (Stone, Knuckle, Dynamo), MauvilleCity_Gym] Beat WATTSON on try 3 after two losses. Riolu evolved to LUCARIO L29 (Aura Sphere, Metal Claw, Aerial Ace, Rock Smash). Team: Lucario L29, Machop L26, Hitmonlee L23, Crabrawler L24. Lesson: Electric/Flying gym; Fighting is resisted by Flying (Emolga Aerial Ace kills), and Steel Metal Claw is resisted by Electric. Next: heal, the Totem Den on Route 118 (Totem Den needs 3 badges, now ok), then Granite Cave Hawlucha guardian on Route 106 and Fortree/Sootopolis routes.

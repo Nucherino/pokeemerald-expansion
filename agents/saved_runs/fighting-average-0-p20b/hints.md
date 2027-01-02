@@ -1,3 +1,4 @@
 - [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] Next says meet PROF. BIRCH's child on Route 103, but I walked Route 101, Oldale and Route 103 and found no child or rival there; only a boy, a youngster and wild Pokémon.
 - [0:40, 1 badges, RustboroCity_DevonCorp_1F] After the Stone Badge in Rustboro, Next says 'There is trouble in Rustboro City. Walk by Roxanne's gym before you set off for Dewford Town.' I talked to a Devon employee about a stolen parcel, but don't know where the thief went or who to find.
 - [1:23, 2 badges, Route110] Team Aqua grunts on Route 110 (five of them, around 10,83) block the road north to Mauville City; interacting says they 'can't talk about them yet' and they won't move. Is there a script trigger or another route to Mauville?
+- [1:47, 2 badges, Route117] Where are wild Makuhita, Meditite, Mankey or Hariyama found in Hoenn early on (Route 110 to Mauville area)? I need fighting-type Pokémon for a monotype Fighting team.

@@ -80,8 +80,8 @@ fairy-average-2-r4e,FAIRY,average,2,done,,8,12.55,386,350,77,25,8,5.9,31,1336,50
 fairy-average-2-r4f,FAIRY,average,2,done,,8,11.29,358,331,74,16,8,5.39,35,1502,5792,0.58,17,2
 fairy-average-2-r4s,FAIRY,average,2,done,,8,9.8,359,301,74,16,3,4.67,12,832,2059,2.97,18,0
 fighting-average-0-all54,FIGHTING,average,0,done,,8,11.43,410,349,76,8,7,4.65,28,1203,4326,0.43,12,5
-fighting-average-0-p20,FIGHTING,average,0,playing,,2,1.4,43,56,14,2,3,0.68,7,274,917,0.09,7,0
-fighting-average-0-p20b,FIGHTING,average,0,playing,,2,1.52,51,75,29,2,1,0.71,6,225,695,0.07,3,3
+fighting-average-0-p20,FIGHTING,average,0,playing,,3,2.9,109,128,21,3,8,1.64,11,466,1591,0.15,11,0
+fighting-average-0-p20b,FIGHTING,average,0,playing,,3,3.04,99,144,51,10,4,1.57,11,467,1487,0.14,6,4
 fighting-average-0-r2x54,FIGHTING,average,0,done,,8,11.23,375,363,112,9,7,5.25,28,1236,4541,0.45,12,6
 fighting-average-0-r3x54,FIGHTING,average,0,done,,8,11.0,397,368,101,8,4,4.49,24,1037,3608,0.36,20,5
 fighting-average-0-r4e,FIGHTING,average,0,done,,8,9.86,390,316,66,9,4,4.19,23,991,3489,0.34,13,1
@@ -207,8 +207,8 @@ normal-average-2-r2x54,NORMAL,average,2,done,,8,12.61,374,342,98,19,12,5.36,37,1
 normal-average-2-r4e,NORMAL,average,2,done,,8,10.86,372,348,114,18,8,4.71,29,1272,4506,0.45,20,3
 normal-average-2-r4f,NORMAL,average,2,done,,8,11.35,341,376,139,12,10,5.5,31,1354,4896,0.49,17,3
 poison-average-0-all54,POISON,average,0,done,,8,12.97,420,384,104,18,7,5.47,25,1131,3739,0.4,14,6
-poison-average-0-p20,POISON,average,0,playing,,2,1.84,59,76,22,3,1,0.93,6,225,700,0.07,3,0
-poison-average-0-p20b,POISON,average,0,playing,,2,1.8,56,73,20,3,2,0.9,4,188,562,0.06,3,1
+poison-average-0-p20,POISON,average,0,playing,,3,3.6,98,153,59,8,5,1.91,10,414,1356,0.13,6,0
+poison-average-0-p20b,POISON,average,0,playing,,3,3.01,76,128,53,7,5,1.5,10,426,1510,0.15,6,1
 poison-average-0-r2x54,POISON,average,0,done,,8,11.9,372,430,187,15,9,5.41,31,1353,4938,0.49,15,11
 poison-average-0-r3x54,POISON,average,0,done,,8,11.21,341,346,111,20,10,5.14,34,1415,5195,0.52,17,3
 poison-average-0-r4e,POISON,average,0,done,,8,12.11,400,368,94,20,6,5.29,29,1263,4715,0.47,18,2

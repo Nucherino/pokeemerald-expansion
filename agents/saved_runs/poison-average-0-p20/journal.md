@@ -17,3 +17,19 @@
 - [1:19, 2 badges, PetalburgCity_Gym] Petalburg Norman gym door opens at 4 BADGES (he says). Have 2. Next: Mauville Gym (Wattson) and Lavaridge (Flannery) or other gyms. Poison types: need more catches (Zubat, Koffing, Grimer, Venonat...).
 - [1:48, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: GULPIN:21 VENONAT:21 ARBOK:23. Party: NIDORINA:21 EKANS:19 IVYSAUR:22.
 - [1:49, 2 badges, Route110] (auto) Caught: STUNKY:18. Party: NIDORINA:21 EKANS:19 IVYSAUR:22 STUNKY:18.
+- [1:50, 2 badges, MauvilleCity_PokemonCenter_1F] [1:50, 2 badges, MauvilleCity] Resumed. Party: Nidorina L21, Ekans L19, Ivysaur L22, Stunky L18 (caught Route 110). Healing, then Wally before Mauville Gym (Wattson). Poison type: keep catching Zubat/Grimer/Koffing/Venonat.
+- [1:58, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: GULPIN:21 VENONAT:21 ARBOK:23. Party: NIDORINA:22 EKANS:19 IVYSAUR:23 STUNKY:18.
+- [2:00, 2 badges, Route110] (auto) Caught: VENONAT:19. Party: NIDORINA:22 EKANS:19 IVYSAUR:23 STUNKY:18 VENONAT:19.
+- [2:01, 2 badges, Route110] (auto) Caught: SHROODLE:19. Party: NIDORINA:23 EKANS:19 IVYSAUR:23 STUNKY:18 VENONAT:19 SHROODLE:19.
+- [2:04, 2 badges, Route110] (auto) Caught: BEEDRILL:19. Party: IVYSAUR:24 EKANS:20 NIDORINA:23 STUNKY:19 VENONAT:19 SHROODLE:19.
+- [2:08, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: GULPIN:21 VENONAT:21 ARBOK:23. Party: IVYSAUR:24 EKANS:20 NIDORINA:23 STUNKY:19 VENONAT:19 SHROODLE:19.
+- [2:10, 2 badges, Route110] (auto) Caught: FOONGUS:20. Party: IVYSAUR:24 EKANS:20 NIDORINA:23 STUNKY:19 VENONAT:20 SHROODLE:19.
+- [2:18, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: GULPIN:21 VENONAT:21 ARBOK:23. Party: IVYSAUR:24 EKANS:20 NIDORINA:23 STUNKY:19 VENONAT:20 SHROODLE:20.
+- [2:20, 2 badges, Route110] (auto) Caught: ODDISH:20. Party: IVYSAUR:24 EKANS:20 NIDORINA:23 STUNKY:19 VENONAT:20 SHROODLE:20.
+- [2:30, 2 badges, SlateportCity_PokemonCenter_1F] [2:35, 2 badges] Lost to Wally (Mauville gym door) twice more; team is all-poison, resisted by poison foes. Training on Route110 to ~26. Ekans evolved to Arbok L22 (Crunch). Oddish caught (in PC box 1). Ivysaur learned Take Down. Plan: train to ~26-27 then rematch Wally at Mauville gym door.
+- [2:40, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: GULPIN:21 VENONAT:21 ARBOK:23. Party: IVYSAUR:26 NIDORINA:25 ARBOK:22 STUNKY:21 VENONAT:22 SHROODLE:22.
+- [2:50, 2 badges, MauvilleCity] [2:50, 2 badges, MauvilleCity] Beat Wally at Mauville gym door (his team was pre-damaged; won with Nidorina Scratch). Nidorina now L27. Next: heal, then Wattson gym (Mauville).
+- [2:57, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: VENONAT:24 IVYSAUR:28 ARBOK:24 STUNKY:24 SHROODLE:24 NIDORINA:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:59, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:59, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: VENONAT:24 IVYSAUR:28 ARBOK:25 STUNKY:24 SHROODLE:25 NIDORINA:29.
+- [3:01, 3 badges, MauvilleCity_PokemonCenter_1F] [3:10, 3 badges (Stone, Knuckle, Dynamo), MauvilleCity] Beat Wattson (Chinchou, Emolga, Manectric, Electrike). Got TM41 Volt Switch. Team: Nidorina L29, Ivysaur L28, Arbok L25, Stunky L24, Venonat L24, Shroodle L25 (learned U-turn). Bought 6 Super Potion. Next: Petalburg Woods Toxicroak guardian (Route 104) for Janine; then Totem Den Route 118 (Bottle Cap for Janine). Review filed for badge 3.
