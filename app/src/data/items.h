@@ -4611,7 +4611,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Strawberry Sweet"),
         .price = 500 * TREASURE_FACTOR,
-        // Not the base's text: nothing else in the game says how Milcery evolves, and the clerk sells this one (TXT-055).
+        // Not the base's text: the Sweet's own text did not say how Milcery evolves, and the clerk sells this one (TXT-055).
         .description = COMPOUND_STRING(
             "Let Milcery hold\n"
             "it and spin around,\n"
