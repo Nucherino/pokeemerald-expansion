@@ -693,7 +693,7 @@ mathematically"
   one per changed type) runs first; the League and Gym simulations follow and are read at the levels the players
   reached.
 
-## Jan 2, 2027, about 07:45 UTC: how far the play test's players play
+## Jan 2, 2027, about 07:35 UTC: how far the play test's players play
 
 Shown: the play test as approved ran to the 2nd Badge, which measures two Gyms; a Haiku game costs about 0.6M tokens
 to the 2nd Badge, about 1.5M to the 5th (an estimate from the records) and about 5.3M to the Hall of Fame; part 1
