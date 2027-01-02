@@ -1,0 +1,43 @@
+{
+ "ticket": "BAL-036",
+ "slot": 1,
+ "from": "f9f921d87ffe8e61a1b8b43b6832045e6b4bc6c7",
+ "commit": "f9f921d87ffe8e61a1b8b43b6832045e6b4bc6c7",
+ "summary": "Nothing to build, so no commit and no file changed. The ticket's Log reads the owner's yes as choice 1: the mentor's advice stays as it is, nothing is built and nothing is measured. The advice generator was not run in this checkout, because running it rewrites the game's table. The ticket can be closed without a change if that reading still stands.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "the ROM builds at the start commit"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "262 documents checked, 0 missing paths, 0 stale commands"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "f9f921d87ffe8e61a1b8b43b6832045e6b4bc6c7",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "The committed advice table does not match its script: in the reviewer's own worktree the script rewrote 21 lines of app/src/monotype/data/gym_advice.h. Already filed as BAL-048, not caused by this ticket. If choice 2 or 3 is ever picked, settle it before measuring.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "That the owner has chosen rests on the reading in the ticket's Log (no choice named, read as choice 1); the ticket's Decided section is empty and should hold that reading when the ticket is closed.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's test, tests/docs_check.py, says nothing about the advice table; that is enough only because nothing changed.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No code or document change (choice 1). No unit tests, story check, emulator run or simulation: the ticket's tests line names none of them. The ticket's own figures were not recounted.",
+ "minutes": 11
+}
