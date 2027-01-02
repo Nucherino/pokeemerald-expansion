@@ -3,7 +3,7 @@ id: BAL-047
 team: balance
 owner_team: balance
 title: Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: app/data/maps/*/scripts.inc, app/data/scripts/*.inc, app/src/data/items.h, tests/unit/monotype/shops.c, docs/DESIGN.md
 assignee: coder-64
-reviewer: balance.reviewer-41
+reviewer: merge.reviewer-5
 tests: make check -j4 TESTS="test/monotype/shops.c"; make check -j4
 tokens: 0
 ---
@@ -33,6 +33,7 @@ A Strawberry Sweet is sold in the shop that sells the other evolution items (whe
 The shop's list holds the Strawberry Sweet; the unit test of shop evolution items passes without excepting it and fails when the item is taken out of the shop again; make check -j4 passes.
 
 ## Decided
+2027-01-02: complete. Landed on dev with the seventeenth landing; QA's ready and the merge reviewer's accept at the landed commit are on the ticket.
 
 
 ## Log
@@ -55,3 +56,6 @@ The shop's list holds the Strawberry Sweet; the unit test of shop evolution item
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit df8628db233ee151e486784d74ff1dea2384edbe: Ready. The clerk sells the Sweet; with its line taken out the shops test fails ('Milcery can't become Alcremie'), restored it passes with the same ROM. In a checkout of its own at df8628db: make ok (ROM sha1 db867522, equal to the main checkout's); Monotype tests 192 of 192; smoke 55 of 55 four times, 0 of 54 fled; check_server, check_play, check_harness, double-KO check pass; docs, evidence, config, reference and ticket checks clean; tools_check 275 with only the expected failure (the six play jobs). Not run: whole make check (the landing's gate runs it), the spin in the game.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-5' (it was 'balance.reviewer-41').
+- 2027-01-02, merge.reviewer-5: verdict accept for commit 2ed8622f8ee8bbf47f9b97088d08abad917fd507: Accept at the landed commit: only items.h differs from 3daee4b1, by TXT-055's text and comment (accepted on its own); price and other fields untouched; the shop line and the test's exception list unchanged.
+- 2027-01-02, orchestrator: review to complete. Landed on dev with the seventeenth landing; QA's ready and the merge reviewer's accept at the landed commit are on the ticket.

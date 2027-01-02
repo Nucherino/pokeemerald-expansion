@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (19)
+## Review (18)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -15,7 +15,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-044](open/BAL-044-steel-variety-sandshrew-mudbray-falinks.md) | balance | balance | Steel variety: Sandshrew, Mudbray, Falinks and Phanpy as second Steel types | normal | 1 | normal | **yes** 2027-01-01 | coder-39 | balance.reviewer-29 |
 | [BAL-045](open/BAL-045-fire-variety-cubone-and-snubbull-as-seco.md) | balance | balance | Fire variety: Cubone and Snubbull as second Fire types | normal | 1 | normal | **yes** 2027-01-01 | coder-19 | balance.reviewer-26 |
 | [BAL-046](open/BAL-046-electric-variety-porygon-klink-and-elgye.md) | balance | balance | Electric variety: Porygon, Klink and Elgyem as second Electric types | normal | 1 | normal | **yes** 2027-01-01 | coder-20 | balance.reviewer-24 |
-| [BAL-047](open/BAL-047-milcery-a-fairy-exchange-pick-cannot-evo.md) | balance | balance | Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had | normal | 1 | small | **yes** 2027-01-01 | coder-64 | balance.reviewer-41 |
 | [BAL-050](open/BAL-050-a-retyped-pokemon-learns-the-tms-and-hms.md) | balance | balance | A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it | normal | 1 | small | **yes** 2027-01-01 | coder-45 | balance.reviewer-31 |
 | [MAP-004](open/MAP-004-three-plans-of-a-small-ember-dig-as-pict.md) | maps | art | Three plans of a small Ember Dig, as pictures | normal | 1 | small | **yes** 2027-01-01 | art.environment-artist | maps.inspector-3 |
 | [TLS-181](open/TLS-181-the-seats-that-only-read-are-given-a-lis.md) | tools | engineering | The seats that only read are given a list of tools, and it is shown that each still does its work | normal | 1 | small | **yes** 2026-12-30 | coder-35 | tools.reviewer-23 |
@@ -23,7 +22,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-307](open/TLS-307-builders-work-on-cloud-machines-of-their.md) | tools | engineering | Builders work on cloud machines of their own, five at once from the pool the check machines use | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-1 | tools.reviewer-2 |
 | [TLS-319](open/TLS-319-the-seat-probe-passes-a-seat-that-has-no.md) | tools | engineering | The seat probe passes a seat that has no tool search, and says so | normal | 1 | small | **yes** 2027-01-01 | coder-47 | tools.reviewer-28 |
-| [TLS-331](open/TLS-331-the-play-test-of-jan-2-twenty-haiku-game.md) | tools | engineering | The play test of Jan 2: twenty Haiku games to the 5th Badge, two a changed type (round play20) | normal | 1 | normal | **yes** 2027-01-02 | coder-68 | tools.reviewer-35 |
+| [TLS-331](open/TLS-331-the-play-test-of-jan-2-twenty-haiku-game.md) | tools | engineering | The play test of Jan 2: twenty Haiku games to the 5th Badge, two a changed type (round play20) | normal | 1 | normal | **yes** 2027-01-02 | coder-68 | merge.reviewer-5 |
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 
 ## Approved (39)
@@ -138,5 +137,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 500, in [CLOSED.md](CLOSED.md)
+- Complete: 501, in [CLOSED.md](CLOSED.md)
 - Rejected: 24, in [CLOSED.md](CLOSED.md)

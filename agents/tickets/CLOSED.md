@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (500)
+## Complete (501)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -90,6 +90,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [ANI-036](archive/ANI-036-a-critical-hit-can-be-seen-and-heard-whe.md) | animation | art | A critical hit can be seen and heard when it lands | normal | 1 | small | **yes** 2026-12-31 | coder-6 | merge.reviewer |
 | [ANI-037](archive/ANI-037-battles-keep-their-pace-in-a-longer-game.md) | animation | art | Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut | normal | 1 | normal | **yes** 2026-12-31 | coder-7 | merge.reviewer |
 | [BAL-037](archive/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 | merge.reviewer |
+| [BAL-047](archive/BAL-047-milcery-a-fairy-exchange-pick-cannot-evo.md) | balance | balance | Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had | normal | 1 | small | **yes** 2027-01-01 | coder-64 | merge.reviewer-5 |
 | [BAL-051](archive/BAL-051-wild-levels-the-gap-to-the-team-grows-2.md) | balance | balance | Wild levels: the gap to the team grows 2 levels a Badge | normal | 1 | normal | **yes** 2027-01-02 | coder-49 | merge.reviewer-4 |
 | [BUG-025](archive/BUG-025-every-count-of-badges-reads-one-list-in.md) | bugs | engineering | Every count of Badges reads one list, in road order | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-7 | merge.reviewer-4 |
 | [BUG-027](archive/BUG-027-two-rematch-teams-send-one-species-twice.md) | bugs | engineering | Two rematch teams send one species twice: Wattson's and Flannery's | normal | 1 | normal | **yes** 2027-01-01 | coder-48 | merge.reviewer-4 |

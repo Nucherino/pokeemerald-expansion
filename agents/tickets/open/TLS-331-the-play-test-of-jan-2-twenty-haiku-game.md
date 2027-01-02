@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/ledger.md, the entries of Jan 2, 2027 at about 07:
 depends_on: -
 paths: agents/config/resources.yaml, agents/orchestrator/authorized_jobs.json, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_sim_jobs.py, agents/orchestrator/tests/test_build_parts.py, tests/tools_check.py, docs/ops/reference/queue-and-locks.md
 assignee: coder-68
-reviewer: tools.reviewer-35
+reviewer: merge.reviewer-5
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 agents/orchestrator/job_auth.py list; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 tests/evidence_check.py
 tokens: 0
 ---
@@ -55,3 +55,5 @@ With the entry in and the six jobs authorized in a worktree, the whole folder ag
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit df8628db233ee151e486784d74ff1dea2384edbe: Ready. Only the expected tools_check failure (the list holds no job yet); test_locks, test_scheduler, test_sim_jobs, test_build_parts pass. Not checked: the run with the six jobs authorized.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-5' (it was 'tools.reviewer-35').
+- 2027-01-02, merge.reviewer-5: verdict accept for commit 2ed8622f8ee8bbf47f9b97088d08abad917fd507: Accept at the landed commit: only authorized_jobs.json differs from 14223213: six jobs, twenty games, settings as pinned; STOP_AT Jan 3 09:49:08 UTC in all six, before the entry's until; resources.yaml, the tests and the reference page unchanged; the pinned test passes on a copy of the landed commit; the jobs' commit has the same app/ as the landed one and their ROM's hash matches.
