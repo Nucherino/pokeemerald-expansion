@@ -1,0 +1,48 @@
+---
+id: TLS-331
+team: tools
+owner_team: engineering
+title: The play test of Jan 2: twenty Haiku games to the 5th Badge, two a changed type (round play20)
+status: approved
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: 2027-01-02: To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]
+size: normal
+seen: 1
+found_by: orchestrator
+evidence: agents/work/ideas-1/ledger.md, the entries of Jan 2, 2027 at about 07:15, 07:35 and 07:40 UTC
+depends_on: -
+paths: agents/config/resources.yaml, agents/orchestrator/authorized_jobs.json, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_sim_jobs.py, agents/orchestrator/tests/test_build_parts.py, tests/tools_check.py, docs/ops/reference/queue-and-locks.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 agents/orchestrator/job_auth.py list; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 tests/evidence_check.py
+tokens: 0
+---
+
+## What
+The owner decided the play test that follows the variety work: twenty games, two of each of Fighting, Poison, Bug, Steel, Fire, Electric, Ice, Dragon, Dark and Fairy; Haiku at high effort; first starter; to the 5th Badge; no interviewer; at most 3.5M tokens a game; three cloud machines, each with a Haiku caretaker; over within 24 hours of its start; no replacement machine without a new yes; the Dec 31 trial counts as the measured run of players on a cloud machine. It comes before the League and Gym simulations, which are then read at the levels these players reached. No job of players can start today: the list of authorized jobs is empty and the spending approval has no round of players.
+
+## Expected outcome
+The scripts accept six jobs of players for this play test and nothing else: two jobs a machine on three machines, each job one game a type of its machine (tags p20 and p20b, so a type's two games are set up alike: the average player who fights the trainers on the way, as round 5's players, so that the levels compare). Afterwards the list and the round's entry are taken out again.
+
+## Proposed change
+(1) agents/config/resources.yaml: one entry under spending.rounds: round play20, kinds targeted-play and fleet-share, machines 3, until the moment 24 hours after the jobs are authorized, approved_on 2027-01-02, owner_words the owner's words from the ledger. (2) The tests and checks that pin 'no round, no jobs' follow: agents/orchestrator/tests/test_locks.py, test_scheduler.py, test_sim_jobs.py (their fixtures drop or pin the real rounds, as commit e2d9a1eb did for an earlier round), tests/tools_check.py (the real rounds stripped where it plays made-up ones; the six jobs pinned by name and settings, not by commit or ROM), docs/ops/reference/queue-and-locks.md through reference.py. No check is loosened: what they refused for an unapproved job they still refuse. (3) Not by the builder: the orchestrator runs 'scheduler.py authorize' for the six jobs on the landing's candidate after the build (agents/orchestrator/authorized_jobs.json names that commit and ROM) with MODEL=haiku EFFORT=high LEVELS=average STARTERS=0 J=2 END_BADGE=5 GAME_KTOKENS=3500 TRAVEL=explorer INTERVIEW=0 HOLD_FIVE=0.85 HOLD_WEEK=1.0, TYPES 'FIGHTING POISON BUG', 'STEEL FIRE ELECTRIC' and 'ICE DRAGON DARK FAIRY', TAG p20 and p20b, branches claude/p20-m1 to m3. (4) After the play test: jobs, entry and pins are removed by a follow-up of this ticket, and the round's row goes into agents/results/rounds.md.
+
+## Accepted when
+With the entry in and the six jobs authorized in a worktree, the whole folder agents/orchestrator/tests passes, tests/tools_check.py passes, 'job_auth.py list' names the six jobs and no other, reference.py --check is clean, the docs check and the config check are clean, and the evidence check ends with '0 changed or missing'. A seventh job, a job with another model, starter, end Badge or bound, or one after the round's last moment is still refused (shown by a test or by trying it). Without the six jobs authorized, the state of the checks is said plainly.
+
+## Decided
+
+
+## Log
+- 2027-01-02, the orchestrator: section 'What' written.
+- 2027-01-02, the orchestrator: section 'Expected outcome' written.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: section 'Accepted when' written.
+- 2027-01-02, the orchestrator: paths set to 'agents/config/resources.yaml, agents/orchestrator/authorized_jobs.json, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_sim_jobs.py, agents/orchestrator/tests/test_build_parts.py, tests/tools_check.py, docs/ops/reference/queue-and-locks.md' (it was '-').
+- 2027-01-02, the orchestrator: tests set to 'python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 agents/orchestrator/job_auth.py list; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 tests/evidence_check.py' (it was '-').
+- 2027-01-02, orchestrator: discovered to analyzed.
+- 2027-01-02, orchestrator: analyzed to proposed.
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]"
+- 2027-01-02, orchestrator: proposed to approved. The owner's three answers of Jan 2, 2027 (ledger), which name every setting of the play test.
