@@ -1301,10 +1301,8 @@ PetalburgCity_Gym_Text_ReceivedBalanceBadge:
 	.string "from DAD!$"
 
 PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis:
-	.string "DAD: With that BADGE, traded\n"
-	.string "POKéMON obey you up to LV 60.\p"
-	.string "It also lets your POKéMON carry\n"
-	.string "you over water. The BADGE is all\l"
+	.string "DAD: That BADGE lets your POKéMON\n"
+	.string "carry you over water. The BADGE is all\l"
 	.string "they need: they don't have to\l"
 	.string "learn SURF.\p"
 	.string "This is my gift to you. {PLAYER},\n"
