@@ -28,13 +28,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 | [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** 2027-01-02 | senior-coder-9 | ui.reviewer-1 |
 
-## Implementing (1)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-336](open/TLS-336-setup-sh-a-half-unpacked-emulator-is-tak.md) | tools | engineering | setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word | normal | 1 | small |  | coder-77 |  |
 | [TLS-337](open/TLS-337-finished-worktrees-and-scratch-checkouts.md) | tools | engineering | Finished worktrees and scratch checkouts pile up until the disk is full, and nothing warns before a build or a landing | normal | 1 | small |  | coder-76 |  |
 
-## Approved (36)
+## Approved (37)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -48,6 +49,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
 | [BUG-029](open/BUG-029-the-fifth-badge-counts.md) | bugs | engineering | The fifth Badge counts | normal | 1 | hard | **yes** 2027-01-02 |  |  |
 | [BUG-031](open/BUG-031-places-that-hold-one-entry-a-gym-with-no.md) | bugs | engineering | Places that hold one entry a Gym with no guard, to be closed before a ninth Badge: the mentor's advice bits, the boss rows, the simulator's count, the loss and revenge variables | normal | 1 | hard |  |  |  |
+| [BUG-033](open/BUG-033-before-a-ninth-gym-three-places-outside.md) | bugs | engineering | Before a ninth Gym: three places outside BUG-029's paths still read a Badge count for a Leader (the scene digits' readers, the way back after a loss, the exchange's counts) | normal | 1 | normal |  |  |  |
+| [BUG-034](open/BUG-034-before-a-ninth-gym-the-level-caps-list-e.md) | bugs | engineering | Before a ninth Gym: the level caps list eight Badge flags (app/src/caps.c) | normal | 1 | small |  |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [DOC-065](open/DOC-065-the-design-page-says-two-things-the-code.md) | docs | documentation | The design page says two things the code does not do: two TMs against the rival's type for Ground, and the one that beat you for Maxie's and Archie's cave fights | normal | 1 | small |  |  |  |
 | [DOC-067](open/DOC-067-the-art-briefs-name-the-order-of-sources.md) | docs | documentation | The Art briefs name the order of sources: a person's piece with verified rights, then an edit of the game's own, then a drawing from nothing | normal | 1 | small | **yes** 2027-01-01 |  |  |
@@ -64,7 +67,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-321](open/TLS-321-the-simulator-knows-nine-badges-brandon.md) | tools | engineering | The simulator knows nine Badges, Brandon, Tabitha and the first sleeper | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-329](open/TLS-329-a-ticket-whose-paths-name-a-file-the-evi.md) | tools | engineering | A ticket whose paths name a file the evidence check watches is flagged when it is written, and the builder's brief runs the evidence check | normal | 1 | normal |  | coder-71 |  |
 | [TLS-330](open/TLS-330-a-builder-machine-cannot-hand-in-a-fix-r.md) | tools | engineering | A builder machine cannot hand in a fix round after its first publication | normal | 1 | small |  |  |  |
-| [TLS-336](open/TLS-336-setup-sh-a-half-unpacked-emulator-is-tak.md) | tools | engineering | setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word | normal | 1 | small |  |  |  |
 | [TXT-050](open/TXT-050-the-mentor-at-gym-5.md) | text | player-experience | The mentor at Gym 5 | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
@@ -134,7 +136,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-045](open/TXT-045-four-more-places-call-the-type-s-legenda.md) | text | player-experience | Four more places call the type's legendary flying or of the sky (Fortree, a rival's call, Mt. Pyre's summit, the Sky Pillar) | normal | 2 | small | **yes** |  |  |
 | [BAL-048](open/BAL-048-the-gym-advice-table-no-longer-matches-i.md) | balance | balance | The Gym advice table no longer matches its script: about 35 rows at the start of the variety batch, 14 more after it | normal | 1 | small |  |  |  |
 | [BAL-049](open/BAL-049-a-rival-s-lead-does-not-always-come-out.md) | balance | balance | A rival's lead does not always come out last, though the rivals' table says it does | normal | 1 | small |  |  |  |
-| [BUG-033](open/BUG-033-before-a-ninth-gym-three-places-outside.md) | bugs | engineering | Before a ninth Gym: three places outside BUG-029's paths still read a Badge count for a Leader (the scene digits' readers, the way back after a loss, the exchange's counts) | normal | 1 | normal |  |  |  |
 | [DOC-066](open/DOC-066-three-pages-say-a-holder-that-is-only-ou.md) | docs | documentation | Three pages say a holder that is only outlived is stopped or reported in a way the lock script no longer does | normal | 1 | small |  |  |  |
 | [DOC-069](open/DOC-069-two-lines-are-untrue-after-bug-026-app-r.md) | docs | documentation | Two lines are untrue after BUG-026: app/README.md's count of unused variables, and the architecture's words on Badges do not name the road | normal | 1 | small |  |  |  |
 | [TLS-308](open/TLS-308-a-check-machine-gave-its-job-a-ten-minut.md) | tools | engineering | A check machine gave its job a ten-minute limit and the part was lost; the briefs give the limit as a number | normal | 1 | small |  |  |  |
@@ -144,6 +145,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-334](open/TLS-334-mgba-qt-sometimes-crashes-when-it-is-sto.md) | tools | engineering | mgba-qt sometimes crashes when it is stopped (its painter thread): does the saved game survive? | normal | 1 | small |  |  |  |
 | [TLS-338](open/TLS-338-the-new-road-tests-clear-the-made-up-roa.md) | tools | engineering | The new road tests clear the made-up road only when they pass, and one leaves a flag set: a failure spills into later tests | normal | 1 | small |  |  |  |
 | [TLS-339](open/TLS-339-before-a-ninth-gym-the-players-tools-sti.md) | tools | engineering | Before a ninth Gym: the players' tools still hold eight towns and Leaders, a seventh-Badge milestone and 'all Badges' by the eighth flag | normal | 1 | normal |  |  |  |
+| [TXT-056](open/TXT-056-before-a-ninth-gym-the-exchange-aide-say.md) | text | player-experience | Before a ninth Gym: the exchange aide says 'all nine POKéMON' and tests the eighth Badge's flag | normal | 1 | small |  |  |  |
 | [UI-035](open/UI-035-the-card-s-two-helpers-are-declared-twic.md) | ui | art | The card's two helpers are declared twice: GetMonotypeCardPlace and BufferMonotypeBadgeCount belong in monotype.h | normal | 1 | small |  |  |  |
 
 ## Closed

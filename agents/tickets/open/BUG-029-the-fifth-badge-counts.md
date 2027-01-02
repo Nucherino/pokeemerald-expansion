@@ -12,7 +12,7 @@ size: hard
 seen: 1
 found_by: The engineering lead, campaign piece 1, final
 evidence: app/src/monotype/monotype.c, lines 312, 890 and 1087; agents/work/ideas-1/campaign-piece-1.md, CAMP-10
-depends_on: BUG-025, BUG-026, TLS-313, BAL-053, UI-034, MAP-003, BUG-031
+depends_on: BUG-025, BUG-026, TLS-313, BAL-053, UI-034, MAP-003, BUG-031, BUG-033
 paths: app/src/event_data.c, app/include/constants/flags.h, app/src/monotype/, app/src/shop_criteria.c, app/src/battle_script_commands.c, app/graphics/trainer_card, app/data/maps/MirageTower_4F, app/data/maps/LavaridgeTown_Gym_1F, app/data/maps/PetalburgCity_Gym, app/data/maps/FortreeCity_Gym, app/data/maps/SootopolisCity, app/data/maps/EverGrandeCity, app/data/text/match_call.inc, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_card_gfx.py, app/dev_scripts/monotype_boss_text.py, tests/unit/monotype/, tests/play/story_check.py, docs/STORY.md, docs/DESIGN.md, agents/mcp/play/story.py
 assignee: -
 reviewer: -
@@ -50,3 +50,5 @@ Unit tests: the new Badge alone counts as one everywhere; no empty row at nine; 
 - 2027-01-02, orchestrator: proposed to approved. The owner, Jan 2, 2027: the TM and the Badge's picture (today's words), the Badge's name (with 'Brandon's words option 1 (B)'), and 'Yes to all nine' for Brandon before Norman and the aura; the shelf's counts are the late gifts' calendar ('Yes as in the calendar'); the exchange count is the owner's placeholder of nine to ten.
 - 2027-01-02, orchestrator: Found by MAP-001's builder, to be corrected with this ticket's lines (app/dev_scripts/monotype_boss_text.py is in its paths): May's and Brendan's Match Call lines (MatchCall_Text_May6, MatchCall_Text_Brendan6) still say of the Mirage Tower 'It comes and goes in the desert, they say.', which MAP-001 made untrue. Old and new go into the report for the owner.
 - 2027-01-02, the orchestrator: depends_on set to 'BUG-025, BUG-026, TLS-313, BAL-053, UI-034, MAP-003, BUG-031' (it was 'BUG-025, BUG-026, TLS-313, BAL-053, UI-034, MAP-003').
+- 2027-01-02, bugs.analyst: For the builder's brief (bugs.analyst, Jan 2): gym_advice.h is indexed by the road's place (mentor.c:275, 344) and its script (monotype_gym_advice.py:48, 301-305: eight Gyms) is outside this ticket's paths, with TXT-050 after it: with eight rows Brandon would read Norman's advice, each later Gym the next Leader's, and Juan's row would be empty. Until TXT-050 the quest log would say the mentor waits before Brandon (mentor.c:616-620) with nobody there. story.py:154 reads the advice-heard bits by road place; the game stores them by Leader. BUG-033 comes before this ticket.
+- 2027-01-02, the orchestrator: depends_on set to 'BUG-025, BUG-026, TLS-313, BAL-053, UI-034, MAP-003, BUG-031, BUG-033' (it was 'BUG-025, BUG-026, TLS-313, BAL-053, UI-034, MAP-003, BUG-031').

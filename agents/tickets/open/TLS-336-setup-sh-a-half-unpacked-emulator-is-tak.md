@@ -3,7 +3,7 @@ id: TLS-336
 team: tools
 owner_team: engineering
 title: setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: tools.reviewer-37
 evidence: TLS-335's review at 236032b3: agents/mcp/setup.sh lines 10-11, 15 and 40-41; with unsquashfs failing after it unpacked, the first run ended with 1 and the second printed Ready on the broken folder
 depends_on: -
 paths: agents/mcp/setup.sh, agents/mcp/README.md, .gitignore, agents/mcp/.gitignore
-assignee: -
+assignee: coder-77
 reviewer: -
 tests: bash agents/mcp/setup.sh on scratch copies; uv run tests/play/check_harness.py; uv run tests/play/check_server.py; uv run tests/play/smoke.py
 tokens: 0
@@ -45,3 +45,5 @@ On scratch copies: a fresh run installs and a second downloads nothing; with an 
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A tool repair that changes no rule and no check (CLAUDE.md, Who decides; the owner's blanket yes of Jan 2, 2027 for tool faults found in these twelve hours).
+- 2027-01-02, the orchestrator: assignee set to 'coder-77' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
