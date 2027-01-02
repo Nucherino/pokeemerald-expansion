@@ -3,7 +3,7 @@ id: TXT-048
 team: text
 owner_team: player-experience
 title: The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/reviews/qa-variety15.md
 depends_on: -
 paths: app/dev_scripts/monotype_gym_advice.py, app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/mentor.c
 assignee: coder-51
-reviewer: -
+reviewer: text.reviewer-13
 tests: make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py GROUND FAIRY
 tokens: 0
 ---
@@ -46,3 +46,8 @@ The mentor script's own assertions pass for all 18 types; unit tests in tests/un
 - 2027-01-02, the orchestrator: proposed to approved. Text faults left by retypes; no rule changes (CLAUDE.md: text faults are built without asking). Clay's words follow the owner's 'Say what helps the player' of Jan 1, 2027; both boxes are shown to the owner
 - 2027-01-02, the orchestrator: assignee set to 'coder-51' (it was '-').
 - 2027-01-02, the orchestrator: approved to implementing.
+- 2027-01-02, coder-51: Built on a machine (slot 2, from 10a39702, 45 minutes) and merged into the session branch. Advice script: no Pokémon that takes double from the Gym's type where two others can be had; before the first Gym one pick is enough where the next would learn the first one's TM move itself (a third rule, needed to drop Thief for Sandshrew). Clay's box: 'Teach DRILBUR METAL CLAW. POKé MART's got it. SANDSHREW learns it by itself by level 12. Free of charge.' (the Lileep line is gone: Roxanne sends none against Ground). Valerie's box names Flabébé and Cleffa. 14 rows of gym_advice.h kept, each listed with its reason in the build's report (agents/results/builds/TXT-048.from-10a39702.json): 2 before Roxanne, 12 before Gyms 2 to 8. The older drift (BAL-048) was not taken. Monotype 185 of 185; the new and the stricter tests fail on the old rows; story check GROUND FAIRY 2 of 2 clean in 569 s. Not done: the whole make check, smoke, an inspector, docs/DESIGN.md (outside the paths).
+- 2027-01-02, the orchestrator: implementing to testing.
+- 2027-01-02, the orchestrator: reviewer set to 'text.reviewer-13' (it was '-').
+- 2027-01-02, text.reviewer-13: verdict accept for commit a91a7e927f7d66fc64b33b99b5a61ace6e610e45: Review on the machine at c56f367e: accept, no fix round. Open, none must-fix: 'another pick' is read as 'two others', so Fire before Roxanne still names Charmander and Ice Sentret; the unit test on self-learnt TM moves is stricter than the script; 12 rows at Gyms 2 to 8 change in the game and in the simulator's advised teams (for the owner); docs/DESIGN.md lines 117-119, 155-162 and 271-277 are stale and docs/HANDOFF.md's count of drifting rows is old; Misty's Oldale box warns of a Lileep that Roxanne does not send in the first fight (older fault).
+- 2027-01-02, the orchestrator: testing to review.
