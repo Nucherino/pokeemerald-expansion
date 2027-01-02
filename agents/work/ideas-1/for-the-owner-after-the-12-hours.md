@@ -9,7 +9,7 @@ players is written when their games have ended. Nothing in "Suggestions" is buil
 the trainer limit from 864 to 1000, as you approved ("a save from before does not load rightly after it"). The play
 tools' checks and the simulator start from five stored saved games (`agents/mcp/saves`), which the new game then
 misreads. The evidence check guards those five files byte for byte, and each exception in its table so far carries
-your yes. So: the converter is being built and proved without touching them (TLS-340, a tool repair); putting the
+your yes. So: the converter was built and proved without touching them (TLS-340, a tool repair); putting the
 five converted files in place, each with a dated line in the evidence check's table, is TLS-341 and waits for you.
 Until then BAL-055 and what builds on it (the Underpass, the tower, the Gym, the Dig) stay on the session's branch
 and do not reach `dev`; everything else lands as usual.
@@ -20,6 +20,14 @@ and do not reach `dev`; everything else lands as usual.
 - Play the five saved games again by hand on the new game instead of converting: the cleanest evidence, and hours of
   emulator work for the same result.
 - Keep the limit at 864 for now: BAL-055 cannot land, and part 1's trainers wait with it.
+
+**The proof, as it stands (15:10 UTC).** The builder converted the five and showed on both games that Badges,
+variables, Bag, money and PC are equal after CONTINUE, and that the play tools' checks pass on the converted files
+(on the old files they fail: the cable car check reads "Repel's effect wore off!"). A reviewer who did not build it
+then wrote a byte-by-byte comparison of his own, with the places read from the two games' code and not from the
+converter: in both save slots of all five files everything is the same as the originals, except that the flags
+after the trainers' moved up 136 places (the new places empty), what follows moved 18 or 20 bytes (3 zero filler
+bytes), and the checksums were written again. QA's run is still to come.
 
 One thing that follows either way: `route101-bag.sav` is part of the simulator's hash, so simulator results from
 before and after the change are marked as coming from different saved games.
@@ -32,7 +40,9 @@ before and after the change are marked as coming from different saved games.
 | 11:55 | This machine's disk was full | Finished worktrees had filled it; a landing's build failed. Cleaned (37 GB free); nothing lost. TLS-337 (a tool that warns and removes landed worktrees) is being built. |
 | 12:43 | The container restarted once | Checks that were running were started again; files intact. |
 | 13:21 | The emulator fix (TLS-335) reached `dev` as landing 18 | The pinned release with a checksum. 12 checks here, the story check in five parts on check machines: all passed. |
-| 13:22 | The player machines took the fix and started their games | About 1 h 40 min of the window was lost. The games still stop at 09:49 UTC on Jan 3. No replacement machine was started. |
+| 13:22 | The player machines took the fix and started their games | About 1 h 40 min of the window was lost. No replacement machine was started. |
+| 15:04 | The last of the twenty games ended | All twenty reached the fifth Badge, 3.75 to 6.4 play hours each, 1.3M to 3.4M tokens a game (limit 3.5M); about $3.60 for the players and $0.86 for the three machines' own sessions, as they count themselves. The machines are archived. |
+| 15:10 | The games' evidence was collected | Tables, levels (`agents/results/levels_p20.csv`), the bosses' table (`agents/results/bosses_p20.md`) and the round's record, on their way to `dev` through the push gate. Three analysts are reading the players' reports for the part "From the players" below. |
 
 ## 2. Bugs and tool faults fixed (the blanket yes)
 
@@ -41,11 +51,12 @@ Each went through a builder, a reviewer and QA, three different agents.
 | Ticket | What it was | State |
 |---|---|---|
 | TLS-335 | The emulator's download link was dead | On `dev` |
-| TLS-337 | Nothing warns before the disk fills | Built; with its reviewer |
+| TLS-337 | Nothing warns before the disk fills | Reviewed twice (the first build would have removed too much; fixed before it was ever run here); waits for QA |
 | TLS-336 | A half-unpacked or older emulator is taken for ready | Reviewed; waits for QA |
 | BUG-033 | Before a ninth Gym: three places read a Leader's number as a Badge count | Approved; waits for free files |
-| BUG-034 | Before a ninth Gym: the level caps list eight Badge flags | Being built |
-| TLS-340 | A converter for the tools' saved games after the trainer limit is raised | Being built |
+| BUG-034 | Before a ninth Gym: the level caps list eight Badge flags | Reviewed; with QA |
+| BUG-031 | Before a ninth Gym: the bosses' table and the simulator's Badges are read by position | Being built |
+| TLS-340 | A converter for the tools' saved games after the trainer limit is raised | Reviewed (see section 0); waits for QA |
 
 ## 3. Story changes already decided, built
 
@@ -55,8 +66,8 @@ Each went through a builder, a reviewer and QA, three different agents.
 | UI-034 | The Trainer Card for nine to fourteen Badges, as drawn (B3, with the seals' text) | Reviewed; with QA |
 | TLS-313 | The tools read the Badges from the built game | Reviewed; with QA |
 | BAL-052 | The mentor's Mega Stone after the eighth Badge (the approved table) | Reviewed (54 of 54 cells as the table); waits for QA |
-| BAL-053 | The Mart's battle items from the seventh Badge on, one of each | Being built |
-| BAL-055 | Brandon and the nineteen new trainers (room for them; they stand nowhere yet) | Built; with its reviewer; waits for section 0 |
+| BAL-053 | The Mart's battle items from the seventh Badge on, one of each | Built; with its reviewer |
+| BAL-055 | Brandon and the nineteen new trainers (room for them; they stand nowhere yet) | Reviewed (20 of 20 trainers as the table); waits for section 0 |
 
 With today's eight Gyms a player sees only BAL-052's gift; the rest prepares the ninth Gym.
 
