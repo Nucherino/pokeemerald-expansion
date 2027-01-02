@@ -152,14 +152,15 @@ POWER_UPS = [(int(count), giver) for count, giver in re.findall(r"\{(\d+), POWER
 
 
 def stone_tip(g: Game) -> str:
-    """A Mega Stone the mentor still owes (src/monotype/power_ups.c): any talk with them hands it over."""
+    """A Mega Stone the mentor still owes, and the talks that hand it over (the callers of Common_EventScript_PowerUps)."""
     var = lambda name: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (VAR_IDS[name] - 0x4000), 2))[0]
     owed = any(giver == "MENTOR" and g.badges() >= count and not var("VAR_MONOTYPE_POWER_UPS") >> column & 1
                for column, (count, giver) in enumerate(POWER_UPS))
     if not owed or not var("VAR_MONOTYPE"):  # no type, no mentor
         return ""
-    return (" Your mentor has a Mega Stone for you: any talk with them hands it over (with room in the Bag). In the TOTEM DEN they are"
-            " there at any time: go(to=\"TOTEM DEN\"), then `interact` with your mentor, near the way in.")
+    return (" Your mentor has a Mega Stone for you (it needs room in the Bag). They hand it over after a scene in a Pokémon Center,"
+            " after their advice before a Gym, or in the TOTEM DEN, where they are at any time: go(to=\"TOTEM DEN\"), then `interact`"
+            " with your mentor, near the way in. The talk after a lost fight and the goodbye in Littleroot do not hand it over.")
 
 
 def gym_tip(g: Game) -> str:

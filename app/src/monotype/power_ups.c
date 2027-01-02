@@ -8,7 +8,7 @@
 #include "constants/vars.h"
 
 // The late gifts: Mega Stones by Badge count (data/scripts/monotype_mentor.inc, Common_EventScript_PowerUps).
-// The mentor hands over what is owed at any talk. VAR_MONOTYPE_POWER_UPS: a bit for each column's stone given.
+// The mentor hands over what is owed after a scene, after a Gym's advice and in the Totem Den. VAR_MONOTYPE_POWER_UPS: a bit for each column's stone given.
 
 #include "data/power_ups.h"
 

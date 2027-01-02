@@ -153,8 +153,8 @@ Common_Text_PowerUp::
 	.string "a battle.$"
 
 Common_Text_PowerUpNoRing::
-	.string "{STR_VAR_1}: You'll need a MEGA\n"
-	.string "RING. The second trial gives one.$"
+	.string "{STR_VAR_1}: You'll need a\n"
+	.string "MEGA RING. The second trial gives one.$"
 
 @ After a lost Gym or rival fight (src/monotype/loss.c) the mentor stands in the Center where you wake: the Leader's or
 @ the rival's type and strongest level, the Pokemon that felled the most of yours and one answer you have. After a Gym
