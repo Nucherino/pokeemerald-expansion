@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "3678965461aa87131978af2e2a1fd267758b7c90",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The queue change only marks five existing story jobs of candidate 35464f37 as started and done, matching their stored records of exit code 0, and adds or authorizes no job.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T07:35:15Z"
+}
