@@ -138,7 +138,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (8)
+## Discovered (9)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -150,6 +150,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-318](open/TLS-318-a-lock-test-counts-a-shell-s-child-befor.md) | tools | engineering | A lock test counts a shell's child before it has become sleep | normal | 1 | small | **yes** |  |  |
 | [TLS-322](open/TLS-322-the-smoke-test-counts-a-first-battle-tha.md) | tools | engineering | The smoke test counts a first battle that the wild Pokémon flees as a fault | normal | 1 | small | **yes** |  |  |
 | [TLS-325](open/TLS-325-the-ticket-tool-records-a-yes-on-a-ticke.md) | tools | engineering | The ticket tool records a yes on a ticket it then cannot move, change or take the yes from | normal | 1 | small |  |  |  |
+| [TLS-326](open/TLS-326-the-builder-s-brief-says-that-a-refusal.md) | tools | engineering | The builder's brief says that a refusal covers every address of the host's repository, and that a site's robots file is read before any of its pages | normal | 1 | small |  |  |  |
 
 ## Closed
 
