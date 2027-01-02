@@ -36,12 +36,18 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-053](open/TXT-053-juan-s-badge-line-still-speaks-of-obedie.md) | text | player-experience | Juan's Badge line still speaks of obedience, and the boss text script would write Norman's old line back | normal | 1 | small |  | coder-57 | text.reviewer-17 |
 | [TXT-054](open/TXT-054-winona-says-one-true-sentence-about-her.md) | text | player-experience | Winona says one true sentence about her Badge | normal | 1 | small | **yes** 2027-01-02 | coder-58 | text.reviewer-18 |
 
-## Approved (39)
+## Implementing (2)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TLS-316](open/TLS-316-a-style-reviewer-on-opus-sends-a-picture.md) | tools | engineering | A style reviewer on Opus sends a picture back before the owner sees it | high | 1 | normal | **yes** 2027-01-01 | coder-59 |  |
+| [TLS-317](open/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  | coder-60 |  |
+
+## Approved (37)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-035](open/BAL-035-what-play-is-worth-four-levels-above-the.md) | balance | balance | What play is worth four levels above the League's aces: the one number the pick lacks that needs no build | high | 1 | small | **yes** 2026-12-31 | orchestrator |  |
-| [TLS-316](open/TLS-316-a-style-reviewer-on-opus-sends-a-picture.md) | tools | engineering | A style reviewer on Opus sends a picture back before the owner sees it | high | 1 | normal | **yes** 2027-01-01 | coder-43 |  |
 | [TXT-044](open/TXT-044-after-an-in-game-trade-four-people-still.md) | text | player-experience | After an in-game trade four people still name Emerald's species, not the one the type received | normal | 2 | small |  |  |  |
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [BAL-047](open/BAL-047-milcery-a-fairy-exchange-pick-cannot-evo.md) | balance | balance | Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had | normal | 1 | small | **yes** 2027-01-01 |  |  |
@@ -78,7 +84,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-252](open/TLS-252-the-gate-asks-the-settings-check-when-a.md) | tools | engineering | The gate asks the settings check when a file appears beside a script the build runs | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
-| [TLS-317](open/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  |  |  |
 
 ## Proposed (47)
 

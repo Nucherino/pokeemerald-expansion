@@ -3,7 +3,7 @@ id: TLS-317
 team: tools
 owner_team: engineering
 title: A trial of drawing programs that run without a window, with a paper that recommends or rejects each
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The engineering lead, round ideas-1, for the tools team: the Art team'
 evidence: the owner's question of Jan 1, 2027, in agents/work/ideas-1/ledger.md, "the Art team's methods": "Is there tool skills or software we can have them use to make the sprites, animations, and maps?"; agents/work/ideas-1/research/tools-places-and-scenes.md, line 81 (Porytiles, read about and not tried)
 depends_on: TLS-315
 paths: agents/work/ideas-1/art-software-trial.md
-assignee: -
+assignee: coder-60
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -55,3 +55,5 @@ For each program, in a scratch folder of its own on the cloud machine: read its 
 - 2027-01-01, the orchestrator: filed as proposed from art-methods.md.
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: depends_on set to 'TLS-315' (it was '-').
+- 2027-01-02, the orchestrator: assignee set to 'coder-60' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
