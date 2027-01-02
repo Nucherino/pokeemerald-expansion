@@ -75,7 +75,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-317](open/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  |  |  |
 
-## Proposed (47)
+## Proposed (49)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -88,6 +88,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-034](open/ANI-034-three-moves-strike-with-a-fist-that-does.md) | animation | art | Three moves strike with a fist that does not read as one | normal | 4 | small | **yes** |  |  |
 | [SPR-013](open/SPR-013-water-s-mentor-stands-on-dry-floors-as-a.md) | sprites | art | Water's mentor stands on dry floors as a swimmer in the water | normal | 3 | normal | **yes** |  |  |
 | [TLS-277](open/TLS-277-a-run-of-the-push-gate-that-is-asked-to.md) | tools | engineering | A run of the push gate that is asked to stop ends, and starts no further check | normal | 2 | small | **yes** |  |  |
+| [BAL-052](open/BAL-052-the-mentor-gives-a-battle-item-or-a-mega.md) | balance | balance | The mentor gives a battle item or a Mega Stone after every Badge from the seventh on | normal | 1 | normal | **yes** |  |  |
 | [DOC-044](open/DOC-044-what-becomes-of-a-proposal-that-its-revi.md) | docs | engineering | What becomes of a proposal that its review rejected or QA found not ready | normal | 1 | small | **yes** |  |  |
 | [DOC-052](open/DOC-052-a-brief-for-the-player-experience-team-w.md) | docs | documentation | A brief for the player-experience team: what its seats read after a play test and what they hand in | normal | 1 | normal |  |  |  |
 | [DOC-063](open/DOC-063-what-a-player-finds-beside-the-next-vers.md) | docs | documentation | What a player finds beside the next version: a word on saves, what is new, pictures, and how much reference | normal | 1 | normal | **yes** |  |  |
@@ -98,6 +99,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-279](open/TLS-279-the-simulator-s-fingerprint-of-a-fight-l.md) | tools | engineering | The simulator's fingerprint of a fight leaves out the program that steers the emulator | normal | 1 | small | **yes** |  |  |
 | [TLS-292](open/TLS-292-a-game-that-ends-at-its-end-badge-leaves.md) | tools | engineering | A game that ends at its end Badge leaves the save of that Badge and its closing review | normal | 1 | normal |  |  |  |
 | [TLS-295](open/TLS-295-the-animation-sheets-go-on-after-a-move.md) | tools | engineering | The animation sheets go on after a move whose turn never ends | normal | 1 | small |  |  |  |
+| [TLS-320](open/TLS-320-the-simulator-s-player-can-hold-the-ment.md) | tools | engineering | The simulator's player can hold the mentor's late gifts | normal | 1 | normal | **yes** |  |  |
 | [TXT-040](open/TXT-040-the-first-trial-s-call-says-what-the-thr.md) | text | player-experience | The first trial's call says what the three trials are for, and a later demand before a door is told when its first piece opens | normal | 1 | small | **yes** |  |  |
 | [TXT-041](open/TXT-041-outside-the-written-scenes-each-mentor-o.md) | text | player-experience | Outside the written scenes each mentor opens in their own voice: one own first line for the Gym advice, the talk after a loss and the trial call | normal | 1 | normal | **yes** |  |  |
 | [TLS-298](open/TLS-298-the-tool-that-films-a-move-never-presses.md) | tools | engineering | The tool that films a move never presses a button, and crashes when a message waits for one | low | 4 | small |  |  |  |
