@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (23)
+## Review (24)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -18,6 +18,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-050](open/BAL-050-a-retyped-pokemon-learns-the-tms-and-hms.md) | balance | balance | A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it | normal | 1 | small | **yes** 2027-01-01 | coder-45 | balance.reviewer-31 |
 | [BAL-052](open/BAL-052-the-mentor-gives-a-battle-item-or-a-mega.md) | balance | balance | The mentor gives a Mega Stone after the eighth and the fourteenth Badge | normal | 1 | normal | **yes** 2027-01-02 | coder-74 | balance.reviewer-42 |
 | [BUG-026](open/BUG-026-what-follows-a-leader-today-keeps-follow.md) | bugs | engineering | What follows a Leader today keeps following that Leader when a Gym is added | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-8 | bugs.reviewer-36 |
+| [BUG-034](open/BUG-034-before-a-ninth-gym-the-level-caps-list-e.md) | bugs | engineering | Before a ninth Gym: the level caps list eight Badge flags (app/src/caps.c) | normal | 1 | small |  | coder-79 | bugs.reviewer-37 |
 | [MAP-004](open/MAP-004-three-plans-of-a-small-ember-dig-as-pict.md) | maps | art | Three plans of a small Ember Dig, as pictures | normal | 1 | small | **yes** 2027-01-01 | art.environment-artist | maps.inspector-3 |
 | [TLS-181](open/TLS-181-the-seats-that-only-read-are-given-a-lis.md) | tools | engineering | The seats that only read are given a list of tools, and it is shown that each still does its work | normal | 1 | small | **yes** 2026-12-30 | coder-35 | tools.reviewer-23 |
 | [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  | coder-31 | tools.reviewer-18 |
@@ -29,12 +30,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-337](open/TLS-337-finished-worktrees-and-scratch-checkouts.md) | tools | engineering | Finished worktrees and scratch checkouts pile up until the disk is full, and nothing warns before a build or a landing | normal | 1 | small |  | coder-76 | tools.reviewer-40 |
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 | [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** 2027-01-02 | senior-coder-9 | ui.reviewer-1 |
-
-## Implementing (1)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [BUG-034](open/BUG-034-before-a-ninth-gym-the-level-caps-list-e.md) | bugs | engineering | Before a ninth Gym: the level caps list eight Badge flags (app/src/caps.c) | normal | 1 | small |  | coder-79 |  |
 
 ## Approved (37)
 

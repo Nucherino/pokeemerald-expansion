@@ -3,7 +3,7 @@ id: BUG-034
 team: bugs
 owner_team: engineering
 title: Before a ninth Gym: the level caps list eight Badge flags (app/src/caps.c)
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: BUG-031's refresh of Jan 2, 2027: app/src/caps.c:10-21 and 87-98 list 
 depends_on: BUG-025
 paths: app/src/caps.c
 assignee: coder-79
-reviewer: -
+reviewer: bugs.reviewer-37
 tests: make -j4; make check -j4
 tokens: 0
 ---
@@ -48,3 +48,7 @@ The build passes today and stops, with a message that names the list, when NUM_B
 - 2027-01-02, orchestrator: proposed to approved. A part of BUG-031 (which holds the owner's yes) under its right path; a guard that changes no rule and nothing a player sees.
 - 2027-01-02, the orchestrator: assignee set to 'coder-79' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, coder-79: Built in a worktree (ef33c6a4 on bug-034-build; the worktree stood on an old commit of dev, d829a5e8 of Dec 31, where app/src/caps.c is the same file as on the session branch). A build-time guard beside each list, not the game's own list, since both lists pair a flag with a cap and hold one more entry for the Champion; caps are off (app/include/config/caps.h:14-15, 28). With NUM_BADGES raised by one the build stops: 'src/caps.c:23:5: error: static assertion failed: "app/src/caps.c: sLevelCapFlagMap needs one entry per Badge and one for the Champion"' and the same at :102 for sEvCapFlagMap; undone. make passed and the ROM's sha1 is the same before and after; Monotype tests 157 of 157 and the docs check clean ON THAT OLD TREE. Outside the path: gBadgeFlags[NUM_BADGES] (app/src/event_data.c:39) would fill a ninth entry with zero silently. On the session branch as 6ad30604; its build there is checked by the reviewer and QA.
+- 2027-01-02, the orchestrator: reviewer set to 'bugs.reviewer-37' (it was '-').
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
