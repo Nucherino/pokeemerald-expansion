@@ -15,7 +15,7 @@ evidence: the review of BAL-047 at 3daee4b1: EVO_SPIN with the Sweet held; no St
 depends_on: -
 paths: app/src/data/items.h, tests/unit/monotype/shops.c
 assignee: coder-70
-reviewer: -
+reviewer: text.reviewer-17
 tests: make -j4; make check -j4 TESTS="Monotype"; the base test of item descriptions; python3 tests/evidence_check.py
 tokens: 0
 ---
@@ -50,3 +50,5 @@ The text fits the description box of the Bag and of the shop (the base's test of
 - 2027-01-02, orchestrator: approved to implementing.
 - 2027-01-02, coder-70: Built in a worktree of its own (37b3eab2, cherry-picked). The text: 'Let Milcery hold / it and spin around, / not in the morning.' (83, 97 and 97 px of 102; the draft's second line was 105). The conditions as the data has them, Sweet held: by day (10 to 19) and by night (20 to 6) a spin under 10 seconds evolves it (the form depends on direction and length), and one of 10 seconds or more does nothing; in the evening hour (19 to 20) only a spin of 10 seconds or more does; in the morning (6 to 10) nothing does. make ok; Monotype tests 192 of 192; the base's test that item descriptions fit passes; evidence check 0 changed; docs check clean. Pictures of the shop's and the Bag's box taken. Not done: no new test in shops.c; no spin played in the game.
 - 2027-01-02, art.visual-qa: Pictures of the Bag's and the shop's box at the builder's commit: no fault. Bag: 'Let Milcery hold / it and spin around, / not in the morning.'; shop: 'Let Milcery hold it and / spin around, not in the / morning.'; every word whole and clear of the frame; name and price whole. Sure.
+- 2027-01-02, the orchestrator: reviewer set to 'text.reviewer-17' (it was '-').
+- 2027-01-02, text.reviewer-17: verdict fix for commit fb4fda21deeb8173b2cbf2e8c5df3aea4bbde998: First read at fb4fda21: the text can stay; fix the comment (not must-fix): it said nothing else in the game says how Milcery evolves, but the Pokédex's evolution page prints the spin, the held Sweet and the time of day. The builder's table of conditions is right; the clock is the real one, so every time of day occurs; following the text gets nothing from 19:00 to 19:59 with a short spin, or with about 9 seconds or more by day or night; 'spin around' is adequate (turn in place; walking resets it). The base's test checks each line's width against 102 px, not the number of lines (three, by reading). The orchestrator changed the comment to the reviewer's words at d895d7cbf2df9f5afa3f7cac3553dfee8fa657bd; nothing else.

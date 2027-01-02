@@ -33,7 +33,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-328](open/TLS-328-two-play-runs-started-together-can-take.md) | tools | engineering | Two play runs started together can take the same port: one smoke run of four ended with 'address in use' | normal | 1 | normal |  | coder-69 |  |
 | [TLS-331](open/TLS-331-the-play-test-of-jan-2-twenty-haiku-game.md) | tools | engineering | The play test of Jan 2: twenty Haiku games to the 5th Badge, two a changed type (round play20) | normal | 1 | normal | **yes** 2027-01-02 | coder-68 |  |
-| [TXT-055](open/TXT-055-nothing-in-the-game-says-how-milcery-evo.md) | text | player-experience | Nothing in the game says how Milcery evolves: the Sweet held and a spin in place, and not in the morning | normal | 1 | small | **yes** 2027-01-02 | coder-70 |  |
+| [TXT-055](open/TXT-055-nothing-in-the-game-says-how-milcery-evo.md) | text | player-experience | Nothing in the game says how Milcery evolves: the Sweet held and a spin in place, and not in the morning | normal | 1 | small | **yes** 2027-01-02 | coder-70 | text.reviewer-17 |
 
 ## Approved (39)
 
