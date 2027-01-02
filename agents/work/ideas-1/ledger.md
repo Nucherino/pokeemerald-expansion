@@ -415,3 +415,19 @@ are much better.
   The Fourteen adds its Badge.
 - **Option 3 waits** for better art tools. When it comes, a fourth stage must be able to use what option 1 gives
   (its line's Mega Stone and the battle items), so that the two fit together.
+
+## Jan 2, 2027, 01:10 UTC: the late gifts' table, and how they are spread
+
+Asked: "May BAL-052 be built with this table, and TLS-320 with it? 1. Yes, as tabled (recommended). The two doubtful
+picks stay and are measured when the game reaches twelve Badges. 2. Yes, with the milder picks for Rock (Glalie) and
+Steel (Scizor). 3. Not yet: you want to change items or stones first."
+
+The owner's words, whole: "Another lever to pull would be the rate at which new items appear in the Pokémon Mart. Go
+with option 1. Make sure that everything is spread out so the player isn't receiving things after every gym but they
+still feel like they continue progressing, make sure to have room built in for the 4th evolution idea."
+
+Read as: the picks stand as tabled (which stones, which items; the doubtful two stay). The timing does not: a gift
+after every Badge from 7 to 13, on top of the sleepers and trials, is what the owner does not want. The Balance lead
+lays everything a player gets from Badge 5 to 14 into one calendar, moves what fits into the Mart's steps by Badge,
+and leaves room for a fourth stage. BAL-052's text is changed to that calendar before the yes is recorded on it,
+and the calendar is shown to the owner.
