@@ -83,7 +83,11 @@ report on, and step 9 is not run.
    they lie in the paths; the others you name in the report. Small commits, each message beginning `TICKET: `. Stop
    when the ticket needs a decision that is not yours, when it cannot be done inside its paths, or when it grows past
    what it says.
-6. **Run the ticket's own tests,** those its `tests` line names and those you wrote, each alone, on the committed work.
+6. **Run the ticket's own tests,** those its `tests` line names and those you wrote, each alone, on the committed work;
+   and for every ticket `python3 tests/evidence_check.py`. A failure of that check is a must-fix: a watched file changes
+   only with the owner's yes for its table, so put your change of it back, or stop (step 5). Only where no line of it
+   names a file your commits changed (it compares with `dev` too, which can hold more than COMMIT) do you go on, with
+   the failure in the report.
    Not the whole suite: where the line names one (the whole folder of the orchestrator's tests, the full story check,
    all of `make check`), run only the files, cases or types your change touches and say so under `not_done`. The whole
    suite runs once for the batch, on the orchestrator's side. Write down each command, its exit code and the line of
