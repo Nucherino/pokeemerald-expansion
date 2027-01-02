@@ -43,7 +43,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-317](open/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  | coder-60 |  |
 
-## Approved (37)
+## Approved (38)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -74,6 +74,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-313](open/TLS-313-the-players-tools-and-the-play-checks-re.md) | tools | engineering | The players' tools and the play checks read the Badges from the built game | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-320](open/TLS-320-the-simulator-s-player-can-hold-the-ment.md) | tools | engineering | The simulator's player can hold the mentor's late gifts | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [TLS-321](open/TLS-321-the-simulator-knows-nine-badges-brandon.md) | tools | engineering | The simulator knows nine Badges, Brandon, Tabitha and the first sleeper | normal | 1 | normal | **yes** 2027-01-01 |  |  |
+| [TLS-324](open/TLS-324-the-style-rules-follow-the-base-game-rul.md) | tools | engineering | The style rules follow the base game: rule 3 by its measures, and rules for Pokémon, tiles and maps, screens and animations | normal | 1 | normal | **yes** 2027-01-02 | coder-61 |  |
 | [TXT-050](open/TXT-050-the-mentor-at-gym-5.md) | text | player-experience | The mentor at Gym 5 | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** 2027-01-02 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
@@ -137,13 +138,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Analyzed (1)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-323](open/TLS-323-the-style-rules-follow-the-base-game-rul.md) | tools | engineering | The style rules follow the base game: rule 3 by its measures, and rules for Pokémon, tiles and maps, screens and animations | normal | 1 | normal | **yes** 2027-01-02 | coder-61 |  |
-
-## Discovered (7)
+## Discovered (8)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -154,8 +149,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-308](open/TLS-308-a-check-machine-gave-its-job-a-ten-minut.md) | tools | engineering | A check machine gave its job a ten-minute limit and the part was lost; the briefs give the limit as a number | normal | 1 | small |  |  |  |
 | [TLS-318](open/TLS-318-a-lock-test-counts-a-shell-s-child-befor.md) | tools | engineering | A lock test counts a shell's child before it has become sleep | normal | 1 | small | **yes** |  |  |
 | [TLS-322](open/TLS-322-the-smoke-test-counts-a-first-battle-tha.md) | tools | engineering | The smoke test counts a first battle that the wild Pokémon flees as a fault | normal | 1 | small | **yes** |  |  |
+| [TLS-325](open/TLS-325-the-ticket-tool-records-a-yes-on-a-ticke.md) | tools | engineering | The ticket tool records a yes on a ticket it then cannot move, change or take the yes from | normal | 1 | small |  |  |  |
 
 ## Closed
 
 - Complete: 478, in [CLOSED.md](CLOSED.md)
-- Rejected: 23, in [CLOSED.md](CLOSED.md)
+- Rejected: 24, in [CLOSED.md](CLOSED.md)

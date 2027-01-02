@@ -3,7 +3,7 @@ id: TLS-323
 team: tools
 owner_team: engineering
 title: The style rules follow the base game: rule 3 by its measures, and rules for Pokémon, tiles and maps, screens and animations
-status: analyzed
+status: rejected
 resume: -
 priority: normal
 needs_owner: yes
@@ -43,6 +43,7 @@ The Art briefs (sprites.md, maps.md, animation.md, ui.md) point to the rule set 
 - check_config.py and reference.py --check stay at 0; nothing under .claude/agents/ or agents/config/ changes.
 
 ## Decided
+2027-01-02: rejected. A clerical fault of the orchestrator, not a judgement of the idea: the yes was recorded before the section 'What' was written, and the tool then allows neither the text nor taking the yes back. The same change, with the same words of the owner, is the next ticket.
 
 
 ## Log
@@ -57,3 +58,4 @@ The Art briefs (sprites.md, maps.md, animation.md, ui.md) point to the rule set 
 - 2027-01-02, the orchestrator: assignee set to 'coder-61' (it was '-').
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Fix rule 3 to match the games pictures, also have the not covered portions be based stylistically off of what has already been implemented in the base game. We can make slightly adjustments to the overall theme later but to start we want all of the art to be the same style and thematically"
 - 2027-01-02, the orchestrator: assignee set to 'coder-61' (it was 'coder-61').
+- 2027-01-02, orchestrator: analyzed to rejected. A clerical fault of the orchestrator, not a judgement of the idea: the yes was recorded before the section 'What' was written, and the tool then allows neither the text nor taking the yes back. The same change, with the same words of the owner, is the next ticket.

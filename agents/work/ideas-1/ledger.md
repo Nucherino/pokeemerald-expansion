@@ -624,4 +624,4 @@ overall theme later but to start we want all of the art to be the same style and
 - Pokémon pictures, tiles and maps, screens and a move's animation get written rules, each taken from what the base
   game already holds.
 - The standard for all art is the base game's look and theme; a change to the overall theme comes later and on the
-  owner's word. Ticket TLS-323.
+  owner's word. Ticket TLS-324 (TLS-323 was filed in the wrong order and is replaced by it).
