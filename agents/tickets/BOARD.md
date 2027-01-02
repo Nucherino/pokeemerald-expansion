@@ -47,7 +47,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-241](open/TLS-241-the-check-that-no-script-imports-the-sim.md) | tools | engineering | The check that no script imports the simulator's file names two ways it cannot see | low | 1 | small |  | coder-88 |  |
 | [TLS-252](open/TLS-252-the-gate-asks-the-settings-check-when-a.md) | tools | engineering | The gate asks the settings check when a file appears beside a script the build runs | low | 1 | small | **yes** 2026-12-31 | coder-89 |  |
 
-## Approved (31)
+## Approved (33)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -75,6 +75,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-341](open/TLS-341-after-the-trainer-limit-is-raised-the-fi.md) | tools | engineering | After the trainer limit is raised: the five converted saved games in place, with their lines in the evidence check | normal | 1 | small | **yes** 2027-01-02 |  |  |
 | [TLS-344](open/TLS-344-the-showcase-s-data-lists-the-mart-s-bat.md) | tools | engineering | The showcase's data lists the Mart's battle items as evolution items at 0 Badges | normal | 1 | small |  | coder-81 | tools.reviewer-42 |
 | [TLS-346](open/TLS-346-the-players-auto-battle-learns-and-drops.md) | tools | engineering | The players' auto battle learns and drops moves unasked; four small faults in the tools' lists | normal | 1 | normal |  |  |  |
+| [TLS-348](open/TLS-348-when-the-shop-s-rule-files-change-the-pu.md) | tools | engineering | When the shop's rule files change, the push gate asks for the tools' tests, and the saved-games converter's check has a route | normal | 1 | small |  |  |  |
+| [TLS-349](open/TLS-349-the-stored-games-test-also-catches-a-fol.md) | tools | engineering | The stored games' test also catches a folder that carries another round's tag but is in no round's plan | normal | 1 | small |  |  |  |
 | [TXT-050](open/TXT-050-the-mentor-at-gym-5.md) | text | player-experience | The mentor at Gym 5 | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
