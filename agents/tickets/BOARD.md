@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (36)
+## Review (37)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -40,15 +40,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 | [TXT-048](open/TXT-048-the-first-advice-after-the-retypes-clay.md) | text | player-experience | The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull | normal | 1 | normal |  | coder-51 | text.reviewer-13 |
 | [TXT-049](open/TXT-049-four-leaders-promise-that-their-badge-ma.md) | text | player-experience | Four Leaders promise that their Badge makes Pokémon stronger, and it does not | normal | 1 | small |  | coder-53 | text.reviewer-14 |
+| [TXT-051](open/TXT-051-roxanne-s-badge-line-reads-as-meaning-al.md) | text | player-experience | Roxanne's Badge line reads as meaning all Pokémon, not only traded ones | normal | 1 | small |  | coder-55 | text.reviewer-15 |
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  | coder-41 | tools.reviewer-24 |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 | tools.reviewer-22 |
 
-## Implementing (2)
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BUG-025](open/BUG-025-every-count-of-badges-reads-one-list-in.md) | bugs | engineering | Every count of Badges reads one list, in road order | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-7 |  |
-| [TXT-051](open/TXT-051-roxanne-s-badge-line-reads-as-meaning-al.md) | text | player-experience | Roxanne's Badge line reads as meaning all Pokémon, not only traded ones | normal | 1 | small |  | coder-55 |  |
 
 ## Approved (39)
 

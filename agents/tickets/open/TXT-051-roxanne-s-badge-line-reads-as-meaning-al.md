@@ -3,7 +3,7 @@ id: TXT-051
 team: text
 owner_team: player-experience
 title: Roxanne's Badge line reads as meaning all Pokémon, not only traded ones
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/builds/TXT-049.from-102687ff.json, the review's first f
 depends_on: -
 paths: app/data/maps/RustboroCity_Gym/scripts.inc
 assignee: coder-55
-reviewer: -
+reviewer: text.reviewer-15
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
 ---
@@ -47,3 +47,8 @@ The box was looked at in the game, whole and inside its frame, with the box afte
 - 2027-01-02, orchestrator: proposed to approved. A text fault found by TXT-049's reviewer; the owner was told of the wording on Jan 2, 2027 and did not ask for another.
 - 2027-01-02, the orchestrator: assignee set to 'coder-55' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: reviewer set to 'text.reviewer-15' (it was '-').
+- 2027-01-02, coder-55: Built on a builder machine (slot 2) in 18 minutes: the sentence is the ticket's wording; both lines fit (184 and 176 of 208 pixels); the box and the one after it were looked at in the game (Water). Monotype tests 187 of 187; smoke 54 of 55 then 55 of 55 (the first battle's chance fault of BUG-030, which this commit did not hold yet). Report: agents/results/builds/TXT-051.from-f1a61fc7.json.
+- 2027-01-02, text.reviewer-15: verdict accept for commit bbe09a7e023716829bab35f2ba64f46ea732ce5d: Accept, no fix round. Open, for the owner: 'POKéMON obey you up to LV 20, even traded ones' can be read as saying your own catches above Lv. 20 will not obey; in this build they always obey. No test reads the string.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
