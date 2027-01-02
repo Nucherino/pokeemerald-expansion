@@ -3,7 +3,7 @@ id: UI-034
 team: ui
 owner_team: art
 title: The Trainer Card and the counters for fourteen Badges
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/campaign-piece-1.md, CAMP-6; agents/work/ideas-1/t
 depends_on: BUG-025
 paths: app/src/trainer_card.c, app/src/monotype/trainer_card.c, app/src/monotype/quest_log.c, app/src/menu.c, app/src/main_menu.c, app/graphics/trainer_card, app/dev_scripts/monotype_card_gfx.py, tests/unit/monotype/screens.c, docs/DESIGN.md
 assignee: senior-coder-9
-reviewer: -
+reviewer: ui.reviewer-1
 tests: uv run --with pillow app/dev_scripts/monotype_card_gfx.py; make check -j4 TESTS="test/monotype/screens.c"; make -j4; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -51,3 +51,5 @@ A test in tests/unit/monotype/screens.c finds a place on the card for 8, 9 and 1
 - 2027-01-02, orchestrator: approved to implementing.
 - 2027-01-02, senior-coder-9: Built in a worktree (1b44e6d9, branch ui-034-card). At eight Badges today's card stays (seven old and new screenshots are byte-identical); nine and fourteen follow drawing B3a, ten to thirteen the same rule; the back and a friend's card get the taller frame; the Continue screen, the save window, the quest log and the card share one helper for the count. Three new tests in screens.c; with the old formulas put in all three fail (a place ends at column 30 with the limit 28; row 15, not 13; wrong text at ten). make passes; Monotype tests 195 of 195; smoke 55 of 55; docs clean; the card's script changes only its own files. Not a pass: the evidence check says 11 changed or missing (all are landing 17's files on the newer dev, none of the ticket); gfx_check did not run in the shallow worktree (0 of 4 files compared differ). Pictures in the session's scratch folder ui034 (eight, nine, fourteen, a friend's card, 3x copies); nine-all, fourteen-all and fourteen-partly match the drawings pixel for pixel except name, money, Pokédex and time; fourteen-long has the gold four-star palette, the drawing has not. Open, for the owner's paper: from nine Badges the ID number has no place on the back and shows only on a friend's card; the new Badges are the drawing's numbered discs until BUG-029 brings Brandon's; one seal is held per second-row Badge (right at nine; part 2 must count real seals); at 10 to 13 the seal places are Gyms minus eight. Follow-up: GetMonotypeCardPlace and BufferMonotypeBadgeCount belong in monotype.h (the file was outside the ticket's paths). Not done: real link play, May's card, the whole make check, the story check.
 - 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, the orchestrator: reviewer set to 'ui.reviewer-1' (it was '-').
+- 2027-01-02, orchestrator: testing to review.
