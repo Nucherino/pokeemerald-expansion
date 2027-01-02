@@ -3,11 +3,11 @@ id: BAL-053
 team: balance
 owner_team: balance
 title: The Mart sells battle items from the seventh Badge on, one of each
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-02: Yes as in the calendar, keep the advice rows [the owner's own words, Jan 2, 2027, to the question: May I approve BAL-052, BAL-053 and TLS-320 with the calendar I sent (the mentor gives a Mega Stone at Badges 8 and 14, a third is won in the Totem Den from Badge 10, and the battle items go on sale at Badges 7, 9, 11, 13 and 14)? Option 1: Yes, as in the calendar.]
 size: normal
 seen: 1
 found_by: balance.lead
@@ -45,3 +45,5 @@ Tests in tests/unit/monotype/shops.c fail without the change: each item's Badge 
 - 2027-01-02, the orchestrator: depends_on set to 'BAL-052' (it was '-').
 - 2027-01-02, the orchestrator: discovered to analyzed.
 - 2027-01-02, the orchestrator: analyzed to proposed.
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Yes as in the calendar, keep the advice rows [the owner's own words, Jan 2, 2027, to the question: May I approve BAL-052, BAL-053 and TLS-320 with the calendar I sent (the mentor gives a Mega Stone at Badges 8 and 14, a third is won in the Totem Den from Badge 10, and the battle items go on sale at Badges 7, 9, 11, 13 and 14)? Option 1: Yes, as in the calendar.]"
+- 2027-01-02, the orchestrator: proposed to approved.

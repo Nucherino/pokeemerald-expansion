@@ -431,3 +431,21 @@ after every Badge from 7 to 13, on top of the sleepers and trials, is what the o
 lays everything a player gets from Badge 5 to 14 into one calendar, moves what fits into the Mart's steps by Badge,
 and leaves room for a fourth stage. BAL-052's text is changed to that calendar before the yes is recorded on it,
 and the calendar is shown to the owner.
+
+## Jan 2, 2027, 01:31 UTC: the late gifts' calendar, and the advice rows
+
+Asked, two questions. (1) "May I approve BAL-052, BAL-053 and TLS-320 with the calendar I sent (the mentor gives a
+Mega Stone at Badges 8 and 14, a third is won in the Totem Den from Badge 10, and the battle items go on sale at
+Badges 7, 9, 11, 13 and 14)? 1. Yes, as in the calendar (recommended). 2. Yes, but the battle items are given by the
+mentor and not sold. 3. Not yet: you want to move something first." (2) "Do the 12 changed advice rows before Gyms 2
+to 8 stay (the mentor no longer names Pokémon that the Gym hits doubly)? 1. Yes, keep them (recommended). 2. Keep only
+the two boxes before Roxanne and put the other 12 rows back. 3. Show you all 12 rows, old against new, before you
+decide."
+
+The owner's words, whole: "Yes as in the calendar, keep the advice rows".
+
+- BAL-052 (the mentor's stones at Badges 8 and 14; the table holds the Den's stone of Badge 10), BAL-053 (the Mart's
+  battle items, one of each, at the game's prices) and TLS-320 (the simulator's switch) are approved on these words.
+  The calendar is `late-game-gifts-table.md`, "Second version". Simulations come after (the owner, earlier the same
+  day).
+- TXT-048's 14 rows stay as built.

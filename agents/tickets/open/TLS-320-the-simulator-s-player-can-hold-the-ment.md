@@ -3,11 +3,11 @@ id: TLS-320
 team: tools
 owner_team: engineering
 title: The simulator's player can hold the mentor's late gifts
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-02: Yes as in the calendar, keep the advice rows [the owner's own words, Jan 2, 2027, to the question: May I approve BAL-052, BAL-053 and TLS-320 with the calendar I sent (the mentor gives a Mega Stone at Badges 8 and 14, a third is won in the Totem Den from Badge 10, and the battle items go on sale at Badges 7, 9, 11, 13 and 14)? Option 1: Yes, as in the calendar.]
 size: normal
 seen: 1
 found_by: balance.lead
@@ -46,3 +46,5 @@ A test in tests/unit/monotype/sim_levers.c shows both settings; 0 gives the same
 - 2027-01-02, the orchestrator: analyzed to proposed.
 - 2027-01-02, the orchestrator: section 'Proposed change' written.
 - 2027-01-02, the orchestrator: depends_on set to 'BAL-052, BAL-053' (it was 'BAL-052').
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Yes as in the calendar, keep the advice rows [the owner's own words, Jan 2, 2027, to the question: May I approve BAL-052, BAL-053 and TLS-320 with the calendar I sent (the mentor gives a Mega Stone at Badges 8 and 14, a third is won in the Totem Den from Badge 10, and the battle items go on sale at Badges 7, 9, 11, 13 and 14)? Option 1: Yes, as in the calendar.]"
+- 2027-01-02, the orchestrator: proposed to approved.
