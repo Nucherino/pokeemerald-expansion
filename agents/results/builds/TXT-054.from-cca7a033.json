@@ -1,0 +1,63 @@
+{
+ "ticket": "TXT-054",
+ "slot": 2,
+ "from": "cca7a033e2180429bacde904b4cba844603b63dc",
+ "commit": "93a28929e89c959c50866536d9f7234a0263b4ae",
+ "summary": "One box added by hand to FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis (app/data/maps/FortreeCity_Gym/scripts.inc), the owner's words letter for letter. Nothing else changed.\nWINONA'S BADGE SCENE, old beside new (' / ' is a line break, '||' the next box):\n  old: [1] {PLAYER} received the FEATHER BADGE / from WINONA.  ||  [2] And this\u2026 / This is a gift from me.\n  new: [1] {PLAYER} received the FEATHER BADGE / from WINONA.  ||  [2] This BADGE is proof that you soared / higher than my bird POK\u00e9MON.  ||  [3] And this\u2026 / This is a gift from me.\nWIDTHS by GetStringWidth(FONT_NORMAL): first line 186 px, second 147 px; both fit.\nmonotype_boss_text.py writes only WinonaPreRematch for this Gym, not the Badge text: a run changed no file, before the change and after it. boss_text.h and the script are in the ticket's paths and did not need a change.",
+ "checks": [
+  {
+   "command": "python3 app/dev_scripts/monotype_boss_text.py (start commit, before the change), then git status --porcelain",
+   "exit_code": 0,
+   "result": "nothing printed"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_boss_text.py (with the change, before its commit), then git status --porcelain",
+   "exit_code": 0,
+   "result": "only the hand edit: M app/data/maps/FortreeCity_Gym/scripts.inc"
+  },
+  {
+   "command": "make -j4 (last commit)",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\" (last commit)",
+   "exit_code": 0,
+   "result": "Tests PASSED: 188, TOTAL: 188"
+  },
+  {
+   "command": "uv run tests/play/smoke.py -j 4 (last commit)",
+   "exit_code": 0,
+   "result": "55/55 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"TXT054\" (a temporary width test, removed afterwards, not committed)",
+   "exit_code": 0,
+   "result": "TXT054W 186 147 113 (the two new lines, then 'This is a gift from me.')"
+  },
+  {
+   "command": "a scratch script on story_check.py's Run: as FIRE, beat Winona and screenshot every box after the win (last commit)",
+   "exit_code": 0,
+   "result": "problems: [] ; looked at: the new box whole and inside its frame, 'received the FEATHER BADGE' before it, 'And this\u2026 / This is a gift from me.' after it"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "93a28929e89c959c50866536d9f7234a0263b4ae",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "No record of the builder's checks yet, and the ticket's Log has no builder line and its status is still implementing: this report is the record, the ticket is the orchestrator's to write.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "No test added that fails on the old text; a text-only change covered by a picture that was looked at.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No test added (tests/ is outside the ticket's paths). The full make check and the full story check were not run. The pictures are not on the branch; no separate inspector. The box was seen for one type (FIRE) and one player gender; the text has no placeholders. No document was found to be made untrue. The emulator started in the builder's checkout without TMPDIR. In the reviewer's scratch worktree the emulator download of agents/mcp/setup.sh got HTTP 403, and the reviewer copied agents/mcp/mgba/ from the main checkout.",
+ "minutes": 14
+}
