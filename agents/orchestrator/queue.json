@@ -3333,18 +3333,20 @@
     "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.] You have free rein to as manyVMs as you need [The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side. The orchestrator then told the owner it would raise the pool from five to ten.]",
     "digest": "1a3bda5a434295ffcff139d0aff77ddd3380d41c3c8c6ae83101fd36f42735bb"
    },
-   "state": "running",
+   "state": "done",
    "tries": 0,
-   "slot": 1,
+   "slot": null,
    "added": "2027-01-01T22:04:33Z",
    "history": [
     "2027-01-01T22:04:33Z queued",
     "2027-01-01T22:04:33Z assigned to slot 1",
-    "2027-01-01T22:05:04Z started on slot 1"
+    "2027-01-01T22:05:04Z started on slot 1",
+    "2027-01-02T00:28:00Z done"
    ],
    "assigned": "2027-01-01T22:04:33Z",
    "started": "2027-01-01T22:05:04Z",
-   "heartbeat": "2027-01-01T22:05:04Z"
+   "heartbeat": "2027-01-01T22:05:04Z",
+   "ended": "2027-01-02T00:28:00Z"
   },
   {
    "id": "build-tls-319",
@@ -3397,15 +3399,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "8251fb358a2d6e0355984ed798a63aacbecf6c709bd0c689bbe059821a9a7841"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 6,
+   "slot": null,
    "added": "2027-01-01T23:16:55Z",
    "history": [
     "2027-01-01T23:16:55Z queued",
-    "2027-01-01T23:16:55Z assigned to slot 6"
+    "2027-01-01T23:16:55Z assigned to slot 6",
+    "2027-01-01T23:30:25Z started on slot 6",
+    "2027-01-01T23:46:46Z done; its record frees slot 6, and the session was kept"
    ],
-   "assigned": "2027-01-01T23:16:55Z"
+   "assigned": "2027-01-01T23:16:55Z",
+   "started": "2027-01-01T23:30:25Z",
+   "heartbeat": "2027-01-01T23:30:25Z",
+   "ended": "2027-01-01T23:46:46Z"
   },
   {
    "id": "story-2-of-5-c7c66d0d-473e5b42",
@@ -3430,15 +3437,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "4c4ffa75b6f86b991d578a7a0306ff523c251bc512be63e836c951f27086b072"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 7,
+   "slot": null,
    "added": "2027-01-01T23:16:55Z",
    "history": [
     "2027-01-01T23:16:55Z queued",
-    "2027-01-01T23:16:55Z assigned to slot 7"
+    "2027-01-01T23:16:55Z assigned to slot 7",
+    "2027-01-01T23:30:23Z started on slot 7",
+    "2027-01-01T23:46:32Z done; its record frees slot 7, and the session was kept"
    ],
-   "assigned": "2027-01-01T23:16:55Z"
+   "assigned": "2027-01-01T23:16:55Z",
+   "started": "2027-01-01T23:30:23Z",
+   "heartbeat": "2027-01-01T23:30:23Z",
+   "ended": "2027-01-01T23:46:32Z"
   },
   {
    "id": "story-3-of-5-c7c66d0d-473e5b42",
@@ -3463,15 +3475,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "130bb7483b8023b24de7df8757f4d3d5863bd61724896a2fc52bbac025e0ad8c"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 8,
+   "slot": null,
    "added": "2027-01-01T23:16:55Z",
    "history": [
     "2027-01-01T23:16:55Z queued",
-    "2027-01-01T23:16:55Z assigned to slot 8"
+    "2027-01-01T23:16:55Z assigned to slot 8",
+    "2027-01-01T23:30:35Z started on slot 8",
+    "2027-01-01T23:46:41Z done; its record frees slot 8, and the session was kept"
    ],
-   "assigned": "2027-01-01T23:16:55Z"
+   "assigned": "2027-01-01T23:16:55Z",
+   "started": "2027-01-01T23:30:35Z",
+   "heartbeat": "2027-01-01T23:30:35Z",
+   "ended": "2027-01-01T23:46:41Z"
   },
   {
    "id": "story-4-of-5-c7c66d0d-473e5b42",
@@ -3496,15 +3513,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "f91049544663c315765a3ee5416401dd8200a4d5e54f08dc949cee6f7927bd1a"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 9,
+   "slot": null,
    "added": "2027-01-01T23:16:55Z",
    "history": [
     "2027-01-01T23:16:55Z queued",
-    "2027-01-01T23:16:55Z assigned to slot 9"
+    "2027-01-01T23:16:55Z assigned to slot 9",
+    "2027-01-01T23:30:25Z started on slot 9",
+    "2027-01-01T23:43:07Z done; its record frees slot 9, and the session was kept"
    ],
-   "assigned": "2027-01-01T23:16:55Z"
+   "assigned": "2027-01-01T23:16:55Z",
+   "started": "2027-01-01T23:30:25Z",
+   "heartbeat": "2027-01-01T23:30:25Z",
+   "ended": "2027-01-01T23:43:07Z"
   },
   {
    "id": "story-5-of-5-c7c66d0d-473e5b42",
@@ -3529,15 +3551,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "fbf82e154b8bca4e9485e6545ad2cd3fe065f116167c5acae80a9a9112b88111"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 10,
+   "slot": null,
    "added": "2027-01-01T23:16:55Z",
    "history": [
     "2027-01-01T23:16:55Z queued",
-    "2027-01-01T23:16:55Z assigned to slot 10"
+    "2027-01-01T23:16:55Z assigned to slot 10",
+    "2027-01-01T23:30:25Z started on slot 10",
+    "2027-01-01T23:43:24Z done; its record frees slot 10, and the session was kept"
    ],
-   "assigned": "2027-01-01T23:16:55Z"
+   "assigned": "2027-01-01T23:16:55Z",
+   "started": "2027-01-01T23:30:25Z",
+   "heartbeat": "2027-01-01T23:30:25Z",
+   "ended": "2027-01-01T23:43:24Z"
   }
  ]
 }
