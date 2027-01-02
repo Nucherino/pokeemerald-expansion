@@ -1946,6 +1946,114 @@ class UnderAYes(History):
             self.accepted("log", one, text)
 
 
+class Watched(History):
+    """A ticket whose paths cover a file the evidence check watches (TLS-329), beside a copy of the real check."""
+
+    WHY = "this file is watched by the evidence check: the change needs the owner's yes for its table, or another way"
+
+    def setUp(self) -> None:
+        super().setUp()
+        (self.repo / "tests").mkdir()
+        shutil.copy(REPO / "tests/evidence_check.py", self.repo / "tests/evidence_check.py")
+
+    def warned(self, errors: str) -> list[tuple[str, str]]:
+        """(ticket, file) of each warning line."""
+        said = re.findall(r"(?m)^warning: (\S+): (\S+): (.*)$", errors)
+        self.assertEqual({why for _, _, why in said} - {self.WHY}, set())
+        return [(ticket_id, name) for ticket_id, name, _ in said]
+
+    def proposed(self, paths: str, title: str = "A fault", **more) -> tuple[str, list]:
+        """A proposed ticket on these paths with all its sections, and what `set ID paths` warned of."""
+        one = self.new(title, **more)
+        code, _, errors = self.command("set", one, "paths", paths)
+        self.assertEqual(code, 0, errors)
+        self.fill(one)
+        self.t.move(one, "analyzed")
+        self.t.move(one, "proposed")
+        return one, self.warned(errors)
+
+    def test_the_file_is_named_when_written_and_by_check_and_the_ticket_is_not_approved(self) -> None:
+        one, said = self.proposed("app/src/monotype/sim.c")
+        self.assertEqual(said, [(one, "app/src/monotype/sim.c")])
+        self.assertEqual(self.command("board")[0], 0)
+        code, out, errors = self.command("check")
+        self.assertEqual((code, out, self.warned(errors)), (0, "1 tickets, 0 faults", [(one, "app/src/monotype/sim.c")]))
+        self.refuses(f"{one}: app/src/monotype/sim.c: this file is watched by the evidence check: the change needs the owner's yes", "move", one, "approved")
+        self.t.move(one, "rejected", why="not done")
+        self.assertEqual(self.warned(self.command("check")[2]), [])  # a closed ticket is history
+
+    def test_with_needs_owner_and_the_yes_it_is_approved(self) -> None:
+        one, said = self.proposed("app/src/monotype/sim.c, tests/evidence_check.py", owner=True)
+        self.assertEqual(said, [(one, "app/src/monotype/sim.c")])
+        self.refuses("needs the owner's yes, and none is recorded", "move", one, "approved")
+        self.t.owner_yes(one, "2026-12-29", "Yes.")
+        self.assertEqual(self.command("move", one, "approved")[0], 0)
+        self.assertEqual(self.t.faults(), [])
+
+    def test_a_recorded_yes_without_needs_owner_asks_for_the_field(self) -> None:
+        one, _ = self.proposed("app/src/monotype/sim.c")
+        self.t.owner_yes(one, "2026-12-29", "Yes.")
+        self.refuses(f"then `set {one} needs_owner yes`", "move", one, "approved")
+        self.t.set_field(one, "needs_owner", "yes")
+        self.assertEqual(self.command("move", one, "approved")[0], 0)
+
+    def test_a_held_ticket_does_not_go_back_to_approved_past_it(self) -> None:
+        one, _ = self.proposed("docs/a.md")
+        self.t.move(one, "approved")
+        self.t.move(one, "blocked", why="it waits")
+        self.t.set_field(one, "paths", "app/include/monotype_sim.h")
+        self.refuses("app/include/monotype_sim.h: this file is watched", "move", one, "approved")
+
+    def test_other_paths_get_no_warning(self) -> None:
+        for name in ("agents/results/rounds.md", "agents/sim/calibration/MACHINE.md"):  # ALLOWED lets these grow or differ
+            path = self.repo / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text("a line\n")
+        one, said = self.proposed("app/src/monotype/monotype.c, docs/*.md, agents/results/rounds.md, "
+                                  "agents/sim/calibration/MACHINE.md, agents/results/new/report.md, tests/evidence_check.py")
+        self.assertEqual((said, self.command("move", one, "approved")[0], self.warned(self.command("check")[2])), ([], 0, []))
+
+    def test_folders_patterns_and_the_files_under_the_watched_folders(self) -> None:
+        self.commit(agents__results__old__report="as it was\n", agents__mcp__saves__a="a save")
+        for paths, name in (("app/src/monotype/", "app/src/monotype/sim.c"), ("app/src/monotype/s*.c", "app/src/monotype/sim.c"),
+                            ("agents/mcp/harness.lua", "agents/mcp/harness.lua"), ("agents/results/old/report", "agents/results/old/report"),
+                            ("agents/results/old/", "agents/results/old/report"), ("agents/mcp/saves/*", "agents/mcp/saves/a"),
+                            ("docs/, agents/results/architecture-audit.md", "agents/results/architecture-audit.md")):
+            with self.subTest(paths=paths):
+                self.assertEqual(self.t.watched(paths), name)
+        for paths in ("app/src/monotype/loss.c", "agents/results/new/", "agents/mcp/play/", "-"):
+            with self.subTest(paths=paths):
+                self.assertEqual(self.t.watched(paths), "")
+
+    def test_a_pinned_file_stays_watched_where_the_table_lets_it_differ(self) -> None:
+        (self.repo / "tests/evidence_check.py").write_text(
+            'FOLDERS = []\nFILES = ["a/free", "a/pinned"]\nALLOWED = {"a/free": 1, "a/pinned": 1}\nPINNED = {"a/pinned": "id"}\n'
+            'raise SystemExit("the script was run")\n')
+        self.assertEqual((self.t.watched("a/free"), self.t.watched("a/pinned")), ("", "a/pinned"))
+
+    def test_lists_that_cannot_be_read_pass_nothing(self) -> None:
+        one, _ = self.proposed("docs/a.md")
+        (self.repo / "tests/evidence_check.py").write_text("FOLDERS = []\nFILES = more()\n")
+        self.refuses("tests/evidence_check.py: its lists .* cannot be read", "move", one, "approved")
+        self.assertIn("warning: no ticket's paths are held against the evidence check's lists", self.command("check")[2])
+
+    def test_a_proposal_is_warned_of_when_it_is_filed(self) -> None:
+        file = self.repo / "proposals.md"
+        file.write_text(THREE.replace("app/src/monotype/data/bosses.h", "app/src/monotype/sim.c"))
+        self.t.new("tools", "The first", what="What is wrong.")  # the third proposal depends on it
+        code, _, errors = self.command("propose", str(file))
+        self.assertEqual((code, self.warned(errors)), (0, [("BAL-001", "app/src/monotype/sim.c")]), errors)
+
+    def test_the_lists_read_are_those_of_the_real_check(self) -> None:
+        spec = importlib.util.spec_from_file_location("evidence_listed", REPO / "tests/evidence_check.py")
+        check = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(check)
+        tool = load(REPO / "agents/tickets")
+        lists = tool.evidence_lists()
+        self.assertEqual((lists["FOLDERS"], lists["FILES"], lists["PINNED"]), (check.FOLDERS, check.FILES, list(check.PINNED)))
+        self.assertLessEqual(set(lists["ALLOWED"]), set(check.ALLOWED))
+
+
 class RealDay(Made):
     """Made-up tickets on a copy of the tool that keeps the real day, as Real's does."""
 

@@ -25,8 +25,13 @@ Only the orchestrator runs the words that write, and only in the main checkout: 
 refuses to write in a linked worktree and holds a lock while it writes. It cannot see a second clone of the
 repository: there, the rule is what holds. A ticket is a file: whoever can write files can write into one without
 this tool. `check` reads every ticket again and says what is not as the tool would have left it.
+
+`set ID paths`, `propose` and `check` print a `warning:` line for a ticket whose paths cover a file that
+tests/evidence_check.py holds to its bytes: a warning is no fault. Such a ticket moves to approved only with
+needs_owner `yes`.
 """
 import argparse
+import ast
 import datetime
 import fcntl
 import os
@@ -108,6 +113,8 @@ UNYES = r"the owner's yes taken back(, approved to proposed)?: \"[^\n]*\"\. Reas
 DEV = "refs/remotes/origin/dev"  # dev as last fetched, as tests/evidence_check.py names it: `check` lists what closed since
 ALWAYS = ["What", "Proposed change", "Log"]  # the sections every ticket has, also one migrated from the old form
 PATH = r"[A-Za-z0-9_.][A-Za-z0-9_.*?\[\]/-]*"  # a file, a folder or a pattern, written from the repository's root
+EVIDENCE = "tests/evidence_check.py"  # from the repository's root; what it lists is read from its text
+WATCHED = "this file is watched by the evidence check: the change needs the owner's yes for its table, or another way"
 LOCK_SECONDS = 30
 WRITTEN: list[Path] = []  # the ticket files this call has written: what fails after that is not a refusal
 
@@ -416,6 +423,53 @@ def in_common(one: dict, other: dict) -> str | None:
     return next((f"{a} and {b}" for a in names(one["paths"]) for b in names(other["paths"]) if overlap(a, b)), None)
 
 
+def evidence_lists() -> dict:
+    """FOLDERS, FILES, and the names in ALLOWED and PINNED, of tests/evidence_check.py: read from its text, the script
+    is never run. {} where there is no such script (a made-up folder of tickets). Of ALLOWED only the names written out
+    are read: what it unpacks into the table counts as watched."""
+    try:
+        text = (HERE.parent.parent / EVIDENCE).read_text()
+    except FileNotFoundError:
+        return {}
+    try:
+        values = {node.targets[0].id: node.value for node in ast.parse(text).body
+                  if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name)}
+        return ({name: ast.literal_eval(values[name]) for name in ("FOLDERS", "FILES")}
+                | {name: [ast.literal_eval(key) for key in values[name].keys if key is not None] for name in ("ALLOWED", "PINNED")})
+    except (SyntaxError, KeyError, ValueError, AttributeError) as why:
+        raise No(f"{EVIDENCE}: its lists FOLDERS, FILES, ALLOWED and PINNED cannot be read from its text ({why!r})") from None
+
+
+def watched(paths: str) -> str:
+    """The first file a ticket's paths cover that the evidence check lets neither differ nor grow; '' where there is
+    none. That is one of its FILES or PINNED names, or a file that is there under one of its FOLDERS (a new file is not
+    watched). A folder covers what is in it, a pattern what begins as it does."""
+    lists = evidence_lists()
+    if not lists:
+        return ""
+    root, may = HERE.parent.parent, set(lists["ALLOWED"]) - set(lists["PINNED"])
+    for word in names(paths):
+        for name in [*lists["FILES"], *lists["PINNED"]]:
+            if overlap(word, name) and name not in may:
+                return name
+        for folder in lists["FOLDERS"]:
+            if overlap(word, folder):
+                for path in sorted((root / folder).rglob("*")):
+                    name = path.relative_to(root).as_posix()
+                    if overlap(word, name) and name not in may and path.is_file():
+                        return name
+    return ""
+
+
+def warning_lines(rows: list[tuple[Path, dict]]) -> list[str]:
+    """A line for each of these tickets that is not closed and whose paths cover a watched file. No fault."""
+    try:
+        return [f"warning: {t['id']}: {name}: {WATCHED}" for _, t in rows
+                if whole(t) and t["status"] not in CLOSED and (name := watched(t["paths"]))]
+    except (No, OSError, UnicodeError) as why:
+        return [f"warning: no ticket's paths are held against the evidence check's lists: {why}"]
+
+
 def faults(rows: list[tuple[Path, dict]] | None = None, checking: bool = False) -> list[str]:
     """Everything that is wrong with the tickets as they are on disk. With `checking`, a migration.tsv that is not
     UTF-8 is one of the faults; without it, as before a write, it raises and the write is refused."""
@@ -559,8 +613,13 @@ def new(team: str, title: str, seen: int = 1, owner: bool = False, size: str = "
 
 
 def refuse_new_faults(ticket_id: str, changed: dict, home: Path) -> None:
-    """Refuses a change that would leave the tickets with a fault they do not have now. Nothing is written before."""
+    """Refuses a change that would leave the tickets with a fault they do not have now, and a move to approved of a
+    ticket without needs_owner whose paths cover a watched file. Nothing is written before."""
     before = tickets()
+    approves = changed["status"] == "approved" and any(t.get("id") == ticket_id and t.get("status") != "approved" for _, t in before)
+    if approves and changed["needs_owner"] != "yes" and (name := watched(changed["paths"])):
+        raise No(f"{ticket_id}: {name}: {WATCHED}. Give it paths that do not cover the file, or record the yes "
+                 f"(`yes {ticket_id} DATE \"WORDS\"`) and then `set {ticket_id} needs_owner yes`")
     after = [(home, changed) if t.get("id") == ticket_id else (p, t) for p, t in before]
     known = set(faults(before))
     new = [fault for fault in faults(after) if fault not in known]
@@ -1045,7 +1104,7 @@ def main(arguments: list[str] | None = None) -> int:
             wrong = faults(checking=True) + unread_builders() + open_with_qa() + stale_pages()
             print("".join(f"{fault}\n" for fault in wrong), end="", flush=True)
             # On stderr, and before the count: the count is the last line also for a reader that joins the two streams.
-            print("".join(f"{note}\n" for note in changed_since_closed(a.base)), end="", file=sys.stderr, flush=True)
+            print("".join(f"{note}\n" for note in warning_lines(tickets()) + changed_since_closed(a.base)), end="", file=sys.stderr, flush=True)
             print(f"{len(tickets())} tickets, {len(wrong)} faults", flush=True)
             return 1 if wrong else 0
         if not main_checkout():
@@ -1064,10 +1123,14 @@ def main(arguments: list[str] | None = None) -> int:
         if a.command == "new":
             print(new(a.team, a.title, a.seen, a.owner, a.size, a.by, a.evidence, priority=a.priority).relative_to(HERE.parent.parent))
         elif a.command == "propose":
-            for path in propose(a.file):
+            made = propose(a.file)
+            for path in made:
                 print(path.relative_to(HERE.parent.parent))
+            print("".join(f"{line}\n" for line in warning_lines([(path, read(path)) for path in made])), end="", file=sys.stderr)
         elif a.command == "set":
             set_field(a.id, a.field, a.value, a.by)
+            if a.field == "paths":
+                print("".join(f"{line}\n" for line in warning_lines([find(a.id)])), end="", file=sys.stderr)
         elif a.command == "yes":
             owner_yes(a.id, a.date, a.words, a.by)
         elif a.command == "unyes":

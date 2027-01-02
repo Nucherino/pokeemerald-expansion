@@ -82,6 +82,18 @@ owner is asked again (`yes`). `log` refuses a text that is the line `unyes` writ
 Who built a ticket is read only from the Log line `set ID assignee NAME` writes, taken as a whole line, so a text that
 quotes the words names nobody. `log` refuses a text that is that line and nothing more.
 
+A file that `tests/evidence_check.py` watches can reach `dev` changed only when the check's table lets it, which
+takes the owner's yes. So `set ID paths`, `propose` and `check` print, on stderr, one line for a ticket that is not
+closed and whose paths cover such a file: `warning: ID: FILE: this file is watched by the evidence check: the change
+needs the owner's yes for its table, or another way`. A warning is no fault. A ticket so warned of does not move to
+`approved` unless `needs_owner` is `yes`: give it paths that do not cover the file, or record the yes and then
+`set ID needs_owner yes`. Watched here: the check's `FILES` and `PINNED` names, and a file that is there under one of
+its `FOLDERS`, unless its `ALLOWED` table writes its name out (what the table unpacks into itself counts as watched,
+a new file is not watched, and a `PINNED` one stays watched). A folder or a pattern among the paths covers what is in
+it or begins as it does: where only other files of a folder change, name them. The tool reads those lists from the
+check's text and does not run it; where it cannot read them, no ticket without `needs_owner` moves to `approved`.
+Only the move to `approved` is refused: paths set after it are warned of and nothing more.
+
 ## A ticket
 
 | Field | Meaning |
@@ -115,7 +127,7 @@ writes).
 |---|---|---|---|
 | `discovered` | filed, not yet looked at | `analyzed` | |
 | `analyzed` | real, new, and understood | `proposed` | something under What |
-| `proposed` | a change is proposed | `approved` | something under Accepted when; the owner's dated yes if `needs_owner` |
+| `proposed` | a change is proposed | `approved` | something under Accepted when; the owner's dated yes if `needs_owner`; `needs_owner` if a path covers a file the evidence check watches |
 | `approved` | may be built | `implementing` | a builder and paths; what it depends on is complete; no ticket being built shares a path |
 | `implementing` | one builder is on it | `testing`, or back to `approved` | its tests named |
 | `testing` | built; its checks are run | `review`, or back to `implementing` | a reviewer who is not the builder; once the Log holds a verdict, the reviewer's for `--commit` |
