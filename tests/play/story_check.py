@@ -1502,9 +1502,9 @@ class Run:
         """The aide in Petalburg gives the thin types one Pokémon for nothing, once, before the first Badge; the others
         only hear of the exchange."""
         folder, aide, flag = "PetalburgCity_PokemonCenter_1F", (13, 3), PEOPLE["FLAG_RECEIVED_PETALBURG_GIFT"]
-        badges = [self.flag(flag) for flag in self.badge_flags]
-        for flag in self.badge_flags:
-            self.set_flag(flag, False)
+        badges = [self.flag(badge) for badge in self.badge_flags]
+        for badge in self.badge_flags:
+            self.set_flag(badge, False)
         self.set_flag(flag, False)
         made, before = self.var(0x40BB), len(self.party())  # VAR_MONOTYPE_EXCHANGES
         self.set_flag(STORY_IDS["FLAG_VISITED_RUSTBORO_CITY"], False)  # the run has been there: Next Step would be past it
@@ -1541,8 +1541,8 @@ class Run:
                 self.problems.append("petalburg gift: it came twice")
         self.emu.write(self.emu.symbols["gParties"] + before * gba.POKEMON_SIZE, bytes(gba.POKEMON_SIZE))  # it leaves again
         self.emu.write(self.emu.symbols["gPartiesCount"], bytes([before]))
-        for flag, on in zip(self.badge_flags, badges):
-            self.set_flag(flag, on)
+        for badge, on in zip(self.badge_flags, badges):
+            self.set_flag(badge, on)
 
     def storm_by_the_den(self) -> None:
         """The legendary storm's west cave on Route 118 (the totem den's old place, BUG-015) is the base game's: it can
