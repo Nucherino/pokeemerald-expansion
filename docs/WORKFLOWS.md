@@ -862,8 +862,8 @@ Players cost tokens: **never start one without the owner's word.**
   names; a machine that was replaced must put its games back first (`backup.py restore`), or its launcher starts
   nothing and the line ends with 4. Where the checkout holds no saved game of a name, the job plays that game a
   second time. After a change of the sources or after its last day a job starts nothing, and the machine reports
-  that instead. `python3 agents/orchestrator/job_auth.py list` says which jobs could start here and why not. The
-  list is empty: nothing can start. By rule only the orchestrator writes it; whoever can push to `dev` can, which
+  that instead. `python3 agents/orchestrator/job_auth.py list` says which jobs could start here and why not. An
+  empty list starts nothing. By rule only the orchestrator writes it; whoever can push to `dev` can, which
   is what GitHub's branch rules are for (the owner's setting). `fleet.sh check` takes its settings as `NAME=value`
   words, the fourteen names its header lists only. What this does not hold, said in `job_auth.py` too: the play
   line runs whatever `fleet.sh` the checkout has, so a session that may change files without a question can change
@@ -1207,8 +1207,8 @@ plans. The file starts nothing.
   GitHub. With `--round` the job names a paid round, and only the entry of `spending.rounds` for that round covers
   it; without it only `spending.covers` does, which cannot name those kinds beside `no end day`. Neither of them
   counts machines. A queue's job and the authorized job it starts must name the same round: the queue refuses one
-  that differs from this checkout's list, the play line one that differs from `dev`'s queue. No paid round is
-  recorded and `covers` names neither kind, so no players job can be written or started. The tool cannot know the
+  that differs from this checkout's list, the play line one that differs from `dev`'s queue. Where no paid
+  round is recorded, no players job can be written or started: `covers` names neither kind. The tool cannot know the
   owner said the words: the orchestrator answers for that.
 - The tools themselves take no lock when run by hand; their emulators are still seen and counted, and a job
   started through `run` waits for them. Nothing here stops a person or an agent from starting a tool beside a job.

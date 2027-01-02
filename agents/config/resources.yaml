@@ -20,8 +20,8 @@ pool:
 #   as the smaller of the two `machines`. `until` as in `covers`. Without `builders` no builder's machine is covered.
 # `rounds`: one entry for each paid round (of the simulator or of players) that the owner said yes to, written from that
 #   dated yes and never without one. A job whose kind `covers` does not name is covered only by the entry that names its
-#   `round` and its kind. `machines` is 1 to pool.slots, counted apart from the checks'; `until` is always a moment. No round
-#   is recorded today: the one simulator job the owner approved has run. An entry looks like this (a comment, not a setting):
+#   `round` and its kind. `machines` is 1 to pool.slots, counted apart from the checks'; `until` is always a moment. A
+#   round's entry is taken out again when its jobs have run. An entry looks like this (a comment, not a setting):
 #     rounds:
 #       - round: r9
 #         kinds: [sim-share]

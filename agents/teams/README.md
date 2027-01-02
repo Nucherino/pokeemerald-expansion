@@ -115,7 +115,7 @@ orchestrator starts those; say so in the brief.
   so, for the fleet's machines). That rule does not reach a machine's own `settings.local.json` in `.claude/`, a
   user's own settings or a session's permission mode, and a session whose mode does not ask can still run that
   line. Since TLS-099 it starts players only for a job the orchestrator has authorized on `dev` with the owner's
-  dated yes ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Players"); the list is empty. The launchers behind it
+  dated yes ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Players"); an empty list starts none. The launchers behind it
   (`batch.sh`, `playthrough.py`) still start players for whoever runs them.
 
 So what keeps an agent from starting sessions is a setting where it has a role file, and for the rest a rule (the
