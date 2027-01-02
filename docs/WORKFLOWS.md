@@ -1638,7 +1638,9 @@ screenshots where a shown screen changed) is made again and the page updated, wi
 change reaches `dev`. The page's wording, a new section, and anything else public stay the owner's to allow.
 
 1. `uv run showcase/showcase_data.py > /tmp/data.js`, then copy it over `showcase/data.js` (the script also writes
-   `showcase/sprites.png`).
+   `showcase/sprites.png`). The clerk's battle items are a list of their own in the data (`battleItems`: name,
+   Badges, sold once), which the page does not show yet; an item of the clerk's list that the script cannot place
+   stops it.
 2. Publish `index.html`, `data.js`, `sprites.png` and `look.png` to the artifact (the orchestrator knows its id).
 3. The one-file copy for phones: `node showcase/showcase_file.js > "Pokemon Emerald Monotype.html"`.
 

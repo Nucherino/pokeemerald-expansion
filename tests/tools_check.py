@@ -5057,5 +5057,37 @@ run({ step: 'proposals', round: 'made-up', question: 'q', items: [item] },
         self.assertIn("the orchestrator decides whether another agent takes it", seen["prompt"])
 
 
+class ShowcaseData(Folder):
+    def run_script(self, clerk: str | None = None) -> subprocess.CompletedProcess:
+        """showcase_data.py in a folder of its own (it writes sprites.png there) over links to the game's files, with
+        `clerk`, if given, as the TM clerk's list in place of the game's."""
+        copy("showcase/showcase_data.py", self.root)
+        (self.root / "app/data/scripts").mkdir(parents=True)
+        for folder in ("app", "app/data", "app/data/scripts"):
+            for entry in (REPO / folder).iterdir():
+                if not (self.root / folder / entry.name).exists():
+                    (self.root / folder / entry.name).symlink_to(entry)
+        if clerk is not None:
+            listed = self.root / "app/data/scripts/tm_shop.inc"
+            listed.unlink()  # the link, so that the game's own file is not written through it
+            listed.write_text(clerk)
+        return subprocess.run([sys.executable, "showcase/showcase_data.py"], cwd=self.root, capture_output=True, text=True)
+
+    @unittest.skipUnless(importlib.util.find_spec("PIL"), "Pillow is not installed")
+    def test_battle_items_are_a_list_of_their_own(self) -> None:
+        done = self.run_script()
+        self.assertEqual(done.returncode, 0, done.stderr)
+        data = json.loads(done.stdout.removeprefix("window.MT=").rstrip().removesuffix(";"))
+        counts = {"Focus Sash": 7, "Assault Vest": 9, "Life Orb": 11, "Choice Scarf": 13, "Choice Band": 14, "Choice Specs": 14}
+        evolution = {name for _, names in data["evoItems"] for name in names}
+        self.assertEqual(evolution & set(counts), set())
+        self.assertEqual(data.get("battleItems"), [{"name": n, "badges": b, "once": True} for n, b in counts.items()])
+
+    def test_an_item_the_script_does_not_know_stops_it(self) -> None:
+        done = self.run_script("\t.2byte ITEM_TM100\n\t.2byte ITEM_FIRE_STONE\n\t.2byte ITEM_LEFTOVERS\n\tpokemartlistend\n")
+        self.assertEqual((done.returncode, done.stdout), (1, ""), done.stderr)
+        self.assertIn("ITEM_LEFTOVERS", done.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()

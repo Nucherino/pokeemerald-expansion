@@ -9,7 +9,7 @@ Read from the source tables, so the page never drifts from the game: starters, e
 picks, rares, the legendary and the other on-type Pokémon in Hoenn's regular encounters (app/src/monotype/data/,
 wild_encounters.json), each gym's and League member's team with its swap pairs (trainers.party plus the lists
 in data/bosses.h), the League's level shifts, the rival's and Wally's fights (data/rivals.h), Team Magma's
-and Team Aqua's teams, Mr. Stone's Egg, the TMs and evolution items by badge (app/src/shop_criteria.c).
+and Team Aqua's teams, Mr. Stone's Egg, the TMs, evolution items and battle items by badge (app/src/shop_criteria.c).
 With sim CSVs, also each type's win rate against each of them, read at level as agents/sim/bands.py does.
 """
 import csv
@@ -195,21 +195,44 @@ for key, who, where in VILLAINS:
     own, _ = team(key)
     out["villains"] = out.get("villains", []) + [{"who": who, "where": where, "team": own}]
 
-# The TM counter: each TM's move by the badges that unlock it, and the evolution items by the badge they arrive with.
+# The TM counter: each TM's move by the badges that unlock it, the evolution items by the badge they arrive with, and
+# the battle items, each with its badge count.
 MOVES = {"U_TURN": "U-turn", "X_SCISSOR": "X-Scissor", "WILL_O_WISP": "Will-O-Wisp", "SOFT_BOILED": "Soft-Boiled", "DOUBLE_EDGE": "Double-Edge"}
 tm_moves = re.findall(r"^\s+F\((\w+)\)", re.search(r"#define FOREACH_TM\(F\)(.*?)\n\n", open("app/include/constants/tms_hms.h").read(), re.S).group(1), re.M)
 tiers = [int(n) for n in re.search(r"gTMsForSaleByBadges\[.*?\{(.*?)\}", open("app/src/shop_criteria.c").read()).group(1).split(",")]
 out["tms"] = [[badges, [MOVES.get(m) or m.replace("_", " ").title() for m in tm_moves[(tiers[badges - 1] if badges else 0):tiers[badges]]]]
               for badges in range(len(tiers)) if tiers[badges] > (tiers[badges - 1] if badges else 0)]
-criteria = open("app/src/shop_criteria.c").read().split("GetEvoItemShopBadges", 1)[1].split("\n}\n", 1)[0]
-item_badges, waiting = {}, []
-for line in criteria.splitlines():
-    if "case ITEM_" in line:
-        waiting.append(line.split("ITEM_")[1].rstrip(":"))
-    elif "return" in line:
-        item_badges.update(dict.fromkeys(waiting, int(line.split()[-1].rstrip(";")))); waiting = []
-evo_items = re.findall(r"ITEM_(\w+)", open("app/data/scripts/tm_shop.inc").read().split("ITEM_TM100", 1)[1])
-out["evoItems"] = [[b, [i.replace("_", " ").title().replace("Kings ", "King's ") for i in evo_items if item_badges.get(i, 0) == b]] for b in sorted({item_badges.get(i, 0) for i in evo_items})]
+shop = open("app/src/shop_criteria.c").read()
+
+
+def shop_badges(function: str) -> dict:
+    """{item: Badges} as a switch of shop_criteria.c names them; none where the file has no such function."""
+    found, waiting = {}, []
+    for line in shop.partition(f"u32 {function}(")[2].split("\n}\n", 1)[0].splitlines():
+        if "case ITEM_" in line:
+            waiting.append(line.split("ITEM_")[1].rstrip(":"))
+        elif "return" in line:
+            found.update(dict.fromkeys(waiting, int(line.split()[-1].rstrip(";")))); waiting = []
+    return found
+
+
+item_badges, battle_badges = shop_badges("GetEvoItemShopBadges"), shop_badges("GetBattleItemShopBadges")
+# An evolution item that GetEvoItemShopBadges does not name is sold from the start; items.h says which items evolve.
+evolving = {name for name, body in re.findall(r"\[ITEM_(\w+)\] =\n    \{(.*?)\n    \},", open("app/src/data/items.h").read(), re.S)
+            if ".sortType = ITEM_TYPE_EVOLUTION_" in body}
+evo_items, battle_items = [], []
+for name in re.findall(r"ITEM_(\w+)", open("app/data/scripts/tm_shop.inc").read().split("ITEM_TM100", 1)[1]):
+    if name in battle_badges:
+        battle_items.append(name)
+    elif name in item_badges or name in evolving:
+        evo_items.append(name)
+    else:
+        sys.exit(f"showcase_data.py: the TM clerk sells ITEM_{name}, which neither GetEvoItemShopBadges nor "
+                 "GetBattleItemShopBadges names and app/src/data/items.h does not sort as an evolution item")
+shown = lambda name: name.replace("_", " ").title().replace("Kings ", "King's ")
+out["evoItems"] = [[b, [shown(i) for i in evo_items if item_badges.get(i, 0) == b]] for b in sorted({item_badges.get(i, 0) for i in evo_items})]
+if battle_items:  # one of each: IsShopItemSoldOut stops the sale once the player has one
+    out["battleItems"] = [{"name": shown(i), "badges": battle_badges[i], "once": True} for i in battle_items]
 out["trialLevels"] = [int(n) for n in re.search(r"sTrialLevels\[.*?\{(.*?)\}", open("app/src/monotype/trials.c").read()).group(1).split(",")]
 
 # The story per type: the mentor and how they greet you, the three trials (place, guardian, relic), and what the
