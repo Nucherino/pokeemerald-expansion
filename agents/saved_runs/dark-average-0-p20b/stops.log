@@ -1,0 +1,1 @@
+noway 4606 PetalburgCity_Gym {'index': 0, 'local': 255, 'x': 4, 'y': 108, 'elevation': 0, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='LavaridgeTown_Gym' target=('maps', {'LavaridgeTown_Gym_B1F', 'LavaridgeTown_Gym_1F'}, 'LavaridgeTown_Gym') party=[('HOUNDOUR', 37), ('PURRLOIN', 38), ('NICKIT', 35), ('POOCHYENA', 33)]

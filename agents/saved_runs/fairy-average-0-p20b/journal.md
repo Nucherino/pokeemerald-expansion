@@ -1,0 +1,13 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: BULBASAUR:3. Party: TOGEPI:5.
+- [0:08, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: SNUBBULL:3. Party: TOGEPI:5.
+- [0:11, 0 badges, Route101] Lost first rival fight on Route 103 (Togepi L5 vs Bulbasaur L3; Togepi too slow, Growl). Bought TM20 Draining Kiss (Fairy STAB, heals) and TM01 Swift (Growl forgotten), 4 Potions. Now training Togepi on Route 101 to L8 before rematch. No Poké Balls yet; Cleffa and Snubbull (Fairy) wild on Route 101 - need balls after Pokedex. Money ¥160.
+- [0:29, 0 badges, PetalburgWoods] (auto) Caught: SWABLU:9. Party: KLEFKI:8 TOGEPI:11 SWABLU:9.
+- [0:30, 0 badges, PetalburgWoods] (auto) Caught: CLEFFA:9. Party: KLEFKI:9 TOGEPI:11 SWABLU:9 CLEFFA:9.
+- [0:31, 0 badges, PetalburgWoods] (auto) Caught: SNUBBULL:9. Party: KLEFKI:9 TOGEPI:11 SWABLU:9 CLEFFA:9 SNUBBULL:9.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro City, ~0:35. Team: Klefki L10 (Steel/Fairy), Togepi L12, Swablu L9, Cleffa L9, Snubbull L9 (caught Great Ball). Got Klefki free from aide at Petalburg PC. Togepi's Draining Kiss shows PP 0 (bug filed). Next: Roxanne gym. Rival Route 103 not yet fought (skipped?).
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNUBBULL:10 TOGEPI:12 SWABLU:9 CLEFFA:10 KLEFKI:10. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNUBBULL:11 TOGEPI:13 SWABLU:10 CLEFFA:11 KLEFKI:11.
+- [0:41, 1 badges, RustboroCity_Gym] Stone Badge earned from Roxanne (Rustboro), ~0:40. Team: Snubbull L10, Togepi L12, Swablu L9, Cleffa L10, Klefki L10 (Exp Share). Healed at Rustboro PC. Next: Route 104 / Devon / Dewford? Check state Next. Fairy moves only neutral on Rock; Fairy attacks want Dragon/Fighting/Dark targets.
+- [0:53, 1 badges, RusturfTunnel] (auto) Caught: RALTS:12. Party: SNUBBULL:14 TOGEPI:15 SWABLU:11 CLEFFA:13 KLEFKI:13 RALTS:12.

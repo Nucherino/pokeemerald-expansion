@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: PURRLOIN:3. Party: HOUNDOUR:5 PURRLOIN:3.
+- [0:07, 0 badges, Route103] Run dark-average-0-p20b, DARK monotype. Starter Houndour (Dark/Fire). Got Pokedex, Exp Share, 5 balls from May (rival, beat her w/ Riolu on Route 103). Caught Purrloin L3 on Route 103. Team: Houndour L5, Purrloin L3. Next: Petalburg gym (Norman, father). Dark weak to Fighting/Bug/Fairy - watch for those.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: NICKIT:7. Party: HOUNDOUR:9 PURRLOIN:7 NICKIT:7.
+- [0:23, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:9. Party: PURRLOIN:8 HOUNDOUR:9 NICKIT:7.
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] Lost to gym trainer JOSH (Geodude L9) in Roxanne's gym at Rustboro (go walked into him). Team Purrloin L8, Houndour L9, Nickit L7. Need ~L12 before retry; training on wild Route 104/Petalburg Woods. Caught Nickit (Dark) in Petalburg Woods.
+- [0:47, 0 badges, Route104] (auto) Caught: POOCHYENA:9. Party: NICKIT:11 PURRLOIN:11 HOUNDOUR:11 POOCHYENA:9.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] Party: Nickit L11, Purrloin L11, Houndour L11, Poochyena L9 (caught Route 104). Training on Route 104 near Rustboro; heal between fights. Roxanne (Rock) rematch once ~L12-13. Dark is weak to Fighting/Bug/Fairy; Houndour Fire helps vs Rock/Steel.
+- [0:56, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:8 DWEBBLE:8. Party: POOCHYENA:9 PURRLOIN:11 NICKIT:12 HOUNDOUR:12.
+- [1:07, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Tommy (Geodude L8, Dwebble L8) in Rustboro gym after Josh. Team now Nickit L13, Houndour L13, Purrloin L13, Poochyena L12 (caught on Route 104). Grinding Route 104 with heals between; aim ~L15 before Roxanne. Dark offense is all Normal/weak vs Rock: Nickit Snarl (Dark special) is the best hit.
+- [1:10, 0 badges, RustboroCity_PokemonCenter_1F] [run take-over] Party Nickit L14, Purrloin L13, Houndour L13 (Dark/Fire, Ember), Poochyena L12. Plan: heal, then Roxanne in Rustboro gym (Rock; Ember and Dark moves; gym trainers Josh/Tommy with Geodude).
+- [1:12, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NICKIT:14 PURRLOIN:13 HOUNDOUR:13 POOCHYENA:12. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [1:13, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:13, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NICKIT:14 PURRLOIN:14 HOUNDOUR:13 POOCHYENA:13.
+- [1:14, 1 badges, RustboroCity_Gym] [1:20ish, Badge 1 STONE BADGE from Roxanne] Team: Nickit L14, Purrloin L13, Houndour L13, Poochyena L12. Got TM06 Rock Tomb. Next quest: trouble in Rustboro City, then Dewford Town. Gym trainer reports filed. Note: start menu cursor remembers position; OPTION is next to SAVE, avoid stray presses.
+- [1:34, 1 badges, DewfordTown] [run take-over, 1:33] Sailed with Mr Briney to DEWFORD TOWN (Briney got Dad's call registered). Party Nickit L15, Purrloin L15, Houndour L15 (Dark/Fire), Poochyena L14. Next: Brawly gym (Fighting; Dark weak to Fighting, so be careful). Deliver LETTER to Steven later.
+- [1:44, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NICKIT:16 HOUNDOUR:15 POOCHYENA:14 PURRLOIN:16. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:46, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: NICKIT:16 HOUNDOUR:15 POOCHYENA:15 PURRLOIN:16.

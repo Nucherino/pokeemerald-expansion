@@ -7,11 +7,29 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 4 | 3 | 1.2 | 2.5 | 24.8 |
-| BRAWLY | 4 | 4 | 1.0 | 1.2 | 4.2 |
+| ROXANNE | 8 | 7 | 1.1 | 2.1 | 22.8 |
+| BRAWLY | 6 | 5 | 1.0 | 1.2 | 6.8 |
 | WATTSON | 4 | 1 | 2.0 | 2.8 | 37.0 |
 | FLANNERY | 4 | 0 | 2.2 | 2.5 | 33.5 |
-| NORMAN | 2 | 2 | 1.0 | 3.0 | 1.5 |
+| NORMAN | 4 | 3 | 1.2 | 2.5 | 7.2 |
+
+## dark-average-0-p20
+
+- **ROXANNE, try 1: won** (+1 above; before: 18 wild, 16 trainers, 42 min)
+  - POOCHYENA:10 PURRLOIN:11 NICKIT:10 HOUNDOUR:12
+  - against GEODUDE:8 AMAURA:9 NOSEPASS:11
+- **BRAWLY, try 1: won** (+1 above; before: 17 wild, 15 trainers, 40 min)
+  - HOUNDOUR:16 PURRLOIN:15 NICKIT:15 POOCHYENA:14
+  - against MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15
+
+## dark-average-0-p20b
+
+- **ROXANNE, try 1: won** (+3 above; before: 35 wild, 19 trainers, 72 min)
+  - NICKIT:14 PURRLOIN:13 HOUNDOUR:13 POOCHYENA:12
+  - against GEODUDE:8 AMAURA:9 NOSEPASS:11
+- **BRAWLY, try 1: lost** (+1 above; before: 2 wild, 16 trainers, 30 min)
+  - NICKIT:16 HOUNDOUR:15 POOCHYENA:14 PURRLOIN:16
+  - against MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15
 
 ## dragon-average-0-p20
 
@@ -36,6 +54,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: won** (+4 above; before: 21 wild, 0 trainers, 19 min)
   - DRUDDIGON:37 ARBOK:35 NOIBAT:34 DRAMPA:31 ARON:31 SLIGGOO:31
   - against VULPIX:33 TURTONATOR:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 3 wild, 11 trainers, 19 min)
+  - DRAMPA:32 ARBOK:36 NOIBAT:35 SLIGGOO:32 LAIRON:32 DRUDDIGON:38
+  - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
 
 ## dragon-average-0-p20b
 
@@ -60,6 +81,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 1 wild, 11 trainers, 17 min)
   - DRUDDIGON:38 APPLIN:32 DRAGONAIR:33 NOIBAT:34 DRACOZOLT:32 CYCLIZAR:37
   - against SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35
+
+## fairy-average-0-p20
+
+- **ROXANNE, try 1: won** (+2 above; before: 15 wild, 21 trainers, 63 min)
+  - CLEFFA:13 MIMIKYU_DISGUISED:11 SWABLU:9 TOGEPI:12 MARILL:11
+  - against GEODUDE:8 AMAURA:9 NOSEPASS:11
+
+## fairy-average-0-p20b
+
+- **ROXANNE, try 1: won** (+1 above; before: 15 wild, 16 trainers, 39 min)
+  - SNUBBULL:10 TOGEPI:12 SWABLU:9 CLEFFA:10 KLEFKI:10
+  - against GEODUDE:8 AMAURA:9 NOSEPASS:11
 
 ## ice-average-0-p20
 
@@ -108,3 +141,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: won** (-1 above; before: 6 wild, 4 trainers, 14 min)
   - SNORUNT:32 LAPRAS:31 CUBCHOO:31 BERGMITE:29 FURRET:32 GLACEON:31
   - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: lost** (-1 above; before: 1 wild, 20 trainers, 25 min)
+  - CUBCHOO:32 LAPRAS:33 SNORUNT:33 FURRET:33 GLACEON:32 BERGMITE:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
+- **NORMAN, try 2: won** (+1 above; before: 22 wild, 0 trainers, 17 min)
+  - CRABOMINABLE:28 SNORUNT:35 FURRET:35 GLACEON:34 CUBCHOO:33 LAPRAS:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34

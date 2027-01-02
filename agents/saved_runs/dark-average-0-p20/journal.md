@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run dark-average-0-p20 start. Starter HOUNDOUR L5 (DARK/FIRE), the only Pokemon. Plan: head north to Route 103 to meet rival, catch DARK-type Pokemon only.
+- [0:07, 0 badges, Route101] (auto) Caught: NICKIT:3. Party: HOUNDOUR:5 NICKIT:3.
+- [0:20, 0 badges, PetalburgWoods] (auto) Caught: PURRLOIN:7. Party: HOUNDOUR:9 NICKIT:6 PURRLOIN:7.
+- [0:24, 0 badges, Route116] (auto) Caught: POOCHYENA:7. Party: PURRLOIN:8 NICKIT:7 HOUNDOUR:9 POOCHYENA:7.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] [Rustboro PokeCenter] Team: POOCHYENA L10, PURRLOIN L11, NICKIT L10, HOUNDOUR L12 (Ember for rock gym). Healed. Next: Roxanne's Gym in Rustboro.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: POOCHYENA:10 PURRLOIN:11 NICKIT:10 HOUNDOUR:12. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: POOCHYENA:10 PURRLOIN:11 NICKIT:11 HOUNDOUR:12.
+- [0:44, 1 badges, RustboroCity_Gym] [Rustboro Gym] Got STONE BADGE (1/8) from Roxanne, with TM06 Rock Tomb. Team: POOCHYENA L10, PURRLOIN L11, NICKIT L10, HOUNDOUR L12. Next: heal, then Route 104/Dewford route toward Dewford/Mauville gyms; catch more DARK types.
+- [1:04, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MAKUHITA:14 RIOLU:16. Party: HOUNDOUR:14 PURRLOIN:13 NICKIT:13 POOCHYENA:11.
+- [1:04, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro PokeCenter, 1:04] Stone Badge 1. Got Devon Parts back from Team Aqua grunt in Rusturf Tunnel, got POKENAV. LOST rival MAY (Makuhita L14 + Riolu; fighting type crushes Dark). Rematch needs ~L16. Team: HOUNDOUR 14, PURRLOIN 13, NICKIT 13, POOCHYENA 11. Plan: train on Route 104/116 wild, catch Dark types (Sableye/Murkrow/Mightyena/Sneasel), then Briney boat to Dewford (Brawly, fighting gym - Dark is good vs Fighting? No: Fighting beats Dark. Bring Psychic/Ghost? Dark types are weak to Fighting).
+- [1:15, 1 badges, RustboroCity_PokemonCenter_1F] [1:15, 1 badge, RustboroCity_PokemonCenter_1F] Took over run. Team: NICKIT 15, PURRLOIN 15, HOUNDOUR 15, POOCHYENA 13. Next: Mr. Briney sails to Dewford (Brawly). Need 2 more DARK-type catches (team max 6). Rival MAY beat us earlier; rematch later.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HOUNDOUR:16 PURRLOIN:15 NICKIT:15 POOCHYENA:14. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HOUNDOUR:16 PURRLOIN:15 NICKIT:16 POOCHYENA:15.
+- [1:27, 2 badges, DewfordTown_Gym] [1:30, 2 badges, DewfordTown_Gym] Won KNUCKLE BADGE (Brawly) + TM44 Bulk Up. Team: HOUNDOUR 16, NICKIT 16, PURRLOIN 15, POOCHYENA 15. Need 2 more DARK catches. Next: Letter for Steven (Briney), then Mauville / Wattson.
+- [1:30, 2 badges, GraniteCave_B1F] (auto) Caught: MORPEKO_FULL_BELLY:12. Party: HOUNDOUR:16 PURRLOIN:16 NICKIT:16 POOCHYENA:15 MORPEKO_FULL_BELLY:12.
+- [1:32, 2 badges, GraniteCave_StevensRoom] [1:33, 2 badges, GraniteCave_StevensRoom] Delivered letter to Steven (got TM42 Knock Off -> taught PURRLOIN). Caught MORPEKO (Electric/Dark, wild, Granite Cave). Team: HOUNDOUR16 PURRLOIN16 NICKIT16 POOCHYENA15 MORPEKO12. 5 of 6. Next: Briney from Dewford pier to Slateport (package). Need 1 more DARK catch.

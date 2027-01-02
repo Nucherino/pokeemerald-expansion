@@ -46,3 +46,11 @@
 - [4:08, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:33 TURTONATOR:33 NUMEL:31 SLUGMA:31 TORKOAL:33. Party: ARBOK:32 DRUDDIGON:34 NOIBAT:31 DRAMPA:27 ARON:28 GOOMY:29.
 - [4:23, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost 1st Flannery try (Vulpix33 Turtonator33 Numel31 Slugma31 Torkoal33; sun). Taught Arbok Dig (TM36 replaced Acid Spray); Arbok learned Dragon Claw. Trained Route112 to Druddigon L37, Arbok 35, Noibat 33, Drampa 30, Aron 31, Goomy evolved to SLIGGOO 31. Route 112 wilds hit hard (Arbok dropped to 10HP) so heal often. Rematch Flannery at Lavaridge Gym next.
 - [4:23, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DRUDDIGON:37 ARBOK:35 NOIBAT:33 DRAMPA:30 ARON:31 SLIGGOO:31. Theirs: VULPIX:33 TURTONATOR:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [4:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DRUDDIGON:37 ARBOK:35 NOIBAT:34 DRAMPA:31 ARON:31 SLIGGOO:31. Theirs: VULPIX:33 TURTONATOR:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [4:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DRUDDIGON:37 ARBOK:35 NOIBAT:34 DRAMPA:31 ARON:31 SLIGGOO:32.
+- [4:28, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:28, 4 badges, LavaridgeTown_PokemonCenter_1F] Won Heat Badge vs FLANNERY with Aron Rock Slide (Numel/Slugma/Vulpix all fall to Rock). Healed. Party: Druddigon37 Arbok35 Noibat34 Drampa31 Aron31 Sliggoo32. Next: Petalburg (Norman, 5th badge). Fly to Petalburg City.
+- [4:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DRAMPA:32 ARBOK:36 NOIBAT:35 SLIGGOO:32 LAIRON:32 DRUDDIGON:38. Theirs: SPINDA:32 VIGOROTH:32 KECLEON:33 LINOONE:34 SLAKING:35.
+- [4:50, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRAMPA:32 ARBOK:37 NOIBAT:36 SLIGGOO:33 LAIRON:32 DRUDDIGON:39.
+- [4:51, 5 badges, PetalburgCity_WallysHouse] [RUN OVER, 4:30ish, 5 badges, PetalburgCity_WallysHouse] Won Heat Badge (Flannery) and Balance Badge (Norman). Got HM03 Surf, Vs. Seeker, TM34 Facade. Party: Drampa32 Arbok37 Noibat36 Sliggoo33 Lairon32 Druddigon39. Run ended at the League's goal per the tool; 3 of 8 badges not yet won (Fortree, Mossdeep, Sootopolis etc. untouched).

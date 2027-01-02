@@ -1,15 +1,22 @@
-# Agent reports, Jan 2 14:08
+# Agent reports, Jan 2 14:23
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
-### ice-average-0-p20b (4 badges, playing)
+### fairy-average-0-p20b (1 badges, playing)
+- **0:32 PetalburgWoods**: Draining Kiss (TM20, bought at the Mart) shows PP 0 on Togepi ("DRAINING_KISS/FAI/50/0") and Togepi could not use it in battle ("PP 0"), while the same TM on a newly caught Snubbull shows PP 8. Looks like TM-taught moves can come with 0 PP on some Pokémon.
+
+### ice-average-0-p20b (5 badges, done)
 - **4:26 LavaridgeTown_Gym_1F**: After catching a wild Glaceon in Meteor Falls (caught and sent to PC), a 'TRIAL PASSED (1 of 3)' message appeared with Reward: Icicle Plate and Master Ball, unprompted. Not sure what trial this was; it seems unexplained. Also the PC-swap tool needed me to be inside the Pokemon Center first.
 
-## Issues (12)
+## Issues (18)
 
-### dragon-average-0-p20 (4 badges, playing)
+### dark-average-0-p20b (1 badges, playing)
+- **0:36 Route104**: Lost to gym trainer Josh (Geodude L9) in Rustboro gym at about L8-9 team; the gym trainers seem strong for a low-level Dark team. Roxanne's Rock types resist Normal and Fire, so the Dark monotype has few clean hits there.
+- **1:03 RustboroCity_PokemonCenter_1F**: Training on Route 104 with a Dark team at L11-12: wild battles keep knocking a member to 0 HP within 2-4 fights, so each train call stops every 1-3 battles and needs a heal trip to Rustboro. Leveling a weak team is slow and call-heavy; a Route 104 Center nearby or less hard wild Pokemon would help.
+
+### dragon-average-0-p20 (5 badges, done)
 - **1:40 SlateportCity_PokemonCenter_1F**: Rival MAY on Route 110 (Vanillite, Froslass, Smoochum, all Ice-type leads) is brutal for a pure Dragon team: Icy Wind/Ice Fang from a boosted Smoochum (after Nasty Plot) one-shot Goomy (43 HP) and Dratini (42 HP) at level 16-17, and Vanillite's Water Pulse/Icy Wind hit Aron and Noibat hard. Won only by sending Noibat Dragon Breath in a paralysis stall. Consider a slightly lower rival level or a heads-up that Ice Dragon-types need Fire/Steel counters.
 - **2:25 MauvilleCity_PokemonCenter_1F**: Mauville Gym (Wattson) is a wall for a Dragon-only monotype team: every Dragon type takes double damage from Ice (Manectric's Ice Fang), Wattson heals with Super Potions between attacks, and Electric hits are neutral on most of our Dragons. Needs a clearer hint about what to bring (Ground coverage), or a few levels of slack, before the Gym; we lost twice at about L21-25 to Chinchou/Emolga/Electrike/Manectric L22-25.
 - **3:40 FallarborTown_PokemonCenter_1F**: Wild DRAMPA (Lv26, Normal/Dragon) on Route 113 fainted on a Dragon Claw when I had only a Great Ball left; the catch helper would not weaken it safely, so one wild Drampa was lost. Not a blocker, but a pity for a Dragon-type run; maybe more Dragon-type wild catches or a Ball shortage warning would help.
@@ -17,27 +24,43 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### dragon-average-0-p20b (5 badges, done)
 - **1:54 MauvilleCity_PokemonCenter_1F**: Wattson gym at Mauville: lost on auto at 11 turns vs Chinchou/Emolga/Electrike/Manectric (Lv22-25) with team Druddigon 23, Dracozolt 20, Noibat 20, Dratini 20, Cyclizar 19, Applin 17. The team is roughly 3-5 levels under the gym; the gym gives no sign of its electric-type difficulty before you walk in, and the team has no Ground moves to answer it (Mud Shot only came as the post-loss reward from Clair).
 
+### fairy-average-0-p20 (1 badges, playing)
+- **0:06 LittlerootTown_BrendansHouse_1F**: Rival battle on Route 103 at the start: my lone Togepi (L5, Growl/Pound/Sweet Kiss, all the starter has) lost to her L3 Bulbasaur after 9 turns, under auto-play. Expected a win. Starter move set is very thin: no damaging fairy move at all, so a fairy-only team starts weak and the first rival fight is a real risk.
+- **0:13 OldaleTown_PokemonCenter_1F**: train (stops at half HP) kept fighting: with Togepi at 8/20 it took on a wild Snubbull, and the next battle started at 5/20 HP with no stop before it. Snubbull (FAIRY/FIRE, Ice Fang, Fire Fang, Charm) then wiped Togepi, and Run failed. Also wild Swablu/Snubbull/Zigzagoon are tough for a lone L5-6 Togepi. Early fairy monotype needs more guidance or a better starting move.
+
+### fairy-average-0-p20b (1 badges, playing)
+- **0:06 LittlerootTown_BrendansHouse_1F**: Rival battle on Route 103 at the very start: my only Pokémon is Togepi L5 (Growl, Pound, Sweet Kiss, no other moves). It lost to the rival's Bulbasaur L3 after Growl dropped its Attack three times. Togepi's Speed is so low that Bulbasaur always moved first, and with Pound at 40 power it took 4 turns to chip a L3 Pokémon. A monotype Fairy start with no balls and no way to heal mid-route makes the first fight a likely loss; maybe the rival should be a level lower or Togepi given a better move at start.
+
 ### ice-average-0-p20 (5 badges, done)
 - **2:26 MauvilleCity_Gym**: Catching: catch(EISCUE_ICE) with Poke Balls threw all three balls at a wild Eiscue that was still at full HP and not weakened, and it broke free every time (and the tool said 'NOT caught, battle still on' with the ball count used). Consider only throwing when the target is weakened, or ask before spending the last balls. Also a Wally event battle in Mauville started without a choice and fainted 3 of my Pokémon; warn before a forced battle.
 - **3:48 LavaridgeTown_PokemonCenter_1F**: Flannery's Torkoal sets sunlight on entry and its Lava Plume hits every Ice-typed Pokémon super effectively, so a monotype Ice team loses 5 of 6 to one Torkoal at L33 (Torkoal at ~100% took down Cryogonal, Crabominable, Furret, Cubchoo, Minun). Sun damage boost and the 2x Fire weakness on Ice/Normal-Ice leave very little counterplay in this gym; the gym is much harder than the rest of the run for a mono-Ice team.
 - **3:50 Route114**: Flannery's Lavaridge team (Magby 28, Vulpix 28, Numel 31, Slugma 31, Torkoal 33) is all Fire, and Torkoal's Lava Plume under the sun's boost 2x-kills every Ice-type in our team; as a mono-Ice team we have almost no answer to sun plus Fire. Water Pulse on Cryogonal carries the first three; Torkoal then wins alone. Gym leaders with a sun option shouldn't be this one-sided for a type that has no Fire resistance, or at least the player needs a warning/reliable counter (Rock/Water TM) before the gym.
 - **3:52 FallarborTown_PokemonCenter_1F**: On Route 114 a wild Delibird (L27) took Cryogonal from 62/102 to fainted and Crabominable to 6/104 in a couple of turns, yet the battle log only showed Drill Peck once. The damage shown doesn't match the log, so it's hard to tell how fast a fight is going; a battle log with HP lines would help.
 
-### ice-average-0-p20b (4 badges, playing)
+### ice-average-0-p20b (5 badges, done)
 - **1:40 SlateportCity_PokemonCenter_1F**: Type chart: STEEL hits ICE for x2 (type_chart confirms, and the game says 'STEEL only needs one against ICE!'), while ICE hits STEEL only x0.5. For a monotype ICE run, May's Steel-type team (Bronzor, Tinkatink, Pawniard) on Route 110 beat a Lv18-19 team of Lapras, Snorunt, Cubchoo, Vanillite and Furret, with Metal Claw and Brick Break doing super-effective damage to every one of them. Lapras's only real attack is Water Gun. Maybe ice needs a Steel answer, or the rival needs a weakness to Fire/Fighting we can reach.
 - **3:07 FallarborTown_PokemonCenter_1F**: A wild CRABOMINABLE (Lv21, Fighting/Ice) was in view on Route 114 by Meteor Falls and the `catch` tool fought it with my Furret first, then Lapras, and it fainted before any Ball was thrown (Great Ball not thrown: 'can't be weakened' stop, then battle went on and the wild one fell to Water Gun). Wanted a catch of an Ice-type; might want the catch tool to throw a Ball once it is weakened, or stop before attacking.
 - **3:36 Route112**: In catch, the Poké Balls ran out (8 in bag) after a long fight where each call stops when a Pokémon is hurt; the Cryogonal (Lv23 wild, Ice) took all balls and escaped. Balls are easy to run dry with the catch tool; a clearer 'balls left' warning before the fight, or auto-stock, would help.
 - **4:26 LavaridgeTown_Gym_1F**: Torkoal (Flannery, Lv33) with sun: Lava Plume / Overheat one-shot every ice Pokémon including Furret at full 114 HP and Glaceon at full 90 HP. Ice-monotype has no special Ice attack on Glaceon (only Bite/Ice Shard physical) so it could not contribute. Consider giving Glaceon a special ice move, or toning down Torkoal's sun-boosted Lava Plume.
+- **4:56 PetalburgCity_PokemonCenter_1F**: Norman's gym (Petalburg) is all NORMAL types (Spinda 31, Vigoroth 31, Kecleon 32, Linoone 33, Slaking 34). For an ICE-only team nothing hits super effectively, and Linoone and Slaking wrecked us over 31 turns; the only Ice-type TM offered (Ice Spinner) comes after the loss. Team was Snorunt33 Lapras33 Cubchoo32 Furret33 Glaceon32 Bergmite32, all healthy at start. Suggest a tougher mid-game moveset option or a clearer warning before the fifth badge.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (30)
 
-### dragon-average-0-p20 (4 badges, playing)
+### dark-average-0-p20 (2 badges, playing)
+- **0:44 RustboroCity_Gym**: 8/10: the first badge came quickly and fairly; Roxanne's team (Geodude, Amaura, Nosepass) was beatable with plain Dark and Normal moves from a team of low-level Pokemon. The Dark-only restriction feels fresh, and Roxanne commenting on it was a nice touch. The fight was long (12 turns) with Poochyena fainting, so a Dark-type counter or a stronger move would help the early gyms.
+- **1:27 DewfordTown_Gym**: 2/10 so far for a Dark-only run: the Dewford gym and its trainers are easy after Rustboro, but the run relies on a few Dark-type catches and little else. Brawly fell to Houndour with no trouble. Mr. Briney's sail worked smoothly.
+
+### dark-average-0-p20b (1 badges, playing)
+- **1:14 RustboroCity_Gym**: 6/10. The stretch from Littleroot to the first badge had good pacing with rival and Petalburg Woods catches, but the gym trainers at Rustboro (Josh, Tommy) beat a L9 team twice and the grind on Route 104 was repetitive. The Dark monotype team felt weak early: Dark moves hit Rock poorly, so Houndour's Ember carried the gym, and the Dark-type options are thin until later. Roxanne's team was easier than the gym trainers that came before her, which made the fight feel uneven.
+
+### dragon-average-0-p20 (5 badges, done)
 - **0:40 RustboroCity_Gym**: 8/10 after the Stone Badge: the Dragon monotype gives a real identity, and Birch's aide giving a free Druddigon plus the Exp Share made the first hours feel generous. Route 103 to Route 116 gave steady, quick battles, and training on Route 116 got the team from L8 to L12 in a few minutes. Roxanne's gym was fair, with her team a little higher than mine, and she is fun to beat with a Dragon team. Pure Dragon is thin on attacks early (Druddigon had Scratch/Leer/Bite until a level-up), so the monotype will lean on TMs and Dragon Breath. Only two Poke Balls plus one Great Ball is tight, so more Poke Balls in early Mart stock would help.
 - **1:14 DewfordTown_Gym**: 8/10. The Dragon-only team is fun: Noibat's Flying moves (Wing Attack, Gust) carried the Brawly fight, and the Exp Share keeps the whole team levelling. Dull stretches: Route 106 has no tall grass to train on, and Route 107's trainers are out of reach without Surf, so levelling meant walking back and forth. Confusing: the Devon LETTER still has no clear recipient in Dewford (not in the Hall or House 2), and Mr Briney's sail-back question is easy to answer wrongly. The team felt powerful against Brawly's Fighting types once the Flying move was in, though Ice types (Smoochum, Froslass) crushed Dragon earlier.
 - **3:05 MauvilleCity_Gym**: 8/10. Beating Wattson with an all-Dragon team felt rewarding: his Electric team has a clear weakness to Ground and Rock, and Dig, Mud Shot and Rock Slide turned the fight around after two losses. Earlier losses were fair but the grind to around L28 was long, and Manectric's Ice Fang hits nearly every Dragon type twice, so the team needs real levels before the gym. The gym door traps were a fun touch. The team felt powerful once levels caught up, though Dragon-only options left Electric types hard to answer without Ground or Rock moves.
 - **4:28 LavaridgeTown_Gym_1F**: 8/10. The stretch from Mauville to Lavaridge was fun: the Dragon-type team with Ground and Rock moves felt strong against Electric, Fire and Magma Team bosses, and the Exp. Share kept the back row levelled. What dragged was the repeated healing trips (the heal tool sent me back to a far Center once), and Flannery's team of Vulpix, Turtonator, Numel and Torkoal at level 33 felt harsh after one loss under sun. The team felt powerful against bosses: Druddigon and Aron carried the fights with Dig, Rock Slide and Dragon Claw, and Flannery's fire team fell to Rock Slide in a few turns.
+- **4:51 PetalburgCity_WallysHouse**: 8/10. The run from Mauville through Fiery Path, Mt. Chimney and Lavaridge to Petalburg was enjoyable: the Dragon team gets steady wins with Dig, Rock Slide and Dragon Claw, and the Exp. Share keeps everyone levelled. What dragged was the walk back to Petalburg for healing and the long Norman fight (Spinda, Vigoroth, Kecleon, Linoone, Slaking), which took 25 turns. The team felt powerful: Lairon, Druddigon and Arbok handled Norman's team, though Normal-type bosses need Fighting or Dragon moves to push through quickly.
 
 ### dragon-average-0-p20b (5 badges, done)
 - **0:46 RustboroCity_Gym**: 6/10 after the Stone Badge. The Dragon-only rule is fun: Noibat, Ekans and Dracozolt all count as Dragon here, and the Petalburg aide's gift made the early team feel like a real choice. Roxanne fell easily to levels 10-12, so the first Gym felt soft for a monotype run. The Ekans fainted to a single Scratch before I could throw a Ball, which is a frustrating way to lose a catch.
@@ -45,6 +68,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:33 MauvilleCity_PokemonCenter_1F**: 6/10. Badge 3 (Dynamo) came after a near-wipe: Wattson's Manectric has Ice Fang, and with a pure Dragon team almost every member is 2x or 4x weak to Ice, so Noibat (Flying/Dragon) was one-shot and Dratini was left at 9 HP. The monotype constraint is a fun challenge and the dragon catches are nice, but there is no dragon-friendly answer to Ice or to Electric-resisted Dragon attacks in the early gym lineup, so the team feels underpowered at the gym compared with the routes. Levelling on Route 117 worked well and the story beats (Clair's Dragalge quest, Totem Den) are clear.
 - **4:09 LavaridgeTown_Gym_1F**: 8/10. The stretch from Wattson to Flannery had a good rhythm: catching Turtonator and the Dragalge trial at Meteor Falls gave the team real variety, and the Dragon-type line (Druddigon, Cyclizar, Dragonair, Dracozolt) felt distinct. What dragged was grinding on Route 112, where wild Pokémon hit hard enough to faint Dracozolt twice, and a fire-heavy gym that punishes a monotype team with few Fire or Ground answers. Confusing: Cyclizar fainted to a single Ancient Power at a HP that looked fine, so the party HP was not clear. Against bosses the team felt powerful when Druddigon with Draco Plate was healthy, but Dragon coverage is thin against Fire leaders with Ground and Rock moves.
 - **4:29 PetalburgCity_WallysHouse**: 8/10 for the stretch from Wattson to Norman. Best: the Dragalge trial at Meteor Falls, the Turtonator and Drampa catches, the Flannery fight with Dragon Pulse and Dragon Claw, and Wally's father giving Surf. Worst: party HP was unclear, with Cyclizar fainting from full HP to one Ancient Power, and an automatic walk through Petalburg's trainers left Druddigon at 2/115. A monotype Dragon team has too few answers to Fire and Normal leaders; against Norman's team Druddigon won almost alone in 16 turns, and the rest of the team felt less reliable.
+
+### fairy-average-0-p20 (1 badges, playing)
+- **1:05 RustboroCity_Gym**: 6/10 for now: the Fairy-only rule is interesting, and Roxanne's Rock team was beatable with a mixed Fairy/Water/Ghost team. Early routes are rough though: Togepi and Swablu faint in wild fights on 102, and trainers like Billy on 104 beat us twice. Catching Marill (Water/Fairy) and Snubbull (Fairy) felt good, but a Snubbull fainted before I could land a Ball, which was frustrating. Roxanne was a fair fight once the team hit about L11-13 with healing in between.
+
+### fairy-average-0-p20b (1 badges, playing)
+- **0:41 RustboroCity_Gym**: 8/10: The Stone Badge fight was fun with a Fairy-only team of Snubbull, Togepi, Klefki, Swablu and Cleffa, and the Exp. Share kept everyone levelling. Roxanne's Geodude, Amaura and Nosepass were a fair fight, though Fairy moves are only neutral on Rock so the team leaned on luck and Bite. Early rival and wild fights felt harsh for a Togepi at level 5, but Roxanne was a good first Gym.
 
 ### ice-average-0-p20 (5 badges, done)
 - **1:02 RustboroCity_Gym**: 8/10: I'd give 8/10. Beating Roxanne with an all-Ice team felt satisfying once I had grinding levels and a Water Pulse TM (from an unexplained "Obtained TM12" in Rustboro, which I'd like explained). The first loss was hard: every Ice type takes 2x from Rock Throw and Amaura's healing/Rock Throw out-traded my team, so the Rock gym is a real wall for a monotype Ice team without a coverage move. The Route 116 trainers and wild grind were quick and gave good levels via Exp. Share. My team felt capable but fragile; Ice moves are mostly resisted by Rock/Ice types, so the team needed a super-effective option (Water Pulse) to win.
@@ -56,17 +85,24 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:12 LavaridgeTown_Gym_1F**: [story] Team Magma is stirring up trouble around Mt. Chimney, and I stopped their leader Maxie there; now I have four Badges and Flannery's Heat Badge in hand. Next I head for the Pokémon League, with Team Aqua's and Magma's schemes still unresolved and the Ice team trained up to face the road ahead.
 - **4:31 PetalburgCity_WallysHouse**: 8/10. Ice monotype is a fun, distinctive challenge: Cryogonal's Water Pulse and Crabominable carried the run, and training up to the gym leaders' levels felt rewarding. Best moments were the Lavaridge rematch (a loss, training, then a win with Water Pulse and Brine) and the Petalburg Gym door puzzle, where beating trainers opens the next room. Worst were the sun-boosted Torkoal, whose Lava Plume one-shot ice types, and the auto-battle learning Reversal over Rock Tomb without asking. Our team felt strong against bosses once levelled about 4 levels above them, but fire and sun coverage was a real wall.
 
-### ice-average-0-p20b (4 badges, playing)
+### ice-average-0-p20b (5 badges, done)
 - **0:56 RustboroCity_Gym**: 6/10. The first stretch is fun (catching Cubchoo, Vanillite and Sentret, seeing the ice team grow), but the monotype limits bite hard: Lapras has no ice attack, so its moves are Growl, Sing and Water Gun with 0 PP by Route 104, and early fights leave the team at 5 HP and 2 HP with nothing to heal the poisoned Cubchoo. Training on wild Pokémon means a heal trip after every one or two battles, which drags. Roxanne went down easily once the team was at level 14, and the team felt reasonably strong against her, but it was a grind to get there.
 - **0:56 RustboroCity_Gym**: [story] Professor Birch gave me a Snorunt, I picked up Lapras and a few ice catches on the way through Petalburg and Route 104, and I took the Stone Badge from Roxanne in Rustboro. Next I'm heading for the Hall of Fame by the gyms in order, starting with the Rock-type gym in Rustboro that I've just finished.
 - **1:19 DewfordTown_Gym**: 8/10. The early route is lively: Rusturf Tunnel thief, Devon parts, the POKéNAV and the sail with Mr. Briney make the story feel like it is moving, and the mentor's tips before each Gym are useful. Roxanne and Brawly were both easy for an ICE team, so the bosses felt less like a wall than the story promised; the rival May's Steel team did hurt Lapras and Vanillite, which was the one fight that felt fair. Catching ICE types along the way (Cubchoo, Vanillite, Sentret) kept the team varied, but Fighting-type Gyms are a weak spot for an ICE-only run, so I would like more Ice-type options or a TM for that.
 - **2:41 MauvilleCity_Gym**: 8/10: the Dynamo Badge fight was won with an all-Ice team (Lapras, Snorunt, Cubchoo, Vanillite, Furret, Bergmite) that got worn down by Wattson's Electric trainers, so it felt close and the Ice-only pool is thin. The Route 110 Steel trainers (May's Bronzor/Pawniard/Tinkatink) were a real wall at Lv16-19. The Wally gym-challenge scene was a nice beat, and Wattson's door traps and jokes are charming.
 - **4:26 LavaridgeTown_Gym_1F**: 6/10 for this stretch. Fun: Lapras (Ice/Dragon) carried Flannery almost alone with Water Pulse, and the ice-only team feels cohesive with nice catches (Glaceon, Snover, Cryogonal, Delibird). Dragged: Fire and Sun teams one-shot my Ice Pokémon (Torkoal's Lava Plume KO'd Glaceon from full HP and Furret at 114 HP), and since Ice is resisted by Fire, the monotype has very few answers to fire bosses; only Lapras's Water Pulse was a real answer. The team felt powerful until Fire appeared, then under-armed. Bosses were tough but fair once Lapras came in.
 - **4:26 LavaridgeTown_Gym_1F**: [story] Aaa is a trainer with an all-Ice team who has taken the Dynamo, Knuckle and now Heat badges, after Team Magma's Maxie was beaten on Mt Chimney. I am going next to Route 114 to the Team Magma trail and Meteor Falls, then on to the League, after Lanette on Route 114 asks me to visit her.
+- **5:19 PetalburgCity_WallysHouse**: 8/10. Fun stretch: Flannery's fire gym felt satisfying to crack with Lapras's Water Pulse, and Norman's family beat (Wally's gift, the Balance Badge, Surf) gave a warm payoff. It dragged a little in training: wild XP mostly goes to the Exp Share team, so the low-levelled Crabominable barely moved, and the Fire/Water/Rock matchups make a pure Ice team depend on a few Pokémon. The team felt powerful enough against Norman's Slaking and Linoone (Brick Break and ice moves did the work), though it was fragile: three of six fainted.
 
-## Screens and menus (10)
+## Screens and menus (13)
 
-### dragon-average-0-p20 (4 badges, playing)
+### dark-average-0-p20 (2 badges, playing)
+- **0:44 RustboroCity_Gym**: Move list in battle shows only move names and PP; type and power are hidden until you check the summary. Showing the type and power of each move in the fight menu would help a Monotype player choose quickly.
+
+### dark-average-0-p20b (1 badges, playing)
+- **1:14 RustboroCity_Gym**: Quest log (START > QUESTS) is clear: a list on the left, the text under it, and NEW tags that look fine. The start menu is harder: the cursor starts on POKéMON or wherever it was last, and OPTION sits right beside SAVE at the bottom, so a couple of stray presses open the Options screen. Change: put the cursor back on the top item each time, or leave a gap before OPTION.
+
+### dragon-average-0-p20 (5 badges, done)
 - **1:14 DewfordTown_Gym**: Not opened this time: the DexNav screen was not part of this stretch, so I have no comment on it yet. The move-learn prompt ('Should another move be forgotten...') is clear, but it lists moves without showing which one the new move would replace until you pick a number; showing the slot numbers next to the current moves would help.
 - **4:28 LavaridgeTown_Gym_1F**: Not yet checked in a Mart this session, so no screen filed for now. The battle move list shows PP and type/power in a compact line, which was readable.
 
@@ -74,25 +110,34 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:33 MauvilleCity_PokemonCenter_1F**: The `state` and battle screens show moves but not each move's effectiveness; a small marker (or the type-matchup hint) next to the move in the battle menu would help, since Aerial Ace looked like a good pick but was resisted by Manectric.
 - **4:09 LavaridgeTown_Gym_1F**: Gym battle party display: the battle menu shows Dragonair's HP but not the HP of benched Pokémon, and the switch prompt lists only names and levels, not HP, so a player has to open the party screen to find a healthy switch-in. Add HP to the switch list, for example "CYCLIZAR L36 HP 12/105".
 
+### fairy-average-0-p20 (1 badges, playing)
+- **1:05 RustboroCity_Gym**: The catch tool's stop message (weaken first, 'send another in') shows up after a battle step, and there's no clear in-game hint on which Pokémon is good to weaken; the party list in state lacks HP for the current battle. Also the PC/aide for Fairy catches is not obvious in a Pokémon Center.
+
 ### ice-average-0-p20 (5 badges, done)
 - **1:02 RustboroCity_Gym**: Start menu: clear and readable, white cards with dark text, nothing wrong. Only suggestion: the Pokémon screen and the bag do not show which party member has which held items or TM-learnable moves at a glance; a quick 'can learn' list for TMs would help.
 - **1:17 DewfordTown_Gym**: I did not get a picture of the party screen with a Pokémon's menu open in this session, so I cannot point to a specific problem there. Generally the party screen's HP numbers and the level/HP cards are small, and the Pokémon's type tags (like NORMAL/ICE on a Sentret) are hard to tell apart in the small box; a clearer type tag and a bigger HP bar would help.
 - **4:12 LavaridgeTown_Gym_1F**: Bag, TMs & HMs pocket: the list shows only move names, with no hint of which party Pokémon can learn each TM, and the description box covers the party-style icons behind it. Showing the compatible Pokémon (or at least a "can learn" mark) beside each TM would save a lot of trial-and-error when choosing which teammate gets Water Pulse or Overheat.
 
-### ice-average-0-p20b (4 badges, playing)
+### ice-average-0-p20b (5 badges, done)
 - **0:56 RustboroCity_Gym**: Mart shop list (Poké Mart buy list): it shows only names and prices, and the description appears only after moving the cursor to each item. A short line about each item (or a clearer 'in bag' count next to each price) would help new players choose without trial and error. Otherwise the white-card layout with the price column is clear.
 - **2:41 MauvilleCity_Gym**: The `go` path to WALLY sailed me across Route 109/Dewford/Route 104 and into Wally's house in Petalburg, which is not where the quest says he is (the gym door in Mauville). Not a screen issue exactly, but the quest log line could name the exact spot to go to, and a map name in the heal reply (Slateport) should match where you were.
 - **4:26 LavaridgeTown_Gym_1F**: START menu: the entries (POKéDEX, POKéMON, BAG, POKéNAV, QUESTS, CARD, SAVE, OPTION) fit, but they are small white text on a tall narrow panel with no icons for the quest log versus POKéNAV; a player must guess what QUESTS holds. Clearer: a short one-line description under the highlighted entry, and a label on the Pokémon screen showing which Pokémon are in the PC. Otherwise readable and clean.
 
-## Lost, and asked for help (4)
+## Lost, and asked for help (6)
 
-### dragon-average-0-p20 (4 badges, playing)
+### dark-average-0-p20b (1 badges, playing)
+- **1:16 PetalburgCity_Gym**: After Roxanne's Stone Badge in Rustboro, which route or gym is open next; the quest log says walk by Roxanne's gym before Dewford but Dewford needs Surf and Mauville needs Rock Smash.
+
+### dragon-average-0-p20 (5 badges, done)
 - **0:43 Route104_MrBrineysHouse**: After Roxanne's Stone Badge in Rustboro, how do I reach Dewford Town? Mr. Briney's house on Route 104 is empty and Dewford needs a field move I do not have.
 - **1:03 DewfordTown**: Where does the LETTER from Devon get delivered in Dewford Town? The quest log only says to earn the second badge at Brawly's gym.
+
+### fairy-average-0-p20 (1 badges, playing)
+- **1:24 Route104_MrBrineysHouse**: In Mr. Briney's cottage on Route 104 the expert man keeps wandering away, and the Wingull named Peeko blocks him; I cannot get a talk with Mr. Briney to get the boat to Dewford.
 
 ### ice-average-0-p20 (5 badges, done)
 - **0:06 LittlerootTown_BrendansHouse_1F**: Next says meet Prof. Birch's child on Route 103, but walking around Route 103 did not trigger them; not sure where they appear.
 
-### ice-average-0-p20b (4 badges, playing)
+### ice-average-0-p20b (5 badges, done)
 - **0:58 Route104_MrBrineysHouse**: Next says trouble in Rustboro City, then go to Dewford Town, but Dewford has no road yet (needs Surf). Where is the Rustboro trouble and how do I get to Dewford?
 

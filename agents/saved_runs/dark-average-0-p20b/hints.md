@@ -1,0 +1,1 @@
+- [1:16, 1 badges, PetalburgCity_Gym] After Roxanne's Stone Badge in Rustboro, which route or gym is open next; the quest log says walk by Roxanne's gym before Dewford but Dewford needs Surf and Mauville needs Rock Smash.

@@ -45,3 +45,12 @@
 - [4:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SNORUNT:32 LAPRAS:32 CUBCHOO:31 BERGMITE:30 FURRET:32 GLACEON:31.
 - [4:27, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:20, 4 badges (HEAT), LavaridgeTown] Beat FLANNERY (Lapras Water Pulse carried; Torkoal Lava Plume one-shots ice mons in sun). Got HEAT BADGE, TM99 Overheat. Team: Snorunt32 Lapras32 Cubchoo31(fainted, heal) Bergmite30 Furret32 Glaceon31. Vanillite in PC. Next: check quest log.
+- [4:27, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:28] Badge 4 (Heat) from Flannery. Team: Snorunt32 Lapras32 Cubchoo31 Bergmite30 Furret32 Glaceon31. Next: fifth badge at Petalburg (father Norman battle). Healed at Lavaridge PC.
+- [4:52, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CUBCHOO:32 LAPRAS:33 SNORUNT:33 FURRET:33 GLACEON:32 BERGMITE:32. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34.
+- [4:56, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34. Party: CUBCHOO:32 LAPRAS:33 SNORUNT:34 FURRET:34 GLACEON:33 BERGMITE:32.
+- [5:04, 4 badges, MeteorFalls_1F_1R] (auto) Caught: CRABOMINABLE:26. Party: CUBCHOO:33 LAPRAS:34 SNORUNT:35 FURRET:34 GLACEON:33 BERGMITE:33.
+- [5:10, 4 badges, LavaridgeTown_PokemonCenter_1F] [5:10, 4 badges, Route112] Resumed run from notes. Party: Lapras34 Snorunt35 Furret34 Glaceon34 Cubchoo33 Crabominable27. Plan: heal, then Petalburg Gym (Norman, lost once to Slaking/Linoone team). Crabominable Brick Break useful vs Slaking.
+- [5:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CRABOMINABLE:28 SNORUNT:35 FURRET:35 GLACEON:34 CUBCHOO:33 LAPRAS:35. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34.
+- [5:17, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [5:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CRABOMINABLE:28 GLALIE:36 FURRET:35 GLACEON:35 CUBCHOO:34 LAPRAS:36.
+- [5:19, 5 badges, PetalburgCity_WallysHouse] [5:20, 5 badges, Petalburg] RUN OVER. Beat Norman (Balance Badge) with auto after healing; got Surf, Facade, Vs Seeker. Review filed (8/10). Team: Glalie, Furret, Glaceon, Cubchoo, Lapras, Crabominable (underleveled).

@@ -1,0 +1,18 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: BULBASAUR:3. Party: TOGEPI:5.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] Started with Togepi L5 (fairy, team of one). Rival MAY beat us on Route 103 (auto, 9 turns). Mom healed us at home. Next: find fairy-type catches on Routes 101-103; need Poke Balls (Oldale Mart after Pokedex or rival gift).
+- [0:08, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: ZIGZAGOON:3. Party: TOGEPI:5.
+- [0:12, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SNUBBULL:4. Party: TOGEPI:6.
+- [0:20, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: TOGEPI:7.
+- [0:26, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BILLY: ZIGZAGOON:5 SEEDOT:7. Party: TOGEPI:8.
+- [0:30, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BILLY: ZIGZAGOON:5 SEEDOT:7. Party: TOGEPI:8 MIMIKYU_DISGUISED:5.
+- [0:36, 0 badges, Route102] (auto) Caught: SWABLU:6. Party: TOGEPI:9 MIMIKYU_DISGUISED:6 SWABLU:6.
+- [0:40, 0 badges, PetalburgCity_PokemonCenter_1F] Caught Swablu (Fairy/Flying) on Route 102 at L6. Got Mimikyu (Ghost/Fairy) free from Petalburg aide. Lost twice to trainer BILLY on Route 104 (Zigzagoon L5, Seedot L7) with Togepi alone. Togepi frequently drops to 0 HP in wild fights on 102 - weak. Next: train to ~L12, then Route 104 Billy, Petalburg Woods, Rustboro (Roxanne).
+- [0:40, 0 badges, Route102] (auto) Caught: CLEFFA:8. Party: TOGEPI:10 MIMIKYU_DISGUISED:7 SWABLU:6 CLEFFA:8.
+- [0:41, 0 badges, PetalburgCity_PokemonCenter_1F] [0:41] Team: Togepi L10, Mimikyu L7, Swablu L6, Cleffa L8 (caught on 102). 8 Poke Balls, 8 Potions, Exp Share. Healing at Petalburg/102 then heading to Rustboro via Route 104 and Petalburg Woods.
+- [0:50, 0 badges, Route104] (auto) Caught: MARILL:9. Party: CLEFFA:10 MIMIKYU_DISGUISED:9 SWABLU:8 TOGEPI:11 MARILL:9.
+- [1:03, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CLEFFA:13 MIMIKYU_DISGUISED:11 SWABLU:9 TOGEPI:12 MARILL:11. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [1:05, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:05, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CLEFFA:13 MIMIKYU_DISGUISED:12 SWABLU:9 TOGEPI:13 MARILL:11.
+- [1:05, 1 badges, RustboroCity_Gym] [0:60] STONE BADGE (Roxanne) earned. Team: Cleffa L13, Mimikyu L11, Swablu L9, Togepi L12, Marill L11. Got TM06 Rock Tomb. Caught Marill on Route 104 (wild Marill is Water/Fairy, counts as ours). Snubbull on 104 fainted before catch. Next: Dewford/Mossdeep route; check state for next step (Rustboro -> Dewford via Route 104/Petalburg, or Devon Corp).
+- [1:16, 1 badges, RustboroCity_DevonCorp_3F] [1:16] Got Devon Parts back from Grunt in Rusturf Tunnel, got PokeNav + Letter from Mr Stone (Devon Corp). Team: Clefairy L14, Mimikyu L13, Swablu L10, Togepi L14, Marill L13. Next: Mr Briney's cottage (Route 104 south of Petalburg Woods) -> boat to Dewford -> Brawly gym.

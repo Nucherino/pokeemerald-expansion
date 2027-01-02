@@ -1,0 +1,1 @@
+- [1:24, 1 badges, Route104_MrBrineysHouse] In Mr. Briney's cottage on Route 104 the expert man keeps wandering away, and the Wingull named Peeko blocks him; I cannot get a talk with Mr. Briney to get the boat to Dewford.
