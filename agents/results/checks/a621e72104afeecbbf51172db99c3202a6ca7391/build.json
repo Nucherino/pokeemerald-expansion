@@ -1,0 +1,32 @@
+{
+ "check": "build",
+ "commit": "a621e72104afeecbbf51172db99c3202a6ca7391",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "make",
+  "-j4"
+ ],
+ "kind": "build",
+ "exit_code": 0,
+ "started": "2027-01-01T23:42:52Z",
+ "ended": "2027-01-01T23:42:54Z",
+ "seconds": 1.7,
+ "tree_clean": true,
+ "rom_sha1": "71343b6db1ae8f8db18d9100de84b029ffcb3ca4",
+ "judged_on": [
+  "tools/gbafix/gbafix pokeemerald.gba -p --silent"
+ ],
+ "last_lines": [
+  "make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.",
+  "make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.",
+  "Memory region         Used Size  Region Size  %age Used",
+  "           EWRAM:      234308 B       256 KB     89.38%",
+  "           IWRAM:       27996 B        32 KB     85.44%",
+  "             ROM:    27419980 B        32 MB     81.72%",
+  "cd build/emerald && arm-none-eabi-ld -Map ../../pokeemerald.map --print-memory-usage --gc-sections -T ../../ld_script_modern.ld -o ../../pokeemerald.elf <objs> <libs> | cat",
+  "tools/gbafix/gbafix pokeemerald.elf -t\"POKEMON EMER\" -cBPEE -m01 -r0 --silent",
+  "arm-none-eabi-objcopy -O binary pokeemerald.elf pokeemerald.gba",
+  "tools/gbafix/gbafix pokeemerald.gba -p --silent"
+ ]
+}

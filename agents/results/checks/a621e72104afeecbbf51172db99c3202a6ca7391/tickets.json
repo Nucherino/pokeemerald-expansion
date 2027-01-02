@@ -1,0 +1,30 @@
+{
+ "check": "tickets",
+ "commit": "a621e72104afeecbbf51172db99c3202a6ca7391",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/tickets/ticket.py",
+  "check"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-01T23:29:00Z",
+ "ended": "2027-01-01T23:29:01Z",
+ "seconds": 0.7,
+ "tree_clean": true,
+ "rom_sha1": "71343b6db1ae8f8db18d9100de84b029ffcb3ca4",
+ "judged_on": [
+  "596 tickets, 0 faults"
+ ],
+ "last_lines": [
+  "note: TLS-153 (complete in 63ee8ff4f9): agents/config/test-routing.yaml has a later commit, c0daf27c7a, and 6 more after it",
+  "note: TLS-194 (complete in 63ee8ff4f9): tests/tools_check.py has a later commit, c0daf27c7a, and 4 more after it",
+  "note: TLS-210 (complete in 534aa0ecf6): agents/orchestrator/pre_push.py has a later commit, 8e9b2e3dc1, and 5 more after it",
+  "note: TLS-223 (complete in 534aa0ecf6): agents/orchestrator/tests/test_scheduler.py has a later commit, 2dedda510f, and 1 more after it",
+  "note: TLS-309 (complete in 534aa0ecf6): tests/README.md has a later commit, c0daf27c7a, and 18 more after it",
+  "note: TLS-310 (complete in 0907331dd8): docs/WORKFLOWS.md has a later commit, b3ccc19b6d, and 36 more after it",
+  "596 tickets, 0 faults"
+ ]
+}
