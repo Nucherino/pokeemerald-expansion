@@ -3,7 +3,7 @@ id: MAP-001
 team: maps
 owner_team: art
 title: The Mirage Tower always stands, and can be climbed on foot
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -33,6 +33,7 @@ Drop the coin toss. Put solid floor on the second floor's path. Correct the hike
 A unit test asks 20 times: the tower stands each time, and is gone after the fall. A story-check stop walks from the door to the fossils without the bike. A picture of the floor was looked at.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready.
 
 
 ## Log
@@ -48,3 +49,4 @@ A unit test asks 20 times: the tower stands each time, and is gone after the fal
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: test fails on the old code, tower walk clean for 18 types. Match Call still says comes and goes.
 - 2027-01-02, maps.inspector: An inspector looked at the hiker's three boxes and floor 2 from QA's run: the boxes fit and read as one speech; the floor shows no seam or wrong tile (the ladders are outside the picture; the walk is QA's story check).
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready.

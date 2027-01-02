@@ -3,7 +3,7 @@ id: BUG-028
 team: bugs
 owner_team: engineering
 title: The Order Up test allows 2 points of rounding since Dondozo's retype; make it exact again
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ The test states the exact damage again: either the expected figure worked out wi
 The test passes with the base's tolerance or an exact figure, and fails if Sheer Force's 1.3 is changed to 1.2 or 1.4.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready.
 
 
 ## Log
@@ -52,3 +53,4 @@ The test passes with the base's tolerance or an exact figure, and fails if Sheer
 - 2027-01-02, bugs.reviewer-32: verdict accept for commit e073c9012ccf5c7730de0136dfd0ac0f66395d7a: Review on the machine at fe528686: accept, no fix round. Open, not must-fix: the boosted damage is 127 against an expected 126, so the test passes at the edge of the base test's own 1-point tolerance.
 - 2027-01-02, the orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit f83aa6be918614e57bbba26a770c16c82eb0939a: QA: Order Up 4 of 4 and 1 of 1, base tolerance
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready.

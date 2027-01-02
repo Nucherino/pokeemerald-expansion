@@ -3,7 +3,7 @@ id: TXT-053
 team: text
 owner_team: player-experience
 title: Juan's Badge line still speaks of obedience, and the boss text script would write Norman's old line back
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ Juan: take out the obedience box; the next box opens 'The RAIN BADGE allows the 
 No Gym's script says 'obey' or 'obedience' in its Badge-giving text. A run of app/dev_scripts/monotype_boss_text.py on the finished commit changes no file (git diff is empty after it). Juan's changed box was looked at in the game, whole and inside its frame, with the boxes beside it. make and the Monotype tests pass; the smoke test passes.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready.
 
 
 ## Log
@@ -54,3 +55,4 @@ No Gym's script says 'obey' or 'obedience' in its Badge-giving text. A run of ap
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit 714776401b2818053574364479414a91d94dfc1c: QA: Juan's box gone; boss text script changes nothing
 - 2027-01-02, text.inspector: An inspector read all eight Badge scenes from QA's third look (37 boxes): no Leader speaks of obedience or promises a stat, nothing is cut off or repeated; Winona's new box is there, whole and inside the frame. Its one remark, Tate's 'You should also take this, too.', is the base game's own line.
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready.

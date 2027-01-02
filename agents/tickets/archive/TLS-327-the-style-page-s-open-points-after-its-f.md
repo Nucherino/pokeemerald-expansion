@@ -3,7 +3,7 @@ id: TLS-327
 team: tools
 owner_team: engineering
 title: The style page's open points after its first review: by-eye judgements marked, the hack's own pictures kept out of comparisons, sheets for Pokémon and base screens made by a script
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -44,6 +44,7 @@ Not in this ticket: a script that makes the Pokémon sheets or draws the base sc
 - QA's three points on the brief (footprint, timing, layers) each have an answer in the page.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready.
 
 
 ## Log
@@ -65,3 +66,4 @@ Not in this ticket: a script that makes the Pokémon sheets or draws the base sc
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit 33c4d37263b81c7161f9f1099038cb72e8c4e291: QA: six points answered, screens decision as DESIGN has it, checks clean
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready.
