@@ -14,7 +14,7 @@ found_by: The engineering lead, campaign piece 1, final
 evidence: agents/work/ideas-1/campaign-piece-1.md, CAMP-7; agents/work/ideas-1/campaign-piece-1-final.md, question 1
 depends_on: TLS-313
 paths: app/include/constants/opponents.h, app/src/data/trainers.party, app/src/monotype/data/bosses.h, tests/unit/monotype/bosses.c
-assignee: -
+assignee: coder-75
 reviewer: -
 tests: make check -j4 TESTS="test/monotype/bosses.c"; python3 agents/sim/check_sets.py; make -j4; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -45,3 +45,4 @@ A test in tests/unit/monotype/bosses.c finds all 20 with legal teams and the tab
 - 2027-01-02, the orchestrator: section 'Proposed change' written.
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "The same five with swaps by your type (recommended), Cofagrigus and Sigilyph against Electric included. / Go with recommended options for all those questions"
 - 2027-01-02, orchestrator: proposed to approved. The owner, Jan 2, 2027: Brandon's team by name, and the recommended option to 'May the other nineteen new trainers have the teams in the table?' (yes, as in the table of agents/work/ideas-1/part-1-balance-tables.md, which the owner was sent).
+- 2027-01-02, the orchestrator: assignee set to 'coder-75' (it was '-').
