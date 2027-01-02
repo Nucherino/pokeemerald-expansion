@@ -794,3 +794,15 @@ place, each with a dated line and its new id in the evidence check's table, afte
 review and QA. The orchestrator does not ask again about tool tickets inside these twelve hours, tickets that touch
 the evidence check's table for a tool's own stored files included. Still read as not covering: a check made
 looser beyond the files a ticket names, a failing run made to pass, and balance, story, art or public changes.
+
+### Jan 2, 2027, about 15:38 UTC: more builders side by side
+
+The owner's words, whole: "Also increase the number of builders for the next 12 hours I thought we talked about that
+already? Increase the number of builders to be in parallel"
+
+What the orchestrator had done and what it does now (told to the owner): it had kept to three builders, each in a
+worktree on the session's one machine (the limit for one machine), and had not used the standard of Jan 1: each
+builder on a cloud machine of its own, ten at once at most, in one pool with the check machines. From now on builders
+go to cloud machines by `agents/orchestrator/BUILDER.md`, as many as the pool and the tickets' paths allow; the three
+worktrees on this machine stay for tickets that build on work not yet on the session's branch. The first seven
+started at 15:40 UTC (BAL-036, TXT-044, TLS-207, TLS-329, BUG-024, TLS-241, TLS-252, slots 1, 2, 3, 5, 6, 7, 8).
