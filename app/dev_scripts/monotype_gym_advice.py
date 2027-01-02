@@ -6,9 +6,12 @@ to catch, and for each a TM the Mart sells by then. One rule for every type and 
     gMonotypeSegmentMons per Badge); before the first Gym, where only two to four are wild, the three starters too. Not
     counted: the Egg, guardians, exchanges and in-game trades (nobody catches them), Emerald's own encounters, the rares
     from Badge 5 (where they live depends on the starter). One of a family.
+  - None that takes double damage or more from the Gym's type, as the form it has by then, where the type has another
+    pick (TXT-048). One of those is named only where fewer than two others can be.
   - The TM: an attack, on sale at that Badge count, at least 85% accurate, that every form the Pokémon takes by level up
     to the player's level at that Gym can learn. Not one the player holds by then (the mentor's gifts, the Leaders' TMs,
-    Steven's first), not one the Pokémon learns by itself by then, and one that beats its own attacks against this Leader.
+    Steven's first), not one the Pokémon learns by itself by then or below the Leader's ace level (TXT-048), and one that
+    beats its own attacks against this Leader.
   - "Does well" is reckoned with the game's damage formula at the level players arrive with, against the team the Leader
     really sends against this type: the share of a foe the Pokémon takes with its best attack a turn, the TM among them,
     over the share it loses to the foe's best attack. The TM's own share counts for as much as the best attack's.
@@ -18,6 +21,8 @@ to catch, and for each a TM the Mart sells by then. One rule for every type and 
     mentor says so when a TM isn't super effective.
   - A TM named already counts a fifth less (three answers beat one), and a third Pokémon is named only if its TM is super
     effective and worth its money and it is at least half as good as the first.
+  - Before the first Gym one Pokémon is enough where the second would be one that learns the first one's TM move by itself
+    by then and whose own TM adds nothing (TXT-048: Ground, where Sandshrew learns Metal Claw).
   - The table holds the kind as the wild lists write it (nearly always the base form). In the game the mentor says the form
     the grass shows by then: the wild Pokémon evolve with the team's level, and every such form can learn the TM.
 
@@ -189,14 +194,26 @@ def team(gym: int, kind: str) -> list:
     return [found[i] for i in picked]
 
 
+def effect(attack: str, types: list) -> float:
+    """What an attack of type `attack` does to a Pokémon of these types: 0, 0.25, 0.5, 1, 2 or 4 times."""
+    factor = 1
+    for kind in set(types):
+        factor *= 0 if kind in IMMUNE.get(attack, []) else 2 if kind in STRONG[attack] else 0.5 if kind in WEAK[attack] else 1
+    return factor
+
+
+def learnt_by(line: list, level: int) -> set:
+    """The moves any of these forms learns by level up to `level`."""
+    return {m for form in line for m, at in DEX[form]["levels"] if at <= level and m in MOVES}
+
+
 def share(move: str, by: str, by_level: int, on: str, on_level: int) -> float:
     """The part of `on`'s HP one use of the move takes, on average."""
     m, user, foe = MOVES[move], DEX[by], DEX[on]
     if m["category"] == "STATUS" or m["power"] < 2 or ABSORBS.get(foe["ability"]) == m["type"]:
         return 0.0
     factor = m["hits"] * m["accuracy"] / 100 * (1.5 if m["type"] in user["types"] else 1)
-    for kind in set(foe["types"]):
-        factor *= 0 if kind in IMMUNE.get(m["type"], []) else 2 if kind in STRONG[m["type"]] else 0.5 if kind in WEAK[m["type"]] else 1
+    factor *= effect(m["type"], foe["types"])
     stat = lambda mon, name, level: (2 * mon["stats"][name] + 15) * level // 100 + 5
     attack, defense = ("Attack", "Defense") if m["category"] == "PHYSICAL" else ("SpAttack", "SpDefense")
     damage = ((2 * by_level // 5 + 2) * m["power"] * stat(user, attack, by_level) / stat(foe, defense, on_level) / 50 + 2) * factor * 0.92
@@ -207,7 +224,7 @@ def rate(name: str, kind: str, gym: int, sold: list, foes: list) -> list:
     """[(super effective, score, name, TM, what it adds)] for each TM the Pokémon can learn that the Gym's type doesn't resist."""
     level, line = ARRIVE[gym], forms(name, kind, ARRIVE[gym])
     now = line[-1]
-    learnt = {m for form in line for m, at in DEX[form]["levels"] if at <= level and m in MOVES}
+    learnt = learnt_by(line, level)
     own = {m for m in learnt | {tm for tm in held(kind, gym) if tm in DEX[now]["teach"]} if m not in AWKWARD and MOVES[m]["hits"] == 1}
     best = [max([share(m, now, level, foe["species"], foe["level"]) for m in own] or [0]) for foe in foes]
     lost = sum(max(share(m, foe["species"], foe["level"], now, level) for m in foe["moves"]) for foe in foes) / len(foes)
@@ -223,23 +240,38 @@ def rate(name: str, kind: str, gym: int, sold: list, foes: list) -> list:
 
 
 def advise(kind: str, gym: int, sold: list) -> list:
-    foes, picks = team(gym, kind), []
+    foes = team(gym, kind)
     own = re.findall(r"SPECIES_(\w+)", table("starters", "gMonotypeStarters")[kind]) if gym == 0 else []
     rated = [entry for name in pool(kind, gym) for entry in rate(name, kind, gym, sold, foes)]
     top = max(entry[1] for entry in rated)
-    while len(picks) < PICKS:
-        left = [(entry[1] * (0.8 if entry[3] in [p[3] for p in picks] else 1), entry) for entry in rated
-                if root(real(entry[2])) not in [root(real(p[2])) for p in picks]
-                and not (entry[2] in own and [p for p in picks if p[2] in own])]  # one starter: nobody has two
-        tiers = [lambda e: e[0] and e[4] >= WORTH and e[1] >= top / 2]
-        if len(picks) < 2:
-            tiers += [lambda e: e[0] and e[4] >= HELPS and e[1] >= top / 2, lambda e: e[0] and e[1] >= top / 2 and e[3] in [p[3] for p in picks],
-                      lambda e: e[0] and e[1] >= top / 2, lambda e: e[4] >= WORTH and e[1] >= top / 2,
-                      lambda e: e[4] >= HELPS and e[1] >= top / 2, lambda e: e[0], lambda e: True]
-        best = next((max(good, key=lambda item: item[0]) for tier in tiers if (good := [item for item in left if tier(item[1])])), None)
-        if best is None or len(picks) == 2 and best[1][1] < picks[0][1] / 2:
-            break
-        picks.append(best[1])
+    grown = {name: forms(name, kind, ARRIVE[gym]) for name in pool(kind, gym)}  # its forms by then, the last one it has
+    weak = {name for name, line in grown.items() if effect(GYMS[gym], DEX[line[-1]]["types"]) >= 2}
+    ace = max(foe["level"] for foe in foes)
+
+    def choose(picks: list, left_out: set, most: int) -> list:
+        """`picks` filled up to `most`, best first, without those of `left_out`."""
+        while len(picks) < most:
+            left = [(entry[1] * (0.8 if entry[3] in [p[3] for p in picks] else 1), entry) for entry in rated
+                    if root(real(entry[2])) not in [root(real(p[2])) for p in picks] and entry[2] not in left_out
+                    and entry[3] not in learnt_by(grown[entry[2]], ace - 1)
+                    and not (entry[2] in own and [p for p in picks if p[2] in own])]  # one starter: nobody has two
+            tiers = [lambda e: e[0] and e[4] >= WORTH and e[1] >= top / 2]
+            if len(picks) < 2:
+                tiers += [lambda e: e[0] and e[4] >= HELPS and e[1] >= top / 2, lambda e: e[0] and e[1] >= top / 2 and e[3] in [p[3] for p in picks],
+                          lambda e: e[0] and e[1] >= top / 2, lambda e: e[4] >= WORTH and e[1] >= top / 2,
+                          lambda e: e[4] >= HELPS and e[1] >= top / 2, lambda e: e[0], lambda e: True]
+            best = next((max(good, key=lambda item: item[0]) for tier in tiers if (good := [item for item in left if tier(item[1])])), None)
+            if best is None or len(picks) == 2 and best[1][1] < picks[0][1] / 2:
+                break
+            if gym == 0 and len(picks) == 1 and best[1][4] < HELPS and picks[0][3] in learnt_by(grown[best[1][2]], ARRIVE[gym]):
+                break  # it has the first one's move already, and its TM adds nothing: nothing to buy for it
+            picks.append(best[1])
+        return picks
+
+    picks = choose([], weak, PICKS)
+    if len(picks) < 2:  # the type has no other pick: one that takes double is named too, in the place it had among all
+        before = [p[2] for p in choose([], set(), PICKS)]
+        picks = sorted(choose(picks, set(), 2 if picks else PICKS), key=lambda p: before.index(p[2]) if p[2] in before else PICKS)
     return sorted(picks, key=lambda p: not p[0])
 
 
@@ -273,7 +305,8 @@ def main() -> None:
     out = ["    [TYPE_%s] =\n    {\n%s\n    }," % (kind, "\n".join("        {%s}," % ", ".join(cell(p, kind, gym) for p in rows[kind, gym]) for gym in range(8))) for kind in TYPES]
     with open("src/monotype/data/gym_advice.h", "w") as f:
         f.write("// Generated by dev_scripts/monotype_gym_advice.py: what the mentor advises before each Gym, by the player's type:\n"
-                "// {the Pokémon, a TM on sale by then, where it is caught (0: a starter), whether in the water}. A cell has two or three.\n"
+                "// {the Pokémon, a TM on sale by then, where it is caught (0: a starter), whether in the water}. A cell has two or three,\n"
+                "// or before the first Gym one, where the next one learns its move by itself and has nothing to buy.\n"
                 "static const struct MonotypeGymAdvice sGymAdvice[NUMBER_OF_MON_TYPES][NUM_BADGES][MONOTYPE_ADVICE_PICKS] =\n{\n" + "\n".join(out) + "\n};\n")
     if "--markdown" in sys.argv:
         prices = {tm: value(price) for tm, price in re.findall(r"\[ITEM_TM_(\w+)\] =\s*\{.*?\.price = ([^\n]*),", compiled("src/item.c"), re.S)}
