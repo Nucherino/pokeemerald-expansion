@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (29)
+## Review (30)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,6 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-046](open/BAL-046-electric-variety-porygon-klink-and-elgye.md) | balance | balance | Electric variety: Porygon, Klink and Elgyem as second Electric types | normal | 1 | normal | **yes** 2027-01-01 | coder-20 | balance.reviewer-24 |
 | [BAL-050](open/BAL-050-a-retyped-pokemon-learns-the-tms-and-hms.md) | balance | balance | A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it | normal | 1 | small | **yes** 2027-01-01 | coder-45 | balance.reviewer-31 |
 | [BUG-027](open/BUG-027-two-rematch-teams-send-one-species-twice.md) | bugs | engineering | Two rematch teams send one species twice: Wattson's and Flannery's | normal | 1 | normal | **yes** 2027-01-01 | coder-48 | bugs.reviewer-31 |
+| [BUG-028](open/BUG-028-the-order-up-test-allows-2-points-of-rou.md) | bugs | engineering | The Order Up test allows 2 points of rounding since Dondozo's retype; make it exact again | normal | 1 | small |  | coder-50 | bugs.reviewer-32 |
 | [DOC-068](open/DOC-068-the-documents-catch-up-with-the-tools-bu.md) | docs | documentation | The documents catch up with the tools built on Jan 1: the reviews' open notes | normal | 1 | small |  | docs.keeper-7 | docs.reviewer-9 |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  | coder-26 | tools.reviewer-20 |
 | [TLS-181](open/TLS-181-the-seats-that-only-read-are-given-a-lis.md) | tools | engineering | The seats that only read are given a list of tools, and it is shown that each still does its work | normal | 1 | small | **yes** 2026-12-30 | coder-35 | tools.reviewer-23 |
@@ -36,12 +37,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  | coder-41 | tools.reviewer-24 |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 | tools.reviewer-22 |
 
-## Implementing (3)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-051](open/BAL-051-wild-levels-the-gap-to-the-team-grows-2.md) | balance | balance | Wild levels: the gap to the team grows 2 levels a Badge | normal | 1 | normal | **yes** 2027-01-02 | coder-49 |  |
-| [BUG-028](open/BUG-028-the-order-up-test-allows-2-points-of-rou.md) | bugs | engineering | The Order Up test allows 2 points of rounding since Dondozo's retype; make it exact again | normal | 1 | small |  | coder-50 |  |
 | [TXT-048](open/TXT-048-the-first-advice-after-the-retypes-clay.md) | text | player-experience | The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull | normal | 1 | normal |  | coder-51 |  |
 
 ## Approved (26)
