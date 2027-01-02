@@ -42,3 +42,4 @@ A story-check stop is stopped with three Badges, enters with four and meets the 
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes to all nine"
 - 2027-01-02, orchestrator: proposed to approved. The owner, Jan 1, 2027, 23:45 UTC, answer 8 of part 1's nine: the Underpass uses the wild lists of Norman's stretch for now; its five trainers have the owner's yes of Jan 2 (BAL-055).
 - 2027-01-02, the orchestrator: assignee set to 'coder-90' (it was '-').
+- 2027-01-02, orchestrator: Built in a worktree on the session branch's 5661108e, which holds BAL-055 (847dac0b); BAL-055 is reviewed and not yet complete, so the tool keeps this ticket at approved until then.
