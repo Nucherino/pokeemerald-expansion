@@ -3,7 +3,7 @@ id: BUG-026
 team: bugs
 owner_team: engineering
 title: What follows a Leader today keeps following that Leader when a Gym is added
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/campaign-piece-1.md, part 2 and CAMP-4; agents/wor
 depends_on: BUG-025
 paths: app/include/constants/vars.h, app/include/monotype.h, app/src/monotype/trials.c, app/src/monotype/mentor.c, app/src/monotype/loss.c, app/src/monotype/revenge.c, app/src/monotype/monotype.c, app/src/monotype/data/quests.h, app/src/monotype/data/places.h, tests/unit/monotype/trials.c, tests/unit/monotype/mentor.c, tests/unit/monotype/quests.c, tests/unit/monotype/boss_talk.c, tests/unit/monotype/wild.c
 assignee: senior-coder-8
-reviewer: -
+reviewer: bugs.reviewer-36
 tests: make check -j4 TESTS="test/monotype/trials.c"; make check -j4 TESTS="test/monotype/mentor.c"; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -53,3 +53,7 @@ The trials stay after Wattson, Norman and Tate and Liza, the mentor's visits aft
 - 2027-01-01, the orchestrator: depends_on set to 'BUG-025' (it was '-').
 - 2027-01-02, the orchestrator: assignee set to 'senior-coder-8' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, senior-coder-8: Built in a worktree (87466b42, branch bug-026-build). Badge numbers: trials, mentor visits and their texts, the wild level rule and the pool read a Leader's place from sRoad (places.h). Stretches: each Gym names its stretch; quests.h uses place names; all 64 numbers in the ROM are unchanged. The save: the seven unused variables are renamed with the same numbers; bits, records and VAR_0x8004 mean the Leader. The shared record counts from the rival. Eight new tests, no existing assertion changed; with bare numbers put back all eight fail (two of them, the 256 sets and the road list, only because an earlier failure left the made-up road set); the 256-set test also passes on the old code. make passes; Monotype 200 of 200; smoke 55 of 55; docs check and config check clean. Not a pass: the evidence check says 17 missing (records on dev newer than the base, none of the ticket's files); monotype_gym_advice.py gives a diff of 21 lines, the same on the base commit (the stored gym_advice.h was stale before; restored). Not as written: sSceneBadges keeps its digits (now Leader numbers), because two scripts outside the paths parse them. Still to do when a Gym is added: exchange lines and the den's aura count bare Badges; gMonotypeSegmentMons is sized by NUM_BADGES; story.py reads advice bits by road place; Next Step needs rows for the Gym or reads past its table; a new Leader needs a revenge line. Documents outside the paths: app/README.md line 106 (35, of them 33 should be 28 and 26); docs/ARCHITECTURE.md, Badges, could name sRoad. Not done: the whole make check, the story check.
+- 2027-01-02, the orchestrator: reviewer set to 'bugs.reviewer-36' (it was '-').
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
