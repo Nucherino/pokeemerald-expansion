@@ -10,6 +10,9 @@
 
 static EWRAM_DATA const u16 *sDynamicShopItemListRef = NULL;
 
+// Monotype (BAL-053): what this list build has found of each battle item in the PC or held (IsShopItemSoldOut).
+static EWRAM_DATA struct { u16 item; bool8 away; } sBattleItemsAway[6] = {0};
+
 // Remove the UNUSED if you'll use the functions!
 static bool32 ShopCriteriaByBadgeCount(u32 count);
 static UNUSED bool32 ShopCriteriaByFlag(u32 flagId);
@@ -18,6 +21,7 @@ static UNUSED bool32 ShopCriteriaByVar(u32 varId, u32 varValue);
 void TryBuildDynamicShopItemList(const u16 **ogItemList, u16 *resultingTotal)
 {
     sDynamicShopItemListRef = *ogItemList;
+    memset(sBattleItemsAway, 0, sizeof(sBattleItemsAway)); // Monotype (BAL-053): look again
 
     u16 *list = AllocZeroed((*resultingTotal + 1) * sizeof(u16));
     u32 overallIdx = 0, idx = 0;
@@ -151,11 +155,10 @@ static bool32 IsHeldBy(struct BoxPokemon *mon, enum Item itemId)
         && GetBoxMonData(mon, MON_DATA_HELD_ITEM) == itemId;
 }
 
-// Anywhere: the Bag, the PC's items, or held by a Pokémon in the party, a box, the Day Care or a fusion. (An item's
-// importance field, which sells a TM once, does not see a held one.)
-bool32 IsBattleItemOwned(enum Item itemId)
+// Owned, but not in the Bag: in the PC's items, or held by a Pokémon in the party, a box, the Day Care or a fusion.
+static bool32 IsBattleItemAway(enum Item itemId)
 {
-    if (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1))
+    if (CheckPCHasItem(itemId, 1))
         return TRUE;
     for (u32 i = 0; i < PARTY_SIZE; i++)
     {
@@ -181,6 +184,48 @@ bool32 IsBattleItemOwned(enum Item itemId)
             return TRUE;
     }
     return FALSE;
+}
+
+// Anywhere. (An item's importance field, which sells a TM once, does not see a held one.)
+bool32 IsBattleItemOwned(enum Item itemId)
+{
+    return CheckBagHasItem(itemId, 1) || IsBattleItemAway(itemId);
+}
+
+// The shop asks for each row it draws, and a full PC takes over a frame to look through. Neither the PC nor what a
+// Pokémon holds changes while the list is open (a purchase goes to the Bag), so each item is looked for once a list.
+static bool32 IsBattleItemAwayThisList(enum Item itemId)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sBattleItemsAway) && sBattleItemsAway[i].item != ITEM_NONE; i++)
+    {
+        if (sBattleItemsAway[i].item == itemId)
+            return sBattleItemsAway[i].away;
+    }
+
+    bool32 away = IsBattleItemAway(itemId);
+
+    if (i < ARRAY_COUNT(sBattleItemsAway))
+    {
+        sBattleItemsAway[i].item = itemId;
+        sBattleItemsAway[i].away = away;
+    }
+    return away;
+}
+
+// For shop.c, about the list it has built: a TM or a battle item that the player has is not sold again...
+bool32 IsShopItemSoldOut(enum Item itemId)
+{
+    if (GetBattleItemShopBadges(itemId) != 0)
+        return CheckBagHasItem(itemId, 1) || IsBattleItemAwayThisList(itemId);
+    return GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1));
+}
+
+// ...and is bought one at a time, with no "how many?".
+bool32 IsShopItemSoldSingly(enum Item itemId)
+{
+    return GetItemImportance(itemId) || GetBattleItemShopBadges(itemId) != 0;
 }
 
 static bool32 ShopCriteriaByBadgeCount(u32 count)

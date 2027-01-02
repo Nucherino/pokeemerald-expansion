@@ -157,6 +157,78 @@ TEST("Monotype: a battle item is sold out while the player has it anywhere")
     EXPECT(!IsBattleItemOwned(item));
 }
 
+// What shop.c asks about the list it has built. An empty Bag, PC, Day Care and party, then the list.
+static const u16 *OpenTMShop(u16 *count)
+{
+    const u16 *list = Common_TMShop_AllTMs;
+
+    for (*count = 0; list[*count] != ITEM_NONE; (*count)++)
+        ;
+    TryBuildDynamicShopItemList(&list, count);
+    return list;
+}
+
+static void OwnNothing(void)
+{
+    ClearBag();
+    memset(gSaveBlock1Ptr->pcItems, 0, sizeof(gSaveBlock1Ptr->pcItems));
+    memset(&gSaveBlock1Ptr->daycare, 0, sizeof(gSaveBlock1Ptr->daycare));
+    ResetPokemonStorageSystem();
+    ZeroPlayerPartyMons();
+}
+
+TEST("Monotype: the clerk sells a TM and a battle item one at a time, other goods by number")
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sBattleItems); i++)
+        EXPECT(IsShopItemSoldSingly(sBattleItems[i].item));
+    EXPECT(IsShopItemSoldSingly(ITEM_TM01));
+    EXPECT(!IsShopItemSoldSingly(ITEM_POTION));
+    EXPECT(!IsShopItemSoldSingly(ITEM_FIRE_STONE));
+}
+
+TEST("Monotype: a TM or a battle item that was just bought is not sold again")
+{
+    static const u16 sOnce[] = {ITEM_TM01, ITEM_FOCUS_SASH, ITEM_CHOICE_SPECS};
+    u16 count;
+    const u16 *list;
+
+    OwnNothing();
+    list = OpenTMShop(&count);
+    for (u32 i = 0; i < ARRAY_COUNT(sOnce); i++)
+    {
+        EXPECT(!IsShopItemSoldOut(sOnce[i]));
+        EXPECT(AddBagItem(sOnce[i], 1)); // as a purchase does, with the list still open
+        EXPECT(IsShopItemSoldOut(sOnce[i]));
+    }
+    EXPECT(AddBagItem(ITEM_POTION, 1));
+    EXPECT(!IsShopItemSoldOut(ITEM_POTION));
+    TryFreeDynamicShopItemList(&list);
+    ClearBag();
+}
+
+TEST("Monotype: the clerk's list looks for a battle item in the PC and on the Pokemon once, when it is opened")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    enum Item item = ITEM_FOCUS_SASH, none = ITEM_NONE;
+    u16 count;
+    const u16 *list;
+
+    OwnNothing();
+    CreateMon(mon, SPECIES_WOBBUFFET, 50, 0, OTID_STRUCT_PLAYER_ID);
+    SetMonData(mon, MON_DATA_HELD_ITEM, &item);
+    list = OpenTMShop(&count);
+    EXPECT(IsShopItemSoldOut(item)); // held when the list was opened
+    TryFreeDynamicShopItemList(&list);
+
+    SetMonData(mon, MON_DATA_HELD_ITEM, &none);
+    list = OpenTMShop(&count);
+    EXPECT(!IsShopItemSoldOut(item)); // opened again: looked again
+    SetMonData(mon, MON_DATA_HELD_ITEM, &item); // which no one can do with the list open
+    EXPECT(!IsShopItemSoldOut(item)); // the answer is remembered
+    TryFreeDynamicShopItemList(&list);
+    ZeroPlayerPartyMons();
+}
+
 // Evolution items and partners that the clerk doesn't have to sell, each with the other way to the evolution. A test
 // can't look through maps and scripts, so this list is kept by hand. An item's entry is the item, a partner's the
 // species that has to be in the party.

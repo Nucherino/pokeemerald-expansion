@@ -846,15 +846,6 @@ static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, s
     CopyWindowToVram(WIN_PAGE, COPYWIN_GFX);
 }
 
-// Monotype (BAL-053): a battle item is sold once like a TM, but it can also be held: it is sold out while the player
-// has it anywhere (shop_criteria.c).
-static bool32 IsSoldOut(enum Item itemId)
-{
-    if (GetBattleItemShopBadges(itemId) != 0)
-        return IsBattleItemOwned(itemId);
-    return GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1));
-}
-
 static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
 {
     u8 x;
@@ -878,7 +869,7 @@ static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
                 6);
         }
 
-        if (IsSoldOut(itemId))
+        if (IsShopItemSoldOut(itemId)) // Monotype (BAL-053): a held battle item counts too (shop_criteria.c)
             StringCopy(gStringVar4, COMPOUND_STRING("OWNED"));
         else
             StringExpandPlaceholders(gStringVar4, gText_PokedollarVar1);
@@ -1002,7 +993,7 @@ static void Task_BuyMenu(u8 taskId)
             else
                 sShopData->totalCost = gDecorations[itemId].price;
 
-            if (IsSoldOut(itemId))
+            if (IsShopItemSoldOut(itemId))
                 BuyMenuDisplayMessage(taskId, gText_ThatItemIsSoldOut, BuyMenuReturnToItemList);
             else if (!IsEnoughMoney(&gSaveBlock1Ptr->money, sShopData->totalCost))
             {
@@ -1015,7 +1006,7 @@ static void Task_BuyMenu(u8 taskId)
                     CopyItemName(itemId, gStringVar1);
                     if (GetItemPocket(itemId) == POCKET_TM_HM) // Monotype: by its move, as in the list
                         StringCopy(gStringVar1, GetMoveName(ItemIdToBattleMoveId(itemId)));
-                    if (GetItemImportance(itemId) || GetBattleItemShopBadges(itemId) != 0) // Monotype: no "how many?"
+                    if (IsShopItemSoldSingly(itemId)) // Monotype (BAL-053): battle items too, with no "how many?"
                     {
                         ConvertIntToDecimalStringN(gStringVar2, sShopData->totalCost, STR_CONV_MODE_LEFT_ALIGN, 6);
                         StringExpandPlaceholders(gStringVar4, gText_YouWantedVar1ThatllBeVar2);

@@ -206,8 +206,8 @@ the game still waits for the owner's yes.
 - **Late goods: battle items** (owner, Jan 2, 2027): the Marts' TM clerk sells the Focus Sash from 7 Badges, the Assault
   Vest from 9, the Life Orb from 11, the Choice Scarf from 13, and the Choice Band and Choice Specs from 14, at the items'
   own prices (50,000 for the first three, 100,000 for the Choice items). One of each: an item is sold out ("OWNED") while
-  the player has it in the Bag, in the PC, or held by a Pokémon in the party, a box or the Day Care
-  (`app/src/shop_criteria.c`). The mentor's advice before a Gym names the item that is new at that Badge count. With eight
+  the player has it in the Bag, in the PC, or held by a Pokémon in the party, a box, the Day Care
+  or the fusion storage (`app/src/shop_criteria.c`). The mentor's advice before a Gym names the item that is new at that Badge count. With eight
   Gyms today only the Focus Sash is ever sold.
 - **Start menu:** an icon by each line; QUESTS and CARD (the Trainer Card) are lines of it, and each time it opens the
   cursor is on POKéMON. One tile wider than Emerald's, with its own palette (`app/src/monotype/start_menu.c`).
