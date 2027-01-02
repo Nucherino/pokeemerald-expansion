@@ -3,7 +3,7 @@ id: BAL-052
 team: balance
 owner_team: balance
 title: The mentor gives a Mega Stone after the eighth and the fourteenth Badge
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/late-game-gifts-table.md
 depends_on: BUG-025
 paths: app/src/monotype/power_ups.c, app/src/monotype/data/power_ups.h, app/src/monotype/mentor.c, app/include/monotype.h, app/include/constants/vars.h, app/data/specials.inc, app/data/scripts/monotype_mentor.inc, app/data/scripts/monotype_trials.inc, tests/unit/monotype/power_ups.c, tests/play/story_check.py, agents/mcp/play/story.py, docs/DESIGN.md, docs/STORY.md
 assignee: coder-74
-reviewer: -
+reviewer: balance.reviewer-42
 tests: make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -55,3 +55,7 @@ tests/unit/monotype/power_ups.c fails without the change. For all 18 types and t
 - 2027-01-02, the orchestrator: assignee set to 'coder-74' (it was '-').
 - 2027-01-02, the orchestrator: assignee set to 'coder-74' (it was 'coder-74').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, coder-74: Built in a worktree (d0fe4339 on bal-052-build, over TLS-313). The table of 18 types by three stones; the mentor's gift after the eighth Badge with its once-only bit, a second talk giving nothing and a full Bag leaving it owed; the counts 7, 8, 10 to 13 and 14 by function (the game has eight Gyms); every line fits; the quest log and the hints. tests/unit/monotype/power_ups.c 6 of 6; Monotype 209 of 209; broken on purpose five of six tests failed (table, count, once, text, quest log), and with the give step alone broken the full-Bag test failed (EXPECT_EQ(1, 0)); the story check's scene m for 18 types clean in 11 min 41 s, and without the script calls it says '0 CAMERUPTITE in the Bag (wanted 1)'; smoke 55 of 55; docs check clean; tools_check 275. Choices where the ticket was open: VAR_ROUTE134_STATE became the variable; MEGA EVOLUTION in capitals; a full Bag says the game's own 'BAG is full'; the quest log with a gift owed and no visit puts 'A gift waits: see X in the TOTEM DEN' before the usual text (the entry's state unchanged). Pictures in the scratch folder bal052 (stone-1-take-this, stone-2-one-a-battle, stone-3-no-ring, stone-4-obtained, stone-bag-full, quest-log-mentor-owed-1). Not done: the whole make check, the whole story check, an old save loaded, the Den's stone (a later ticket).
+- 2027-01-02, the orchestrator: reviewer set to 'balance.reviewer-42' (it was '-').
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
