@@ -295,11 +295,9 @@ void ClearMirageTowerPulseBlendEffect(void)
     FREE_AND_SET_NULL(sMirageTowerPulseBlend);
 }
 
+// Monotype: the tower always stands until it falls (the base game tosses a coin at each entry to Route 111).
 void SetMirageTowerVisibility(void)
 {
-    u16 rand;
-    bool8 visible;
-
     if (VarGet(VAR_MIRAGE_TOWER_STATE))
     {
         // Mirage Tower event has already been completed, hide it
@@ -307,19 +305,8 @@ void SetMirageTowerVisibility(void)
         return;
     }
 
-    rand = Random();
-    visible = rand & 1;
-    if (FlagGet(FLAG_FORCE_MIRAGE_TOWER_VISIBLE) == TRUE)
-        visible = TRUE;
-
-    if (visible)
-    {
-        FlagSet(FLAG_MIRAGE_TOWER_VISIBLE);
-        TryStartMirageTowerPulseBlendEffect();
-        return;
-    }
-
-    FlagClear(FLAG_MIRAGE_TOWER_VISIBLE);
+    FlagSet(FLAG_MIRAGE_TOWER_VISIBLE);
+    TryStartMirageTowerPulseBlendEffect();
 }
 
 void StartPlayerDescendMirageTower(void)
