@@ -30,3 +30,24 @@
 - [2:33, 2 badges, VerdanturfTown_PokemonCenter_1F] [2:30, 2 badges] Lost twice to Wally (Illumise/Cutiefly/Masquerain ~21-23) in Mauville. Trained on Route 117 (now Whirlipede 25, Butterfree 23, Dustox 20, Surskit 21, Beautifly 19, Nincada 19). Healed. Next: Wally at Mauville gym door, then Wattson's gym (Electric).
 - [2:41, 2 badges, VerdanturfTown_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: ILLUMISE:21 CUTIEFLY:21 MASQUERAIN:23. Party: WHIRLIPEDE:25 BEAUTIFLY:19 DUSTOX:21 MASQUERAIN:22 NINCADA:19 BUTTERFREE:23.
 - [2:43, 2 badges, Route117] (auto) Caught: SPIDOPS:21. Party: WHIRLIPEDE:25 BEAUTIFLY:20 DUSTOX:21 MASQUERAIN:22 NINCADA:19 BUTTERFREE:24.
+- [2:48, 2 badges, MauvilleCity_PokemonCenter_1F] Beat Wally (Mauville door) with Whirlipede 25 lead via auto. Healed at Mauville/Verdanturf PC. Next: Wattson at Mauville Gym (Electric; Rock Tomb/Flying good vs him? Watch Electric vs Flying/Masquerain).
+- [2:55, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MASQUERAIN:23 BEAUTIFLY:21 DUSTOX:23 BUTTERFREE:25 SPIDOPS:21 WHIRLIPEDE:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:59, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:59, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MASQUERAIN:23 BEAUTIFLY:22 DUSTOX:24 BUTTERFREE:26 SPIDOPS:21 WHIRLIPEDE:27.
+- [3:00, 3 badges, MauvilleCity_PokemonCenter_1F] Won Mauville gym: Badge 3 (Dynamo) + TM41 Volt Switch. Next: Petalburg Woods Vespiquen guardian (Route 104) -> Bugsy hint; Totem Den (Route 118, needs 3 badges, now eligible). Team mostly 20-27 levels.
+- [3:25, 3 badges, MeteorFalls_1F_1R] (auto) Caught: RELLOR:23. Party: BUTTERFREE:29 BEAUTIFLY:26 DUSTOX:26 SPIDOPS:24 WHIRLIPEDE:29 MASQUERAIN:27.
+- [3:47, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:45, 3 badges, LavaridgeTown] Came through Mt Chimney/Jagged Pass (Eric, Grunt, Autumn, Diana, Ethan beaten). Healed. Next: Flannery gym at Lavaridge (Fire). Bug is weak to Fire/Flying/Rock: Rock Tomb/Air Cutter/Air Slash good.
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MASQUERAIN:29 BEAUTIFLY:28 DUSTOX:29 SPIDOPS:26 SCOLIPEDE:31 BUTTERFREE:31. Theirs: MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35.
+- [3:54, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35. Party: MASQUERAIN:29 BEAUTIFLY:28 DUSTOX:29 SPIDOPS:26 SCOLIPEDE:31 BUTTERFREE:31.
+- [3:55, 3 badges, Route112] (auto) Caught: ARAQUANID:25. Party: MASQUERAIN:29 BEAUTIFLY:28 DUSTOX:29 SPIDOPS:26 SCOLIPEDE:31 BUTTERFREE:31.
+- [4:05, 3 badges, Route112] (auto) Caught: SWADLOON:27. Party: BUTTERFREE:33 BEAUTIFLY:30 DUSTOX:30 MASQUERAIN:31 SCOLIPEDE:33 ARAQUANID:26.
+- [4:13, 3 badges, LavaridgeTown_PokemonCenter_1F] [~4:10, 3 badges, LavaridgeTown] Lost to Flannery (Magby/Vulpix/Numel/Slugma/Torkoal L30-35). Training on Route 112 to ~35+. Caught Araquanid (in party), Swadloon (PC), Krickettune lost. Balls ~10 left: buy more at Mart. Butterfree has Bug Buzz. Party full; PC has Cutiefly, Rellor, Nincada, Spidops, Swadloon, Araquanid swapped.
+- [4:14, 3 badges, Route112] (auto) Caught: LEDIAN:28. Party: BEAUTIFLY:31 BUTTERFREE:34 DUSTOX:31 MASQUERAIN:32 SCOLIPEDE:34 ARAQUANID:27.
+- [4:23, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: BUTTERFREE:36 BEAUTIFLY:32 DUSTOX:33 MASQUERAIN:33 SCOLIPEDE:35 ARAQUANID:29. Theirs: MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35.
+- [4:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BUTTERFREE:36 BEAUTIFLY:33 DUSTOX:33 MASQUERAIN:33 SCOLIPEDE:35 ARAQUANID:30.
+- [4:26, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won vs Flannery at Lavaridge, lvl ~33-36 team. Got TM99 Overheat. Next: Roxanne (Rustboro) / Petalburg Woods; Butterfree fainted in the fight, healed after. Route 112 wild fights fine.
+- [4:43, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BUTTERFREE:36 BEAUTIFLY:34 DUSTOX:34 SCOLIPEDE:36 ARAQUANID:31 MASQUERAIN:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34.
+- [4:47, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:47, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BUTTERFREE:36 BEAUTIFLY:35 DUSTOX:34 SCOLIPEDE:37 ARAQUANID:32 MASQUERAIN:35.
+- [4:48, 5 badges, PetalburgCity_WallysHouse] RUN OVER at 5 badges (Stone, Knuckle, Dynamo, Heat, Balance). Won Flannery (Heat, TM99 Overheat) and Norman (Balance, TM34 Facade, HM03 Surf, Vs Seeker). Team: Butterfree 36, Beautifly 35, Dustox 34, Scolipede 37, Araquanid 32, Masquerain 35. Run ended after the Norman fight; next would be Wally's house/Route 104 and Roxanne/Brawly path.

@@ -1,0 +1,1 @@
+- [4:29, 4 badges, PetalburgCity_Gym] In Petalburg City, where does the story go after Flannery's badge: the quest says my father battles me, but I can't find Norman or a way to him from here.

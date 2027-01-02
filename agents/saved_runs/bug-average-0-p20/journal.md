@@ -26,3 +26,24 @@
 - [2:15, 2 badges, Route117] (auto) Caught: ILLUMISE:20. Party: WHIRLIPEDE:24 SURSKIT:21 CUTIEFLY:19 NINCADA:16 SNOM:19 BUTTERFREE:22.
 - [2:22, 2 badges, VerdanturfTown_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: ILLUMISE:21 CUTIEFLY:21 MASQUERAIN:23. Party: WHIRLIPEDE:25 SURSKIT:21 CUTIEFLY:20 NINCADA:17 SNOM:19 BUTTERFREE:23.
 - [2:30, 2 badges, Route117] (auto) Caught: SPIDOPS:22. Party: WHIRLIPEDE:26 MASQUERAIN:23 CUTIEFLY:22 NINCADA:18 SNOM:21 BUTTERFREE:24.
+- [2:46, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUTTERFREE:25 MASQUERAIN:24 CUTIEFLY:23 NINJASK:20 SNOM:23 WHIRLIPEDE:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:49, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:49, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUTTERFREE:26 MASQUERAIN:25 CUTIEFLY:24 NINJASK:21 SNOM:23 WHIRLIPEDE:29.
+- [2:50, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won at 2:49. Team: Whirlipede L29, Masquerain L25, Butterfree L26, Cutiefly L24, Ninjask L21, Snom L23. Next: go round Team Magma's block to Lavaridge via Route 111/112/Fiery Path/113 to Fallarbor. Heal before each gym.
+- [3:19, 3 badges, MeteorFalls_1F_1R] (auto) Caught: PARASECT:25. Party: SCOLIPEDE:31 MASQUERAIN:28 RIBOMBEE:27 SNOM:27 BUTTERFREE:29 NINJASK:24.
+- [3:24, 3 badges, Route113] (auto) Caught: WORMADAM_PLANT:26. Party: SCOLIPEDE:32 MASQUERAIN:29 RIBOMBEE:28 SNOM:28 BUTTERFREE:30 NINJASK:24.
+- [3:39, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:40, 3 badges, LavaridgeTown PC] Healed. Team: Scolipede L33, Masquerain L30, Ribombee L29, Snom L29, Butterfree L30, Ninjask L25. Next: Flannery gym (Lavaridge), Fire type, bug moves like Rock Tomb/Air Slash help.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SCOLIPEDE:33 MASQUERAIN:31 RIBOMBEE:29 NINJASK:25 BUTTERFREE:30 SNOM:30. Theirs: MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35.
+- [3:46, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35. Party: SCOLIPEDE:33 MASQUERAIN:31 RIBOMBEE:29 NINJASK:26 BUTTERFREE:31 SNOM:30.
+- [3:48, 3 badges, Route112] (auto) Caught: ARAQUANID:27. Party: SCOLIPEDE:34 MASQUERAIN:31 RIBOMBEE:29 NINJASK:26 BUTTERFREE:31 SNOM:30.
+- [3:49, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:50, 3 badges, LavaridgeTown PC] Lost 1st Flannery try: Magby/Numel/Torkoal(L35, Overheat, Lava Plume 2x on all bug types) swept us. Caught ARAQUANID L27 (Water/Bug, good vs fire) — in party slot 6; Snom in PC. Plan: grind team to ~L35 on Route 112, lead Masquerain (Bubble Beam), then retry Flannery.
+- [3:58, 3 badges, Route112] (auto) Caught: SWADLOON:28. Party: SCOLIPEDE:35 MASQUERAIN:33 RIBOMBEE:30 NINJASK:27 BUTTERFREE:32 ARAQUANID:28.
+- [4:10, 3 badges, LavaridgeTown_PokemonCenter_1F] [~4:10, 3 badges, Lavaridge PC] Taught Scolipede Rock Tomb (TM06, replaced Bug Bite). Caught Swadloon L28 (in PC box1). Team ~L32-36 after grinding Route 112. Next: Flannery rematch (Magby/Vulpix/Numel/Slugma/Torkoal L35). Use Water moves (Masquerain, Araquanid) and Rock Tomb vs fire.
+- [4:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: MASQUERAIN:35 SCOLIPEDE:36 RIBOMBEE:32 NINJASK:29 BUTTERFREE:33 ARAQUANID:30. Theirs: MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35.
+- [4:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MASQUERAIN:35 SCOLIPEDE:36 RIBOMBEE:33 NINJASK:29 BUTTERFREE:34 ARAQUANID:31.
+- [4:15, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:16, 4 badges, Lavaridge] Heat Badge (Flannery) won on 2nd try with Masquerain auto. Got TM99 Overheat, Go-Goggles. Next: Petalburg (Norman, story: father battle). Team L31-36.
+- [4:32, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ARAQUANID:33 SCOLIPEDE:37 RIBOMBEE:34 NINJASK:30 BUTTERFREE:35 MASQUERAIN:36. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34.
+- [4:36, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:36, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ARAQUANID:33 SCOLIPEDE:38 RIBOMBEE:35 NINJASK:32 BUTTERFREE:35 MASQUERAIN:37.
+- [4:37, 5 badges, PetalburgCity_WallysHouse] RUN OVER at 4:30 play time: 5 badges (Balance from Norman, Petalburg). Party at end: Araquanid L33, Scolipede L37, Ribombee L34, Ninjask L30, Butterfree L35, Masquerain L36. Got HM03 Surf, TM34 Facade, Vs. Seeker. Main issue: Flannery needed a second try and grinding to L35.

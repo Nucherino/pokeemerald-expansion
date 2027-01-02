@@ -10,8 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 6 | 4 | 1.5 | 3.2 | 15.7 |
 | BRAWLY | 6 | 5 | 1.2 | 2.7 | 3.8 |
 | WATTSON | 6 | 4 | 1.7 | 3.0 | 20.7 |
-| FLANNERY | 4 | 2 | 1.5 | 1.5 | 14.5 |
-| NORMAN | 4 | 4 | 1.0 | 1.8 | 1.2 |
+| FLANNERY | 6 | 2 | 1.7 | 1.3 | 22.2 |
+| NORMAN | 6 | 6 | 1.0 | 2.0 | 1.5 |
 
 ## bug-average-0-p20
 
@@ -24,6 +24,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 17 wild, 38 trainers, 86 min)
   - BUTTERFREE:25 MASQUERAIN:24 CUTIEFLY:23 NINJASK:20 SNOM:23 WHIRLIPEDE:28
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 5 wild, 42 trainers, 53 min)
+  - SCOLIPEDE:33 MASQUERAIN:31 RIBOMBEE:29 NINJASK:25 BUTTERFREE:30 SNOM:30
+  - against MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35
+- **FLANNERY, try 2: won** (+1 above; before: 25 wild, 0 trainers, 25 min)
+  - MASQUERAIN:35 SCOLIPEDE:36 RIBOMBEE:32 NINJASK:29 BUTTERFREE:33 ARAQUANID:30
+  - against MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35
+- **NORMAN, try 1: won** (+3 above; before: 2 wild, 11 trainers, 18 min)
+  - ARAQUANID:33 SCOLIPEDE:37 RIBOMBEE:34 NINJASK:30 BUTTERFREE:35 MASQUERAIN:36
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
 
 ## bug-average-0-p20b
 
@@ -42,6 +51,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 10 wild, 40 trainers, 78 min)
   - MASQUERAIN:23 BEAUTIFLY:21 DUSTOX:23 BUTTERFREE:25 SPIDOPS:21 WHIRLIPEDE:27
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-4 above; before: 7 wild, 40 trainers, 52 min)
+  - MASQUERAIN:29 BEAUTIFLY:28 DUSTOX:29 SPIDOPS:26 SCOLIPEDE:31 BUTTERFREE:31
+  - against MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35
+- **FLANNERY, try 2: won** (+1 above; before: 38 wild, 0 trainers, 29 min)
+  - BUTTERFREE:36 BEAUTIFLY:32 DUSTOX:33 MASQUERAIN:33 SCOLIPEDE:35 ARAQUANID:29
+  - against MAGBY:30 VULPIX:30 NUMEL:33 SLUGMA:33 TORKOAL:35
+- **NORMAN, try 1: won** (+2 above; before: 2 wild, 11 trainers, 17 min)
+  - BUTTERFREE:36 BEAUTIFLY:34 DUSTOX:34 SCOLIPEDE:36 ARAQUANID:31 MASQUERAIN:34
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
 
 ## fighting-average-0-p20
 
