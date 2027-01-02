@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "374e1c5d33bc54b96c30161c7c753d9bf086901d",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Checked origin/dev..HEAD: only queue.json and five check records; the five new jobs are ticket-build with the owner's standing builder yes and matching digests, three old entries only went running to done, the withdrawn one has no start, at most four slots held; all five records for 374e1c5d passed on a clean tree.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T02:52:18Z"
+}
