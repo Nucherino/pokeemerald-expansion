@@ -482,3 +482,25 @@ TEST("Monotype: every legendary spot holds a Pokémon of the player's type, and 
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     EXPECT(CheckMonotypeLeagueGate()); // no type chosen: Emerald's own League door
 }
+
+// MAP-001: the base game tosses a coin for the Mirage Tower at each entry to Route 111. It stands each time until the
+// fall (VAR_MIRAGE_TOWER_STATE, set when a fossil is taken), and never after it.
+TEST("Monotype: the Mirage Tower stands every time until it falls")
+{
+    void SetMirageTowerVisibility(void); // a special of Route 111's scripts: no header declares it
+
+    VarSet(VAR_MIRAGE_TOWER_STATE, 0);
+    for (u32 entry = 0; entry < 20; entry++)
+    {
+        FlagClear(FLAG_MIRAGE_TOWER_VISIBLE);
+        SetMirageTowerVisibility();
+        EXPECT(FlagGet(FLAG_MIRAGE_TOWER_VISIBLE));
+    }
+    for (u32 state = 1; state <= 3; state++)
+    {
+        VarSet(VAR_MIRAGE_TOWER_STATE, state);
+        FlagSet(FLAG_MIRAGE_TOWER_VISIBLE);
+        SetMirageTowerVisibility();
+        EXPECT(!FlagGet(FLAG_MIRAGE_TOWER_VISIBLE));
+    }
+}

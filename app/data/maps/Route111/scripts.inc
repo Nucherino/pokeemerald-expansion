@@ -667,8 +667,8 @@ Route111_Text_TrainerTipsSpAtkSpDef:
 Route111_Text_ShouldBeMirageTowerAroundHere:
 	.string "There should be a tower made of sand\n"
 	.string "around here somewhere.\p"
-	.string "But for some reason, it can be seen\n"
-	.string "sometimes, and sometimes not.\p"
+	.string "It shimmers in the heat, like\n"
+	.string "something that isn't really there.\p"
 	.string "That's why I call it the MIRAGE TOWER.$"
 
 Route111_Text_MirageTowerClearlyVisible:

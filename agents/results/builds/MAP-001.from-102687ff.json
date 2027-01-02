@@ -1,0 +1,98 @@
+{
+ "ticket": "MAP-001",
+ "slot": 2,
+ "from": "102687fff0e8d4785c58f05215f8ffad2173af9a",
+ "commit": "085af8c7c87713545a92c59c6c26d97f5ee2350e",
+ "summary": "The Mirage Tower stands at every entry to Route 111 until it falls (the coin toss is gone; when it falls is unchanged).\n2F: four cracked tiles, (3,7) (2,8) (2,9) (2,10), are now the map's plain floor: a solid way round the rocks. The other 7 cracked tiles stay and still drop a walker to 1F; remove them too if none should be left.\n3F needs Rock Smash, as the ticket says; 4F does too (its rock at the stairs was there already). STORY.md says so.\nHiker, old: \"There should be a tower made of sand around here somewhere. / But for some reason, it can be seen sometimes, and sometimes not. / That's why I call it the MIRAGE TOWER.\"\nHiker, new: \"There should be a tower made of sand around here somewhere. / It shimmers in the heat, like something that isn't really there. / That's why I call it the MIRAGE TOWER.\"\nOnly the middle sentence changed (wording is mine). The line is now practically never reached: only a save made on Route 111 while the tower was hidden. Looked at in the game, it fits its boxes.\nFor the orchestrator, outside the paths: the Match Call lines of May and Brendan in app/dev_scripts/monotype_boss_text.py (lines 719, 734) still say the tower \"comes and goes in the desert, they say\". FLAG_FORCE_MIRAGE_TOWER_VISIBLE is still set and cleared by map scripts and no longer read.\nPicture: made with map_sketch.py (a plan with tilesets General MirageTower, size 21 17, M = copy MirageTower_2F 0 0 21 17) and looked at: the new way reads clearly beside the cracks. It is NOT committed: publish refuses every file a work commit adds under agents/results/builds/ (KEPT in build_parts.py).",
+ "checks": [
+  {
+   "command": "python3 agents/orchestrator/map_check.py MirageTower_2F MirageTower_3F",
+   "exit_code": 0,
+   "result": "2 maps looked at: 0 faults, 0 known oddities of the base game, 0 places not judged (3F doors need Rock Smash)"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype:\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 163 of 163"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_level_curve.py agents/orchestrator/tests/test_map_check.py agents/orchestrator/tests/test_map_sketch.py agents/orchestrator/tests/test_map_table.py",
+   "exit_code": 0,
+   "result": "Ran 64 tests, OK"
+  },
+  {
+   "command": "uv run tests/play/smoke.py",
+   "exit_code": 0,
+   "result": "55/55 passed"
+  },
+  {
+   "command": "uv run tests/play/story_check.py --scenes x -j 2 FIRE NORMAL",
+   "exit_code": 0,
+   "result": "2/2 types clean"
+  },
+  {
+   "command": "uv run tests/play/smoke.py (earlier, on 4f60165d36, twice)",
+   "exit_code": 1,
+   "result": "54/55 both times: a starter's first battle ended with outcome 6 (FLABEBE, then SANDILE); the third run passed 55/55"
+  },
+  {
+   "command": "uv run tests/play/smoke.py (on a build of the start commit's game files, three runs)",
+   "exit_code": 1,
+   "result": "one run 54/55 with the same outcome 6 (TOGEPI), two 55/55: a flake that is there without this change"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: the Mirage Tower\" (without the change, on purpose)",
+   "exit_code": 2,
+   "result": "EXPECT failed in the new test: the tower was not there at some entry"
+  },
+  {
+   "command": "uv run tests/play/story_check.py --scenes x -j 1 FIRE (without the change, on purpose)",
+   "exit_code": 1,
+   "result": "no tower at the door (old build); with only the old 2F floor: no path from (15, 2) to (18, 12)"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "085af8c7c87713545a92c59c6c26d97f5ee2350e",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "docs/STORY.md said nothing about the tower's change",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "The hiker's new line is practically never seen: every entry to Route 111 now shows the tower until it falls",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "FLAG_FORCE_MIRAGE_TOWER_VISIBLE is still written by map scripts and no longer read",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's Log has no builder line (a builder changes no ticket)",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The showcase's data is to be updated once this reaches dev",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The STORY.md entry stands under item 15 (Mt. Chimney) though it happens just after Badge 4; it reads correctly",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Not the whole suite: make check ran the Monotype tests here (the reviewer ran all of it on 4f60165d36), the story check only scene x for FIRE and NORMAL (the reviewer: scenes x and s for all 18 types on 4f60165d36). Not checked: the full story check, taking a fossil and the collapse after it (unchanged code), continuing an old save made in the tower or on Route 111. The picture of the floor is not committed (the publish script refuses it). The Match Call lines were not changed (outside the paths).",
+ "minutes": 55
+}
