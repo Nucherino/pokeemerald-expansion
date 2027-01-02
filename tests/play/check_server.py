@@ -13,11 +13,15 @@ tools/list, tools/call), through the official SDK's ClientSession.
 """
 
 import asyncio
+import contextlib
 import json
 import os
+import shlex
 import signal
 import socket
+import subprocess
 import sys
+import tempfile
 import threading
 import time
 from pathlib import Path
@@ -49,6 +53,14 @@ def text(content) -> str:
     return content[0].text
 
 
+def kill_emulators(*names: str) -> None:
+    """Kill whatever still plays on these run folders: a case that failed leaves no emulator behind."""
+    for name in names:
+        for pid in gba.emulators_on(gba.RUNS / name / "game.gba"):
+            with contextlib.suppress(ProcessLookupError):
+                os.kill(pid, signal.SIGKILL)
+
+
 async def two_starts_on_one_port() -> None:
     """Two starts given one port number both come up, on ports of their own (TLS-328)."""
     free_port = gba.free_port
@@ -73,6 +85,7 @@ async def two_starts_on_one_port() -> None:
         hand_out(taken)
         emulator = await asyncio.to_thread(gba.launch, "check-c", None)
         assert emulator.connection.getpeername()[1] != taken and not callers, f"connected to another's port {taken}"
+        assert f"port {taken} was in use" in (emulator.folder / "ports.log").read_text(), "the clash left no trace"
         emulator.close()
         other.shutdown(socket.SHUT_RDWR)
     print("a port another process listens on: a new one is taken: ok")
@@ -82,9 +95,7 @@ async def two_starts_on_one_port() -> None:
     hand_out(taken, taken)
     starts = [asyncio.create_task(asyncio.to_thread(gba.launch, name, None)) for name in ("check-c", "check-d")]
     if (await asyncio.wait(starts, timeout=60))[1]:  # one talks to the other's emulator: end both, so it stops waiting
-        for name in ("check-c", "check-d"):
-            for pid in gba.emulators_on(gba.RUNS / name / "game.gba"):
-                os.kill(pid, signal.SIGKILL)
+        kill_emulators("check-c", "check-d")
     pair = await asyncio.gather(*starts)
     gba.free_port = free_port
     ports = [emulator.connection.getpeername()[1] for emulator in pair]
@@ -93,6 +104,63 @@ async def two_starts_on_one_port() -> None:
         emulator.command("ping")
         emulator.close()
     print("two starts handed the same port come up on different ports: ok")
+
+
+async def a_start_through_a_wrapper() -> None:
+    """A wrapper script that does not exec: the emulator that listens is below the process that was started."""
+    real = gba.MGBA
+    with tempfile.TemporaryDirectory() as folder:
+        wrapper = Path(folder) / "mgba-wrapper"  # a shell below this one, and the emulator below that
+        wrapper.write_text("#!/bin/sh\n"
+                           f"""sh -c '"$0" "$@" & wait $!' {shlex.quote(str(real))} "$@" &\n"""
+                           "wait $!\n")
+        wrapper.chmod(0o755)
+        gba.MGBA = wrapper
+        try:
+            emulator = await asyncio.to_thread(gba.launch, "check-c", None)
+            running = gba.emulators_on(emulator.folder / "game.gba")
+            assert len(running) == 3 and emulator.process.pid in running, f"not a wrapper, its shell and mGBA: {running}"
+            emulator.command("ping")
+            emulator.close()
+        finally:
+            gba.MGBA = real
+            kill_emulators("check-c")
+    print("a start through a wrapper that does not exec comes up: ok")
+
+
+async def proc_cannot_tell() -> None:
+    """/proc only ever adds safety: where it cannot say who listens, a start connects all the same."""
+    net_tcp, readlink = gba.NET_TCP, os.readlink
+
+    def denied(path: str) -> str:
+        raise PermissionError(path)
+
+    with socket.create_server(("127.0.0.1", 0)) as mine, tempfile.TemporaryDirectory() as folder:
+        port = mine.getsockname()[1]
+        assert gba.listens(os.getpid(), port) is True
+        assert gba.listens(os.getppid(), port) is True, "a listener below the process did not count"
+        other = subprocess.Popen(["sleep", "60"])
+        try:
+            assert gba.listens(other.pid, port) is False, "another's listener was not told apart"
+        finally:
+            other.kill()
+            other.wait()
+        os.readlink = denied
+        try:
+            assert gba.listens(os.getpid(), port) is None, "open files that may not be read"
+        finally:
+            os.readlink = readlink
+        empty = Path(folder) / "tcp"
+        empty.write_text("  sl  local_address rem_address   st\n")
+        gba.NET_TCP = Path(folder) / "none"
+        assert gba.listens(os.getpid(), port) is None, "no table"
+        gba.NET_TCP = empty
+        assert gba.listens(os.getpid(), port) is None, "a table that lists nothing"
+        emulator = await asyncio.to_thread(gba.launch, "check-c", None)  # with that empty table
+        gba.NET_TCP = net_tcp
+        emulator.command("ping")
+        emulator.close()
+    print("where /proc cannot tell who listens, a start connects as before: ok")
 
 
 async def main() -> None:
@@ -192,7 +260,12 @@ async def main() -> None:
             await call(second, "stop", name="check-a")
             print("a run that is being restarted is refused too: ok")
 
-        await two_starts_on_one_port()
+        try:
+            await two_starts_on_one_port()
+            await a_start_through_a_wrapper()
+            await proc_cannot_tell()
+        finally:
+            kill_emulators("check-c", "check-d")
 
         await call(session, "stop", name="check-b")
         print("all checks passed")

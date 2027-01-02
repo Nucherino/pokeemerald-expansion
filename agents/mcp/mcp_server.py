@@ -35,6 +35,7 @@ FILES
       game.sav              the in-game save; copy it to keep a save
       shots/, states/       screenshots and save states
       mgba.log              mGBA's output, including harness.lua's messages
+      ports.log             one line for each try that found its port taken (mgba.log is the last try's only)
   agents/runs/.NAME.lock    held by the job that has an emulator open on runs/NAME/
 """
 
@@ -53,7 +54,7 @@ import sys
 import threading
 import time
 from pathlib import Path
-from typing import TextIO
+from typing import Iterator, TextIO
 
 from mcp.server.mcpserver import Image, MCPServer
 # ToolError is an error meant for Claude: its message goes back as the tool's
@@ -227,17 +228,53 @@ def take_port() -> int:
         return port
 
 
-def listens(pid: int, port: int) -> bool:
-    """Whether process `pid` is the one listening on this port (Linux's /proc). Without /proc: yes, unchecked."""
+NET_TCP = Path("/proc/net/tcp")  # the system's table of sockets (tests/play/check_server.py points it elsewhere)
+
+
+def process_tree(pid: int) -> Iterator[int]:
+    """`pid`, then every process still running below it (/proc/*/stat: "PID (name) STATE PARENT ...")."""
+    yield pid  # the usual emulator: the rest is read only if the caller goes on
+    children: dict[int, list[int]] = {}
+    for entry in os.listdir("/proc"):
+        if entry.isdigit():
+            try:
+                state, parent = Path(f"/proc/{entry}/stat").read_bytes().rpartition(b")")[2].split()[:2]
+            except (OSError, ValueError):
+                continue  # it ended while we were looking
+            if state != b"Z":
+                children.setdefault(int(parent), []).append(int(entry))
+    below = children.pop(pid, [])
+    while below:
+        child = below.pop()
+        yield child
+        below += children.pop(child, [])
+
+
+def listens(pid: int, port: int) -> bool | None:
+    """Whether the emulator started as process `pid` listens on this port: that process, or one below it (a wrapper
+    script that does not exec). False: somebody else listens there. None: /proc cannot tell (no table, a table that
+    lists no listener on the port, open files that may not be read)."""
+    unreadable = False
     try:
-        rows = [row.split() for row in Path("/proc/net/tcp").read_text().splitlines()[1:]]
-    except OSError:
-        return True
-    sockets = {f"socket:[{row[9]}]" for row in rows if row[1].endswith(f":{port:04X}") and row[3] == "0A"}  # 0A: LISTEN
-    try:
-        return any(os.readlink(fd) in sockets for fd in Path(f"/proc/{pid}/fd").iterdir()) if sockets else False
-    except OSError:
-        return False  # a file closed, or the process ended, while we were looking
+        rows = [row.split() for row in NET_TCP.read_text().splitlines()[1:]]
+        sockets = {f"socket:[{row[9]}]" for row in rows if row[1].endswith(f":{port:04X}") and row[3] == "0A"}  # 0A: LISTEN
+        if not sockets:
+            return None
+        for process in process_tree(pid):
+            try:
+                for fd in os.listdir(f"/proc/{process}/fd"):
+                    try:
+                        if os.readlink(f"/proc/{process}/fd/{fd}") in sockets:
+                            return True
+                    except FileNotFoundError:
+                        pass  # closed while we were looking
+            except (FileNotFoundError, ProcessLookupError):
+                pass  # the process ended while we were looking
+            except OSError:
+                unreadable = True
+    except (OSError, IndexError):
+        return None
+    return None if unreadable else False
 
 
 def connect_to_harness(process: subprocess.Popen, port: int, log: Path) -> socket.socket | None:
@@ -250,11 +287,16 @@ def connect_to_harness(process: subprocess.Popen, port: int, log: Path) -> socke
             return None
         if ended:
             raise ToolError(f"mGBA exited while starting; see {log}")
-        if listens(process.pid, port):
+        ours = listens(process.pid, port)
+        if ours is not False:  # None: /proc cannot tell, so connect and see, as before TLS-328
             try:
-                return socket.create_connection(("127.0.0.1", port), timeout=1)
+                connection = socket.create_connection(("127.0.0.1", port), timeout=1)
             except OSError:
                 pass
+            else:
+                if ours or listens(process.pid, port) is not False:
+                    return connection
+                connection.close()  # another's listener appeared between the look and the connect
         if time.monotonic() > deadline:
             raise ToolError(f"harness.lua never answered; see {log}")
         time.sleep(0.2)
@@ -522,6 +564,9 @@ def open_emulator(name: str, save: str | None, keep: bool, unseen: bool) -> Emul
                 if connection is None:
                     process.kill()
                     process.wait()
+                    with open(folder / "ports.log", "a") as clashes:  # kept: the next try writes mgba.log over
+                        print(f"{time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())} port {port} was in use "
+                              f"(try {len(tried)} of {PORT_TRIES})", file=clashes)
                     continue
                 connection.settimeout(600)  # a long wait can take a while, but a hang shouldn't block forever
                 emulator = Emulator(name, folder, process, connection)
