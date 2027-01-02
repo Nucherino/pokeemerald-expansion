@@ -3,7 +3,7 @@ id: TXT-055
 team: text
 owner_team: player-experience
 title: Nothing in the game says how Milcery evolves: the Sweet held and a spin in place, and not in the morning
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -52,3 +52,6 @@ The text fits the description box of the Bag and of the shop (the base's test of
 - 2027-01-02, art.visual-qa: Pictures of the Bag's and the shop's box at the builder's commit: no fault. Bag: 'Let Milcery hold / it and spin around, / not in the morning.'; shop: 'Let Milcery hold it and / spin around, not in the / morning.'; every word whole and clear of the frame; name and price whole. Sure.
 - 2027-01-02, the orchestrator: reviewer set to 'text.reviewer-17' (it was '-').
 - 2027-01-02, text.reviewer-17: verdict fix for commit fb4fda21deeb8173b2cbf2e8c5df3aea4bbde998: First read at fb4fda21: the text can stay; fix the comment (not must-fix): it said nothing else in the game says how Milcery evolves, but the Pokédex's evolution page prints the spin, the held Sweet and the time of day. The builder's table of conditions is right; the clock is the real one, so every time of day occurs; following the text gets nothing from 19:00 to 19:59 with a short spin, or with about 9 seconds or more by day or night; 'spin around' is adequate (turn in place; walking resets it). The base's test checks each line's width against 102 px, not the number of lines (three, by reading). The orchestrator changed the comment to the reviewer's words at d895d7cbf2df9f5afa3f7cac3553dfee8fa657bd; nothing else.
+- 2027-01-02, text.reviewer-17: verdict accept for commit d895d7cbf2df9f5afa3f7cac3553dfee8fa657bd: Second read at d895d7cb: accept. items.h differs from fb4fda21 by the one comment line, now accurate.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.

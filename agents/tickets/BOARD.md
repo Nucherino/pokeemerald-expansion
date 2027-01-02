@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (20)
+## Review (21)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -26,14 +26,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-322](open/TLS-322-the-smoke-test-counts-a-first-battle-tha.md) | tools | engineering | The smoke test counts a first battle that the wild Pokémon flees as a fault | normal | 1 | small | **yes** 2027-01-02 | coder-65 | tools.reviewer-34 |
 | [TLS-325](open/TLS-325-the-ticket-tool-records-a-yes-on-a-ticke.md) | tools | engineering | The ticket tool records a yes on a ticket it then cannot move, change or take the yes from | normal | 1 | small |  | coder-66 | tools.reviewer-32 |
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
+| [TXT-055](open/TXT-055-nothing-in-the-game-says-how-milcery-evo.md) | text | player-experience | Nothing in the game says how Milcery evolves: the Sweet held and a spin in place, and not in the morning | normal | 1 | small | **yes** 2027-01-02 | coder-70 | text.reviewer-17 |
 
-## Implementing (3)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-328](open/TLS-328-two-play-runs-started-together-can-take.md) | tools | engineering | Two play runs started together can take the same port: one smoke run of four ended with 'address in use' | normal | 1 | normal |  | coder-69 |  |
 | [TLS-331](open/TLS-331-the-play-test-of-jan-2-twenty-haiku-game.md) | tools | engineering | The play test of Jan 2: twenty Haiku games to the 5th Badge, two a changed type (round play20) | normal | 1 | normal | **yes** 2027-01-02 | coder-68 |  |
-| [TXT-055](open/TXT-055-nothing-in-the-game-says-how-milcery-evo.md) | text | player-experience | Nothing in the game says how Milcery evolves: the Sweet held and a spin in place, and not in the morning | normal | 1 | small | **yes** 2027-01-02 | coder-70 | text.reviewer-17 |
 
 ## Approved (39)
 
