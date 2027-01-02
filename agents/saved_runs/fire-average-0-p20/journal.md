@@ -3,3 +3,17 @@
 - [0:09, 0 badges, LittlerootTown_ProfessorBirchsLab] Fire monotype run. Got Pokedex, 5 Poke Balls, Exp Share from Birch/May. Beat rival May on Route 103 (she has Nacli). Team: Charmander L6. Plan: catch fire-type wilds (Growlithe on Route 103, Snubbull is FAIRY/FIRE), then Petalburg Gym (Norman) via Route 102. Ember is weak vs Rock/Fire/Water/Dragon; Torkoal (pure fire) resists Ember.
 - [0:11, 0 badges, Route103] (auto) Caught: GROWLITHE:4. Party: CHARMANDER:7 GROWLITHE:4.
 - [0:12, 0 badges, Route103] (auto) Caught: SNUBBULL:4. Party: CHARMANDER:7 GROWLITHE:4 SNUBBULL:4.
+- [0:16, 0 badges, PetalburgCity_Gym] Beat Calvin, Rick, Allen on Route 102 (Ember wrecks them). Snubbull learned Draining Kiss (forgot Thunder Fang). Wally's catch story done at Petalburg gym (Wally caught a wild Vulpix, fire type, that was in tall grass - lost). Norman says go to Rustboro, Roxanne next. Team: Charmander L9, Growlithe L5, Snubbull L5. Heal at Petalburg Center before Route 104.
+- [0:17, 0 badges, Route102] (auto) Caught: TORKOAL:7. Party: CHARMANDER:10 GROWLITHE:6 SNUBBULL:7 TORKOAL:7.
+- [0:25, 0 badges, PetalburgWoods] (auto) Caught: NUMEL:10. Party: CHARMANDER:12 GROWLITHE:8 SNUBBULL:9 TORKOAL:8 HEATMOR:8 NUMEL:10.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHARMANDER:14 GROWLITHE:9 SNUBBULL:10 TORKOAL:10 HEATMOR:9 NUMEL:10. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHARMANDER:14 GROWLITHE:10 SNUBBULL:10 TORKOAL:10 HEATMOR:9 NUMEL:11. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHARMANDER:14 GROWLITHE:10 SNUBBULL:11 TORKOAL:10 HEATMOR:10 NUMEL:11.
+- [0:36, 1 badges, RustboroCity_PokemonCenter_1F] [Badge 1 STONE BADGE from Roxanne, Rustboro. Team: Charmander L14 (not used in Roxanne fight), Growlithe, Snubbull L11 (Fairy/Fire), Torkoal (Ember under sun beat Amaura), Heatmor L10 (learned Incinerate), Numel. Rock types hit every fire mon x2: bring extra bite/fire answers. Next: quest says walk by Rustboro Gym then go to DEWFORD TOWN (Mentor Blaine). Healed and saved at Rustboro PokeCenter.]
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NUMEL:13 GROWLITHE:13 SNUBBULL:14 TORKOAL:13 HEATMOR:13 CHARMELEON:17. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NUMEL:13 GROWLITHE:13 SNUBBULL:14 TORKOAL:13 HEATMOR:13 CHARMELEON:17. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:02, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:02, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NUMEL:13 GROWLITHE:14 SNUBBULL:15 TORKOAL:14 HEATMOR:14 CHARMELEON:18.
+- [1:03, 2 badges, DewfordTown_Gym] [Dewford Gym] Beat Brawly, Knuckle Badge (2 badges). Won with auto; Numel, Snubbull, Heatmor fainted in the fight. Next: heal, then Mauville/Slateport route toward Wattson (Mauville) — check state for next step.
+- [1:06, 2 badges, GraniteCave_B1F] (auto) Caught: LITLEO:14. Party: NUMEL:14 GROWLITHE:14 SNUBBULL:15 TORKOAL:14 HEATMOR:14 CHARMELEON:18.

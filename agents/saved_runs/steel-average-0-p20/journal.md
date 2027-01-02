@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route102] (auto) Caught: KLINK:6. Party: TINKATINK:9 KLINK:6.
+- [0:27, 0 badges, PetalburgCity_PokemonCenter_1F] Steel run (Tinkatink start). Got Pokedex, DexNav, Exp Share, Klink caught on R102, Skarmory from Petalburg aide. Team: Tinkatink L12, Klink L11, Skarmory L5. Beat May, Wally tutorial done. Next: Roxanne in Rustboro (badge 1). Note: Fairy Wind 'not very effective' vs Fire in this hack (chart says x0.5).
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: KLINK:12 TINKATINK:13 SKARMORY:7. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: KLINK:13 TINKATINK:13 SKARMORY:8.
+- [0:33, 1 badges, RustboroCity_Gym] Badge 1 (Stone) earned from Roxanne with Klink (Gear Grind vs rock). Klink L13, Tinkatink L13, Skarmory L8. Got TM06 Rock Tomb. Reviews filed. Next: Route 104 / Dewford, then Devon/Wattson etc. Keep catching steel/fairy-type-compatible Pokemon (steel is the type), Pokemon Center heal before bosses.
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: CUBONE:14 CHARMELEON:16. Party: TINKATINK:15 SKARMORY:11 KLINK:14.
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] Lost a rematch with rival MAY in Rustboro (Cubone L14 + Charmeleon L16); Tinkatink went in at 2 HP and fainted to Flame Wheel. Healed at Rustboro Center. Lesson: heal before any rival/trainer fight and don't send a low-HP Pokemon into a fire move. Next: Route 104 / Mr. Briney to Dewford (Brawly).
+- [1:03, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:14. Party: KLINK:15 SKARMORY:12 TINKATINK:16 MEOWTH_GALAR:14.
+- [1:05, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:14. Party: TINKATINK:17 SKARMORY:12 KLINK:16 MEOWTH_GALAR:14 BRONZOR:14.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] Dewford, healed. Got HM05 Flash (hiker, Granite Cave). Caught Galarian Meowth (Steel) L14 and Bronzor (Steel/Psychic) L14 in Granite Cave. Party: Tinkatink L17, Skarmory L12, Klink L16, Meowth L14, Bronzor L14. Next: Brawly gym (Fighting, weak to our steel types' weakness; use Fighting-resistant moves). Flash needs Dewford badge.
+- [1:08, 1 badges, GraniteCave_1F] (auto) Caught: ARON:15. Party: TINKATINK:18 SKARMORY:13 KLINK:17 MEOWTH_GALAR:15 BRONZOR:14 ARON:15.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ARON:15 SKARMORY:14 KLINK:17 MEOWTH_GALAR:15 BRONZOR:15 TINKATINK:18. Theirs: SCRAGGY:14 CROAGUNK:14 MACHOP:13 MAKUHITA:16.

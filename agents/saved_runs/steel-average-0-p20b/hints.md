@@ -1,0 +1,1 @@
+- [0:56, 1 badges, PetalburgCity] Where is Mr. Briney's cottage on Route 104 so he can sail us to Dewford? go says no walking path from Route 104 south to it.

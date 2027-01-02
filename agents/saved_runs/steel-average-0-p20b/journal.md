@@ -1,0 +1,11 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: KLINK:4. Party: TINKATINK:7 KLINK:4.
+- [0:14, 0 badges, PetalburgCity_PokemonCenter_1F] Took over run at Petalburg Pokémon Center. Team: TINKATINK L9, KLINK L7. Next: Birch's aide here for free Pokémon, then Route 104 -> Petalburg Woods -> Rustboro.
+- [0:18, 0 badges, Route104] (auto) Caught: PAWNIARD:8. Party: TINKATINK:11 KLINK:9 SKARMORY:6 PAWNIARD:8.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:13 KLINK:11 SKARMORY:8 PAWNIARD:9. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 KLINK:12 SKARMORY:9 PAWNIARD:10.
+- [0:29, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne. Team: Tinkatink L14, Klink L12, Skarmory L9, Pawniard L10. Tinkatink low HP (13/41) - heal next. Next: Route 104/Rustboro -> Dewford / Mauville via Rustboro-> Route 116 etc. Check state.
+- [0:44, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: CUBONE:14 CHARMELEON:16. Party: TINKATINK:16 KLINK:14 SKARMORY:11 PAWNIARD:12.
+- [0:44, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY at Route 104 (Cubone+Charmeleon, Fire beats our Steel). Healed in Rustboro PC. Got Pokenav, Devon Parts returned, Letter. Plan: train to ~L18-20, catch a Steel/Rock or Steel type (Aron, Magnemite, Bronzor, Ferroseed, Beldum) and avoid Fire weakness; then ride Briney to Dewford for Brawly.
+- [0:52, 1 badges, Route116] Took over run at Route116 (0:52). Badge 1 (Stone). Team: Klink L16, Tinkatink L17, Skarmory L13, Pawniard L13. Next: Mr. Briney ferry to Dewford, Brawly gym. Heal before gym.

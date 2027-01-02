@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CHARMANDER:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run fire-average-0-p20b, FIRE monotype. Starter Charmander. Got Pokedex, Exp Share, 5 Poke Balls from rival MAY (beat her on R103). Heading to Petalburg (dad Norman's gym) via Route 102. Need to catch only FIRE types.
+- [0:12, 0 badges, PetalburgCity_PokemonCenter_1F] Got Growlithe L5 from Birch aide (Petalburg PC). Team: Charmander L8, Growlithe L5. Wally caught the wild Vulpix in his tutorial (missed it). Next: Route 104, Petalburg Woods, Rustboro (Roxanne). Catch fire types only.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GROWLITHE:9 CHARMANDER:13. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:9 AMAURA:10 NOSEPASS:12. Party: GROWLITHE:9 CHARMANDER:13.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro: lost to Roxanne (Geodude L9, Amaura L10, Nosepass L12) with only Growlithe L9 + Charmander L13. Her Rock Tomb/Rock Throw wreck fire types. Charmander now has TM10 Metal Claw (Smokescreen forgotten). Plan: catch fire types and train to ~L16+ before rematch. Gym trainer Josh ambushes you at gym entrance; heal first.
+- [0:35, 0 badges, Route116] (auto) Caught: GROWLITHE:11. Party: CHARMANDER:15 GROWLITHE:10 GROWLITHE:11.
+- [0:43, 0 badges, RustboroCity_PokemonCenter_1F] Healed, bought 10 Poke Balls and 5 Potions in Rustboro. Team: Charmeleon L17 (Metal Claw, Ember, Scratch, Dragon Breath), Growlithe L12 x2 (Flame Wheel, Ember, Bite, Leer). Lost a wild Torkoal (fire) and Numel (fire) due to no balls/over-battering; keep 1-2 Balls in reserve and use catch with weaken. Next: Roxanne rematch.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GROWLITHE:12 GROWLITHE:12 CHARMELEON:17. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROWLITHE:12 GROWLITHE:12 CHARMELEON:17.
+- [0:45, 1 badges, RustboroCity_Gym] Badge 1 (Stone, Roxanne) earned. Team: Charmeleon L17, Growlithe L12 fainted-but-healable x2. Next: Route 104/110 toward Mauville (Wattson) - catch fire types only (Torkoal/Numel/Vulpix/Growlithe/Ponyta etc). Keep 5+ Balls.
+- [0:58, 1 badges, PetalburgWoods] (auto) Caught: NUMEL:16. Party: GROWLITHE:13 GROWLITHE:13 CHARMELEON:18 NUMEL:16.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NUMEL:16 GROWLITHE:14 CHARMELEON:19 GROWLITHE:14. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NUMEL:16 GROWLITHE:15 CHARMELEON:20 GROWLITHE:14.
+- [1:11, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) earned at Dewford. Team: Charmeleon L19 (Fire Fang), Growlithe L14 x2, Numel L16 (Fire/Ground). Got Pokenav, Great Ball, TM44 Bulk Up. Next: Steven's letter in Dewford/Granite area? Story: deliver LETTER to STEVEN; Wattson in Mauville (check road: Route 110/117 rocks). Catch fire types only; have 11 Poke Balls, 2 Great Balls.

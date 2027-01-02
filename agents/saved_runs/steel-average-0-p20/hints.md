@@ -1,0 +1,1 @@
+- [0:54, 1 badges, Route104_MrBrineysHouse] How do I get Mr. Briney's boat to Dewford Town from Route 104 after Rustboro Roxanne badge; he is not where I expected in his house on Route 104.
