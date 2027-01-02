@@ -246,11 +246,11 @@ Options: `--team`, `--out`.
 
 ```text
 python3 agents/orchestrator/worktrees.py [ROOT] [--no-size] [--limit-gb N]     every worktree and the free room
-python3 agents/orchestrator/worktrees.py [ROOT] --dry-run                      what --remove-landed would do
-python3 agents/orchestrator/worktrees.py [ROOT] --remove-landed                removes the worktrees that can go
+python3 agents/orchestrator/worktrees.py [ROOT] --dry-run [--with-runs]        what --remove-landed would do
+python3 agents/orchestrator/worktrees.py [ROOT] --remove-landed [--with-runs]  removes the worktrees that can go
 ```
 
-Options: `--remove-landed`, `--dry-run`, `--no-size`, `--limit-gb`.
+Options: `--remove-landed`, `--dry-run`, `--with-runs`, `--no-size`, `--limit-gb`.
 
 ## `agents/tickets/ticket.py`
 

@@ -128,7 +128,9 @@ same here and in `agents/orchestrator/CHECKER.md`:
 
 After a landing is closed, `python3 agents/orchestrator/worktrees.py --remove-landed` removes the worktrees whose
 work has landed (`--dry-run` shows which first) and names each one it keeps with the reason; one that is still in use
-with nothing of its own yet is locked (`git worktree lock`), or it looks finished.
+with nothing of its own yet is locked (`git worktree lock`), or it looks finished. A removed worktree's ignored files
+are deleted with it: the build's output, and with `--with-runs` its runs under `agents/runs/` and `agents/saved_runs/`,
+which without that option keep the worktree (look at them first: they may be the only copy).
 
 From step 1 on, a file under `agents/results/` that the candidate holds is not edited, neither on the candidate's
 branch nor on the branch it was made from, unless the evidence check lets it differ (`ALLOWED` in

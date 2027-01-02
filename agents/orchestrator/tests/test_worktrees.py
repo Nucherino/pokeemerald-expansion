@@ -32,7 +32,7 @@ class Repository(unittest.TestCase):
         self.main = self.scratch / "main"
         self.main.mkdir()
         self.git(self.main, "init", "--quiet", "--initial-branch=work")
-        (self.main / ".gitignore").write_text("build/\n")
+        (self.main / ".gitignore").write_text("build/\nruns/\n")
         (self.main / "file.txt").write_text("one\n")
         self.commit(self.main, "one")
         self.git(self.main, "update-ref", "refs/remotes/origin/dev", "HEAD")
@@ -181,6 +181,110 @@ class WhatElseStays(Repository):
         self.assertTrue((new / "notes.md").is_file())
         self.assertFalse(built.exists())
 
+    def kept(self, lines, path, reason):
+        self.assertEqual(self.line(lines, path), f"kept: {path}: {reason}")
+        self.assertTrue(path.is_dir(), path)
+
+    def in_process(self, *words):
+        said = io.StringIO()
+        with mock.patch.dict(os.environ, ENV, clear=True), contextlib.redirect_stdout(said):
+            worktrees.main([str(self.main), "--limit-gb", "0", *words])
+        return said.getvalue().splitlines()
+
+    def test_a_folder_that_is_a_link_is_left_alone_and_git_is_not_asked_there(self):
+        path = self.worktree("linked")
+        (path / "build").mkdir()
+        (path / "build" / "rom").write_text("x")
+        target = self.scratch / "moved"
+        path.rename(target)
+        path.symlink_to(target, target_is_directory=True)
+        real, calls = worktrees.git, []
+
+        def watched(folder, *words):
+            calls.append((os.path.realpath(folder), words))
+            return real(folder, *words)
+
+        with mock.patch.object(worktrees, "git", watched):
+            lines = self.in_process("--remove-landed")
+        self.kept(lines, path, "its folder is a link, or lies behind one")
+        self.assertTrue((target / "file.txt").is_file() and (target / "build" / "rom").is_file())
+        self.assertFalse([call for call in calls if call[0] == str(target) or call[1][:2] == ("worktree", "remove")])
+        self.assertIn(str(path), "\n".join(worktrees.text(real(str(self.main), "worktree", "list").stdout).split()))
+
+    def test_a_lasting_branchs_checkout_stays(self):
+        dev, master = self.worktree("dev"), self.worktree("master")
+        lines = self.remove()
+        for path in (dev, master):
+            self.kept(lines, path, "a lasting branch's checkout")
+
+    def test_ignored_runs_keep_it_unless_with_runs_is_given(self):
+        players, saved = self.worktree("players"), self.worktree("saved")
+        for path, folder in [(players, "agents/runs/gate-parts"), (saved, "agents/saved_runs/runs")]:
+            (path / folder).mkdir(parents=True)
+            (path / folder / "plan.json").write_text("1234567")
+        for words in ((), ("--dry-run",)):
+            _, lines, _ = self.run_script("--limit-gb", "0", *words)
+            self.assertIn("ignored files that may be the only copy (agents/runs 7 bytes; --with-runs deletes them)",
+                          self.line(lines, players))
+            self.assertIn("(agents/saved_runs 7 bytes; ", self.line(lines, saved))
+        lines = self.remove()
+        self.assertTrue(players.is_dir() and saved.is_dir(), lines)
+        lines = self.remove("--with-runs")
+        self.assertEqual(self.line(lines, players), f"removed: {players} (with its ignored agents/runs 7 bytes)")
+        self.assertFalse(players.exists() or saved.exists())
+
+    def test_a_file_marked_unchanged_keeps_it(self):
+        assumed, skipped = self.worktree("assumed"), self.worktree("skipped")
+        self.git(assumed, "update-index", "--assume-unchanged", "file.txt")
+        self.git(skipped, "update-index", "--skip-worktree", "file.txt")
+        for path in (assumed, skipped):
+            (path / "file.txt").write_text("git status does not see this\n")
+        lines = self.remove()
+        for path in (assumed, skipped):
+            self.kept(lines, path, "files marked assume-unchanged or skip-worktree")
+            self.assertEqual((path / "file.txt").read_text(), "git status does not see this\n")
+
+    def test_an_operation_in_progress_keeps_it(self):
+        path = self.worktree("half")
+        own = self.main / ".git" / "worktrees" / "half"
+        for name in ("MERGE_HEAD", "rebase-merge", "rebase-apply", "CHERRY_PICK_HEAD", "REVERT_HEAD", "sequencer",
+                     "BISECT_LOG"):
+            (own / name).write_text((self.main / ".git" / "refs" / "heads" / "work").read_text())
+            self.kept(self.remove("--dry-run"), path, f"an operation is in progress ({name})")
+            (own / name).unlink()
+        self.assertIn(f"would remove: {path}", self.remove("--dry-run"))
+
+    def test_a_detached_one_whose_reflog_alone_holds_a_commit(self):
+        path = self.worktree("tried", "--detach")
+        self.commit(path, "made here, then left")
+        self.git(path, "checkout", "--quiet", "--detach", "work")
+        self.kept(self.remove(), path, "its reflog holds a commit that is not in origin/dev or work")
+
+    def test_a_detached_one_whose_reflog_cannot_be_read(self):
+        path = self.worktree("blind", "--detach")
+        log = self.main / ".git" / "worktrees" / "blind" / "logs" / "HEAD"
+        log.write_text("torn\n")
+        self.kept(self.remove(), path, "cannot tell what its reflog holds")
+        log.unlink()
+        self.kept(self.remove(), path, "cannot tell what its reflog holds")
+
+    def test_an_open_file_keeps_it(self):
+        path = self.worktree("read")
+        with open(path / "file.txt") as handle:  # another process holds it; its folder and command line are elsewhere
+            process = subprocess.Popen([sys.executable, "-c", "import sys; sys.stdin.read()"], cwd=self.scratch,
+                                       stdin=subprocess.PIPE, stderr=handle)
+        self.addCleanup(process.communicate)
+        self.kept(self.remove(), path, f"a process inside (pid {process.pid})")
+
+    def test_a_command_line_that_names_it_keeps_it(self):
+        named, other = self.worktree("named"), self.worktree("name")
+        process = subprocess.Popen([sys.executable, "-c", "import sys; sys.stdin.read()", f"--rom={named}/file.txt"],
+                                   cwd=self.scratch, stdin=subprocess.PIPE)
+        self.addCleanup(process.communicate)
+        lines = self.remove()
+        self.kept(lines, named, f"a process inside (pid {process.pid})")
+        self.assertFalse(other.exists())  # a name that only begins the same is another folder
+
     def test_detached_counts_by_its_head(self):
         old = self.worktree("old", "--detach")
         ahead = self.worktree("ahead", "--detach")
@@ -239,7 +343,7 @@ class WhatElseStays(Repository):
     def test_a_process_whose_folder_may_not_be_read(self):
         path = self.worktree("clean")
         real = os.readlink
-        for number, reasons in [(str(os.getpid()), f"the folder of process {os.getpid()} cannot be read"), ("1", None)]:
+        for number, reasons in [(str(os.getpid()), f"process {os.getpid()} cannot be read"), ("1", None)]:
             def readlink(link, *words, **more):
                 if str(link) == f"/proc/{number}/cwd":
                     raise PermissionError(13, "made up")
