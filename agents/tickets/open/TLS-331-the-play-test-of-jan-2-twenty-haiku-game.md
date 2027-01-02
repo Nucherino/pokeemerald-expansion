@@ -3,7 +3,7 @@ id: TLS-331
 team: tools
 owner_team: engineering
 title: The play test of Jan 2: twenty Haiku games to the 5th Badge, two a changed type (round play20)
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: agents/work/ideas-1/ledger.md, the entries of Jan 2, 2027 at about 07:15, 07:35 and 07:40 UTC
 depends_on: -
 paths: agents/config/resources.yaml, agents/orchestrator/authorized_jobs.json, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_sim_jobs.py, agents/orchestrator/tests/test_build_parts.py, tests/tools_check.py, docs/ops/reference/queue-and-locks.md
-assignee: -
+assignee: coder-68
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 agents/orchestrator/job_auth.py list; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 tests/evidence_check.py
 tokens: 0
@@ -46,3 +46,5 @@ With the entry in and the six jobs authorized in a worktree, the whole folder ag
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]"
 - 2027-01-02, orchestrator: proposed to approved. The owner's three answers of Jan 2, 2027 (ledger), which name every setting of the play test.
+- 2027-01-02, the orchestrator: assignee set to 'coder-68' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
