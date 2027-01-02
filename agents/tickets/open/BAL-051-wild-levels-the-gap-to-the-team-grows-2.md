@@ -3,7 +3,7 @@ id: BAL-051
 team: balance
 owner_team: balance
 title: Wild levels: the gap to the team grows 2 levels a Badge
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/ledger.md
 depends_on: -
 paths: app/src/monotype/monotype.c, tests/unit/monotype/wild.c, tests/unit/monotype/quests.c, docs/DESIGN.md
 assignee: coder-49
-reviewer: -
+reviewer: balance.reviewer-40
 tests: make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py -j 4 GROUND WATER BUG
 tokens: 0
 ---
@@ -52,3 +52,8 @@ make check -j4 TESTS="Monotype" passes with the new tests, which fail on the old
 - 2027-01-02, the orchestrator: proposed to approved.
 - 2027-01-02, the orchestrator: assignee set to 'coder-49' (it was '-').
 - 2027-01-02, the orchestrator: approved to implementing.
+- 2027-01-02, coder-49: Built on a machine (slot 1, from 10a39702, 52 minutes) and merged into the session branch. GetTeamWildLevel: the gap under the party's strongest is 2 x max(Badges, 1) in place of 4; a party not above the gap raises nothing. Ceiling and evolution limit unchanged. Lowest wild level with the strongest at the next ace's level, old against new: 0 Badges 7/9, 1 Badge 12/14, 2 Badges 21/21, 4 Badges 30/26, 6 Badges 42/38, 8 Badges 61/51. A new unit test for the gap at 0, 1, 2 and 8 Badges and the guard fails on the old rule; Monotype 185 of 185; story check GROUND WATER BUG 3 of 3 clean in 861 s. Not done: the whole make check, the full story check, how much slower training gets (the play test and the simulations). Seen, outside the paths: CAPS in app/dev_scripts/monotype_exchange.py does not match the ceilings it names, before as after.
+- 2027-01-02, the orchestrator: implementing to testing.
+- 2027-01-02, the orchestrator: reviewer set to 'balance.reviewer-40' (it was '-').
+- 2027-01-02, balance.reviewer-40: verdict accept for commit 8bd6d4e48fae655cf12db6e74e76469d88e0817a: Review on the machine at f260fca2: accept, no fix round. Open, none must-fix: the story check records no wild levels, so the third 'Accepted when' line rests on the unit test; '28 with fourteen' cannot happen while NUM_BADGES is 8 (largest gap today 16); the older wild-level test now checks only the ceilings; a worktree under /tmp cannot run the story check without another TMPDIR.
+- 2027-01-02, the orchestrator: testing to review.
