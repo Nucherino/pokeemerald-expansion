@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run dragon-average-0-p20b, DRAGON monotype. Starter Dratini (Wrap/Leer/Twister). Beat May on Route 103, got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Next: Petalburg Gym (father Norman), only dragon catches allowed.
+- [0:14, 0 badges, Route102] (auto) Caught: DRUDDIGON:5. Party: DRATINI:8 DRUDDIGON:5.
+- [0:25, 0 badges, Route104] [0:23, 0 badges, Route104] Resumed run. Team: DRATINI L9, DRUDDIGON L8. Heading to Petalburg Pokemon Center for the aide's free Dragon Pokemon, then Rustboro Gym (Roxanne).
+- [0:25, 0 badges, Route104] (auto) Caught: NOIBAT:8. Party: DRUDDIGON:9 DRATINI:10 NOIBAT:8.
+- [0:27, 0 badges, RustboroCity] [0:27, 0 badges, Rustboro City] Got Dracozolt L5 from Petalburg aide (Dracozolt, Druddigon, Dratini, Noibat caught on Route 104). Team: DRUDDIGON L9, DRATINI L10, NOIBAT L8, DRACOZOLT L5. Party is underleveled for Roxanne; aim to train before gym. Catch more dragons on route.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] [0:45, 0 badges, Rustboro] Team: DRUDDIGON L12, DRATINI L11, DRACOZOLT L10, NOIBAT L12. Lost an Ekans (Poison/Dragon here) by KO before throwing a Ball: careful, use weaken=false check or Ball first when it is low. Next: Roxanne's gym.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NOIBAT:12 DRATINI:12 DRACOZOLT:10 DRUDDIGON:12. Theirs: GEODUDE:7 AMAURA:8 NOSEPASS:10.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NOIBAT:13 DRATINI:12 DRACOZOLT:10 DRUDDIGON:13.
+- [0:46, 1 badges, RustboroCity_Gym] [0:46, 1 badge (Stone), Rustboro] Beat Roxanne with auto (Noibat fainted). TM06 Rock Tomb. Team: NOIBAT L13 (0 HP, needs heal), DRATINI L12, DRACOZOLT L10, DRUDDIGON L13. Next: Dewford, via Rustboro Gym trouble event (check story).
+- [0:48, 1 badges, PetalburgCity_PokemonCenter_1F] [0:47, 1 badge (Stone), Route104 Briney's house] Party healed. Next story: Team Aqua thief with Devon's goods ran east on Route 116 into Rusturf Tunnel. Plan: go there, then Dewford/Mossdeep route. Keep catching dragons (Dratini line, Bagon, Gible, Goomy-line no: dragon only).
+- [1:05, 1 badges, DewfordTown_PokemonCenter_1F] Took over the run at Dewford Pokemon Center (1 badge). Team: DRUDDIGON L15, DRATINI L14, DRACOZOLT L12, NOIBAT L14. Healing, then Brawly's gym in Dewford.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DRUDDIGON:15 DRATINI:14 DRACOZOLT:12 NOIBAT:14. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DRUDDIGON:16 DRATINI:14 DRACOZOLT:13 NOIBAT:15.
+- [1:07, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly with auto. Team: DRUDDIGON L15, DRATINI L14, DRACOZOLT L12, NOIBAT L14. Got TM44 Bulk Up. Next: story (Rusturf Tunnel thief / Devon goods) and Mossdeep/Dewford route; keep catching dragons.
+- [1:09, 2 badges, GraniteCave_B1F] (auto) Caught: APPLIN:12. Party: DRUDDIGON:16 DRATINI:14 DRACOZOLT:13 NOIBAT:15 APPLIN:12.
+- [1:11, 2 badges, GraniteCave_StevensRoom] Steven (Granite Cave) gave Letter delivery reward TM73 Dragon Pulse. Caught APPLIN (Grass/Dragon) L12 in Granite Cave. Team: DRUDDIGON L17, DRATINI L15, DRACOZOLT L13, NOIBAT L15, APPLIN L12. Next: heal, then Dewford -> Mossdeep / Rusturf Tunnel story.

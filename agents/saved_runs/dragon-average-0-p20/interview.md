@@ -1,0 +1,1 @@
+- [1:14, 2 badges] Q:  | A: The hardest line was Mr. Briney's: "You have a LETTER bound for DEWFORD and a package for SLATEPORT, then?" It was unclear whether the letter is for a person in Dewford or for the Dewford Gym, and I took it to mean I must carry it to someone in Dewford Town; I could not find that person in the Hall, House 2 or the Pokémon Center.

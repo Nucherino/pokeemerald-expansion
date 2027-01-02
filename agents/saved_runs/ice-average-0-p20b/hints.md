@@ -1,0 +1,1 @@
+- [0:58, 1 badges, Route104_MrBrineysHouse] Next says trouble in Rustboro City, then go to Dewford Town, but Dewford has no road yet (needs Surf). Where is the Rustboro trouble and how do I get to Dewford?

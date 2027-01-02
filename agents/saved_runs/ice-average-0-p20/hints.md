@@ -1,0 +1,1 @@
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] Next says meet Prof. Birch's child on Route 103, but walking around Route 103 did not trigger them; not sure where they appear.

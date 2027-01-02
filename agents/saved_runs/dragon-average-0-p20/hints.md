@@ -1,0 +1,2 @@
+- [0:43, 1 badges, Route104_MrBrineysHouse] After Roxanne's Stone Badge in Rustboro, how do I reach Dewford Town? Mr. Briney's house on Route 104 is empty and Dewford needs a field move I do not have.
+- [1:03, 1 badges, DewfordTown] Where does the LETTER from Devon get delivered in Dewford Town? The quest log only says to earn the second badge at Brawly's gym.

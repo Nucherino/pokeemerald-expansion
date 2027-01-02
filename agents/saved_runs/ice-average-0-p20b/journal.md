@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SNORUNT:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, PetalburgCity_PokemonCenter_1F] Run ice-average-0-p20b (ICE monotype). Team: Snorunt L7, Lapras L5 (ICE/DRAGON, from Birch aide in Petalburg PC). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from May. Wally caught the wild Snover in the tutorial (not mine). Next: Route 104 -> Petalburg Woods -> Rustboro gym. Need more ICE catches.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: CUBCHOO:7. Party: LAPRAS:8 SNORUNT:9 CUBCHOO:7.
+- [0:27, 0 badges, Route104] (auto) Caught: VANILLITE:8. Party: LAPRAS:9 SNORUNT:10 CUBCHOO:8 VANILLITE:8.
+- [0:34, 0 badges, Route104] (auto) Caught: SENTRET:9. Party: SNORUNT:11 LAPRAS:10 CUBCHOO:9 VANILLITE:8 SENTRET:9.
+- [0:52, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro City, healed, before Roxanne. Team: Lapras L13, Snorunt L14, Cubchoo L13, Vanillite L12, Sentret L12 (caught on Route 104: Sentret is NORMAL/ICE and counts as ICE for this run). Lapras has no ice attack (Water Gun PP out); Snorunt Headbutt/Powder Snow are the main hitters. Bought 7 Poke Balls, 6 Potions, 3 Antidotes. Next: Roxanne (Rock gym).
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LAPRAS:14 SNORUNT:14 CUBCHOO:13 VANILLITE:12 SENTRET:12. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LAPRAS:14 SNORUNT:15 CUBCHOO:13 VANILLITE:12 SENTRET:13.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone) won vs Roxanne. Team: Lapras L14 (ICE/DRAGON, Water Gun only attack), Snorunt L15, Cubchoo L13, Vanillite L12, Sentret L13 (NORMAL/ICE). Next story: trouble in Rustboro, then Dewford.
+- [1:13, 1 badges, DewfordTown] Rustboro trouble done (Rusturf Tunnel thief, Devon parts, POKENAV from Stone). Beat May rival on Route 104 (Pawniard). Sailed with Briney to Dewford. Lapras learned Icy Wind (TM16) and Dragon Breath; Snorunt holds Never-Melt Ice. Next: Brawly gym at Dewford, deliver Letter to Steven (Dewford/ Briney). Mentor in Dewford PC.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LAPRAS:16 SNORUNT:16 CUBCHOO:15 VANILLITE:14 FURRET:15. Theirs: MEDITITE:10 MIENFOO:10 MACHOP:10 MAKUHITA:13.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAPRAS:16 SNORUNT:16 CUBCHOO:15 VANILLITE:14 FURRET:15.
+- [1:19, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Dewford. Got TM44 Bulk Up. Team: Lapras L16, Snorunt L16, Cubchoo L15, Vanillite L14, Furret L15 (evolved from Sentret; NORMAL/ICE). Next: Dewford story (letter to Steven?), then Mr Briney/Slateport, Mossdeep/Granite etc. Check state Next.
+- [1:22, 2 badges, DewfordTown_PokemonCenter_1F] Resumed at Dewford Pokemon Center after heal (play 1:22), 2 badges. Next: talk to Mr. Briney at Dewford pier, sail to Slateport.
+- [1:32, 2 badges, SlateportCity_OceanicMuseum_2F] Slateport: Team Aqua at Oceanic Museum stole-attempt stopped (Archie fled), Devon Parts delivered to Capt Stern. Team L18 Lapras, 17 Snorunt, 16 Cubchoo, 15 Vanillite, 16 Furret. Next: Route 110 north to Mauville (Wattson gym).

@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SNORUNT:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Run ice-average-0-p20 (monotype ICE). Starter Snorunt. Got Pokedex, DexNav, 5 Poke Balls, Exp Share from Birch/May. Beat May on Route 103 (Tinkatink). Next: Petalburg (father Norman gym) via Route 102. Need to catch ICE types only.
+- [0:16, 0 badges, PetalburgCity_PokemonCenter_1F] Petalburg: Wally got his first catch (Snover) in a scripted event; Norman said go to Rustboro for Roxanne. Got CRYOGONAL L5 from the PROFESSOR's aide (chose it over other ICE options). Team: Snorunt L7, Cryogonal L5. Need ICE catches (Snorunt/Cryogonal only ICE so far). Next: Route 104 -> Petalburg Woods -> Rustboro.
+- [0:19, 0 badges, Route104] (auto) Caught: VANILLITE:7. Party: SNORUNT:9 CRYOGONAL:6 VANILLITE:7.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOEY: MACHOP:9. Party: CRYOGONAL:8 SNORUNT:10 VANILLITE:8.
+- [0:32, 0 badges, Route104] (auto) Caught: CUBCHOO:9. Party: SNORUNT:11 CRYOGONAL:10 VANILLITE:9 CUBCHOO:9.
+- [0:37, 0 badges, Route104] (auto) Caught: SENTRET:10. Party: CRYOGONAL:11 SNORUNT:12 VANILLITE:10 CUBCHOO:10 SENTRET:10.
+- [0:38, 0 badges, RustboroCity_PokemonCenter_1F] Team now: Snorunt L12, Cryogonal L11, Vanillite L10, Cubchoo L10, Sentret L10 (Normal/Ice here). Lost to Joey's Machop on Route 116 earlier (Fighting moves hurt ice). Healed in Rustboro. Next: ROXANNE gym (Rock). Then Dewford/Mauville etc.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CRYOGONAL:12 SNORUNT:13 VANILLITE:10 CUBCHOO:10 SENTRET:10. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:45, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:9 AMAURA:10 NOSEPASS:12. Party: CRYOGONAL:12 SNORUNT:13 VANILLITE:10 CUBCHOO:10 SENTRET:10.
+- [0:46, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne (Geodude L9, Amaura L10 with Rock Throw, Nosepass L12): all Ice types take 2x from Rock. Got TM12 Water Pulse (from a Rustboro event) and taught it to Cryogonal (replaced Bind). Plan: grind to ~L14-15, then retry Roxanne; Water Pulse hits all her Rock types 2x.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CRYOGONAL:16 SNORUNT:15 VANILLITE:13 CUBCHOO:13 SENTRET:13. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CRYOGONAL:16 SNORUNT:16 VANILLITE:13 CUBCHOO:14 SENTRET:14.
+- [1:02, 1 badges, RustboroCity_Gym] [1:02] Badge 1 (Stone) won vs Roxanne after two tries. Team: Cryogonal L16 (Water Pulse), Snorunt L16, Vanillite L13, Cubchoo L14, Sentret L14. Next: Rustboro trouble event, then Dewford (Brawly, Fighting, so Ice is good vs him but watch Fighting hits).
+- [1:12, 1 badges, RustboroCity_PokemonCenter_1F] [1:12] Got Devon Parts from Team Aqua grunt in Rusturf Tunnel, returned to Devon (got Pokenav, Great Ball). Beat rival MAY (Pawniard, Tinkatink). Note: Steel moves are 2x vs Ice; Tinkatink Metal Claw KOs our ice mons. Next: Mr. Briney boat to Dewford (Brawly).
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CRYOGONAL:17 SNORUNT:16 VANILLITE:14 CUBCHOO:14 SENTRET:14. Theirs: MEDITITE:10 MIENFOO:10 MACHOP:10 MAKUHITA:13.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CRYOGONAL:17 SNORUNT:16 VANILLITE:14 CUBCHOO:15 FURRET:15.
+- [1:18, 2 badges, DewfordTown_PokemonCenter_1F] [1:20] Badge 2 (Knuckle) won vs Brawly (auto). Sentret evolved to Furret. Team: Cryogonal L17 (Water Pulse), Snorunt L16, Vanillite L14, Cubchoo L15 (Brine), Furret L15. Reviews filed for badges 1-2. Next: check quest, deliver Letter (Steven?), Slateport/Mauville. Ice is weak to Steel/Fighting; Water Pulse key.
