@@ -10,7 +10,7 @@ the state it started from.
 
 - Jan 2, 2027, 05:47 UTC. **The sixteenth landing's first candidate was given up: the gate's check `evidence`
   failed** (BUG-025 had changed two lines of `app/src/monotype/sim.c`, a file that check watches). Its five story
-  parts passed on the check machines and are recorded (`agents/results/rounds/landing-16-first`, in the `dev`
+  parts passed on the check machines and are recorded (the round `landing-16-first` under the rounds folder of the results, in the `dev`
   checkout; that queue commit was in its gate at this time and still needs the second party's word and the push).
   **Put right:** BUG-032 (the file as `dev` holds it; accepted) is merged. **Before the second candidate:** TLS-327
   (the style page's repair; a coder in a worktree) is merged and reviewed; one short QA of BUG-032, TLS-327 and
