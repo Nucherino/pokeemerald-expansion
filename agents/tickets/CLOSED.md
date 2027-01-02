@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (495)
+## Complete (496)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -193,6 +193,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-312](archive/TLS-312-the-push-gate-s-table-knows-tests-gfx-ch.md) | tools | engineering | The push gate's table knows tests/gfx_check.py and tests/play/clip.py | normal | 1 | small | **yes** 2027-01-01 | coder-40 | tools.reviewer-21 |
 | [TLS-314](archive/TLS-314-a-script-raises-all-trainers-of-a-stretc.md) | tools | engineering | A script raises all trainers of a stretch by a number of levels | normal | 1 | normal | **yes** 2027-01-01 | coder-44 | merge.reviewer-3 |
 | [TLS-324](archive/TLS-324-the-style-rules-follow-the-base-game-rul.md) | tools | engineering | The style rules follow the base game: rule 3 by its measures, and rules for Pokémon, tiles and maps, screens and animations | normal | 1 | normal | **yes** 2027-01-02 | coder-61 | merge.reviewer-4 |
+| [TLS-326](archive/TLS-326-the-builder-s-brief-says-that-a-refusal.md) | tools | engineering | The builder's brief says that a refusal covers every address of the host's repository, and that a site's robots file is read before any of its pages | normal | 1 | small |  | coder-67 | tools.reviewer-33 |
 | [TLS-327](archive/TLS-327-the-style-page-s-open-points-after-its-f.md) | tools | engineering | The style page's open points after its first review: by-eye judgements marked, the hack's own pictures kept out of comparisons, sheets for Pokémon and base screens made by a script | normal | 1 | normal |  | coder-63 | tools.reviewer-31 |
 | [TXT-038](archive/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 | merge.reviewer |
 | [TXT-039](archive/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
