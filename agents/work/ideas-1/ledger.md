@@ -692,3 +692,21 @@ mathematically"
 - Order, on the owner's word: the play test the owner approved for after the sixteenth landing (ten Haiku players,
   one per changed type) runs first; the League and Gym simulations follow and are read at the levels the players
   reached.
+
+## Jan 2, 2027, about 07:45 UTC: how far the play test's players play
+
+Shown: the play test as approved ran to the 2nd Badge, which measures two Gyms; a Haiku game costs about 0.6M tokens
+to the 2nd Badge, about 1.5M to the 5th (an estimate from the records) and about 5.3M to the Hall of Fame; part 1
+of the story changes the levels after Gym 5. Asked, first of three questions: "How far should the players play:
+1. 5th Badge (best fit): measures the part of the game that stays; the late game is measured after part 1 (Brandon,
+raised levels) is built. 2. Hall of Fame (usual practice). 3. 2nd Badge." The other two questions (how many games:
+two a type, three a type or one a type; and the rest of the settings: Haiku at high effort, first starter, no
+interviewer, the ten types Fighting, Poison, Bug, Steel, Fire, Electric, Ice, Dragon, Dark and Fairy, three cloud
+machines with a Haiku caretaker each, a bound of 3.5M tokens a game to the 5th Badge, an end within 24 hours, and
+the Dec 31 trial counted as the measured run) were not answered in this message.
+
+The owner's words, whole: "To the 5th Badge (Norman) now; the late game is measured after part 1 is built"
+
+- The players of this play test end at the 5th Badge. A second play test of the late game comes after part 1 is
+  built, on its own yes.
+- Not yet answered, and nothing starts before it is: the number of games and the rest of the settings.
