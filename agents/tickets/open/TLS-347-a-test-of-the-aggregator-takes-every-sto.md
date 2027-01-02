@@ -3,7 +3,7 @@ id: TLS-347
 team: tools
 owner_team: engineering
 title: A test of the aggregator takes every stored game for a game of round four
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: The push gate for the play test's evidence (commit 9988cb4b, Jan 2): orchestrator-tests failed, 1 of 1119: test_aggregate.RoundFour.test_every_stored_game_and_nothing_guessed compares round four's manifest with every folder under agents/saved_runs; the twenty games of play20 are 20 additional elements (agents/results/checks/9988cb4b.../orchestrator-tests.json)
 depends_on: -
 paths: agents/orchestrator/tests/test_aggregate.py
-assignee: -
+assignee: coder-82
 reviewer: -
 tests: -
 tokens: 0
@@ -44,3 +44,5 @@ On the play test's evidence tree (branch evidence-play20) test_aggregate passes 
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A repair of a test whose assumption the new evidence made false; it keeps the test as strict for round four and lets nothing pass that should fail. The orchestrator's to approve (CLAUDE.md, 'Who decides': tool tickets that repair a check; the owner's blanket yes of Jan 2 for tool faults).
+- 2027-01-02, the orchestrator: assignee set to 'coder-82' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

@@ -15,7 +15,7 @@ evidence: BAL-053's review (balance.reviewer-44, Jan 2): showcase/showcase_data.
 depends_on: BAL-053
 paths: showcase/showcase_data.py, showcase/data.js, showcase/index.html, tests/tools_check.py, docs/WORKFLOWS.md
 assignee: coder-81
-reviewer: -
+reviewer: tools.reviewer-42
 tests: -
 tokens: 0
 ---
@@ -47,3 +47,5 @@ On BAL-053's tree the script's output names the six battle items with 7, 9, 11, 
 - 2027-01-02, orchestrator: proposed to approved. A tool repair that keeps the showcase's data true to the game; the orchestrator's to approve (CLAUDE.md, 'Who decides': the owner's standing yes of Jan 1, 2027, and the blanket yes of Jan 2 for tool faults). It changes no rule and no wording of the page.
 - 2027-01-02, the orchestrator: assignee set to 'coder-81' (it was '-').
 - 2027-01-02, orchestrator: Built in a worktree on top of BAL-053's fix commit 18e89d92 (BAL-053 is in review, not complete: the tool keeps this ticket at approved until then).
+- 2027-01-02, coder-81: Built in a worktree (058f8301 on tls-344-build, on BAL-053's 18e89d92). The data's new key: battleItems, six rows (Focus Sash 7, Assault Vest 9, Life Orb 11, Choice Scarf 13, Choice Band 14, Choice Specs 14, each once: true), read from the game's own function; none among the evolution items. The page is unchanged: showing the list needs new words (the smallest: a heading 'Battle items', rows like the evolution ones, 'One of each.'), which wait for the owner; with eight Badges only the Focus Sash can be bought today. Unknown items: Fire Stone and 8 others are in neither function, so an item passes only if items.h sorts it as an evolution item; anything else stops the script. On 80506b5d's files the old and the new script give identical data.js and sprites; on the built tree battleItems is the only difference in data.js. Without the change both new tests fail (test_battle_items_are_a_list_of_their_own, test_an_item_the_script_does_not_know_stops_it). tools_check 277 OK; docs check clean; the script exit 0; data.js loads in node. Outside the paths: agents/config/test-routing.yaml does not ask for the tools' tests when shop_criteria.c, tm_shop.inc or items.h change.
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-42' (it was '-').
