@@ -1,0 +1,39 @@
+---
+id: UI-034
+team: ui
+owner_team: art
+title: The Trainer Card and the counters for fourteen Badges
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: hard
+seen: 1
+found_by: The engineering lead, campaign piece 1, final
+evidence: agents/work/ideas-1/campaign-piece-1.md, CAMP-6; agents/work/ideas-1/trainer-card/
+depends_on: BUG-025
+paths: app/src/trainer_card.c, app/src/monotype/trainer_card.c, app/src/monotype/quest_log.c, app/src/menu.c, app/src/main_menu.c, app/graphics/trainer_card, app/dev_scripts/monotype_card_gfx.py, tests/unit/monotype/screens.c, docs/DESIGN.md
+assignee: -
+reviewer: -
+tests: uv run --with pillow app/dev_scripts/monotype_card_gfx.py; make check -j4 TESTS="test/monotype/screens.c"; make -j4; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+Eight Badges fill the card's row. A ninth has no place, and a count of ten breaks three other screens.
+
+## Expected outcome
+The card shows as many places as the game has Gyms, from eight to fourteen, in the layout the owner picks from three pictures. Counts read right at ten and more.
+
+## Proposed change
+Redraw the card's two sides by their script. The best-times side has one ink colour a Gym: nine fit, fourteen need shared inks (app/src/monotype/trainer_card.c). Widen the count on the Continue screen, in the save window and in the quest log. The layout, and whether part 1 shows nine places or fourteen with five empty, are the owner's pick.
+
+## Accepted when
+A test in tests/unit/monotype/screens.c finds a place on the card for 8, 9 and 14 Badges, none outside the screen and none on another. A second writes counts of 9, 10 and 14. Both fail today. Pictures of the card at 8, 9 and 14 were looked at by an inspector. The owner picked the layout.
+
+## Decided
+
+
+## Log
+- 2027-01-02, the orchestrator: filed as proposed from ideas-1-campaign-part-1.md.

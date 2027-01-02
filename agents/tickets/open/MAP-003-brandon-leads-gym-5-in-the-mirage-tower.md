@@ -1,0 +1,44 @@
+---
+id: MAP-003
+team: maps
+owner_team: art
+title: Brandon leads Gym 5 in the Mirage Tower, and the tower falls when the player leaves
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: hard
+seen: 1
+found_by: The engineering lead, campaign piece 1, final
+evidence: app/data/maps/MirageTower_4F/scripts.inc; agents/work/ideas-1/ledger.md, Jan 1, 23:42 and 23:45 UTC
+depends_on: MAP-001, BAL-055, MAP-002
+paths: app/data/maps/MirageTower_1F, app/data/maps/MirageTower_2F, app/data/maps/MirageTower_3F, app/data/maps/MirageTower_4F, app/data/maps/Route111, app/data/maps/DesertUnderpass, app/data/maps/BattleFrontier_BattlePyramidTop, app/src/monotype/lines.c, tests/play/story_check.py, docs/STORY.md, agents/mcp/play/story.py
+assignee: -
+reviewer: -
+tests: python3 agents/orchestrator/map_check.py MirageTower_4F; make -j4; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+The tower is empty but for two fossils, and falls when one is taken.
+
+## Expected outcome
+Four trainers on the floors, four of the Gym, and Brandon before the fossils. Once he is beaten, the tower falls when the player leaves. He says so first, and the door asks once more. Only the tower is lost: a fossil left behind lies in the Underpass. This ticket gives no Badge yet.
+
+## Proposed change
+- Brandon stands at (6,6) on the top floor, the only way into the fossils' room, and steps aside when beaten.
+- Taking a fossil no longer starts the fall, and its text no longer says so. One can be taken, as today. If none was, the Underpass gives both.
+- The door (after a yes), Escape Rope and Dig all lead to (19,59) on Route 111, where today's scene plays. Its line fits one or both fossils left.
+- After a blackout the tower stands until the next time the player leaves it, so the warning always comes first.
+- VS screen and music as for other Leaders. A second greeting at the Battle Pyramid for a player who beat him.
+
+## Accepted when
+Story-check stops: no way to the fossils before the fight; a no at the door keeps the tower; leaving by the door and by Escape Rope makes it fall; with no fossil taken, both are had in the Underpass; a blackout leaves it standing. They fail today. Pictures of each floor and the VS screen were looked at. The owner said yes to Brandon's words.
+
+## Decided
+
+
+## Log
+- 2027-01-02, the orchestrator: filed as proposed from ideas-1-campaign-part-1.md.
+- 2027-01-02, the orchestrator: depends_on set to 'MAP-001, BAL-055, MAP-002' (it was '-').

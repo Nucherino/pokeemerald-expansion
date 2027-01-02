@@ -3,7 +3,7 @@ id: TXT-049
 team: text
 owner_team: player-experience
 title: Four Leaders promise that their Badge makes Pokémon stronger, and it does not
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: text.lead
 evidence: agents/work/ideas-1/brandon-words.md
 depends_on: -
 paths: app/data/maps/RustboroCity_Gym/scripts.inc, app/data/maps/MauvilleCity_Gym/scripts.inc, app/data/maps/PetalburgCity_Gym/scripts.inc, app/data/maps/MossdeepCity_Gym/scripts.inc
-assignee: -
+assignee: coder-53
 reviewer: -
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
@@ -44,3 +44,5 @@ None of the four texts speaks of a stat; every changed line fits the box (34 cha
 - 2027-01-02, the orchestrator: discovered to analyzed.
 - 2027-01-02, the orchestrator: analyzed to proposed.
 - 2027-01-02, the orchestrator: proposed to approved. A text fault: four lines promise a stat boost that the game does not give (CLAUDE.md: text faults are built without asking). The new lines are shown to the owner
+- 2027-01-02, the orchestrator: assignee set to 'coder-53' (it was '-').
+- 2027-01-02, the orchestrator: approved to implementing.

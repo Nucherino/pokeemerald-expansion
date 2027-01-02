@@ -274,3 +274,10 @@ Then simulate Brandon and the sleeper question, then play-test from start to cre
 - Whether the Underpass as a fourth place shifts the desert's wild mix.
 - Whether the save has room for the higher trainer limit.
 - The levels I derived for the Den, trials and sleepers are arithmetic, not measured.
+
+## The tickets as filed (the orchestrator, Jan 2, 2027)
+
+The drafts' names against the tickets' ids: CAMP-1 BUG-025, CAMP-2 MAP-001, CAMP-3 TLS-314, CAMP-4 BUG-026, CAMP-5
+TLS-313, CAMP-6 UI-034, CAMP-7 BAL-055, CAMP-8 MAP-002, CAMP-9 MAP-003, CAMP-10 BUG-029, CAMP-11 BAL-054, CAMP-12
+TLS-321, CAMP-13 TXT-050, CAMP-14 STY-001, CAMP-15 MAP-004, CAMP-16 MAP-005. All twelve new ones are `proposed` and
+`needs_owner: yes`; the file they were taken from is `agents/tickets/proposals/ideas-1-campaign-part-1.md`.
