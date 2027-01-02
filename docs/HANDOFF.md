@@ -8,6 +8,38 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 2, 2027, 02:21 UTC. **Part 1 of the story is decided and approved as tickets; its first three are on
+  builder machines; the sixteenth batch is with QA.** `dev` is still at 0ad2c06d; `/home/user/wt/dev` holds
+  unpushed queue commits (wave 17 done, waves 18 and 19 started, TXT-049 done) whose `pre_push` run and
+  `approvals` word are still owed. **Merged on the session branch, not on `dev`:** BUG-027, BUG-028, TXT-048 (it
+  changed 12 advice rows before Gyms 2 to 8 beyond the two boxes; the owner: "keep the advice rows"), BAL-051 (the
+  wild rule, 2 levels a Badge). A QA agent checks the four in `/home/user/wt/qa16` at f83aa6be (build, all tests,
+  smoke, story check of Fire, Electric, Ground, Fairy, pictures of Clay's and Valerie's boxes for an inspector).
+  On its word: the sixteenth landing with check machines, as the entry below says. **Built, reviewed on its
+  machine, not merged:** TXT-049 (four Leaders promised a stat their Badge does not give; `claude/build-slot-3`,
+  6d17777c; merge it after the landing, with the reviewer's wording for Roxanne: "With the STONE BADGE, POKéMON
+  obey / you up to LV 20, even traded ones."). **On builder machines:** BUG-025 (every count of Badges reads one
+  list; slot 1, a senior coder, from dbb1d40e) and MAP-001 (the tower always stands; slot 2, from 102687ff). Part
+  1's other tickets all wait for BUG-025: the order is in `agents/work/ideas-1/campaign-piece-1-final.md`, "Waves"
+  (next BUG-026 and TLS-313, then BAL-055). **The owner's picks of Jan 2** (ledger, word for word): late power-ups
+  are more Mega Stones and battle items now, a fourth stage later with room kept for it (BAL-052, BAL-053,
+  TLS-320; calendar in `late-game-gifts-table.md`); Brandon's words version B and the MIRAGE BADGE
+  (`brandon-words.md`); the Ember Dig as plan B with grunts nobody walks round (`ember-dig/plan-b-v2.png`), its
+  words option 1 (`ember-dig-words.md`), the way down the game's own cave mouth; Brandon's team with swaps by
+  type, TM Earthquake, the levels after Gym 5 and the League at 78, 79, 82, 81, 83, the other nineteen trainers'
+  teams (`part-1-balance-tables.md`); the Badge's picture C, the hourglass (`mirage-badge/badge-c.png`); Stone
+  Edge in the Seafloor Cavern (BAL-056); the Trainer Card as drawing B3 with a word for the seals, nine places in
+  part 1. **Approved on those words:** BAL-052 to BAL-056, BUG-029, MAP-002, MAP-003, MAP-005, TXT-050, STY-001,
+  TLS-320, TLS-321. Three of them (MAP-002, TXT-050, STY-001) say that their new lines are shown to the owner
+  before they reach `dev`. **Not approved yet:** UI-034 (the art director draws B3 once more with the seals' word,
+  `trainer-card/b3a-*`; an inspector looks; the owner sees it; then the yes). MAP-004 (the plans) is in `review`
+  and needs QA's word to close, because its folder holds scripts. **Follow-ups not yet filed:** Misty's box in
+  Oldale warns of a Lileep Roxanne does not send; `CAPS` in `app/dev_scripts/monotype_exchange.py` does not match
+  the wild ceilings; mGBA fails in a worktree under the system's temporary folder unless TMPDIR is set elsewhere;
+  the plan's "Walls" want Fire in Mote's rain, and Grass and Fairy in Koga's Gym without a Bag. **Lessons:** a yes
+  is recorded only once the owner has seen what the ticket holds (a call that approved a ticket before its table
+  was shown was refused); new art goes to an inspector until it says "may be shown", two or three rounds each;
+  ask about every part of a table, not only its headline (the nineteen other teams needed a second question).
 - Jan 2, 2027, 00:45 UTC. **The fifteenth landing is on `dev` (374c69dc): the variety whole** (BAL-038 to BAL-046,
   BAL-050's TMs and held items for retyped Pokémon, TXT-046's first round) **and the tools** (TLS-161, TLS-181,
   TLS-225, TLS-231, TLS-238, TLS-253, TLS-254, TLS-306, TLS-311, TLS-312, TLS-314, TLS-315, TLS-319, DOC-068). QA's
