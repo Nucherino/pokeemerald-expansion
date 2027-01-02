@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "b685a2315f3ce7730543ca908e77bed15001cd2a",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Compared origin/dev to HEAD: only five story jobs went assigned to done with times matching their exit-code-0 records, 132 jobs both sides, no new job, config or authorized_jobs change, and five gate records for b685a231 passed.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T13:38:43Z"
+}
