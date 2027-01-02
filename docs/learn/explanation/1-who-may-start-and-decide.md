@@ -186,12 +186,12 @@ costs money there are more barriers, apart from the tickets:
   `covers` names seven kinds of check that only run scripts, at most ten rented machines at once (the file calls
   each a **slot**), and the words `no end day`. A paid round, of players or of the **simulator** (the program that plays
   fights to measure the game's balance), is covered only by an entry of its own under `rounds`, written from the
-  owner's dated yes, with its own last moment. No such entry is recorded.
+  owner's dated yes, with its own last moment. Such an entry is taken out again when its round is over.
 - `agents/players/fleet.sh play` asks `agents/orchestrator/job_auth.py` first. Among other conditions, the job
   must be listed on `dev` with a dated yes that is not out of date, and the spending approval must cover the
   kinds of job that start players. A refused job ends the command with **exit code** 3, the number a program
-  returns to say how it ended (0 means success). [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Players", records
-  that the list is empty and that the approval does not cover players.
+  returns to say how it ended (0 means success). [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Players", says
+  how the list is written and what the approval must cover.
 
 How far a yes reaches differs. Every paid job is held while its entry in the queue has no dated yes. For a check
 that only runs scripts, one yes of the owner may serve many jobs. A simulator job, a job that starts players and a
