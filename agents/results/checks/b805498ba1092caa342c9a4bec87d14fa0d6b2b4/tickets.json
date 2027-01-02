@@ -1,0 +1,28 @@
+{
+ "check": "tickets",
+ "commit": "b805498ba1092caa342c9a4bec87d14fa0d6b2b4",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/tickets/ticket.py",
+  "check"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-02T06:14:11Z",
+ "ended": "2027-01-02T06:14:12Z",
+ "seconds": 0.7,
+ "tree_clean": true,
+ "rom_sha1": "f32374f28ac738d4b991705387d8237e72114c50",
+ "judged_on": [
+  "633 tickets, 0 faults"
+ ],
+ "last_lines": [
+  "note: DOC-068 (complete in 5fc2d41947): agents/teams/README.md has a later commit, 2620582a31, and 1 more after it",
+  "note: TLS-306 (complete in 0c6380f710): docs/ARCHITECTURE.md has a later commit, 8cddc98f32, and 1 more after it",
+  "note: TLS-323 (rejected in 4a3fe9a2b5): agents/work/ideas-1/style-rules/animations.md has a later commit, 46871c0c8d, and 4 more after it",
+  "note: TXT-047 (rejected in 10a39702fe): app/dev_scripts/monotype_gym_advice.py has a later commit, 166a2c657f, and 3 more after it",
+  "633 tickets, 0 faults"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "check": "harness",
+ "commit": "b805498ba1092caa342c9a4bec87d14fa0d6b2b4",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/check_harness.py"
+ ],
+ "kind": "story-check",
+ "exit_code": 0,
+ "started": "2027-01-02T06:40:41Z",
+ "ended": "2027-01-02T06:41:00Z",
+ "seconds": 19.6,
+ "tree_clean": true,
+ "rom_sha1": "f32374f28ac738d4b991705387d8237e72114c50",
+ "judged_on": [
+  "ok: path, untilany, watch (9 events), autostate, a snapshot in the middle of a save, the fight driver's next Pok\u00e9mon"
+ ],
+ "last_lines": [
+  "warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.",
+  "ok: path, untilany, watch (9 events), autostate, a snapshot in the middle of a save, the fight driver's next Pok\u00e9mon"
+ ]
+}
