@@ -661,6 +661,8 @@ gSpecials::
 	def_special BuildMonotypeHyperTrainList
 	def_special CheckMonotypeAllRematches
 	def_special BufferMonotypeWallyMon
+	def_special BufferMonotypePowerUp
+	def_special SetMonotypePowerUpGiven
 	def_special SetUpMonotypeMentor
 	def_special BufferMonotypeMentorOwedGift
 	def_special SetUpMonotypeGymTip

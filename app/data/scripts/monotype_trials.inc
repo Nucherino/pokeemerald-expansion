@@ -365,6 +365,7 @@ Common_EventScript_DenMentor::
 	lock
 	faceplayer
 	call Common_EventScript_MegaPracticeOffer @ a save already past the second trial
+	call Common_EventScript_PowerUps
 	checkitem ITEM_GOLD_BOTTLE_CAP
 	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_DenMentorGold
 Common_EventScript_DenMentorSilver::

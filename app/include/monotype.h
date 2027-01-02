@@ -306,6 +306,15 @@ const u8 *GetMonotypeRevengeLine(u32 memory);
 void BufferMonotypeCapitals(u8 *dest, const u8 *name);
 bool8 SetUpMonotypeMentor(void);
 bool8 BufferMonotypeMentorOwedGift(void);
+// monotype/power_ups.c: the late gifts' Mega Stones
+#define MONOTYPE_POWER_UP_COLUMNS 3 // a stone a column, by Badge count (data/power_ups.h)
+u32 GetMonotypePowerUpStone(u32 type, u32 column);
+enum Species GetMonotypePowerUpSpecies(u32 type, u32 column);
+u32 GetMonotypePowerUpBadges(u32 column);
+u32 GetMonotypeMentorPowerUps(u32 badges); // a bit per column the mentor gives by that count
+bool32 IsMonotypePowerUpOwed(void);
+bool8 BufferMonotypePowerUp(void);
+void SetMonotypePowerUpGiven(void);
 // monotype/trials.c
 #define MONOTYPE_TRIALS 3
 bool8 SetUpMonotypeTrial(void);

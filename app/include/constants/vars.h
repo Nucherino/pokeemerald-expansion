@@ -152,7 +152,7 @@
 #define VAR_ROUTE131_STATE                               0x407E // Unused Var
 #define VAR_ROUTE132_STATE                               0x407F // Unused Var
 #define VAR_ROUTE133_STATE                               0x4080 // Unused Var
-#define VAR_ROUTE134_STATE                               0x4081 // Unused Var
+#define VAR_MONOTYPE_POWER_UPS                           0x4081 // Monotype: a bit per column of late Mega Stones given (monotype/power_ups.c); was VAR_ROUTE134_STATE, unused
 #define VAR_LITTLEROOT_HOUSES_STATE_MAY                  0x4082
 #define VAR_DEXNAV_SPECIES                               0x4083 // Monotype: the species registered in the DexNav
 #define VAR_BIRCH_LAB_STATE                              0x4084

@@ -574,8 +574,9 @@ enum { QUEST_HIDDEN, QUEST_OPEN, QUEST_DONE, QUEST_READY }; // ready: a reward i
 
 // The quest log's Mentor entry: the next meeting, always with who, where, when and what for (the owner, Dec 28: "he will
 // look for you again" said nothing). In the order they come: a talk that waits now (a scene, then the advice before the
-// next Gym), then the one the next Badge, trial or story step brings. Fills STR_VAR_1 to 3.
-static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state)
+// next Gym), then the one the next Badge, trial or story step brings. Fills STR_VAR_1 to 3. `visit` stays NULL if no
+// talk waits that hands over a Mega Stone; else it gets what to add while one is owed ("": the text says "gift" already).
+static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state, const u8 **visit)
 {
     static const u8 *const sReasons[MENTOR_SCENES] =
     {
@@ -592,6 +593,7 @@ static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state)
     u32 scene = GetNextMentorScene(badges), gym = GetWaitingGymAdvice(), trials = VarGet(VAR_MONOTYPE_TRIALS);
     bool32 beforeJuan = badges == GetMonotypeBadgesWith(MONOTYPE_MEMORY_TATE_AND_LIZA), callsNext = FALSE;
 
+    *visit = NULL;
     *state = QUEST_OPEN;
     StringCopy(gStringVar1, sMentors[type].name);
     if (FlagGet(FLAG_SYS_GAME_CLEAR) && !FlagGet(FLAG_MENTOR_SAID_GOODBYE))
@@ -600,8 +602,10 @@ static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state)
     if (scene < MENTOR_SCENES && badges >= GetSceneBadges(scene))
     {
         StringCopy(gStringVar2, sMentorTowns[scene]);
+        *visit = COMPOUND_STRING(""); // every reason below says "gift"
         if (VarGet(VAR_MONOTYPE_MENTOR) == 0) // not met yet: who they are, as PROF. BIRCH told it in the LAB
         {
+            *visit = COMPOUND_STRING("\pAdvice waits there, and a gift.");
             BufferMonotypeCapitals(gStringVar3, gTypesInfo[type].name);
             return COMPOUND_STRING("{STR_VAR_1} has trained {STR_VAR_3}\nPOKéMON for a lifetime.\lPROF. BIRCH's friend waits in\l{STR_VAR_2}'s\lPOKéMON CENTER.");
         }
@@ -617,10 +621,14 @@ static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state)
     {
         StringCopy(gStringVar2, sGymTowns[gym]);
         StringCopy(gStringVar3, sGymLeaders[gym]);
+        *visit = COMPOUND_STRING("\pAnd a gift.");
         return COMPOUND_STRING("{STR_VAR_1} is waiting for you.\nPOKéMON CENTER, {STR_VAR_2}.\lAdvice before {STR_VAR_3}:\lwhat to catch, and which TMs to buy.");
     }
     if (IsMonotypeMegaPracticeDue()) // declined after the second trial
+    {
+        *visit = COMPOUND_STRING("\pAnd a gift.");
         return COMPOUND_STRING("{STR_VAR_1} still has a practice fight\nfor you, with MEGA EVOLUTION. Talk\lto them in the TOTEM DEN, in the\lwoods on ROUTE 118.");
+    }
     if (badges >= GetMonotypeTrialBadges(1) && trials < 2)
         return COMPOUND_STRING("{STR_VAR_1} comes to you right after\nyour second trial, for a practice\lfight with MEGA EVOLUTION.");
     // What the next Badge brings.
@@ -895,8 +903,9 @@ u32 BufferMonotypeQuestEntry(u32 quest)
     u32 type = VarGet(VAR_MONOTYPE), badges = CountBadges(), state = QUEST_OPEN;
     u32 trials = VarGet(VAR_MONOTYPE_TRIALS), map, species;
     const struct SideQuest *side;
-    const u8 *text;
+    const u8 *text, *visit;
     u8 *end;
+    bool32 owed;
 
     switch (quest)
     {
@@ -916,8 +925,15 @@ u32 BufferMonotypeQuestEntry(u32 quest)
     case QUEST_MENTOR:
         if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL)
             return QUEST_HIDDEN;
-        text = GetMentorMeeting(type, badges, &state);
-        StringExpandPlaceholders(gStringVar4, text);
+        text = GetMentorMeeting(type, badges, &state, &visit);
+        owed = IsMonotypePowerUpOwed();
+        end = gStringVar4;
+        *end = EOS;
+        if (owed && visit == NULL) // the mentor in the Den hands it over at any time: said first, on the first page
+            end = StringExpandPlaceholders(end, COMPOUND_STRING("A gift waits: see {STR_VAR_1} in\nthe TOTEM DEN, on ROUTE 118.\p"));
+        StringExpandPlaceholders(end, text);
+        if (owed && visit != NULL)
+            StringAppend(gStringVar4, visit);
         StringCopy(gStringVar1, COMPOUND_STRING("Mentor "));
         StringAppend(gStringVar1, sMentors[type].name);
         TitleCase(gStringVar1);

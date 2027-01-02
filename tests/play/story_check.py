@@ -36,7 +36,7 @@ import mcp_server as gba
 import monotype_boss_text as boss_text
 from check_save import damage
 from play import story as play_story
-from play.common import BADGE_PLACE, FLAG_IDS, TRAINER_FLAGS, badge_flags, decode, squash
+from play.common import BADGE_PLACE, FLAG_IDS, ITEM_IDS, TRAINER_FLAGS, VAR_IDS, badge_flags, decode, squash
 from PIL import Image
 
 REPO = gba.APP  # the game
@@ -286,6 +286,7 @@ class Run:
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
          self.battle_mon_size, self.dex_at, self.boxes_at, self.box_mon_size, self.money_at) = struct.unpack_from("<10H", self.emu.rom, info)
         self.key_at = struct.unpack_from("<H", self.emu.rom, info + 2 * 16)[0]
+        self.bag_at, self.item_slots = struct.unpack_from("<2H", self.emu.rom, info + 2 * 10)  # the Items pocket comes first
 
     @property
     def badge_flags(self) -> tuple[int, ...]:
@@ -677,6 +678,67 @@ class Run:
         self.finish_scene("late mentor", shots="mentor-late", every=60)
         if self.var(VAR_MONOTYPE_MENTOR) != 6:
             self.problems.append(f"late mentor: the visit did not finish (variable is {self.var(VAR_MONOTYPE_MENTOR)})")
+
+    def hear(self, label: str, boxes: int) -> str:
+        """Read a talk on with B, a picture of each box, and give all that was said, squashed."""
+        said = []
+        for i in range(boxes):
+            self.emu.command("wait 110")
+            said.append(decode(self.emu.read(self.emu.symbols["gStringVar4"], 300)))
+            self.shot(f"{label}-{i:02d}")
+            self.press("B", release=20)
+        self.finish_scene(label)
+        return squash(" ".join(said))
+
+    def mega_stone(self) -> None:
+        """BAL-052: with all Badges the mentor hands over the type's Mega Stone, once, and says whom it is for; with a
+        full Bag it stays owed. At Ever Grande's send-off, then in the totem den."""
+        stone, species = re.search(rf"\[TYPE_{self.type}\] *= STONES\((\w+), (\w+),", source("src/monotype/data/power_ups.h")).groups()
+        pocket = lambda: self.u32("gSaveBlock1Ptr") + self.bag_at
+        key = lambda: struct.unpack("<H", self.emu.read(self.u32("gSaveBlock2Ptr") + self.key_at, 2))[0]
+        slots = lambda: list(struct.iter_unpack("<HH", self.emu.read(pocket(), 4 * self.item_slots)))
+        held = lambda: sum(count ^ key() for item, count in slots() if item == ITEM_IDS[stone])
+        given = lambda: self.var(VAR_IDS["VAR_MONOTYPE_POWER_UPS"]) & 1
+
+        def check(label: str, said: str, count: int, words: tuple[str, ...]) -> None:
+            if held() != count or bool(given()) != (count > 0) or not all(word in said for word in words):
+                self.problems.append(f"{label}: {held()} {stone} in the Bag (wanted {count}), given {given()}, said {said[-300:]!r}")
+
+        for flag in self.badge_flags:
+            self.set_flag(flag)
+        self.var(VAR_MONOTYPE_MENTOR, 5)
+        self.var(VAR_IDS["VAR_MONOTYPE_POWER_UPS"], 0)
+        if held():
+            self.emu.write(pocket(), b"".join(struct.pack("<HH", *((0, key()) if item == ITEM_IDS[stone] else (item, count))) for item, count in slots()))
+        self.warp("EVER_GRANDE_CITY_POKEMON_CENTER_1F")
+        if not self.walk_to("EverGrandeCity_PokemonCenter_1F", MENTOR_SPOT):
+            return
+        self.press("A", release=30)
+        check("mega stone at Ever Grande", self.hear("mega-stone", 24), 1,  # no Mega Ring yet, so the second trial is named
+              (f"itisfor{squash(species)}", "onemegaevolutionabattle", "thesecondtrialgivesone"))
+
+        mentor = next((o["x"], o["y"]) for o in json.loads(source("data/maps/TotemDen/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenMentor")
+
+        def den(label: str) -> str:
+            self.warp("TOTEM_DEN", (mentor[0], mentor[1] + 1))
+            self.press("UP", hold=2, release=12)
+            self.press("UP", hold=2, release=12)
+            self.emu.command("wait 30")
+            self.press("A", release=20)
+            return self.hear(label, 10)
+
+        said = den("mega-stone-again")
+        check("mega stone, a second talk", said, 1, ())
+        if "megastone" in said:
+            self.problems.append("mega stone: a second talk speaks of it again")
+        # No stone in the Bag, nothing given yet, and no free place: it stays owed, and comes once there is room.
+        kept = [(item, count) if item != ITEM_IDS[stone] else (0, key()) for item, count in slots()]
+        write = lambda rows: self.emu.write(pocket(), b"".join(struct.pack("<HH", *row) for row in rows))
+        write([row if row[0] else (ITEM_IDS["POTION"], 1 ^ key()) for row in kept])
+        self.var(VAR_IDS["VAR_MONOTYPE_POWER_UPS"], 0)
+        check("mega stone, a full Bag", den("mega-stone-full"), 0, ("bagisfull",))
+        write(kept)
+        check("mega stone, room again", den("mega-stone-room"), 1, (f"itisfor{squash(species)}",))
 
     def trial(self, stage: int) -> None:
         map_name, species = TRIALS[self.type][stage]
@@ -2106,6 +2168,7 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
             for scene in range(6):
                 case.mentor_scene(scene)
             case.late_mentor()
+            case.mega_stone()
         if "t" in scenes:
             for stage in range(3):
                 case.trial(stage)

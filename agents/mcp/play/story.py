@@ -147,7 +147,27 @@ def prop(entry: dict) -> str:
 GYM_TOWNS = ("Rustboro City", "Dewford Town", "Mauville City", "Lavaridge Town", "Petalburg City", "Fortree City", "Mossdeep City", "Sootopolis City")
 
 
+# The late gifts' columns, each (Badges, who gives its Mega Stone), as the game's own table has them.
+POWER_UPS = [(int(count), giver) for count, giver in re.findall(r"\{(\d+), POWER_UP_(MENTOR|DEN)\}", source("src/monotype/data/power_ups.h"))]
+
+
+def stone_tip(g: Game) -> str:
+    """A Mega Stone the mentor still owes (src/monotype/power_ups.c): any talk with them hands it over."""
+    var = lambda name: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (VAR_IDS[name] - 0x4000), 2))[0]
+    owed = any(giver == "MENTOR" and g.badges() >= count and not var("VAR_MONOTYPE_POWER_UPS") >> column & 1
+               for column, (count, giver) in enumerate(POWER_UPS))
+    if not owed or not var("VAR_MONOTYPE"):  # no type, no mentor
+        return ""
+    return (" Your mentor has a Mega Stone for you: any talk with them hands it over (with room in the Bag). In the TOTEM DEN they are"
+            " there at any time: go(to=\"TOTEM DEN\"), then `interact` with your mentor, near the way in.")
+
+
 def gym_tip(g: Game) -> str:
+    """What waits with the mentor: their advice for the next Gym (gym_advice) and a Mega Stone they owe (stone_tip)."""
+    return gym_advice(g) + stone_tip(g)
+
+
+def gym_advice(g: Game) -> str:
     """The mentor's advice for the next Gym (src/monotype/mentor.c, SetUpMonotypeGymTip): once per Gym, in that Gym's
     town's Pokémon Center until the Badge is won. Roxanne's is part of the first talk, in Oldale."""
     gym = g.first_missing()  # as the quest log picks it
@@ -174,12 +194,12 @@ LEADER_NAMES = ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", 
 
 def mentor_center(g: Game) -> str:
     """The Pokémon Center where your mentor waits now, in the quest log's order (GetMentorMeeting, src/monotype/mentor.c):
-    for a scene of the story, else with the advice for the next Gym (gym_tip); "" if they wait nowhere."""
+    for a scene of the story, else with the advice for the next Gym (gym_advice); "" if they wait nowhere."""
     scene = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (VAR_IDS["VAR_MONOTYPE_MENTOR"] - 0x4000), 2))[0]
     while scene + 1 < len(SCENE_BADGES) and g.badges() >= SCENE_BADGES[scene + 1]:
         scene += 1
     town = SCENE_TOWNS[scene].title() if scene < len(SCENE_BADGES) and g.badges() >= SCENE_BADGES[scene] else ""
-    if not town and gym_tip(g):
+    if not town and gym_advice(g):
         town = GYM_TOWNS[g.first_missing()]
     return town.replace(" ", "") + "_PokemonCenter_1F" if town else ""
 

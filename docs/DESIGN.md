@@ -194,11 +194,20 @@ the game still waits for the owner's yes.
   through a first turn without the Mega, the party, money and Pokédex are as before afterwards, and a loss ends it with a
   kind line. A save already past that trial is asked once (yes or no) the next time the mentor is talked to: in a Center,
   at a Gym tip or at the Totem Den.
+- **Late gifts: Mega Stones** (owner, Jan 2, 2027): after the eighth Badge, and again after the fourteenth, the mentor
+  hands over a Mega Stone for a Pokémon of the player's type, at the next talk: a scene in a Center, the advice before a
+  Gym or the Totem Den. The mentor names the Pokémon, says "one Mega Evolution a battle" and, to a player without the
+  Mega Ring, that the second trial gives one. Each stone comes once (`VAR_MONOTYPE_POWER_UPS`); with a full Bag it stays
+  owed (`app/src/monotype/power_ups.c`). The table (`app/src/monotype/data/power_ups.h`) has three stones a type, of three
+  families, none the second guardian's, each to be had by its Badge count. The middle one, from the tenth Badge, is for
+  the Totem Den and nothing gives it yet; with eight Gyms today, only the first of the mentor's two can be had. The
+  mentor gives no battle item.
 - **Start menu:** an icon by each line; QUESTS and CARD (the Trainer Card) are lines of it, and each time it opens the
   cursor is on POKéMON. One tile wider than Emerald's, with its own palette (`app/src/monotype/start_menu.c`).
 - **Quest log** (QUESTS in the start menu, or SELECT there): Next Step (a line for each step of the story and after the
   credits, `docs/STORY.md`), the mentor (always the next meeting, from Oldale to the goodbye in Littleroot: who, where,
-  when and what for; the order is in `GetMentorMeeting`, `mentor.c`), Field Moves, the trials (from the first one on),
+  when and what for; the order is in `GetMentorMeeting`, `mentor.c`; while a Mega Stone is owed, a waiting talk says
+  "and a gift", and with none waiting the entry begins with the Totem Den), Field Moves, the trials (from the first one on),
   rewards to collect and side quests. One full page (`app/src/monotype/quest_log.c`): the list with NEW, REWARD and DONE
   marks, the text of the chosen quest below. Field Moves is there from the start: it names the next Badge's moves first,
   says that the Badge alone is enough, and where the HMs within reach are. A trial's entry says where on the route or in

@@ -59,6 +59,7 @@ Common_EventScript_GymTip:
 	msgbox gStringVar4, MSGBOX_DEFAULT
 	special SetMonotypeGymAdviceHeard
 	call Common_EventScript_MegaPracticeOffer
+	call Common_EventScript_PowerUps
 	closemessage
 	fadescreen FADE_TO_BLACK
 	removeobject VAR_LAST_TALKED
@@ -95,6 +96,7 @@ Common_EventScript_MentorScene:
 	addvar VAR_MONOTYPE_MENTOR, 1
 	msgbox Common_Text_MentorGoodbye, MSGBOX_DEFAULT
 	call Common_EventScript_MegaPracticeOffer
+	call Common_EventScript_PowerUps
 	closemessage
 	fadescreen FADE_TO_BLACK
 	removeobject VAR_LAST_TALKED
@@ -119,6 +121,40 @@ Common_EventScript_MentorBagFull:
 Common_Text_MentorGoodbye:
 	.string "{STR_VAR_1}: I'll see you down the\n"
 	.string "road, {PLAYER}.$"
+
+@ The mentor's Mega Stones by Badge count (src/monotype/power_ups.c), beside each talk that offers the practice fight.
+@ Gives all that is owed; with a full Bag a stone stays owed for the next talk.
+Common_EventScript_PowerUps::
+	specialvar VAR_RESULT, BufferMonotypePowerUp
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_PowerUpsEnd
+	msgbox Common_Text_PowerUp, MSGBOX_DEFAULT
+	checkitem ITEM_MEGA_RING
+	call_if_eq VAR_RESULT, FALSE, Common_EventScript_PowerUpNoRing
+	call Common_EventScript_PowerUpGive
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull @ (it returns to the caller)
+	goto Common_EventScript_PowerUps
+
+Common_EventScript_PowerUpNoRing:
+	msgbox Common_Text_PowerUpNoRing, MSGBOX_DEFAULT
+	return
+
+@ VAR_0x8005: the stone. It counts as given only once it is in the Bag; VAR_RESULT says whether it is.
+Common_EventScript_PowerUpGive::
+	giveitem VAR_0x8005
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_PowerUpsEnd
+	special SetMonotypePowerUpGiven
+Common_EventScript_PowerUpsEnd:
+	return
+
+Common_Text_PowerUp::
+	.string "{STR_VAR_1}: Take this MEGA STONE.\n"
+	.string "It is for {STR_VAR_2}.\p"
+	.string "But remember: one MEGA EVOLUTION\n"
+	.string "a battle.$"
+
+Common_Text_PowerUpNoRing::
+	.string "{STR_VAR_1}: You'll need a MEGA\n"
+	.string "RING. The second trial gives one.$"
 
 @ After a lost Gym or rival fight (src/monotype/loss.c) the mentor stands in the Center where you wake: the Leader's or
 @ the rival's type and strongest level, the Pokemon that felled the most of yours and one answer you have. After a Gym

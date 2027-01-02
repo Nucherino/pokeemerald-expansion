@@ -145,7 +145,9 @@ The levels from here on are under [Bosses and balance](DESIGN.md#bosses-and-bala
 31. **The League official** at Victory Road's door in Ever Grande lets the player through after three spots and
     four rematches, and then says to stock up on REVIVES and potions in the lobby's shop. [l]
 32. **Victory Road.** Its trainers, then Wally. [r]
-33. **Ever Grande.** Mentor scene 6 (a send-off). The rival stands at the League's door and fights once more. [m r]
+33. **Ever Grande.** Mentor scene 6 (a send-off), and after it the mentor hands over a
+    [Mega Stone](DESIGN.md#systems) for a Pokémon of the player's type (a player who walks past, or has no room, gets it
+    at the Totem Den). The rival stands at the League's door and fights once more. [m r]
 34. **The League.** The Elite Four's rooms, then Wallace. [b]
 
 ## After the credits
