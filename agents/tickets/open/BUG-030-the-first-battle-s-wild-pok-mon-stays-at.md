@@ -3,7 +3,7 @@ id: BUG-030
 team: bugs
 owner_team: engineering
 title: The first battle's wild Pokémon stays at Lv. 2 under the new wild level rule
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 1
 found_by: qa-release
 evidence: QA of the sixteenth batch at f83aa6be: the first battle's foe is Lv. 3, was Lv. 2; smoke fails 3 battles in 4 full runs
 depends_on: -
-paths: app/src/monotype/monotype.c, app/src/battle_controllers.c, app/src/wild_encounter.c, app/include/monotype.h, tests/unit/monotype/wild.c, docs/DESIGN.md
-assignee: -
+paths: app/src/wild_encounter.c, app/src/battle_controllers.c, tests/unit/monotype/first_battle.c, docs/DESIGN.md
+assignee: coder-54
 reviewer: -
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
@@ -45,3 +45,7 @@ A unit test in tests/unit/monotype/wild.c creates the first battle's Pokémon wi
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A bug fix: BAL-051 changed the first battle's level, which the owner's rule did not ask for and QA found by a failing smoke test. It restores what the game did before.
+- 2027-01-02, the orchestrator: assignee set to 'coder-54' (it was '-').
+- 2027-01-02, the orchestrator: paths set to 'app/src/wild_encounter.c, app/src/battle_controllers.c, tests/unit/monotype/first_battle.c, docs/DESIGN.md' (it was 'app/src/monotype/monotype.c, app/src/battle_controllers.c, app/src/wild_encounter.c, app/include/monotype.h, tests/unit/monotype/wild.c, docs/DESIGN.md').
+- 2027-01-02, orchestrator: Paths narrowed so that it can be built beside BUG-025, which holds monotype.c, monotype.h and tests/unit/monotype/wild.c: the fix goes where the first battle's Pokémon is created (CreateWildMon in app/src/wild_encounter.c or its call in app/src/battle_controllers.c; a small change to the base's file with its why in a comment), and the test goes in a new file, tests/unit/monotype/first_battle.c, where 'Accepted when' says wild.c.
+- 2027-01-02, orchestrator: approved to implementing.

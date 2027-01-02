@@ -3,7 +3,7 @@ id: TXT-049
 team: text
 owner_team: player-experience
 title: Four Leaders promise that their Badge makes Pokémon stronger, and it does not
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -49,3 +49,5 @@ None of the four texts speaks of a stat; every changed line fits the box (34 cha
 - 2027-01-02, the orchestrator: reviewer set to 'text.reviewer-14' (it was '-').
 - 2027-01-02, coder-53: Built on a builder machine (slot 3) in 24 minutes: the four sentences that promised a stat now say what the Badge does (traded Pokémon obey to Lv. 20, 60, 80; Wattson: no Pokémon has to learn the field moves). Monotype tests 186 of 186, smoke 55 of 55, a scratch story run as Fire through the four Leaders clean, the four boxes looked at. No test reads the four strings. Report: agents/results/builds/TXT-049.from-102687ff.json.
 - 2027-01-02, text.reviewer-14: verdict accept for commit 33d2280af51e01cfb83208cfb8b10243a7023d5e: Accept, no fix round. Open notes: Roxanne's next box ('It also enables them to use CUT') can now read as the traded ones only; proposed wording 'With the STONE BADGE, POKéMON obey / you up to LV 20, even traded ones.'; Wattson gives no level; no text check exists for a map's script (TXT-036).
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
