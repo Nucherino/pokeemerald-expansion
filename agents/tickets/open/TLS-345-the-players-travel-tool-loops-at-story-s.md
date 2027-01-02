@@ -3,7 +3,7 @@ id: TLS-345
 team: tools
 owner_team: engineering
 title: The players' travel tool loops at story-shut roads, takes WALLY for his house and finds no way to NORMAN
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: play20 (twenty games, Jan 2), the bugs analyst's reading of all 208 reports and 123 stops: 19 loops at Slateport's museum grunts (8 games), 15 at Route 110's grunts and the Cycling Road (9 games), go('WALLY') to his Petalburg house in 5 games, go('NORMAN') 'no way' at Petalburg Gym with 4 Badges in 4 games (6 stops)
 depends_on: -
 paths: agents/mcp/play/maps.py, agents/mcp/play/travel.py, tests/play/check_play.py, agents/mcp/README.md
-assignee: -
+assignee: coder-80
 reviewer: -
 tests: -
 tokens: 0
@@ -44,3 +44,5 @@ From a saved game before the DOCK scene, go to a place beyond Slateport's museum
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A tool repair found by the play test; the owner's blanket yes of Jan 2, 2027 for tool faults (agents/work/ideas-1/ledger.md), and the standing yes of Jan 1 for tool tickets that repair. It changes no rule and nothing of the game.
+- 2027-01-02, the orchestrator: assignee set to 'coder-80' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
