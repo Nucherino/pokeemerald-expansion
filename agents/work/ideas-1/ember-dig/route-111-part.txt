@@ -1,0 +1,65 @@
+// Route 111, squares 9,45 to 30,66, after the fall, as the game has it
+// Written by build.py: change it there.
+tilesets: General Mauville
+size: 22 22
+legend:
+a = 289 0,3
+b = 163 1,0
+c = 164 1,0
+d = 600 0,3
+e = 601 0,3
+f = 593 0,3
+g = 585 0,3
+h = 129 1,0
+i = 130 1,0
+j = 171 1,0
+k = 172 1,0
+l = 587 1,0
+m = 588 1,0
+n = 113 1,0
+o = 138 1,0
+p = 586 0,3
+q = 592 0,3
+r = 144 1,0
+s = 146 1,0
+t = 109 1,0
+u = 117 1,0
+v = 594 0,3
+w = 226 1,0
+x = 584 0,3
+y = 602 0,3
+z = 125 1,0
+A = 145 1,0
+B = 128 1,0
+C = 136 1,0
+D = 297 0,3
+E = 282 0,3
+F = 1 0,3
+G = 296 0,3
+H = 112 1,0
+I = 191 1,0
+J = 298 0,3
+K = 280 0,3
+rows:
+aabcadeeeeeffffffffffg
+hijkaaaaaaadeeeeeefflm
+noggpaaaaaaaaaaaaaqfrs
+nofffggggpaaaaaaaaqfff
+noffffffffgggpaaaaqfff
+toffffffffffffgpaadeee
+uoflmffffffffffvaaaaaa
+uofrswfffffffffvaaaaaa
+uowffffffffffffvaaaaaa
+uoffffffffffffffgpaaax
+uowfffffffffffffffpaaq
+uoffffffffffffffeeyaaq
+uofffffffeeeeeeyaaaaaq
+uoffffeeyaaaaaaaaaaaaq
+zofffyaaaaaaaaaaaaaaaq
+Aseeyaaaaaaaaaaaaaaaaq
+aaaaaaBhhiaaaxggpaaaad
+aaaaaaCnnoaaaqffvaaaaa
+DDDaaaCnnoaaaqffvaaaaa
+EFFGDDCnnoaaaqfffggggg
+aEFFFFHnnIhiaqffffffff
+GJFFKEHnnnnoxfffffffff

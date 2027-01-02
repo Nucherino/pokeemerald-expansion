@@ -1,0 +1,60 @@
+// Ember Dig, plan C: a trench open to the sky
+// Written by build.py: change it there.
+tilesets: General Mauville
+size: 15 24
+legend:
+a = 113 1,0
+b = 125 1,0
+c = 145 1,0
+d = 123 1,0
+e = 138 1,0
+f = 584 0,3
+g = 585 0,3
+h = 586 0,3
+i = 128 1,0
+j = 129 1,0
+k = 164 1,0
+l = 289 0,3
+m = 226 1,0
+n = 136 1,0
+o = 592 0,3
+p = 593 0,3
+q = 115 1,0
+r = 117 1,0
+s = 600 0,3
+t = 601 0,3
+u = 124 1,0
+v = 144 1,0
+w = 121 1,0
+x = 416 1,0
+y = 146 1,0
+z = 602 0,3
+A = 175 0,3
+B = 594 0,3
+C = 130 1,0
+D = 167 0,3
+rows:
+aaaaaaaaaaaaaaa
+aabcccccccccdaa
+aaefghijkllmnaa
+aaeopiqarkllnaa
+aaestndubellnaa
+aaellvwxwyllnaa
+aaellllllfghnaa
+aaellllllopmnaa
+aaellllllstznaa
+aaecccccAAccnaa
+aaellllllfghnaa
+aaellllmlopBnaa
+aaefghlllstznaa
+aaeopBlllllmnaa
+aaemtzllllllnaa
+aaecAAccccccnaa
+aaelllllllllnaa
+aaelllllijClnaa
+aaelllllvDylnaa
+aaelfghlllllnaa
+aaelopBlllllnaa
+aaemstzllllmnaa
+aaajjjjjjjjjaaa
+aaaaaaaaaaaaaaa

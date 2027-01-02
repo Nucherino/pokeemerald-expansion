@@ -1,0 +1,71 @@
+// Ember Dig, plan A: one room
+// Written by build.py: change it there.
+tilesets: General Lavaridge
+size: 22 17
+legend:
+a = 625 1,0
+b = 635 1,0
+c = 628 1,0
+d = 636 1,0
+e = 626 1,0
+f = 776 0,3
+g = 856 1,0
+h = 857 1,0
+i = 858 1,0
+j = 859 1,0
+k = 774 1,0
+l = 864 1,0
+m = 865 1,0
+n = 866 1,0
+o = 867 1,0
+p = 900 1,0
+q = 901 1,0
+r = 885 1,0
+s = 886 1,0
+t = 893 1,0
+u = 894 1,0
+v = 784 0,3
+w = 872 1,0
+x = 873 1,0
+y = 874 1,0
+z = 875 1,0
+A = 878 1,0
+B = 880 1,0
+C = 881 1,0
+D = 882 1,0
+E = 883 1,0
+F = 888 1,0
+G = 889 1,0
+H = 890 1,0
+I = 891 1,0
+J = 898 1,0
+K = 899 1,0
+L = 904 1,0
+M = 905 1,0
+N = 912 1,0
+O = 913 1,0
+P = 777 0,3
+Q = 638 1,0
+R = 780 1,0
+S = 525 1,0
+T = 526 1,0
+U = 527 1,0
+V = 639 1,0
+rows:
+aaaaaaaaaaaaaaaaaaaaaa
+abccccccccccccccccccda
+aefffghghijijghghfffka
+aeffflmlmnonolmlmfpqka
+aeffffffffffffffffrska
+aefffffffffffffffftuka
+aefghffvffffffffffffka
+aeflmfffwxyzzzAfffffka
+aeffffffBCDEEEsfffffka
+aeffffffFGHIIIufffvfka
+aefJKJKfffffffffffffka
+aefLMLMffffffffijijfka
+aefNONOffffffffnonofka
+aefvffffffffffffvfffka
+aeffffvffffPffffffffka
+aQRRRRRRRRSTURRRRRRRVa
+aaaaaaaaaaaaaaaaaaaaaa
