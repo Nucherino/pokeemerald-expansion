@@ -3,7 +3,7 @@ id: TLS-331
 team: tools
 owner_team: engineering
 title: The play test of Jan 2: twenty Haiku games to the 5th Badge, two a changed type (round play20)
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -33,6 +33,7 @@ The scripts accept six jobs of players for this play test and nothing else: two 
 With the entry in and the six jobs authorized in a worktree, the whole folder agents/orchestrator/tests passes, tests/tools_check.py passes, 'job_auth.py list' names the six jobs and no other, reference.py --check is clean, the docs check and the config check are clean, and the evidence check ends with '0 changed or missing'. A seventh job, a job with another model, starter, end Badge or bound, or one after the round's last moment is still refused (shown by a test or by trying it). Without the six jobs authorized, the state of the checks is said plainly.
 
 ## Decided
+2027-01-02: complete. Landed on dev with the seventeenth landing; QA's ready and the merge reviewer's accept at the landed commit are on the ticket. The round's removal afterwards is TLS-332.
 
 
 ## Log
@@ -57,3 +58,5 @@ With the entry in and the six jobs authorized in a worktree, the whole folder ag
 - 2027-01-02, qa-release: verdict ready for commit df8628db233ee151e486784d74ff1dea2384edbe: Ready. Only the expected tools_check failure (the list holds no job yet); test_locks, test_scheduler, test_sim_jobs, test_build_parts pass. Not checked: the run with the six jobs authorized.
 - 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-5' (it was 'tools.reviewer-35').
 - 2027-01-02, merge.reviewer-5: verdict accept for commit 2ed8622f8ee8bbf47f9b97088d08abad917fd507: Accept at the landed commit: only authorized_jobs.json differs from 14223213: six jobs, twenty games, settings as pinned; STOP_AT Jan 3 09:49:08 UTC in all six, before the entry's until; resources.yaml, the tests and the reference page unchanged; the pinned test passes on a copy of the landed commit; the jobs' commit has the same app/ as the landed one and their ROM's hash matches.
+- 2027-01-02, qa-release: verdict ready for commit 2ed8622f8ee8bbf47f9b97088d08abad917fd507: Ready at the landed commit. The pin on the six jobs passes (1 of 1); six jobs, 20 games; STOP_AT Jan 3, 09:49:08 UTC in all, 22 h 09 min after the start at 11:40 and before the entry's end at 12:00 (it stops new sessions only); digests fit; the ROM's sha1 matches the build record; the jobs' commit has dev's game and player sources; the gate's tool check passed with 275 tests; only check records differ since 2198e32d. test_locks 69 of 70 in a bare copy (its BuildGuard case failed there, cause not established; the gate's record has the whole folder passing, 1119). Not checked: job_auth.py list, a ROM rebuild, the play machines.
+- 2027-01-02, orchestrator: review to complete. Landed on dev with the seventeenth landing; QA's ready and the merge reviewer's accept at the landed commit are on the ticket. The round's removal afterwards is TLS-332.

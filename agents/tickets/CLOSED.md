@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (501)
+## Complete (502)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -199,6 +199,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-326](archive/TLS-326-the-builder-s-brief-says-that-a-refusal.md) | tools | engineering | The builder's brief says that a refusal covers every address of the host's repository, and that a site's robots file is read before any of its pages | normal | 1 | small |  | coder-67 | tools.reviewer-33 |
 | [TLS-327](archive/TLS-327-the-style-page-s-open-points-after-its-f.md) | tools | engineering | The style page's open points after its first review: by-eye judgements marked, the hack's own pictures kept out of comparisons, sheets for Pokémon and base screens made by a script | normal | 1 | normal |  | coder-63 | tools.reviewer-31 |
 | [TLS-328](archive/TLS-328-two-play-runs-started-together-can-take.md) | tools | engineering | Two play runs started together can take the same port: one smoke run of four ended with 'address in use' | normal | 1 | normal |  | coder-69 | tools.reviewer-36 |
+| [TLS-331](archive/TLS-331-the-play-test-of-jan-2-twenty-haiku-game.md) | tools | engineering | The play test of Jan 2: twenty Haiku games to the 5th Badge, two a changed type (round play20) | normal | 1 | normal | **yes** 2027-01-02 | coder-68 | merge.reviewer-5 |
 | [TXT-038](archive/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 | merge.reviewer |
 | [TXT-039](archive/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
 | [TXT-042](archive/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | merge.reviewer |
