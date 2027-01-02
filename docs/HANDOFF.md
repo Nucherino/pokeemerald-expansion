@@ -8,7 +8,7 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
-- Jan 2, 2027, 12:30 UTC. **The seventeenth landing is on `dev` (2ed8622f, then its round records); the play
+- Jan 2, 2027, 12:25 UTC. **The seventeenth landing is on `dev` (2ed8622f, then its round records); the play
   test has NOT started a game yet.** The three caretaker sessions were started at 11:40 UTC (`claude/p20-m1` to
   `m3`), and all three stopped before any game: a fresh machine had no emulator, because the download link in
   `agents/mcp/setup.sh` is dead (the mGBA project moved its builds). The caretakers rightly refused a one-off
