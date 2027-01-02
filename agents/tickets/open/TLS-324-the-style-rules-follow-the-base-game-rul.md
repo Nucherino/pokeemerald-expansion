@@ -3,7 +3,7 @@ id: TLS-324
 team: tools
 owner_team: engineering
 title: The style rules follow the base game: rule 3 by its measures, and rules for Pokémon, tiles and maps, screens and animations
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/builds/TLS-316.from-12433f12.json (the builder's note o
 depends_on: -
 paths: agents/teams/art-style.md, agents/teams/sprites.md, agents/teams/maps.md, agents/teams/animation.md, agents/teams/ui.md, agents/work/ideas-1/style-rules/
 assignee: coder-61
-reviewer: -
+reviewer: tools.reviewer-29
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -58,3 +58,9 @@ The Art briefs (sprites.md, maps.md, animation.md, ui.md) point to the rule set 
 - 2027-01-02, orchestrator: proposed to approved. the owner's words of Jan 2, 2027
 - 2027-01-02, the orchestrator: assignee set to 'coder-61' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-29' (it was '-').
+- 2027-01-02, orchestrator: Four Art seats wrote the papers in agents/work/ideas-1/style-rules/ from the base game (Pokémon pictures: 1,377 fronts and backs and 1,399 icons measured; tiles and maps: 74 tilesets, about 400 layouts; animations: 813 move scripts, 248 effect sheets; screens: about 1,700 icons, frames, badges and fonts). None could check base against hack by history (a shortened clone); each left out what the hack's scripts and tickets changed.
+- 2027-01-02, coder-61: Built on a builder machine (slot 1) in 12 minutes: art-style.md has the sentence on the base game's look and theme as the standard; rule 3 gives 20 to 47 in 100 (Roxanne to Wallace, from art-measures.csv) and names the kit's usual range 21 to 36; four rule sets (Pokémon 1-12, Tiles 1-12, Animation 1-12, Screens 1-13) with numbers, base files, theme and what the reviewer is given; the brief covers every kind; how the screen rules apply to the hack's redrawn screens is left to the owner in one sentence. docs check, check_config and reference.py clean. Report: agents/results/builds/TLS-324.from-46871c0c.json.
+- 2027-01-02, tools.reviewer-29: verdict accept for commit eb9032d1fb745a6c79a1b2f393649a32070169c3: Accept after one fix round (the screens' comparison list had sent the reviewer to frames the hack redrew; Animation 6's counts read wrongly). Open, for a follow-up: judgements 'by eye' are stated as facts; Pokémon 7's 'at most one new colour' holds for 95 in 100; the hack's redrawn Pokémon and changed maps are not kept out of the comparison pictures; tileset pictures open in greyscale and some screen files as loose tiles; rule 3's exception for a cape is unclear now that 47 is inside the range; map objects that are not people are missing from 'Not covered yet'; no script makes the Pokémon sheets or draws the base screens.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
