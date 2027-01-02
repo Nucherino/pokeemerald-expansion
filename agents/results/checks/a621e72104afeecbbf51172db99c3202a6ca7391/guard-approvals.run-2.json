@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "a621e72104afeecbbf51172db99c3202a6ca7391",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the scheduler.py diff against dev's tip: TLS-225 only adds a refusal at add for a builds_on file that the job's commit does not hold with that sha1, and nothing changes what may start or what asks for the owner's yes.",
+ "paths": [
+  "agents/orchestrator/scheduler.py"
+ ],
+ "recorded": "2027-01-02T00:26:53Z"
+}
