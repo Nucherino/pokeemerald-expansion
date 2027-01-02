@@ -8,7 +8,7 @@ import re
 import struct
 import time
 
-from .common import BOSS, BUTTON, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
+from .common import BOSS, BUTTON, FIELD_BADGE, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
 from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, WALLS, area, flies_first, is_center, journey, plan, same_level, storm, walked
 from . import rooms
 from .game import Game, game
@@ -173,7 +173,7 @@ def find(g: Game, to: str):
                         and squash(shows(g, here.folder, n)[0]) == want):
                     return "person", here.folder, n, shows(g, here.folder, n)[0]
         return "wild", want, to
-    if want in ("wallace", "wallacechampion", "champion", "thechampion") and g.badges() >= 8:
+    if want in ("wallace", "wallacechampion", "champion", "thechampion") and g.badges() >= len(g.badge_flags):
         # the Champion, not the Wallace of the Cave of Origin's scene (six runs were walked there, Dec 19)
         return "maps", {"EverGrandeCity_ChampionsRoom"}, "the Champion's room"  # (the scene starts as you walk in)
     if want == "steven":
@@ -877,8 +877,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
                 shut = next((what for move, what in (("BREAKABLE_ROCK", "Breakable rocks shut the road"), ("CUTTABLE_TREE", "Trees to Cut shut the road"))
                              if move not in g.can() and plan(folder, start, taken, g.can() | {move}, arrived) is not None),
                             "The road needs a field move you don't have")
-                return told() + (f"No way to {label} yet. {shut}. Cut comes with Badge 1, Rock Smash with 3, "
-                        "Surf with 5, Dive with 7, Waterfall with 8, and no Pokémon needs to know the move: `go` uses it. If the story sends you there now, it gives you a ride (a boat, a cable car): "
+                nth = {move: place + 1 for move, place in FIELD_BADGE.items()}  # the Badge's number
+                return told() + (f"No way to {label} yet. {shut}. Cut comes with Badge {nth['CUT']}, Rock Smash with {nth['ROCK_SMASH']}, "
+                        f"Surf with {nth['SURF']}, Dive with {nth['DIVE']}, Waterfall with {nth['WATERFALL']}, and no Pokémon needs to know the move: `go` uses it. If the story sends you there now, it gives you a ride (a boat, a cable car): "
                         "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
                         f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{way(g)}") + g.poll()
             kept("noway")

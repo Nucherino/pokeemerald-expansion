@@ -3,7 +3,7 @@ Needs common, maps, walking, story and Game."""
 
 import struct
 
-from .common import ASK_HINTS, FLAG_IDS, ITEM_NAMES, MAP_IDS, MOVE_NAMES, clock, item_text
+from .common import ASK_HINTS, BADGE_PLACE, FLAG_IDS, ITEM_NAMES, MAP_IDS, MOVE_NAMES, clock, item_text
 from .maps import LEAGUE_HALL, SHUT, area, journey, same_level, storm
 from .game import game
 from .story import gym_tip, next_step, prop, shows, story, waits
@@ -12,7 +12,7 @@ from .walking import in_the_way
 gba = None  # mcp_server, set by play_tools.register()
 
 
-BADGES = ("Stone", "Knuckle", "Dynamo", "Heat", "Balance", "Feather", "Mind", "Rain")
+BADGES = {place: name.title() for name, place in BADGE_PLACE.items()}  # {place: "Stone"...}
 
 
 def state(name: str) -> str:
@@ -24,7 +24,8 @@ def state(name: str) -> str:
         return (f"No game is loaded yet (screen: {g.screen()}): the title screen, its menu or a new game's introduction. A save is "
                 "not lost by this: at the title, START, then CONTINUE, goes on from it (`keys`; with look=True it shows the screen).") + g.poll()
     lines = []
-    held = [badge for i, badge in enumerate(BADGES) if g.flag(g.badge_flag + i)]  # by name: a number alone read as one missing
+    # by name: a number alone read as one missing
+    held = [BADGES.get(place, f"Badge {place + 1}") for place, flag in enumerate(g.badge_flags) if g.flag(flag)]
     badges = f"Badges {len(held)}" + (f" ({', '.join(held)})" if held else "")
     try:
         me = g.player()

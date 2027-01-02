@@ -268,7 +268,7 @@ class KeepsBooks:
             # A game that its job ended at a Badge (playthrough.py --until) has shown a part of the game, and its player is asked
             # about that part (TLS-244). With the Hall of Fame reached (the test of `done` above), about the whole game.
             part = s["badges"] >= UNTIL_BADGES and not (self.flag(self.clear_flag) or folder == "EverGrandeCity_HallOfFame")
-            asked = f"the part of the game you played (Badges: {s['badges']} of 8)" if part else "the whole game"
+            asked = f"the part of the game you played (Badges: {s['badges']} of {len(self.badge_flags)})" if part else "the whole game"
             return (f"\n\nRUN OVER: the run has reached its goal. First your review of {asked}, bug(kind=\"review\"): your score out of 10 "
                     "written like 8/10 (7 is not allowed), the best and the worst of it, and whether your team felt powerful against strong "
                     "bosses. Then a last note with `note`, and end with your summary.")

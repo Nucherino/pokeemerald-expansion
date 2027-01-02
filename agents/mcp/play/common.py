@@ -5,6 +5,7 @@ Needs nothing from the other modules."""
 import json
 import os
 import re
+import struct
 from pathlib import Path
 
 
@@ -60,8 +61,37 @@ TRAINER_IDS = {name: number for number, name in TRAINER_NAMES.items()}
 _groups = json.loads(source("data/maps/map_groups.json"))
 MAP_FOLDERS = [_groups[group] for group in _groups["group_order"]]  # [group][number] -> folder in data/maps/
 MAP_IDS = {json.loads(p.read_text())["id"]: p.parent.name for p in (REPO / "data/maps").glob("*/map.json")}
-# The story's flags by name (the hide flags in the maps' object_events); only plain hex values, which is all of them
+# The story's flags by name (the hide flags in the maps' object_events); only plain hex values, which is all of those
 FLAG_IDS = {n: int(v, 16) for n, v in re.findall(r"^#define (FLAG_\w+)\s+(0x[0-9A-Fa-f]+)\b", source("include/constants/flags.h"), re.M)}
+_DEFINES = dict(re.findall(r"^#define (\w+)[ \t]+([^/\n]*[^/\s])", source("include/constants/flags.h"), re.M))
+_DEFINES["MAX_TRAINERS_COUNT"] = re.search(r"^#define MAX_TRAINERS_COUNT_EMERALD\s+(\d+)", source("include/constants/opponents.h"), re.M)[1]
+
+
+def flag_number(name: str) -> int:
+    """What a name of flags.h stands for, worked out from its sum (SYSTEM_FLAGS + 0x4): such numbers move when the
+    trainers' range grows."""
+    return eval(re.sub(r"\b[A-Za-z_]\w*", lambda found: str(flag_number(found[0])), _DEFINES[name]))
+
+
+TRAINER_FLAGS = range(flag_number("TRAINER_FLAGS_START"), flag_number("TRAINER_FLAGS_END") + 1)
+# ...and the flags behind the trainers' (the system's and the daily ones), which are sums
+FLAG_IDS |= {n: flag_number(n) for n, sum_ in _DEFINES.items() if n.startswith("FLAG_") and re.match(r"\((SYSTEM_FLAGS|DAILY_FLAGS_START) \+", sum_)}
+
+NUM_BADGES = flag_number("NUM_BADGES")  # the rows of gBadgeFlags (a STATIC_ASSERT in event_data.c holds them to it)
+# A Badge's place on the road by its name, "STONE": 0 (enum BadgePlace): its row in gBadgeFlags
+BADGE_PLACE = {name: place for place, name in enumerate(re.findall(
+    r"\bBADGE_(\w+),", re.search(r"enum BadgePlace\s*\{(.*?)BADGE_PLACES", source("include/event_data.h"), re.S)[1]))}
+# The place of the Badge that each field move asks for (gFieldMoveInfo): "SURF": 4
+FIELD_BADGE = {move: BADGE_PLACE[badge] for move, badge in re.findall(
+    r"\[FIELD_MOVE_(\w+)\] =\s*\{[^{}]*?\.arg = (?:IS_FRLG \? \d+ : )?BADGE_(\w+),", source("src/field_move.c"))}
+
+
+def badge_flags(rom: bytes, offset: int) -> tuple[int, ...]:
+    """The table gBadgeFlags as the built ROM holds it (`offset`: where in it): each Badge's flag, in road order. Never
+    count from the first Badge's flag: a Badge's flag can be any."""
+    return struct.unpack_from(f"<{NUM_BADGES}H", rom, offset)
+
+
 VAR_IDS = {n: int(v, 16) for n, v in re.findall(r"^#define (VAR_\w+)\s+(0x[0-9A-Fa-f]+)\b", source("include/constants/vars.h"), re.M)}
 CHARS: dict[int, str] = {0xFE: "\n", 0xFA: "\n", 0xFB: "\n", 0x53: "PK", 0x54: "MN"}  # (the PKMN sign read as ウエ: a run filed it as garbled text)
 for _char, _code in re.findall(r"^'(.|\\.)'\s*= ([0-9A-F]{2})\s*$", source("charmap.txt"), re.M):
@@ -116,7 +146,7 @@ OUTCOMES = {1: "won", 2: "lost", 3: "drew", 4: "ran", 5: "teleported", 6: "foe f
 # A trip or `train` hands back after this, to be called again: the client moves a call to the background at 120 s and
 # the next ones hang behind it (TLS-038), and 30-minute calls (Dec 17) got sessions killed.
 CALL_SECONDS = 90
-UNTIL_BADGES = int(os.environ.get("PLAY_UNTIL_BADGES", "9"))  # a trial run ends at this many badges (playthrough.py --until)
+UNTIL_BADGES = int(os.environ.get("PLAY_UNTIL_BADGES", str(NUM_BADGES + 1)))  # a trial run ends at this many badges (playthrough.py --until)
 ASK_HINTS = os.environ.get("PLAY_HINTS") == "ask"  # the story's hints only through `hint`, which writes down where one was needed
 # Gym Leaders, the League, the rival, Wally and the villains' bosses: `fight_trainers` leaves them to the player.
 BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|STEVEN|MAXIE|ARCHIE|MAY|BRENDAN|WALLY)(_|$)")

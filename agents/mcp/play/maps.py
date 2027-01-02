@@ -10,7 +10,7 @@ import struct
 from collections import deque
 from functools import lru_cache
 
-from .common import MAP_IDS, OPPOSITE, REPO, STEPS, _groups, source
+from .common import FLAG_IDS, MAP_IDS, NUM_BADGES, OPPOSITE, REPO, STEPS, _groups, source
 
 
 CURRENTS = {"MB_EASTWARD_CURRENT": (1, 0), "MB_WESTWARD_CURRENT": (-1, 0), "MB_NORTHWARD_CURRENT": (0, -1), "MB_SOUTHWARD_CURRENT": (0, 1)}
@@ -104,25 +104,25 @@ _gym_doors()
 # The chambers' walls that a field move from the party menu opens, which `go` doesn't use: {map: (the flag set once it is
 # open, what to do there)}. Said on arriving, and by a road that wall shuts. With 8 Badges every Pokémon offers DIG and
 # ROCK SMASH in the party menu, learned or not (party_menu.c, sBadgeFieldMoves), and FLASH whatever its Badges.
-MENU = 'open the menu with `keys` "START", POKéMON, a Pokémon, {} (every Pokémon offers it with 8 Badges, learned or not){}'
+MENU = 'open the menu with `keys` "START", POKéMON, a Pokémon, {} (every Pokémon offers it with ' f'{NUM_BADGES}' ' Badges, learned or not){}'
 WALLS = {
-    "SealedChamber_OuterRoom": (0x8AF,  # FLAG_SYS_BRAILLE_DIG
+    "SealedChamber_OuterRoom": (FLAG_IDS["FLAG_SYS_BRAILLE_DIG"],
         'The back wall here is shut and opens to DIG: go(to="SealedChamber_OuterRoom 10,3"), then ' + MENU.format("DIG", ", and answer Yes") +
-        '. Then go(to="SealedChamber_InnerRoom 10,5"), face the back wall (`keys` "UP") and `interact`: with 8 Badges and two Pokémon the '
+        '. Then go(to="SealedChamber_InnerRoom 10,5"), face the back wall (`keys` "UP") and `interact`: with ' f'{NUM_BADGES}' ' Badges and two Pokémon the '
         "three ruins' doors open."),
     "SealedChamber_InnerRoom": (0xE4,  # FLAG_REGI_DOORS_OPENED
-        'go(to="SealedChamber_InnerRoom 10,5"), face the back wall (`keys` "UP") and `interact`: with 8 Badges and two Pokémon the three '
+        'go(to="SealedChamber_InnerRoom 10,5"), face the back wall (`keys` "UP") and `interact`: with ' f'{NUM_BADGES}' ' Badges and two Pokémon the three '
         "ruins' doors open."),
-    "DesertRuins": (0x8B0,  # FLAG_SYS_REGIROCK_PUZZLE_COMPLETED
+    "DesertRuins": (FLAG_IDS["FLAG_SYS_REGIROCK_PUZZLE_COMPLETED"],
         'The inner wall is shut and opens to ROCK SMASH: go(to="DesertRuins 6,23"), then ' + MENU.format("ROCK SMASH", "") + "."),
-    "IslandCave": (0x8B1,  # FLAG_SYS_BRAILLE_REGICE_COMPLETED
+    "IslandCave": (FLAG_IDS["FLAG_SYS_BRAILLE_REGICE_COMPLETED"],
         'The inner wall is shut and opens to a lap: go(to="IslandCave 8,21"), face the wall (`keys` "UP"), `interact`, then walk once round '
         'the cave along its walls and back: `steps` "RRRRDDRDDDDLDDLLLLLLLLUULUUUURUURRRR".'),
-    "AncientTomb": (0x8B2,  # FLAG_SYS_REGISTEEL_PUZZLE_COMPLETED
+    "AncientTomb": (FLAG_IDS["FLAG_SYS_REGISTEEL_PUZZLE_COMPLETED"],
         'The inner wall is shut and opens to FLASH in the middle of the room: go(to="AncientTomb 8,25"), then ' +
         'open the menu with `keys` "START", POKéMON, a Pokémon, FLASH (every Pokémon offers it).'),
 }
-SEALED_DOOR = ('SEALED: the back wall of the SEALED CHAMBER under ROUTE 134 opens all three ruins (with all 8 Badges and two Pokémon; no '
+SEALED_DOOR = ('SEALED: the back wall of the SEALED CHAMBER under ROUTE 134 opens all three ruins (with all ' f'{NUM_BADGES}' ' Badges and two Pokémon; no '
                'Pokémon has to learn a move), and go(to="SealedChamber_OuterRoom") dives there and says what to do. The ruins are '
                "optional: any three legends will do (the CAVE OF ORIGIN and the two storm caves are enough).")
 

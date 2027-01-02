@@ -29,8 +29,9 @@ given and taken and a Mega Evolution, on saves/league.sav (check_mega), and wher
 `go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
 and the League's rival (check_routes), Fortree's and Mossdeep's Leaders in one call each (check_rooms), and names, `buy` away from a counter, a walking trainer and what the replies
 say (check_tools), what a player is asked when its run is over, at a job's Badge and at the Hall of Fame
-(check_run_over), the question a Badge's note asks for a team and a report that names one (check_badge_note), and that
-`state` gives no Badges or money where no game is loaded (check_title). The interviewer's question
+(check_run_over), the question a Badge's note asks for a team and a report that names one (check_badge_note), that
+`state` gives no Badges or money where no game is loaded (check_title), and that each Badge's flag comes from the built
+game's table (check_badge_table). The interviewer's question
 (ask.txt) reaches a reply once and its answer is filed. About fifteen minutes; `--only check_switch,check_faint` runs
 those parts alone (check_bag, check_boxes and check_lost need the save an earlier "main" left in agents/runs).
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
@@ -52,7 +53,7 @@ from types import SimpleNamespace
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "agents" / "mcp"))
 sys.path.append(str(Path(__file__).resolve().parents[2] / "agents" / "players"))  # bosses.py, the tracker
 import play_tools
-from play.common import FLAG_IDS, ITEM_NAMES, MOVE_NAMES
+from play.common import BADGE_PLACE, FIELD_BADGE, FLAG_IDS, ITEM_NAMES, MOVE_NAMES
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
@@ -212,8 +213,9 @@ def check_interview() -> None:
     print("ok: the interviewer asks only about the running session's fights, else about another topic")
 
 
-def continued(run: str, save: Path) -> tuple:
-    """A save continued with the tools in this process, where memory is at hand: (tools, call, the Game)."""
+def continued(run: str, save: Path, resume: bool = False) -> tuple:
+    """A save continued with the tools in this process, where memory is at hand: (tools, call, the Game).
+    resume: on the ROM and the save already in the run's folder."""
     import mcp_server as gba
     if "state" not in gba.mcp._tool_manager._tools:
         play_tools.register(gba)
@@ -224,7 +226,7 @@ def continued(run: str, save: Path) -> tuple:
         text = " ".join(p for p in reply if isinstance(p, str)) if isinstance(reply, list) else reply
         assert expect in text, f"{tool} {arguments}: wanted {expect!r}, got:\n{text}"
 
-    gba.start(run, save=str(save))
+    gba.start(run, save=str(save), resume=resume)
     tools["press"](name=run, buttons="START", times=6, release=30)  # the title screen
     g = play_tools.game(run)
     for _ in range(20):  # CONTINUE, press by press: one A more once the field is up talks to whatever you face
@@ -270,8 +272,7 @@ def check_cable_car() -> None:
             g.e.write(at, bytes([g.u8(at) & ~(1 << flag % 8) | value << flag % 8]))
 
     maxie(False)
-    from play.services import TOWNS
-    visited = g.badge_flag + 8 + TOWNS.index("LAVARIDGE_TOWN")  # not a town to fly to, or `go` flies there (TLS-038)
+    visited = FLAG_IDS["FLAG_VISITED_LAVARIDGE_TOWN"]  # not a town to fly to, or `go` flies there (TLS-038)
     g.e.write(g.save1() + g.flags_at + visited // 8, bytes([g.u8(g.save1() + g.flags_at + visited // 8) & ~(1 << visited % 8)]))
     call("look", "(6, 6) the cable car's attendant")
     call("go", "No way to Lavaridge Town", to="Lavaridge Town")  # it went "round in a loop" between the door and outside
@@ -315,7 +316,7 @@ def check_bag(save: Path) -> None:
     number = {item: i for i, item in ITEM_NAMES.items()}
     key = g.u32(g.save2() + g.key_at) & 0xFFFF
     g.e.write(g.save1() + g.bag_at, struct.pack("<4H", number["RARE_CANDY"], 3 ^ key, number["POTION"], 1 ^ key))  # the Items pocket
-    badge = g.badge_flag + 2  # the 3rd Badge: `fly`
+    badge = g.badge_flags[FIELD_BADGE["FLY"]]  # the 3rd Badge: `fly`
     at = g.save1() + g.flags_at + badge // 8
     g.e.write(at, bytes([g.u8(at) | 1 << badge % 8]))
     # A Rare Candy with more left shows its stats and stays on the party screen: the tool must end back on the map.
@@ -779,10 +780,12 @@ def check_whiteout() -> None:
     money, start = g.money(), g.e.folder / "states" / "white.ss"
     g.e.command(f"savestate {start}")
 
+    every = len(g.badge_flags)
+
     def raw() -> tuple[int, int]:
         """Badges and money as memory has them now, without the tools' wait for the game."""
         one, two = (g.u32(g.at[name]) for name in ("gSaveBlock1Ptr", "gSaveBlock2Ptr"))
-        held = sum(g.u8(one + g.flags_at + flag // 8) >> (flag % 8) & 1 for flag in range(g.badge_flag, g.badge_flag + 8))
+        held = sum(g.u8(one + g.flags_at + flag // 8) >> (flag % 8) & 1 for flag in g.badge_flags)
         return held, g.u32(one + g.money_at) ^ g.u32(two + g.key_at)
 
     def rewind(attempt: int, frames: int) -> None:
@@ -796,7 +799,7 @@ def check_whiteout() -> None:
         wrong = []
         for frame in range(1, 300):
             g.e.command("wait 1")
-            if raw() != (8, money):
+            if raw() != (every, money):
                 wrong.append(frame)
             if g.screen() == "CB2_Overworld":
                 break
@@ -806,12 +809,12 @@ def check_whiteout() -> None:
     assert wrong, "no frame of the white-out read wrong: does the game still move its saved data there?"
     for frame in wrong:
         rewind(attempt, frame)
-        assert raw() != (8, money), frame
+        assert raw() != (every, money), frame
         reply = tools["state"](name=run)
-        assert ("EverGrandeCity_PokemonCenter_1F" in reply and "Badges 8 (" in reply and f"¥{money}," in reply
+        assert ("EverGrandeCity_PokemonCenter_1F" in reply and f"Badges {every} (" in reply and f"¥{money}," in reply
                 and "BIRCH" not in reply), f"frame {frame} of the white-out, memory {raw()}:\n{reply}"
     tools["stop"](name=run)
-    print(f"ok: a lost fight: `state` reads 8 Badges and ¥{money} on the {len(wrong)} frame(s) of the white-out where memory does not")
+    print(f"ok: a lost fight: `state` reads {every} Badges and ¥{money} on the {len(wrong)} frame(s) of the white-out where memory does not")
 
 
 def check_battle_start() -> None:
@@ -890,7 +893,7 @@ def check_blocked() -> None:
     assert not DYNAMIC and (not leg or leg[3] != "Route118"), (leg, DYNAMIC)
     who = blocked_by(g, {"MauvilleCity": ((8, 9, 3, False), {(8, 6): 6})}, lambda b, came: b.folder == "MauvilleCity_Gym", None)
     assert who.startswith('WALLY at (8, 6) on MauvilleCity. go(to="MauvilleCity 8,6")'), who
-    badge = g.badge_flag + 2  # the 3rd Badge: Rock Smash, so that only the grunts are in the way
+    badge = g.badge_flags[FIELD_BADGE["ROCK_SMASH"]]  # the 3rd Badge: Rock Smash, so that only the grunts are in the way
     at = g.save1() + g.flags_at + badge // 8
     g.e.write(at, bytes([g.u8(at) | 1 << badge % 8]))
     call("go", "No way to MtChimney: two MAGMA grunts before the cable car at (26, 30) on Route112", to="MtChimney", fight=False)
@@ -960,10 +963,10 @@ def check_long_text() -> None:
     flag(FLAG_IDS["FLAG_HAS_MATCH_CALL"], False)  # no phone calls, wild Pokémon or trainers: nothing stops the walk
     g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
     g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
-    flag(g.badge_flag + 7)  # the 8th Badge: he tracks storms now
+    flag(g.badge_flags[BADGE_PLACE["RAIN"]])  # the 8th Badge: he tracks storms now
     flag(FLAG_IDS["FLAG_RECEIVED_CASTFORM"])
     flag(FLAG_IDS["FLAG_HIDE_ROUTE_119_TEAM_AQUA"])  # the Institute is free of Team Aqua
-    flag(0x87A)  # FLAG_VISITED_FORTREE_CITY, to fly there
+    flag(FLAG_IDS["FLAG_VISITED_FORTREE_CITY"])  # to fly there
     # VAR_REPEL_STEP_COUNT, VAR_ABNORMAL_WEATHER_LOCATION (a drought on Route 115), VAR_WEATHER_INSTITUTE_STATE,
     # VAR_ROUTE119_STATE (your rival no longer waits at the bridge)
     for var, value in ((0x4021, 0x3FFF), (0x4037, 4), (0x40B3, 1), (0x4072, 1)):
@@ -1005,8 +1008,8 @@ def check_hideout() -> None:
     g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
     g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 0x3FFF))  # VAR_REPEL_STEP_COUNT: none walk about either
     flag(g.trainer_flags + TRAINER_IDS["MAXIE_MAGMA_HIDEOUT"], False)
-    for i in range(8):
-        flag(g.badge_flag + i, i < 7)
+    for i, badge in enumerate(g.badge_flags):
+        flag(badge, i < 7)
     flag(0xD4, False)  # Team Magma's raid on Mt. Pyre is to come: no emblem, the guard before the hideout
     flag(0x6F, False)
     flag("HIDE_JAGGED_PASS_MAGMA_GUARD", False)
@@ -1092,7 +1095,7 @@ def check_arrows() -> None:
     g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)  # no trainers on the way
     g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
     g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 0x3FFF))  # VAR_REPEL_STEP_COUNT: nor wild Pokémon
-    for number, value in ((FLAG_IDS["FLAG_HAS_MATCH_CALL"], 0), (0x87C, 1)):  # no phone calls; Mossdeep visited, to fly there
+    for number, value in ((FLAG_IDS["FLAG_HAS_MATCH_CALL"], 0), (FLAG_IDS["FLAG_VISITED_MOSSDEEP_CITY"], 1)):  # no phone calls; Mossdeep visited, to fly there
         at = g.save1() + g.flags_at + number // 8
         g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
     call("go", "You are on Route112", to="Route 112", fight=False)
@@ -1133,9 +1136,9 @@ def check_rematch() -> None:
     reply = visit("ROXANNE", "Rustboro", "beside ROXANNE_1, facing them. No rematch yet")  # it ended at "ROXANNE_1 is beaten."
     assert "Beat " in reply, f"no fight on the way, so this step tried nothing:\n{reply}"
     for badge in (5, 6, 7):
-        flag(g.badge_flag + badge)
+        flag(g.badge_flags[badge])
     call("go", "A rematch waits: `interact` and answer Yes.", to="ROXANNE")
-    flag(0x940)  # FLAG_DAILY_GYM_REMATCH_1
+    flag(FLAG_IDS["FLAG_DAILY_GYM_REMATCH_1"])
     call("go", "No rematch today", to="ROXANNE")
     visit("NORMAN", "Petalburg", "beside Norman, facing them. A rematch waits")  # (no battle starts his script: by name)
     for name in ("GOT_TM_THUNDERBOLT_FROM_WATTSON", "GOT_BASEMENT_KEY_FROM_WATTSON"):
@@ -1146,29 +1149,29 @@ def check_rematch() -> None:
     call("interact", "A Yes/No box is open.")
     call("answer", "You can move", choice=2)
 
-    for number in (0x87E, 0x8B4):  # FLAG_VISITED_EVER_GRANDE_CITY, FLAG_LANDMARK_POKEMON_LEAGUE: fly to the League's door
+    for number in (FLAG_IDS["FLAG_VISITED_EVER_GRANDE_CITY"], FLAG_IDS["FLAG_LANDMARK_POKEMON_LEAGUE"]):  # fly to the League's door
         flag(number)
     call("go", "You are on MauvilleCity", to="MauvilleCity", fight=False)
     call("fly", "You flew to EVER GRANDE", to="Ever Grande")
     call("go", "You are on EverGrandeCity_SidneysRoom", to="SIDNEY", fight=False)
     call("state", "\nNext: SIDNEY and his DARK types. ELITE FOUR beaten: 0 of 4.")  # it read "Next: Next: SIDNEY"
-    flag(0x864)  # FLAG_SYS_GAME_CLEAR
+    flag(FLAG_IDS["FLAG_SYS_GAME_CLEAR"])
     call("state", "\nNext: You are the CHAMPION, on another round of the League. SIDNEY")
     # The Hall of Fame, whose script has cleared the Elite Four's flags: reached only by beating the Champion, so asked
     # of the quest line alone, with the flag and without it (the credits still to run).
     g.map_folder = lambda: "EverGrandeCity_HallOfFame"
     for cleared in (True, False):
-        flag(0x864, cleared)
+        flag(FLAG_IDS["FLAG_SYS_GAME_CLEAR"], cleared)
         assert next_step(g).startswith("You are the CHAMPION!") and "SIDNEY" not in next_step(g), next_step(g)
     # After the credits the line goes on (TXT-033): the counts come out of the ROM's placeholders.
     g.map_folder = lambda: "LittlerootTown"
-    flag(0x864)
+    flag(FLAG_IDS["FLAG_SYS_GAME_CLEAR"])
     for name, value in (("RECEIVED_SS_TICKET", False), ("MENTOR_SAID_GOODBYE", True), ("BIRCH_CLOSED_STUDY", True)):
         flag(FLAG_IDS["FLAG_" + name], value)
     assert next_step(g) == "You are the CHAMPION! Your father has something for you at home in LITTLEROOT TOWN.", next_step(g)
     flag(FLAG_IDS["FLAG_RECEIVED_SS_TICKET"])
     flag(g.trainer_flags + TRAINER_IDS["WALLY_VR_2"])
-    assert re.search(r"Beaten: [0-7] of 8\. Each win earns a BOTTLE CAP\.$", next_step(g)), next_step(g)
+    assert re.search(rf"Beaten: [0-{len(g.badge_flags) - 1}] of {len(g.badge_flags)}\. Each win earns a BOTTLE CAP\.$", next_step(g)), next_step(g)
     call("stop", "Stopped")
     print("ok: a beaten Leader is walked to, the reply tells of their rematch; the quest line at the League and after the Champion")
 
@@ -1184,7 +1187,7 @@ def check_faults() -> None:
 
     def quiet(g) -> None:
         """No wild Pokémon walking about (none without the flag that says you have a Pokémon) and no phone calls."""
-        for flag in (g.badge_flag - 7, FLAG_IDS["FLAG_HAS_MATCH_CALL"]):  # FLAG_SYS_POKEMON_GET: Badge 1 is 7 past it
+        for flag in (FLAG_IDS["FLAG_SYS_POKEMON_GET"], FLAG_IDS["FLAG_HAS_MATCH_CALL"]):
             at = g.save1() + g.flags_at + flag // 8
             g.e.write(at, bytes([g.u8(at) & ~(1 << flag % 8)]))
         g.e.command("wait 30")
@@ -1269,8 +1272,8 @@ def check_routes() -> None:
         g.e.write(g.save1() + g.vars_at + 2 * (number - 0x4000), struct.pack("<H", value))
 
     def badges(count: int) -> None:
-        for i in range(8):
-            flag(g.badge_flag + i, i < count)
+        for i, badge in enumerate(g.badge_flags):
+            flag(badge, i < count)
 
     def refused(tool: str, expect: str, **arguments) -> None:
         try:
@@ -1327,7 +1330,7 @@ def check_routes() -> None:
     assert mouth[:2] == (42, 6), mouth
     var(0x4037, 2)  # a drought on Route 114; Route 118's cliff door is what `go` took before
     var(0x405E, 6)  # VAR_SOOTOPOLIS_CITY_STATE: Wallace has given HM Waterfall
-    flag(0x873)  # FLAG_VISITED_FALLARBOR_TOWN
+    flag(FLAG_IDS["FLAG_VISITED_FALLARBOR_TOWN"])
     flag("HIDE_TERRA_CAVE_MAXIE")
     call("fly", "You flew to FALLARBOR", to="Fallarbor")
     call("go", "You are on TerraCave_End.", to="TerraCave_End", fight=False)
@@ -1337,7 +1340,7 @@ def check_routes() -> None:
     flag("HIDE_SOOTOPOLIS_CITY_WALLACE")
     flag(0x133)  # FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN
     flag(0x9E, False)  # FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE: the Gym's door is shut
-    flag(0x87D)  # FLAG_VISITED_SOOTOPOLIS_CITY
+    flag(FLAG_IDS["FLAG_VISITED_SOOTOPOLIS_CITY"])
     call("go", "You are on Route114.", to="Route114", fight=False)  # out of the cave, to fly
     call("fly", "You flew to SOOTOPOLIS", to="Sootopolis")
     for to in ("Gym", "JUAN"):
@@ -1359,10 +1362,10 @@ def check_routes() -> None:
     flag(0x138)
 
     # The cave under the sea, not the pocket of water above it (TLS-037)
-    flag(0x876)  # FLAG_VISITED_PETALBURG_CITY, to fly there later
+    flag(FLAG_IDS["FLAG_VISITED_PETALBURG_CITY"])  # to fly there later
     flag("HIDE_UNDERWATER_SEA_FLOOR_CAVERN_STOLEN_SUBMARINE", False)
     flag(0x81, False)  # FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN: the submarine is still there
-    flag(0x87C)  # FLAG_VISITED_MOSSDEEP_CITY
+    flag(FLAG_IDS["FLAG_VISITED_MOSSDEEP_CITY"])
     call("fly", "You flew to MOSSDEEP", to="Mossdeep")
     call("go", "You are on SeafloorCavern_Entrance.", to="Seafloor Cavern", fight=False)
     call("go", 'SeafloorCavern_Entrance is above: go(to="SeafloorCavern_Entrance") surfaces into it', to="Underwater_SeafloorCavern", fight=False)
@@ -1378,14 +1381,14 @@ def check_routes() -> None:
     call("go", "You are beside Norman", to="NORMAN")
 
     # A sealed ruin is said to be sealed, and the way into the Sealed Chamber is walked: currents, a dive (TLS-054)
-    badges(8)
+    badges(len(g.badge_flags))
     flag(0xE4, False)  # FLAG_REGI_DOORS_OPENED
-    flag(0x8AF, False)  # FLAG_SYS_BRAILLE_DIG
+    flag(FLAG_IDS["FLAG_SYS_BRAILLE_DIG"], False)
     call("go", "You are on PetalburgCity.", to="PetalburgCity", fight=False)
-    flag(0x87A)  # FLAG_VISITED_FORTREE_CITY
+    flag(FLAG_IDS["FLAG_VISITED_FORTREE_CITY"])
     call("fly", "You flew to FORTREE", to="Fortree")
     call("go", "the door of the ANCIENT TOMB is shut at (7, 55) on Route120. It is SEALED", to="AncientTomb", fight=False)
-    flag(0x875)  # FLAG_VISITED_PACIFIDLOG_TOWN
+    flag(FLAG_IDS["FLAG_VISITED_PACIFIDLOG_TOWN"])
     call("fly", "You flew to PACIFIDLOG", to="Pacifidlog")
     for _ in range(3):
         reply = tools["go"](name=run, to="SealedChamber_OuterRoom", fight=False)
@@ -1476,8 +1479,7 @@ def check_routes() -> None:
     assert first[0] == 2 and plans[0] is None and plans[1], (first, plans[:4])
 
     # Rusturf Tunnel's triggers by its rocks are no floor switches: `go` stepped from one to the next, call after call (TLS-067)
-    from play.services import TOWNS
-    flag(g.badge_flag + 8 + TOWNS.index("RUSTBORO_CITY"))
+    flag(FLAG_IDS["FLAG_VISITED_RUSTBORO_CITY"])
     flag("HIDE_MAUVILLE_GYM_WATTSON", False)
     flag("HIDE_MAUVILLE_CITY_WATTSON")
     arrives("You are on MossdeepCity.", to="MossdeepCity")
@@ -1492,18 +1494,18 @@ def check_routes() -> None:
     flag(0xBD, False)  # FLAG_DELIVERED_STEVEN_LETTER: no boat round by Slateport
     call("go", "No way to VerdanturfTown yet. Breakable rocks shut the road.", to="VerdanturfTown", fight=False)
     flag(0xBD)
-    badges(8)
+    badges(len(g.badge_flags))
     arrives("You are on RustboroCity.", to="RustboroCity")
 
     # The rival at the League's door, asked for as "Pokemon League" from Victory Road (TLS-040)
-    for number in (0x87E, 0x8B4, 0x45):  # FLAG_VISITED_EVER_GRANDE_CITY, FLAG_LANDMARK_POKEMON_LEAGUE, FLAG_LEAGUE_GATE_OPEN
+    for number in (FLAG_IDS["FLAG_VISITED_EVER_GRANDE_CITY"], FLAG_IDS["FLAG_LANDMARK_POKEMON_LEAGUE"], 0x45):  # ..., FLAG_LEAGUE_GATE_OPEN
         flag(number)
     call("fly", "You flew to EVER GRANDE", to="Ever Grande")
     var(0x40C3, 3)  # VAR_VICTORY_ROAD_1F_STATE: Wally's fight at its entrance is over
     flag(0x35A)  # FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY
-    flag(g.badge_flag - 7, False)  # FLAG_SYS_POKEMON_GET: no wild Pokémon walk about (on the water either)
+    flag(FLAG_IDS["FLAG_SYS_POKEMON_GET"], False)  # no wild Pokémon walk about (on the water either)
     call("go", "VictoryRoad_1F (38, 5)", to="VictoryRoad_1F 38,5", fight=False)  # by the way out to the League's side
-    flag(g.badge_flag - 7)
+    flag(FLAG_IDS["FLAG_SYS_POKEMON_GET"])
     call("go", "Your rival before the League's door:", to="Pokemon League")
     call("stop", "Stopped")
     print("ok: go to a tile by map, to who is there now, into a storm's cave and the Seafloor Cavern, through Petalburg Gym, "
@@ -1517,7 +1519,6 @@ def check_rooms() -> None:
     began again after every fight (TLS-068). From the door, from inside, and out again; on the cable car's save."""
     from play import travel
     from play.common import TRAINER_IDS
-    from play.services import TOWNS
     run = "check-rooms"
     _, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
 
@@ -1525,10 +1526,10 @@ def check_rooms() -> None:
         at = g.save1() + g.flags_at + number // 8
         g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
 
-    for badge in range(6):
-        flag(g.badge_flag + badge)
+    for badge in g.badge_flags[:6]:
+        flag(badge)
     for town in ("FORTREE_CITY", "MOSSDEEP_CITY"):
-        flag(g.badge_flag + 8 + TOWNS.index(town))
+        flag(FLAG_IDS["FLAG_VISITED_" + town])
     for name in ("RECEIVED_DEVON_SCOPE", "HIDE_FORTREE_CITY_KECLEON"):
         flag(FLAG_IDS["FLAG_" + name])
     flag(FLAG_IDS["FLAG_HAS_MATCH_CALL"], False)
@@ -1565,6 +1566,7 @@ def check_tools() -> None:
     from play import travel
     from play.common import BRAILLE, ITEM_IDS, MOVE_NAMES, TRAINER_IDS, VAR_IDS
     from play.menus import party_pick, start_menu
+    from play.services import TOWNS
     from play.story import next_step
     from play.travel import find
     run = "check-tools"
@@ -1594,19 +1596,19 @@ def check_tools() -> None:
     g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
     var("VAR_REPEL_STEP_COUNT", 0x3FFF)
     for town in range(16):  # everywhere visited, to fly there
-        flag(g.badge_flag + 8 + town)
+        flag(FLAG_IDS["FLAG_VISITED_" + TOWNS[town]])
 
     assert find(g, "TOTEM DEN") == ("tile", "TotemDen", (9, 6), "the TOTEM DEN")  # the game's text names it (TLS-058)
 
     # The Badges by name (TLS-032), and the quest log's LEGENDS entry said to be one (TLS-052)
     call("state", "Badges 5 (Stone, Knuckle, Dynamo, Heat, Balance), ¥")
-    for i in range(5, 8):
-        flag(g.badge_flag + i)
-    for number in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF, 0x45, 0x864):  # no legend faced, the League shut
+    for badge in g.badge_flags[5:]:
+        flag(badge)
+    for number in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF, 0x45, FLAG_IDS["FLAG_SYS_GAME_CLEAR"]):  # no legend faced, the League shut
         flag(number, False)
     assert "LEGENDS entry (`keys` \"START\", QUESTS" in next_step(g), next_step(g)
-    for i in range(5, 8):
-        flag(g.badge_flag + i, False)
+    for badge in g.badge_flags[5:]:
+        flag(badge, False)
 
     # A trainer who walks round a room is met (TLS-033: "beside them, facing them" from across the room, and nothing)
     var("VAR_JAGGED_PASS_STATE", 2)
@@ -1699,7 +1701,7 @@ def check_tools() -> None:
     flag("TEAM_AQUA_ESCAPED_IN_SUBMARINE", False)
     from play.services import TOWNS
     for town in TOWNS[TOWNS.index("MOSSDEEP_CITY"):] + ["PACIFIDLOG_TOWN"]:  # not to fly past them
-        flag(g.badge_flag + 8 + TOWNS.index(town), False)
+        flag(FLAG_IDS["FLAG_VISITED_" + town], False)
     call("fly", "You flew to LILYCOVE", to="Lilycove")
     call("go", "not the hideout first", to="Route124", fight=False)
     call("go", "LilycoveCity (74, 13)", to="LilycoveCity 74,13", fight=False)  # the WAILMER are tiles, not people: `look` marks them (TLS-062)
@@ -1750,8 +1752,8 @@ def check_tools() -> None:
     # Badges it walked from trigger to trigger for sixty legs, and never took the boat)
     call("go", "You are on MauvilleCity.", to="MauvilleCity", fight=False)
     call("fly", "You flew to LITTLEROOT", to="Littleroot")
-    for i in range(2, 8):
-        flag(g.badge_flag + i, False)
+    for badge in g.badge_flags[2:]:
+        flag(badge, False)
     flag(0xBD, False)  # FLAG_DELIVERED_STEVEN_LETTER: no boat to Slateport
     stood = g.player()
     call("go", "No way to MauvilleCity yet", to="MauvilleCity", fight=False)
@@ -1759,9 +1761,9 @@ def check_tools() -> None:
     assert (now["x"], now["y"]) == (stood["x"], stood["y"]), (stood, now)
 
     # `state` says the quest log's line whole while a trial is open: where its guardian stands, who has the key (TLS-071)
-    for i in range(8):
-        flag(g.badge_flag + i, i < 7)
-    for done in (0x7B, 0x81, 0x87D, 0x133, 0x137):  # FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, FLAG_VISITED_SOOTOPOLIS_CITY, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN, FLAG_WALLACE_GOES_TO_SKY_PILLAR
+    for i, badge in enumerate(g.badge_flags):
+        flag(badge, i < 7)
+    for done in (0x7B, 0x81, FLAG_IDS["FLAG_VISITED_SOOTOPOLIS_CITY"], 0x133, 0x137):  # FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, FLAG_VISITED_SOOTOPOLIS_CITY, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN, FLAG_WALLACE_GOES_TO_SKY_PILLAR
         flag(done)
     flag(0x9E, False)  # FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE
     var("VAR_MOSSDEEP_CITY_STATE", 3)
@@ -1967,7 +1969,7 @@ def check_pictures() -> None:
     assert who.startswith("your rival MAY at (27, 7) on LilycoveCity."), who  # it read "VAR at (27, 7)"
     from play.story import shows
     assert shows(g, "TerraCave_End", 0) == ("a Pokémon", "a storm's legendary")
-    flag(0x87B)  # FLAG_VISITED_LILYCOVE_CITY, to fly there
+    flag(FLAG_IDS["FLAG_VISITED_LILYCOVE_CITY"])  # to fly there
     flag(FLAG_IDS["FLAG_HIDE_LILYCOVE_CITY_RIVAL"], False)
     call("fly", "You flew to LILYCOVE", to="Lilycove")
     call("go", "You can move. LilycoveCity (27, 9)", to="27,9", fight=False)
@@ -2119,7 +2121,7 @@ def check_switch() -> None:
     g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
     g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
     g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 0x3FFF))
-    flag(0x87C)  # FLAG_VISITED_MOSSDEEP_CITY
+    flag(FLAG_IDS["FLAG_VISITED_MOSSDEEP_CITY"])
     flag(FLAG_IDS["FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_STEVEN"], False)
     call("go", "You are on Route112", to="Route 112", fight=False)
     call("fly", "You flew to MOSSDEEP", to="Mossdeep")
@@ -2366,7 +2368,7 @@ def check_replies() -> None:
     g.map_folder = lambda: "EverGrandeCity_ChampionsRoom"
     g.e.write(g.at["sLockFieldControls"], b"\x01")
     call("heal", "a scene or a battle is running")
-    for number in [*range(g.badge_flag, g.badge_flag + 8), *range(0x4FB, 0x4FF), g.trainer_flags + TRAINER_IDS["WALLACE"]]:
+    for number in [*g.badge_flags, *range(0x4FB, 0x4FF), g.trainer_flags + TRAINER_IDS["WALLACE"]]:
         at = g.save1() + g.flags_at + number // 8
         g.e.write(at, bytes([g.u8(at) | 1 << number % 8]))
     assert "WALLACE is beaten" in next_step(g), next_step(g)
@@ -2394,14 +2396,14 @@ def check_run_over() -> None:
                 "written like 8/10 (7 is not allowed), the best and the worst of it, and whether your team felt powerful against strong "
                 "bosses. Then a last note with `note`, and end with your summary.")
 
-    whole = over("the whole game")
+    whole, every = over("the whole game"), len(g.badge_flags)
 
     def part(badges: int) -> str:
-        return over(f"the part of the game you played (Badges: {badges} of 8)")
+        return over(f"the part of the game you played (Badges: {badges} of {every})")
 
     def game_at(badges: int, cleared: bool = False) -> None:
         """A game still being played, with this many Badges, the Hall of Fame reached or not."""
-        for number, value in [(g.badge_flag + i, i < badges) for i in range(8)] + [(g.clear_flag, cleared)]:
+        for number, value in [(flag, i < badges) for i, flag in enumerate(g.badge_flags)] + [(g.clear_flag, cleared)]:
             at = g.save1() + g.flags_at + number // 8
             g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
         g.status.update(state="playing", badges=badges, progress_at=g.playtime())  # (not stuck, and no Badge just won)
@@ -2409,7 +2411,7 @@ def check_run_over() -> None:
 
     kept = books.UNTIL_BADGES
     try:
-        # `job`: the Badge the players' job names (PLAY_UNTIL_BADGES), 9 when it names none
+        # `job`: the Badge the players' job names (PLAY_UNTIL_BADGES), one past the last when it names none
         books.UNTIL_BADGES = 3
         for badges in (3, 4):  # through the tool a player calls
             game_at(badges)
@@ -2420,12 +2422,13 @@ def check_run_over() -> None:
         assert reply.endswith(whole), reply
         game_at(2)
         assert g.poll() == "" and g.status["state"] == "playing", g.status["state"]
-        for job, badges, cleared, said in ((1, 1, False, part(1)), (8, 8, False, part(8)), (8, 8, True, whole), (9, 8, True, whole)):
+        for job, badges, cleared, said in ((1, 1, False, part(1)), (every, every, False, part(every)), (every, every, True, whole),
+                                          (every + 1, every, True, whole)):
             books.UNTIL_BADGES = job
             game_at(badges, cleared)
             reply = g.poll()
             assert reply == said, (job, badges, cleared, reply)
-        game_at(8)  # no Badge named: 8 Badges end nothing
+        game_at(every)  # no Badge named: all Badges end nothing
         assert g.poll() == "" and g.status["state"] == "playing", g.status["state"]
         books.UNTIL_BADGES, g.map_folder = 3, lambda: "EverGrandeCity_HallOfFame"  # its room, whatever the flag says
         game_at(3)
@@ -2486,10 +2489,10 @@ def check_badge_note() -> None:
                  "maps": "Name the one place you remember best or got lost in, and say why."}
     kept, asked = (books.UNTIL_BADGES, books.ASK_HINTS), []
     try:
-        books.UNTIL_BADGES, books.ASK_HINTS = 9, True  # a player's job; typed here, no note would be given
+        books.UNTIL_BADGES, books.ASK_HINTS = len(g.badge_flags) + 1, True  # a player's job; typed here, no note would be given
         for badges in (1, 2, 3):
-            for i in range(8):
-                at, bit = g.save1() + g.flags_at + (g.badge_flag + i) // 8, (g.badge_flag + i) % 8
+            for i, badge in enumerate(g.badge_flags):
+                at, bit = g.save1() + g.flags_at + badge // 8, badge % 8
                 g.e.write(at, bytes([g.u8(at) & ~(1 << bit) | (i < badges) << bit]))
             g.status.update(state="playing", badges=badges - 1, progress_at=g.playtime())
             note = g.poll()
@@ -2523,6 +2526,56 @@ def check_badge_note() -> None:
     print("ok: three Badges ask the three questions, and a report is filed with and without a team")
 
 
+def check_badge_table() -> None:
+    """The tools take each Badge's flag from the built game's table gBadgeFlags, never by counting on from the first
+    (TLS-313). On a copy of the built game whose table's fifth row points at a flag nothing sets, with that flag set and
+    Norman's own clear: the fifth Badge counts, Winona's Gym is next and Surf works. Then a made-up ninth Badge, a
+    stand-in table over the same game: the count, the first missing one and Surf's Badge follow it. On the cable car's
+    save."""
+    import mcp_server as gba
+    run, save = "check-badge-table", REPO / "agents/mcp/saves/cable-car.sav"
+    tools, _, g = continued(run, save)
+    fifth = g.e.symbols["gBadgeFlags"] - gba.ROM_START + 2 * BADGE_PLACE["BALANCE"]
+    folder = g.e.folder
+    tools["stop"](name=run)
+    spare, ninth = FLAG_IDS["FLAG_BADGE14_GET"], FLAG_IDS["FLAG_BADGE13_GET"]  # no Gym gives them and nothing sets them
+    rom = bytearray((folder / "game.gba").read_bytes())
+    struct.pack_into("<H", rom, fifth, spare)
+    (folder / "game.gba").write_bytes(rom)
+    for snapshot in (folder / "states").glob("auto.ss*"):  # to the title, for CONTINUE
+        snapshot.unlink()
+    tools, _, g = continued(run, save, resume=True)
+
+    def flag(number: int, value: bool = True) -> None:
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    flag(FLAG_IDS["FLAG_BADGE05_GET"], False)  # Norman's own
+    flag(spare)
+    for name in ("HIDE_ROUTE_119_TEAM_AQUA", "VISITED_FORTREE_CITY", "RECEIVED_DEVON_SCOPE", "KECLEON_FLED_FORTREE"):
+        flag(FLAG_IDS["FLAG_" + name])  # what stands before WINONA in the story
+    g.e.write(g.save1() + g.vars_at + 2 * 0xA1, bytes(2))  # VAR_MONOTYPE_GYM_TIPS: no advice heard
+    reply = tools["state"](name=run)
+    for said in ("Badges 5 (Stone, Knuckle, Dynamo, Heat, Balance), ¥", "Next: Earn your sixth BADGE. WINONA’s GYM is in FORTREE CITY.",
+                 "inside Fortree City's Pokémon Center"):
+        assert said in reply, f"wanted {said!r}:\n{reply}"
+    assert "SURF" in g.can(), g.can()
+    flag(spare, False)
+    assert g.badges() == 4 and "SURF" not in g.can(), (g.badges(), g.can())
+
+    surf = FIELD_BADGE["SURF"]
+    g.badge_flags = g.badge_flags[:surf] + (ninth,) + g.badge_flags[surf:]  # nine rows: the new Badge is the one Surf asks for
+    for number in g.badge_flags:
+        flag(number, number != ninth)
+    assert (g.badges(), g.first_missing()) == (8, surf) and "SURF" not in g.can(), (g.badges(), g.first_missing(), g.can())
+    flag(ninth)
+    assert (g.badges(), g.first_missing()) == (9, 9) and "SURF" in g.can(), (g.badges(), g.first_missing(), g.can())
+    reply = tools["state"](name=run)
+    assert "Badges 9 (Stone, " in reply, reply
+    tools["stop"](name=run)
+    print("ok: each Badge's flag comes from the built game's table: a moved row and a ninth Badge are counted, and the next Gym follows")
+
+
 def on_save(check) -> None:
     """A check that plays on from the save made at Oldale's Center by main(): on a copy, as `start` empties its folder."""
     with tempfile.TemporaryDirectory() as folder:
@@ -2539,7 +2592,7 @@ PARTS = {  # in the order they run
     "check_faults": check_faults, "check_muddy_slope": check_muddy_slope, "check_pictures": check_pictures,
     "check_switch": check_switch, "check_routes": check_routes, "check_rooms": check_rooms, "check_tools": check_tools,
     "check_replies": check_replies, "check_mega": check_mega, "check_run_over": check_run_over, "check_title": check_title,
-    "check_badge_note": check_badge_note}
+    "check_badge_note": check_badge_note, "check_badge_table": check_badge_table}
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()

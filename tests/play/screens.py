@@ -19,7 +19,7 @@ from pathlib import Path
 import story_check
 from story_check import Run, function_names, gba
 from PIL import Image
-from play.common import CHARS, ITEM_IDS, MOVE_NAMES, TRAINER_IDS
+from play.common import BADGE_PLACE, CHARS, ITEM_IDS, MOVE_NAMES, TRAINER_FLAGS, TRAINER_IDS
 
 CARD_TILE = 62  # the first of a party card's nine tiles: PARTY_CARD_TILE, app/include/monotype_party_grid.h
 MENU = ["POKéDEX", "POKéMON", "BAG", "POKéNAV", "QUESTS", "CARD", "SAVE", "OPTION", "EXIT"]
@@ -260,8 +260,8 @@ class Screens(Run):
     def double(self) -> None:
         """TATE and LIZA: the two that are out are the top row; the second Pokémon's order follows the first's."""
         self.state("save")
-        self.set_flag(0x500 + TRAINER_IDS["TATE_AND_LIZA_1"], False)
-        self.set_flag(self.badge_flag + 6, False)
+        self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS["TATE_AND_LIZA_1"], False)
+        self.set_flag(self.badge_flags[BADGE_PLACE["MIND"]], False)
         folder, (x, y) = story_check.BOSSES["TATE_AND_LIZA_1"]
         self.warp("MOSSDEEP_CITY_GYM", (x, y + 1))
         self.press("UP", hold=2, release=12); self.press("A", release=30)

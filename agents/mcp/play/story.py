@@ -6,7 +6,7 @@ Needs common, maps and Game."""
 import re
 import struct
 
-from .common import ASK_HINTS, FLAG_IDS, ITEM_IDS, MAP_IDS, REPO, TRAINER_IDS, VAR_IDS, counted, decode, source, squash
+from .common import ASK_HINTS, BADGE_PLACE, FLAG_IDS, ITEM_IDS, MAP_IDS, REPO, TRAINER_IDS, VAR_IDS, counted, decode, source, squash
 from .maps import LEAGUE, LEAGUE_HALL, area, storm
 from .game import Game
 
@@ -40,20 +40,20 @@ STORY_STEPS_1 = [(0x8F, "Team Aqua stole Devon's goods: go east of Rustboro alon
                  (0x90, "bring the goods back to the Devon worker: he waits outside, in Rustboro City's north-east at (30, 10) on the way to Route 116 "
                         "(not inside Devon Corp.): go(to=\"RustboroCity 30,10\"), `interact`"),
                  (0xBC, "go up to Devon Corp.'s 3F (RustboroCity_DevonCorp_3F) and talk to the President: he gives you a letter for Dewford"),
-                 (0x871, "talk to Mr. Briney in his cottage on Route 104 (go(to=\"Route104_MrBrineysHouse\")): he sails you to Dewford Town")]
+                 (FLAG_IDS["FLAG_VISITED_DEWFORD_TOWN"], "talk to Mr. Briney in his cottage on Route 104 (go(to=\"Route104_MrBrineysHouse\")): he sails you to Dewford Town")]
 
 # Between Badges 2 and 3, and 3 and 4 (Haiku runs, Dec 17: one looked for Cut, one for Strength).
 STORY_STEPS_2 = [(0xBD, "take the LETTER to Steven in Granite Cave, north-west of Dewford Town (go(to=\"GraniteCave_StevensRoom\"), then go(to=\"Steven\") "
                         "and `interact`): until then Mr. Briney sails only to Petalburg and back, and has no SLATEPORT to choose"),
-                 (0x877, "talk to Mr. Briney at Dewford's dock (or in his cottage on Route 104) and choose SLATEPORT"),
+                 (FLAG_IDS["FLAG_VISITED_SLATEPORT_CITY"], "talk to Mr. Briney at Dewford's dock (or in his cottage on Route 104) and choose SLATEPORT"),
                  (0x94, "in Slateport, go into Stern's Shipyard and talk to Dock (go(to=\"Dock\")): Team Aqua's line outside the Oceanic Museum leaves after"),
                  (0x95, "take the Devon goods to Capt. Stern in Slateport's Oceanic Museum, 2F (Team Aqua is there): then the grunts on Route 110 leave"),
-                 (0x878, "go north from Slateport City along Route 110 to Mauville City")]
+                 (FLAG_IDS["FLAG_VISITED_MAUVILLE_CITY"], "go north from Slateport City along Route 110 to Mauville City")]
 STORY_STEPS_3 = [(0xCF, "go north from Mauville: Route 111, Route 112, through the Fiery Path to Route 113 and Fallarbor Town, "
                         "then Route 114 to Meteor Falls, where Team Magma shows up"),
                  (0x8B, "ride the cable car from Route 112 up Mt. Chimney (if you are up there, leave the station by its door) and beat Team Magma at the "
                         "top: until then they shut the way down Jagged Pass to Lavaridge"),
-                 (0x872, "walk down Jagged Pass, below Mt. Chimney, to Lavaridge Town")]
+                 (FLAG_IDS["FLAG_VISITED_LAVARIDGE_TOWN"], "walk down Jagged Pass, below Mt. Chimney, to Lavaridge Town")]
 
 # Between Badges 5 and 6 (Flying, Dec 17: two hours at the lookouts on Route 119's bridge).
 STORY_STEPS_5 = [(0x37A, "go into the Weather Institute on Route 119 and beat Team Aqua on both floors (the stairs are at the back of 1F): "
@@ -150,9 +150,9 @@ GYM_TOWNS = ("Rustboro City", "Dewford Town", "Mauville City", "Lavaridge Town",
 def gym_tip(g: Game) -> str:
     """The mentor's advice for the next Gym (src/monotype/mentor.c, SetUpMonotypeGymTip): once per Gym, in that Gym's
     town's Pokémon Center until the Badge is won. Roxanne's is part of the first talk, in Oldale."""
-    gym = next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8)  # the first Badge missing, as the quest log picks it
+    gym = g.first_missing()  # as the quest log picks it
     heard = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0xA1, 2))[0] >> 8  # VAR_MONOTYPE_GYM_TIPS: bits 8 to 15
-    if gym in (0, 8) or heard >> gym & 1:
+    if gym == 0 or gym >= len(GYM_TOWNS) or heard >> gym & 1:  # (past the last Gym there is a town for, none is said)
         return ""
     return (f" Before that Gym: your mentor waits inside {GYM_TOWNS[gym]}'s Pokémon Center with advice: which Pokémon of your type"
             " to catch for it, where, and which TMs from the Poké Mart to teach them (walk in, `look`, `interact` with them). If you lose to a Leader it costs no money, and your mentor"
@@ -163,7 +163,7 @@ def gym_tip(g: Game) -> str:
 def rival_waits(g: Game) -> str:
     """A rival fight in Rustboro not yet won, after the story has gone past it: it can still be had (nothing needs it)."""
     if (g.flag(FLAG_IDS["FLAG_MET_RIVAL_RUSTBORO"]) and not g.flag(FLAG_IDS["FLAG_DEFEATED_RIVAL_RUSTBORO"])
-            and not g.flag(FLAG_IDS["FLAG_HIDE_RUSTBORO_CITY_RIVAL"]) and g.flag(0x871)):  # FLAG_VISITED_DEWFORD_TOWN
+            and not g.flag(FLAG_IDS["FLAG_HIDE_RUSTBORO_CITY_RIVAL"]) and g.flag(FLAG_IDS["FLAG_VISITED_DEWFORD_TOWN"])):
         return (f" Your rival {rival_name(g)} still waits in Rustboro City for the fight you haven't won: go(to=\"RustboroCity 16,50\") and"
                 " `interact` if you want it (the story does not need it).")
     return ""
@@ -180,7 +180,7 @@ def mentor_center(g: Game) -> str:
         scene += 1
     town = SCENE_TOWNS[scene].title() if scene < len(SCENE_BADGES) and g.badges() >= SCENE_BADGES[scene] else ""
     if not town and gym_tip(g):
-        town = GYM_TOWNS[next(i for i in range(8) if not g.flag(g.badge_flag + i))]
+        town = GYM_TOWNS[g.first_missing()]
     return town.replace(" ", "") + "_PokemonCenter_1F" if town else ""
 
 
@@ -214,9 +214,9 @@ def rival_now(g: Game) -> str:
     var = lambda name: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (VAR_IDS[name] - 0x4000), 2))[0]
     shown = lambda key: not g.flag(FLAG_IDS[RIVAL_SPOTS[key][1]])
     beaten = lambda key: any(g.beaten(f"{rival_name(g)}_{key}_{s}") for s in ("TREECKO", "TORCHIC", "MUDKIP"))
-    if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
+    if not g.flag(FLAG_IDS["FLAG_SYS_POKEDEX_GET"]):
         return "ROUTE_103"
-    if g.badges() >= 8 and shown("EVER_GRANDE"):
+    if g.badges() >= len(g.badge_flags) and shown("EVER_GRANDE"):
         return "EVER_GRANDE"
     if g.flag(FLAG_IDS["FLAG_DELIVERED_DEVON_GOODS"]) and not var("VAR_ROUTE110_STATE"):
         return "ROUTE_110"
@@ -236,8 +236,8 @@ def rematch(g: Game, label: str) -> str:
     gym = next((i for i, leader in enumerate(LEADER_NAMES) if squash(label) in (squash(leader), squash(leader) + "1")), None)
     if gym is None or "_Gym" not in g.map_folder() or not g.beaten(LEADER_NAMES[gym] + "_1"):  # (Wattson outside his: the favour)
         return ""
-    if not g.flag(g.badge_flag + 7):
-        return " No rematch yet: the Leaders give one once you have all 8 Badges."
+    if not g.badge(BADGE_PLACE["RAIN"]):  # what the Gyms' scripts ask (FLAG_BADGE08_GET)
+        return f" No rematch yet: the Leaders give one once you have all {len(g.badge_flags)} Badges."
     var = lambda at: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (at - 0x4000), 2))[0]
     if LEADER_NAMES[gym] == "WATTSON" and not g.flag(FLAG_IDS["FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON"]):
         if not g.flag(FLAG_IDS["FLAG_GOT_BASEMENT_KEY_FROM_WATTSON"]):
@@ -245,7 +245,7 @@ def rematch(g: Game, label: str) -> str:
                     "(the errand in New Mauville can wait).")
         if var(0x40BA) == 2:  # VAR_NEW_MAUVILLE_STATE: the generator is off
             return " New Mauville is done: `interact` once for his thanks and a TM, then `interact` again for the rematch."
-    if g.flag(0x940 + gym):  # FLAG_DAILY_GYM_REMATCH_1 and on
+    if g.flag(FLAG_IDS[f"FLAG_DAILY_GYM_REMATCH_{gym + 1}"]):
         return " No rematch today, one a day: `interact` only talks. Tomorrow again."
     won = g.flag(g.trainer_flags + TRAINER_IDS[LEADER_NAMES[gym] + "_5"])
     return (" A rematch waits: `interact` and answer Yes."
@@ -254,21 +254,22 @@ def rematch(g: Game, label: str) -> str:
 
 def story(g: Game) -> str:
     """What the story still wants before the road ahead opens, or ""."""
-    if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
+    if not g.flag(FLAG_IDS["FLAG_SYS_POKEDEX_GET"]):
         return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle; before every fight with your rival or with Wally your team is healed),"
                 " then go back to Prof. Birch's lab in Littleroot for the Pokédex. Until then the man in Oldale blocks the way west.")
     # Ten Haiku runs (Dec 17) spent seven sessions each at Petalburg's west exit: the boy there walks you back to the Gym until you go in.
     if not g.badges() and not struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x57, 2))[0]:  # VAR_PETALBURG_CITY_STATE
         return (" But first: go into Petalburg City's Gym (go(to=\"PetalburgCity_Gym\")) and talk to the leader inside; a boy comes in"
                 " and you show him how to catch a Pokémon. Until then the boy at Petalburg's west exit walks you back to the Gym.")
-    if g.badges() == 8 and g.flag(0x864):  # FLAG_SYS_GAME_CLEAR
+    every = len(g.badge_flags)
+    if g.badges() == every and g.flag(FLAG_IDS["FLAG_SYS_GAME_CLEAR"]):
         return " The Champion is beaten and the credits have run: the story is finished. What is left is yours to choose."
-    if g.badges() == 8 and g.flag(0x45):
+    if g.badges() == every and g.flag(0x45):
         # Dec 19: ten runs asked for DRAKE or WALLACE by name and got "No way", or were walked to the Cave of Origin's Wallace
         return (" go(to=\"WALLACE\") walks the whole way, one stretch a call: through Victory Road, to your rival before the League's door (a boss battle), "
                 "past the lobby's guards, then room after room; each of the five is a boss battle of yours, and after a loss all five wait again. "
                 "Before the rooms: `heal` and `buy` in the lobby (EverGrandeCity_PokemonLeague_1F); inside there is no Center, but your team is healed after each of the first four rooms.")
-    if g.badges() == 8 and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN: the official at Victory Road's door (docs/DESIGN.md, Decided Dec 18)
+    if g.badges() == every and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN: the official at Victory Road's door (docs/DESIGN.md, Decided Dec 18)
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))  # Cave of Origin, the three Regi chambers, Marine and Terra Cave
         leaders = LEADER_NAMES
         vouch = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in leaders)
@@ -369,19 +370,19 @@ def after_trial(g: Game, site: tuple) -> str:
 def next_step(g: Game) -> str:
     """The quest log's first line, as START > QUESTS shows it now. (Dec 23: `state` gave only the Badge's line, so players
     circled Lilycove for hours where the log itself says "Climb MT. PYRE".)"""
-    badges = next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8)  # the first Badge missing, as the game picks it
+    badges, every = g.first_missing(), len(g.badge_flags)  # by the first Badge missing, as the game picks the step
     var = lambda at: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (at & 0xFFF), 2))[0]
     try:
         here = g.map_folder()
     except (KeyError, StopIteration):
         here = ""
-    clear = g.flag(0x864)  # FLAG_SYS_GAME_CLEAR
+    clear = g.flag(FLAG_IDS["FLAG_SYS_GAME_CLEAR"])
     # The Hall of Fame first: its script clears the Elite Four's flags, so during the credits `state` read "0 of 4, SIDNEY next".
-    if badges == 8 and here == "EverGrandeCity_HallOfFame":
+    if badges == every and here == "EverGrandeCity_HallOfFame":
         return "You are the CHAMPION! The credits come next."
     # BufferLeagueStep, which the log asks first. (`state` puts "Next: " before this.) After the credits only the rooms
     # have a next one, on another round.
-    if badges == 8 and (here in LEAGUE or here.startswith("EverGrandeCity_Hall")) and not (clear and here == LEAGUE_HALL):
+    if badges == every and (here in LEAGUE or here.startswith("EverGrandeCity_Hall")) and not (clear and here == LEAGUE_HALL):
         if here == LEAGUE_HALL:
             return "The ELITE FOUR wait behind the door in this hall. Beyond it there is no shop: stock up on REVIVES first."
         beaten = next((i for i in range(4) if not g.flag(0x4FB + i)), 4)
@@ -392,7 +393,7 @@ def next_step(g: Game) -> str:
                 f"ELITE FOUR beaten: {beaten} of 4. Your team is healed after each win. If you lose, you start again at SIDNEY.")
     spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))
     again = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in LEADER_NAMES)
-    if badges == 8 and not clear and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN
+    if badges == every and not clear and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN
         if spots < 3 or again < 4:
             left = ", ".join(leader.replace("_", " ").replace("TATE AND LIZA", "TATE and LIZA") for leader in LEADER_NAMES
                              if not g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]))
@@ -401,9 +402,9 @@ def next_step(g: Game) -> str:
             return text + (f"LEADERS beaten again: {again} of 4. They wait in their GYMS. Still to face: {left}." if again < 4
                            else f"LEADERS beaten again: {again}. That is enough.")
     if clear:
-        badges = 9  # STEP_AFTER_CREDITS
+        badges = every + 1  # STEP_AFTER_CREDITS
     hidden = {"GIFT_WAITING": not (g.status.get("type", "") in GIFT_TYPES and not g.badges() and not g.flag(FLAG_IDS["FLAG_RECEIVED_PETALBURG_GIFT"])),
-              "IN_CAVERN": not here.startswith("SeafloorCavern_"), "REMATCHES": again >= 8, "SPOTS": spots >= 6}
+              "IN_CAVERN": not here.startswith("SeafloorCavern_"), "REMATCHES": again >= every, "SPOTS": spots >= 6}
     for held, when, done, value, text in story_steps(g.e.rom, g.at["sStorySteps"]):  # as StoryStepDone (src/monotype/mentor.c) asks
         if held != badges or hidden.get(when, False) or (when not in ("REMATCHES", "SPOTS") and (var(done) >= value if done >= 0x4000 else done and g.flag(done))):
             continue

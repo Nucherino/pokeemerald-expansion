@@ -7,7 +7,7 @@ import struct
 import time
 from functools import lru_cache
 
-from .common import FLAG_IDS, ITEM_IDS, ITEM_NAMES, REPO, item_text, source, squash
+from .common import FIELD_BADGE, FLAG_IDS, ITEM_IDS, ITEM_NAMES, REPO, item_text, source, squash
 from .maps import LEAGUE, LEAGUE_HALL, OUTDOORS, Area, area, centers, is_center, journey, nearest
 from .game import game
 from .replies import report
@@ -18,8 +18,8 @@ gba = None  # mcp_server, set by play_tools.register()
 
 
 TM_CLERK = {name.replace("_", "") for name in re.findall(r"ITEM_(\w+)", source("data/scripts/tm_shop.inc"))}  # what the Marts' second clerk can have
-# The towns you can fly to: Littleroot to Ever Grande, MAPSEC 0 to 15. Their FLAG_VISITED_ flags follow in the same
-# order, 8 after FLAG_BADGE01_GET. FLY in the party menu's list: MENU_FIELD_MOVES + FIELD_MOVE_FLY.
+# The towns you can fly to: Littleroot to Ever Grande, MAPSEC 0 to 15. Each has its FLAG_VISITED_ flag, named after it.
+# FLY in the party menu's list: MENU_FIELD_MOVES + FIELD_MOVE_FLY.
 # From the JSON, not the header made from it: the server must start in a fresh clone, before the first build.
 TOWNS = [m["id"].removeprefix("MAPSEC_") for m in json.loads(source("src/data/region_map/region_map_sections.json"))["map_sections"][:16]]
 FLY_ACTION = (re.findall(r"MENU_\w+", re.search(r"enum\s*\{\s*(MENU_SUMMARY,.*?)\};", source("src/party_menu.c"), re.S)[1]).index("MENU_FIELD_MOVES")
@@ -225,7 +225,7 @@ def hall_open(g) -> bool:
 def flyable(g) -> dict[str, str]:
     """{Pokémon Center: its town} that `fly` can take you to now (the 3rd Badge, a town visited)."""
     towns = {squash(town) + "pokemoncenter1f": town for i, town in enumerate(TOWNS)
-             if g.flag(g.badge_flag + 2) and g.flag(g.badge_flag + 8 + i)}
+             if g.badge(FIELD_BADGE["FLY"]) and g.flag(FLAG_IDS["FLAG_VISITED_" + town])}
     return {f: towns[squash(f)] for f in journey() if squash(f) in towns}
 
 
@@ -333,9 +333,9 @@ def fly(name: str, to: str):
     if not ready(g):
         return report(g, *g.advance())
     want = squash(to)
-    can = [i for i in range(len(TOWNS)) if g.flag(g.badge_flag + 8 + i)]
+    can = [i for i, town in enumerate(TOWNS) if g.flag(FLAG_IDS["FLAG_VISITED_" + town])]
     town = next((i for i in can if want and squash(TOWNS[i]).startswith(want)), None)
-    if not g.flag(g.badge_flag + 2):
+    if not g.badge(FIELD_BADGE["FLY"]):
         raise gba.ToolError("Flying needs the 3rd Badge (DYNAMO, from WATTSON in Mauville City).")
     if town is None:
         raise gba.ToolError(f"You can't fly to {to}. You can fly to: " + ", ".join(TOWNS[i].replace("_", " ") for i in can) + ".")

@@ -36,7 +36,7 @@ import mcp_server as gba
 import monotype_boss_text as boss_text
 from check_save import damage
 from play import story as play_story
-from play.common import decode, squash
+from play.common import BADGE_PLACE, FLAG_IDS, TRAINER_FLAGS, badge_flags, decode, squash
 from PIL import Image
 
 REPO = gba.APP  # the game
@@ -287,6 +287,11 @@ class Run:
          self.battle_mon_size, self.dex_at, self.boxes_at, self.box_mon_size, self.money_at) = struct.unpack_from("<10H", self.emu.rom, info)
         self.key_at = struct.unpack_from("<H", self.emu.rom, info + 2 * 16)[0]
 
+    @property
+    def badge_flags(self) -> tuple[int, ...]:
+        """Each Badge's flag, in road order, as the built game's table has it."""
+        return badge_flags(self.emu.rom, self.emu.symbols["gBadgeFlags"] - gba.ROM_START)
+
     # --- the emulator ---
     def press(self, buttons: str, times: int = 1, hold: int = 4, release: int = 8) -> None:
         for _ in range(times):
@@ -317,17 +322,17 @@ class Run:
         ends are done, the later ones are not. That one step is left as the scene's own script has left it."""
         name, words = NEXT_STEP[scene]
         ends, steps = STORY_IDS[name], play_story.story_steps(self.emu.rom, STORY_TABLE)
-        clear, credits = self.badge_flag - 3, 9  # FLAG_SYS_GAME_CLEAR, STEP_AFTER_CREDITS
+        clear, credits = FLAG_IDS["FLAG_SYS_GAME_CLEAR"], len(self.badge_flags) + 1  # STEP_AFTER_CREDITS
         at = next(i for i, step in enumerate(steps) if step[2] == ends)
-        held = steps[at][0] + (ends in (clear, *range(self.badge_flag, self.badge_flag + 8)) and self.flag(ends))  # this scene won the Badge
+        held = steps[at][0] + (ends in (clear, *self.badge_flags) and self.flag(ends))  # this scene won the Badge
         before = self.emu.read(self.u32("gSaveBlock1Ptr") + self.flags_at, self.vars_at + 0x200 - self.flags_at)
-        for badge in range(8):
-            if self.badge_flag + badge != ends:
-                self.set_flag(self.badge_flag + badge, badge < held)
+        for badge, flag in enumerate(self.badge_flags):
+            if flag != ends:
+                self.set_flag(flag, badge < held)
         if clear != ends:
             self.set_flag(clear, held == credits)
         rows = [(i, done, value) for i, (group, _, done, value, _) in enumerate(steps) if group == held and done and done != ends
-                and done != clear and not self.badge_flag <= done < self.badge_flag + 8]
+                and done != clear and done not in self.badge_flags]
         for past in (False, True):  # the past last: a variable can stand in an earlier and in a later row
             for i, done, value in rows:
                 if (i < at) != past:
@@ -596,12 +601,12 @@ class Run:
         first, second = self.emu.read(base, gba.POKEMON_SIZE), self.emu.read(base + gba.POKEMON_SIZE, gba.POKEMON_SIZE)
         self.emu.write(base, second); self.emu.write(base + gba.POKEMON_SIZE, first)
         self.sturdy = True
-        for badge in range(8):
-            self.set_flag(self.badge_flag + badge)
+        for flag in self.badge_flags:
+            self.set_flag(flag)
         flags = self.u32("gSaveBlock1Ptr") + self.flags_at
-        self.emu.write(flags + 0x500 // 8, b"\xff" * ((0x860 - 0x500) // 8))  # every trainer beaten: none stops the player
+        self.emu.write(flags + TRAINER_FLAGS.start // 8, b"\xff" * (len(TRAINER_FLAGS) // 8))  # every trainer beaten: none stops the player
         for boss in BOSS_NAMES:  # ...but the bosses, who must still fight
-            flag = 0x500 + TRAINER_IDS[boss]
+            flag = TRAINER_FLAGS.start + TRAINER_IDS[boss]
             self.emu.write(flags + flag // 8, bytes([self.emu.read(flags + flag // 8, 1)[0] & ~(1 << flag % 8)]))
         if "Lv91" not in " ".join(self.party()[:1]):
             self.problems.append(f"setup: lead is {self.party()[:1]}, wanted {LEGENDARIES[self.type]} at Lv91")
@@ -609,8 +614,8 @@ class Run:
     def mentor_scene(self, scene: int) -> None:
         folder = CENTERS[scene] + "_PokemonCenter_1F"
         self.var(VAR_MONOTYPE_MENTOR, scene)
-        for badge in range(8):  # the Badges of the visit's time: with more, the mentor skips on to a later one
-            self.set_flag(self.badge_flag + badge, badge < SCENE_BADGES[scene])
+        for badge, flag in enumerate(self.badge_flags):  # the Badges of the visit's time: with more, the mentor skips on to a later one
+            self.set_flag(flag, badge < SCENE_BADGES[scene])
         self.warp(json.loads(source(f"data/maps/{folder}/map.json"))["id"].removeprefix("MAP_"))
         self.shot(f"mentor{scene + 1}-00-room")
         if not self.walk_to(folder, MENTOR_SPOT):
@@ -661,9 +666,9 @@ class Run:
         return found
 
     def late_mentor(self) -> None:
-        """All eight Badges and no visit made: the mentor is at the last Center, with the passed visits' gifts."""
-        for badge in range(8):
-            self.set_flag(self.badge_flag + badge)
+        """All Badges and no visit made: the mentor is at the last Center, with the passed visits' gifts."""
+        for flag in self.badge_flags:
+            self.set_flag(flag)
         self.var(VAR_MONOTYPE_MENTOR, 0)
         self.warp("EVER_GRANDE_CITY_POKEMON_CENTER_1F")
         if not self.walk_to("EverGrandeCity_PokemonCenter_1F", MENTOR_SPOT):
@@ -809,11 +814,11 @@ class Run:
             return
         if name in CALLS:  # as if the earlier trials were done and this one is not open yet
             self.var(VAR_MONOTYPE_TRIALS, CALLS[name])
-        if name in NEXT_STEP and (won := STORY_IDS[NEXT_STEP[name][0]]) in range(self.badge_flag, self.badge_flag + 8):
+        if name in NEXT_STEP and (won := STORY_IDS[NEXT_STEP[name][0]]) in self.badge_flags:
             self.set_flag(won, False)  # the win has to bring it (next_step asks)
         if name == "NORMAN_1":
             self.var(0x4085, 6)  # VAR_PETALBURG_GYM_STATE: four badges, he accepts
-            self.set_flag(self.badge_flag + 7, False)  # with Badge 8 he waits at the entrance for a rematch
+            self.set_flag(self.badge_flags[BADGE_PLACE["RAIN"]], False)  # with Badge 8 he waits at the entrance for a rematch
         map_name = json.loads(source(f"data/maps/{folder}/map.json"))["id"].removeprefix("MAP_")
         if name == "ARCHIE":  # he starts when the player steps on a tile in front of him
             self.warp(map_name, (18, 42))
@@ -821,7 +826,7 @@ class Run:
         else:
             self.warp(map_name, None if folder.startswith("EverGrandeCity_") else spot)  # League rooms: by the door
             self.emu.command("wait 300")  # ...and their walk-in scene
-            self.set_flag(self.badge_flag + 7)
+            self.set_flag(self.badge_flags[BADGE_PLACE["RAIN"]])
             if not self.walk_to(folder, (bx, by)):
                 return
         self.press("A", release=30)
@@ -1007,7 +1012,7 @@ class Run:
     def league_road(self) -> None:
         """Before the League (docs/DESIGN.md, Decided Dec 18): the official at Victory Road turns the player back, three
         legendary spots are cleared (two behind Maxie and Archie), four Leaders vouch, and he lets them through."""
-        for flag in list(ROAD.values()) + [0x500 + TRAINER_IDS[name] for name in ROAD_TRAINERS]:
+        for flag in list(ROAD.values()) + [TRAINER_FLAGS.start + TRAINER_IDS[name] for name in ROAD_TRAINERS]:
             self.set_flag(flag, False)  # (the run starts with eight Badges and every trainer beaten)
 
         def gate(label: str, opens: bool) -> None:
@@ -1059,7 +1064,7 @@ class Run:
                 self.problems.append(f"boss {boss}: no type line before the battle")
             self.fight()
             self.finish_scene(f"boss {boss}", shots=f"{boss}-leaves")
-            if not self.flag(0x500 + TRAINER_IDS[boss]) or not self.flag(ROAD["FLAG_HIDE_" + ("TERRA_CAVE_MAXIE" if spot == 0 else "MARINE_CAVE_ARCHIE")]):
+            if not self.flag(TRAINER_FLAGS.start + TRAINER_IDS[boss]) or not self.flag(ROAD["FLAG_HIDE_" + ("TERRA_CAVE_MAXIE" if spot == 0 else "MARINE_CAVE_ARCHIE")]):
                 self.problems.append(f"boss {boss}: he is still there after the win")
 
             def wake_cave() -> None:
@@ -1081,7 +1086,7 @@ class Run:
         # two are gone without the eighth Badge (the story passes through there at seven).
         for place, start, step, grunts in (("DESERT_RUINS", (8, 28), "UP", ("GRUNT_SPOT_3", "GRUNT_SPOT_4")), ("CAVE_OF_ORIGIN_1F", (7, 15), "UP", ("GRUNT_SPOT_11", "GRUNT_SPOT_12"))):
             for name in grunts:
-                self.set_flag(0x500 + TRAINER_IDS[name], False)
+                self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS[name], False)
             self.warp(place, start)
             self.shot(f"{place.lower()}-grunts")
             for name in grunts[:1]:
@@ -1094,29 +1099,29 @@ class Run:
                     continue
                 self.fight()
                 self.finish_scene(name, shots=name.lower())
-                if not self.flag(0x500 + TRAINER_IDS[name]):
+                if not self.flag(TRAINER_FLAGS.start + TRAINER_IDS[name]):
                     self.problems.append(f"{name}: not marked beaten after the win")
             for name in grunts:
-                self.set_flag(0x500 + TRAINER_IDS[name])
-        self.set_flag(self.badge_flag + 7, False)
+                self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS[name])
+        self.set_flag(self.badge_flags[BADGE_PLACE["RAIN"]], False)
         self.warp("CAVE_OF_ORIGIN_1F", (7, 15))
         if not self.flag(ROAD["FLAG_HIDE_ORIGIN_GRUNTS"]):
             self.problems.append("Cave of Origin: the grunts are there before the eighth Badge")
-        self.set_flag(self.badge_flag + 7)
+        self.set_flag(self.badge_flags[BADGE_PLACE["RAIN"]])
         gate("no-leaders", False)
         for name in ROAD_TRAINERS[:4]:
-            self.set_flag(0x500 + TRAINER_IDS[name])
+            self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS[name])
         gate("open", True)
         for flag in ROAD.values():
             self.set_flag(flag, False)
         for name in ROAD_TRAINERS:
-            self.set_flag(0x500 + TRAINER_IDS[name])
+            self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS[name])
 
     def new_game_plus(self) -> None:
         """New Game+ (user, Dec 18): Prof. Birch restarts the Champion's study. His speech runs again, another type
         is picked, and the new game keeps the Pokédex and the finished type; the replay skips the moving-in scenes."""
         old_type, tasks = self.var(0x404E), self.emu.symbols["gTasks"]
-        self.set_flag(self.badge_flag - 3)  # FLAG_SYS_GAME_CLEAR
+        self.set_flag(FLAG_IDS["FLAG_SYS_GAME_CLEAR"])
         self.set_flag(0x40)                 # FLAG_BIRCH_CLOSED_STUDY
         caught = self.emu.read(self.u32("gSaveBlock1Ptr") + self.dex_at, 128)
         if not self.talk("ngplus", "LittlerootTown_ProfessorBirchsLab", (6, 4), 16, until="CB2_MainMenu"):
@@ -1161,7 +1166,7 @@ class Run:
             self.problems.append(f"new game plus: finished types are {done:#x}, wanted bit {old_type}")
         if self.emu.read(self.u32("gSaveBlock1Ptr") + self.dex_at, 128) != caught or not any(caught):
             self.problems.append("new game plus: the Pokédex was not kept")
-        if self.party() or any(self.flag(self.badge_flag + b) for b in range(8)) or self.flag(self.badge_flag - 3):
+        if self.party() or any(self.flag(flag) for flag in self.badge_flags) or self.flag(FLAG_IDS["FLAG_SYS_GAME_CLEAR"]):
             self.problems.append(f"new game plus: party {self.party()}, Badges or the Champion flag were kept")
         if self.var(0x4092) != 7:
             self.problems.append(f"new game plus: the replay did not skip the moving-in scenes (state {self.var(0x4092)})")
@@ -1246,9 +1251,9 @@ class Run:
         self.finish_scene("the start menu's lines")
 
     def legends_row(self) -> None:
-        """With eight Badges Next Step says "Press DOWN for LEGENDS": that entry is right under it, on the first page."""
-        for badge in range(8):
-            self.set_flag(self.badge_flag + badge)
+        """With all Badges Next Step says "Press DOWN for LEGENDS": that entry is right under it, on the first page."""
+        for flag in self.badge_flags:
+            self.set_flag(flag)
         self.press("START", release=30)
         self.press("SELECT", release=120)
         shown = lambda: decode(self.emu.read(self.emu.symbols["gStringVar4"], 600))
@@ -1313,7 +1318,7 @@ class Run:
     def petalburg_doors(self) -> None:
         """A shut door says what opens it: Dad at the entrance's doors before the challenge, the trainer at a room's."""
         state = self.var(VAR_PETALBURG_GYM_STATE)
-        randall = 0x500 + TRAINER_IDS["RANDALL"]
+        randall = TRAINER_FLAGS.start + TRAINER_IDS["RANDALL"]
         self.set_flag(randall, False)
         self.var(VAR_PETALBURG_GYM_STATE, 2)
         self.ends_on("door-father", "PetalburgCity_Gym", (1, 105), "This door is locked. Talk to your father first.", 1)
@@ -1324,7 +1329,7 @@ class Run:
 
     def dock(self) -> None:
         """Dock says where Capt. Stern is, the first time and after."""
-        flags = self.badge_flag + 6, PEOPLE["FLAG_DOCK_REJECTED_DEVON_GOODS"], PEOPLE["FLAG_DELIVERED_DEVON_GOODS"]
+        flags = self.badge_flags[BADGE_PLACE["MIND"]], PEOPLE["FLAG_DOCK_REJECTED_DEVON_GOODS"], PEOPLE["FLAG_DELIVERED_DEVON_GOODS"]
         for flag in flags:
             self.set_flag(flag, False)
         self.next_step("before dock")
@@ -1343,10 +1348,10 @@ class Run:
                      "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR"):
             self.set_flag(PEOPLE[flag], False)
         self.set_flag(PEOPLE["FLAG_DEFEATED_WALLY_MAUVILLE"])
-        self.set_flag(self.badge_flag + 4, False)  # Mom's own line, not the one after Dad's badge
+        self.set_flag(self.badge_flags[BADGE_PLACE["BALANCE"]], False)  # Mom's own line, not the one after Dad's badge
         if self.talk("mom", "LittlerootTown_BrendansHouse_1F", (2, 6), 6):
             self.said_type("Mom")
-        self.set_flag(self.badge_flag + 4)
+        self.set_flag(self.badge_flags[BADGE_PLACE["BALANCE"]])
         # She wanders a tile up and down, so the talk can find her gone: try again (two misses in a row were 1 in 18).
         for attempt in range(3):
             self.emu.write(self.emu.symbols["gStringVar1"], b"\xff")  # Mom's line left the type there
@@ -1423,13 +1428,13 @@ class Run:
         self.var(0x405E, 0)  # VAR_SOOTOPOLIS_CITY_STATE: no scene starts
         # Norman with one to three Badges says what opens his doors (gym states 3 to 5; he stands at the entrance).
         for badges in (1, 2, 3):
-            for badge in range(8):
-                self.set_flag(self.badge_flag + badge, badge < badges)
+            for badge, flag in enumerate(self.badge_flags):
+                self.set_flag(flag, badge < badges)
             self.var(VAR_PETALBURG_GYM_STATE, badges + 2)
             self.ends_on(f"norman-{badges}-badges", "PetalburgCity_Gym", (4, 107), "Those doors open at four BADGES. I'll battle you then.", 9)  # 9: his last box on the sheet
         self.var(VAR_PETALBURG_GYM_STATE, states[1])
-        for badge in range(8):
-            self.set_flag(self.badge_flag + badge)
+        for flag in self.badge_flags:
+            self.set_flag(flag)
         # As the Institute is by Badge 8: Team Aqua gone, the scientist at (4, 6).
         aqua = flag_ids("FLAG_HIDE_ROUTE_119_TEAM_AQUA")["FLAG_HIDE_ROUTE_119_TEAM_AQUA"]
         institute, hidden_aqua = self.var(VAR_WEATHER_INSTITUTE_STATE), self.flag(aqua)
@@ -1497,9 +1502,9 @@ class Run:
         """The aide in Petalburg gives the thin types one Pokémon for nothing, once, before the first Badge; the others
         only hear of the exchange."""
         folder, aide, flag = "PetalburgCity_PokemonCenter_1F", (13, 3), PEOPLE["FLAG_RECEIVED_PETALBURG_GIFT"]
-        badges = [self.flag(self.badge_flag + b) for b in range(8)]
-        for badge in range(8):
-            self.set_flag(self.badge_flag + badge, False)
+        badges = [self.flag(flag) for flag in self.badge_flags]
+        for flag in self.badge_flags:
+            self.set_flag(flag, False)
         self.set_flag(flag, False)
         made, before = self.var(0x40BB), len(self.party())  # VAR_MONOTYPE_EXCHANGES
         self.set_flag(STORY_IDS["FLAG_VISITED_RUSTBORO_CITY"], False)  # the run has been there: Next Step would be past it
@@ -1536,8 +1541,8 @@ class Run:
                 self.problems.append("petalburg gift: it came twice")
         self.emu.write(self.emu.symbols["gParties"] + before * gba.POKEMON_SIZE, bytes(gba.POKEMON_SIZE))  # it leaves again
         self.emu.write(self.emu.symbols["gPartiesCount"], bytes([before]))
-        for badge, on in enumerate(badges):
-            self.set_flag(self.badge_flag + badge, on)
+        for flag, on in zip(self.badge_flags, badges):
+            self.set_flag(flag, on)
 
     def storm_by_the_den(self) -> None:
         """The legendary storm's west cave on Route 118 (the totem den's old place, BUG-015) is the base game's: it can
@@ -1623,15 +1628,15 @@ class Run:
     def systems_steps(self) -> None:
         self.petalburg_gift()
         mentor = next((o["x"], o["y"]) for o in json.loads(source("data/maps/TotemDen/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenMentor")
-        if sum(self.flag(self.badge_flag + b) for b in range(8)) < 3:  # before the den opens, nobody stands in it
+        if sum(self.flag(flag) for flag in self.badge_flags) < 3:  # before the den opens, nobody stands in it
             self.warp("TOTEM_DEN", (mentor[0], mentor[1] + 1))
             self.press("UP", hold=2, release=12)
             self.press("A", release=60)
             if self.emu.read(FIELD_LOCK, 1)[0]:
                 self.problems.append("totem den: the mentor is there before the third badge")
                 self.finish_scene("den mentor, early")
-        for badge in range(3):
-            self.set_flag(self.badge_flag + badge)
+        for flag in self.badge_flags[:3]:
+            self.set_flag(flag)
         self.set_flag(PEOPLE["FLAG_DAILY_TOTEM_DEN"], False)
         totem = next(o for o in json.loads(source("data/maps/TotemDen/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenTotem")
         sign = next((b["x"], b["y"]) for b in json.loads(source("data/maps/Route118/map.json"))["bg_events"] if b.get("script") == "Route118_EventScript_DenSign")
@@ -1724,10 +1729,10 @@ class Run:
         self.emu.write(self.emu.symbols["gPartiesCount"], bytes([before]))
         # From Badge 8 on (the run holds all eight), Roxanne's daily rematch pays a Bottle Cap, and the mentor at the den trains a stat for it.
         self.set_flag(PEOPLE["FLAG_DAILY_GYM_REMATCH_1"], False)
-        self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"])  # TRAINER_FLAGS_START: she was beaten for the badge
+        self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS["ROXANNE_1"])  # TRAINER_FLAGS_START: she was beaten for the badge
         for leader in ("BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN"):
-            self.set_flag(0x500 + TRAINER_IDS[leader + "_5"])  # she is the last of the eight: a Gold Bottle Cap too
-        self.set_flag(0x500 + TRAINER_IDS["ROXANNE_5"], False)
+            self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS[leader + "_5"])  # she is the last of the eight: a Gold Bottle Cap too
+        self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS["ROXANNE_5"], False)
         self.set_flag(PEOPLE["FLAG_RECEIVED_GOLD_BOTTLE_CAP"], False)
         if self.talk("rematch", "RustboroCity_Gym", (5, 2), 14, until="BattleMainCB2"):
             self.emu.command("wait 200")
@@ -1739,11 +1744,11 @@ class Run:
                 self.press("B", hold=2, release=20)
             self.read_text("rematch-won", 8)
             self.finish_scene("gym rematch")
-            if not self.flag(0x500 + TRAINER_IDS["ROXANNE_5"]):
+            if not self.flag(TRAINER_FLAGS.start + TRAINER_IDS["ROXANNE_5"]):
                 self.problems.append("gym rematch: the win was not counted for the quest log")
             if not self.flag(PEOPLE["FLAG_DAILY_GYM_REMATCH_1"]):
                 self.problems.append("gym rematch: winning did not close it for the day")
-        self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"], False)  # the boss scene fights her for the badge
+        self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS["ROXANNE_1"], False)  # the boss scene fights her for the badge
         # Once his Gym is the rematch Gym (state 8) Norman's script takes its own way in: one a day there too.
         state = self.var(VAR_PETALBURG_GYM_STATE)
         self.var(VAR_PETALBURG_GYM_STATE, 8)
@@ -1804,7 +1809,7 @@ class Run:
         advised = re.search(r"\[TYPE_%s\] =\n    \{\n(.*?)\n    \}" % self.type, source("src/monotype/data/gym_advice.h"), re.S)[1].split("\n")
         self.var(VAR_MONOTYPE_GYM_TIPS, 0)
         for gym, folder, npc in ((1, "DewfordTown_PokemonCenter_1F", (6, 6)), (7, "SootopolisCity_PokemonCenter_1F", (6, 6))):
-            self.set_flag(self.badge_flag + gym, False)
+            self.set_flag(self.badge_flags[gym], False)
             self.emu.write(self.emu.symbols["gStringVar4"], b"\xff")
             self.talk(f"gym-tip-{gym}", folder, npc, 12)
             said = squash(decode(self.emu.read(self.emu.symbols["gStringVar4"], 1000)))
@@ -1813,7 +1818,7 @@ class Run:
                     self.problems.append(f"gym tip {gym}: the mentor did not advise {tm} in {folder}: {said!r}")
             if self.var(VAR_MONOTYPE_GYM_TIPS) >> 8 & 1 << gym == 0 or self.var(VAR_MONOTYPE_GYM_TIPS) & 0xFF:
                 self.problems.append(f"gym tip {gym}: heard and handed over are {self.var(VAR_MONOTYPE_GYM_TIPS):#x}")
-            self.set_flag(self.badge_flag + gym)
+            self.set_flag(self.badge_flags[gym])
         self.warp("DEWFORD_TOWN_POKEMON_CENTER_1F", (6, 7))
         self.press("UP", hold=2, release=12); self.press("A", release=60)
         if self.emu.read(FIELD_LOCK, 1)[0]:
@@ -1994,13 +1999,13 @@ class Run:
         count = self.emu.read(self.emu.symbols["gPartiesCount"], 1)
         self.emu.write(self.emu.symbols["gParties"] + gba.POKEMON_SIZE, bytes(5 * gba.POKEMON_SIZE))
         self.emu.write(self.emu.symbols["gPartiesCount"], b"\x01")
-        for badge in range(8):
-            self.set_flag(self.badge_flag + badge, False)
+        for flag in self.badge_flags:
+            self.set_flag(flag, False)
         self.var(VAR_MONOTYPE_BEATEN_BY_1, 0)  # as if Roxanne had not won before
         for answer in ("yes", "no"):
             label = f"lost-{answer}"
             self.var(VAR_MONOTYPE_GYM_TIPS, 0)
-            self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"], False)
+            self.set_flag(TRAINER_FLAGS.start + TRAINER_IDS["ROXANNE_1"], False)
             self.warp("RUSTBORO_CITY_POKEMON_CENTER_1F")  # where a whiteout wakes from here on
             if answer == "yes":
                 self.emu.write(self.emu.symbols["gStringVar4"], b"\xff")
@@ -2062,8 +2067,8 @@ class Run:
         if not self.flag(flags["FLAG_DEFEATED_RIVAL_RUSTBORO"]):
             self.problems.append("rival: the second fight did not count")
         self.var(VAR_MONOTYPE_BEATEN_BY_1, 0)  # the later Roxanne scene is a first try
-        for badge in range(8):
-            self.set_flag(self.badge_flag + badge)
+        for flag in self.badge_flags:
+            self.set_flag(flag)
 
     def contact_sheet(self) -> None:
         """All kept screenshots on one page, 6 across, text boxes only for the dialogue."""

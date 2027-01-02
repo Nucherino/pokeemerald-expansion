@@ -10,7 +10,7 @@ import re
 import struct
 from pathlib import Path
 
-from .common import FLAG_IDS, ITEM_IDS, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
+from .common import FIELD_BADGE, FLAG_IDS, ITEM_IDS, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES, badge_flags
 from .maps import DYNAMIC, GYM_DOORS, LOCKED, SHUT, SKY_CRACKED, STORM_NOW, area, storm
 from .pokemon import ReadsPokemon
 from .screen import TEXT_BYTES, ReadsScreen
@@ -35,9 +35,10 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.functions = {int(a, 16) & ~1: n for a, n in re.findall(r"^([0-9a-f]{8}) [tT] (\w+)$", syms, re.M)}
         self.menus = [int(a, 16) for a in re.findall(r"^([0-9a-f]{8}) \w sMenu$", syms, re.M)]  # three statics share the name
         info = struct.unpack_from("<36H", emulator.rom, self.at["gMonotypeHarnessInfo"] - gba.ROM_START)
-        (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at, self.battle_mon_size, _, self.boxes_at, self.box_mon_size,
+        (self.vars_at, self.flags_at, _, self.object_size, self.coords_at, self.battle_mon_size, _, self.boxes_at, self.box_mon_size,
          self.money_at, self.bag_at, *pockets) = info[:16]
         self.pockets = dict(zip(("Items", "Key Items", "Poké Balls", "TMs", "Berries"), pockets))
+        self.badge_flags = badge_flags(emulator.rom, self.at["gBadgeFlags"] - gba.ROM_START)
         (self.key_at, self.time_at, self.printer_state, self.printer_next, self.native_at, self.opponent_at, self.trainer_flags,
          self.task_size, self.move_size, self.bm_moves, self.bm_types, self.bm_pp, self.bm_hp, self.bm_level, self.bm_max_hp,
          self.bm_status, self.main_state, self.clear_flag, self.type_count, self.level_up_at) = info[16:]
@@ -94,14 +95,14 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         # Sootopolis's old man stands before the Cave of Origin's door until Badge 8, then beside it (SetExpertAside): from
         # the Center or from afar the plan read him from the map file and found no way in (five runs, Dec 18).
         # He also stands aside once Steven has led you to the cave (FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN): Bug stuck, Dec 20.
-        soot, aside = area("SootopolisCity"), self.badges() >= 8 or self.flag(0x133)
+        soot, aside = area("SootopolisCity"), self.badges() >= len(self.badge_flags) or self.flag(0x133)
         if ((31, 18) in soot.fixed) == aside:
             soot.fixed = soot.fixed - {(31, 18)} if aside else soot.fixed | {(31, 18)}
             soot.reached.clear()
         closed: dict[str, set] = {}
         for folder, flag, tiles, *_ in SHUT:
             if flag == "CAVE_OF_ORIGIN":  # VAR_SOOTOPOLIS_CITY_STATE 6: the old man is back before the door
-                opened = self.badges() >= 8 or struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0x5E, 2))[0] < 6
+                opened = self.badges() >= len(self.badge_flags) or struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0x5E, 2))[0] < 6
             elif flag == "NEW_MAUVILLE_DOOR":  # VAR_NEW_MAUVILLE_STATE: 0 until opened; with the key `go` walks up and it asks
                 opened = (struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0xBA, 2))[0] > 0
                           or ITEM_IDS["BASEMENT_KEY"] in [i for i, _ in self.bag()["Key Items"]])
@@ -222,14 +223,23 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         hours, minutes, seconds = struct.unpack("<HBB", self.e.read(self.save2() + self.time_at, 4))
         return hours * 3600 + minutes * 60 + seconds
 
+    def badge(self, place: int) -> bool:
+        """Is the Badge at this place on the road (from 0) held?"""
+        return self.flag(self.badge_flags[place])
+
     def badges(self) -> int:
-        return sum(self.flag(self.badge_flag + i) for i in range(8))
+        return sum(self.flag(flag) for flag in self.badge_flags)
+
+    def first_missing(self) -> int:
+        """The place of the first Badge not held, their number with all of them (GetFirstMissingBadge). Not the count:
+        they can be won out of order."""
+        return next((place for place, flag in enumerate(self.badge_flags) if not self.flag(flag)), len(self.badge_flags))
 
     def can(self) -> frozenset:
         """The field moves that open roads. In this hack they need their Badge and no move (HasBadgeForFieldMove)."""
-        badges = {0: "CUTTABLE_TREE", 2: "BREAKABLE_ROCK", 3: "PUSHABLE_BOULDER", 4: "SURF", 6: "DIVE", 7: "WATERFALL"}
+        opens = {"CUT": "CUTTABLE_TREE", "ROCK_SMASH": "BREAKABLE_ROCK", "STRENGTH": "PUSHABLE_BOULDER", "SURF": "SURF", "DIVE": "DIVE", "WATERFALL": "WATERFALL"}
         bike = any(i == ITEM_IDS["MACH_BIKE"] for i, _ in self.bag()["Key Items"])  # up muddy slopes (maps.Area.climb)
-        return frozenset([what for badge, what in badges.items() if self.flag(self.badge_flag + badge)] + ["GO_GOGGLES"] * self.flag(0xDD)
+        return frozenset([what for move, what in opens.items() if self.badge(FIELD_BADGE[move])] + ["GO_GOGGLES"] * self.flag(0xDD)
                          + ["MACH_BIKE"] * bike)
 
     def money(self) -> int:

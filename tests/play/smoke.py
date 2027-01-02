@@ -35,6 +35,7 @@ from concurrent.futures import ThreadPoolExecutor
 import os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "agents", "mcp"))  # the emulator server
 import mcp_server as gba  # reuse the server's launch() and Emulator
+from play.common import FLAG_IDS
 
 QUICK_ATTACK = int(re.search(r"MOVE_QUICK_ATTACK = (\d+),", (gba.APP / "include/constants/moves.h").read_text()).group(1))
 
@@ -267,9 +268,9 @@ def pokedex_search_case(functions) -> str:
         case.step("wait 60")
         # Give the player the POKéDEX (FLAG_SYS_POKEDEX_GET) with many Pokémon seen: dexSeen ends where dexCaught starts.
         info = emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
-        _, flags_at, badge_flag, _, _, _, dex_at = struct.unpack_from("<7H", emu.rom, info)
+        _, flags_at, _, _, _, _, dex_at = struct.unpack_from("<7H", emu.rom, info)
         save = case.u32("gSaveBlock1Ptr")
-        flag = badge_flag - 6  # include/constants/flags.h: SYSTEM_FLAGS + 1, the badges are + 7
+        flag = FLAG_IDS["FLAG_SYS_POKEDEX_GET"]
         emu.write(save + flags_at + flag // 8, bytes([emu.read(save + flags_at + flag // 8, 1)[0] | 1 << flag % 8]))
         emu.write(save + dex_at - 100, b"\xff" * 100)
         case.step("press START 4 40")
