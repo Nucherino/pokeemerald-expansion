@@ -156,15 +156,20 @@ DOUBLE_BATTLE_TEST("Order Up is always boosted by Sheer Force", s16 damage)
     GIVEN {
         ASSUME(GetMoveEffect(MOVE_HAZE) == EFFECT_HAZE);
         ASSUME(GetMoveEffect(MOVE_ENTRAINMENT) == EFFECT_ENTRAINMENT);
+        ASSUME(GetMoveEffect(MOVE_MAGIC_POWDER) == EFFECT_OVERWRITE_TYPE);
         PLAYER(SPECIES_DONDOZO) { Speed(10); }
         PLAYER(SPECIES_TATSUGIRI_CURLY) { Speed(9); Ability(ability); }
         OPPONENT(SPECIES_TAUROS) { Speed(21); Ability(ABILITY_SHEER_FORCE); }
         OPPONENT(SPECIES_WOBBUFFET) { Speed(22); }
     } WHEN {
+        // Dondozo is Water/Dragon here. Its same-type bonus on Order Up would round once more, so it loses its types.
+        // Not with Soak: Storm Drain would draw that to Tatsugiri.
+        TURN { MOVE(opponentRight, MOVE_MAGIC_POWDER, target: playerLeft); }
         TURN { MOVE(opponentRight, MOVE_HAZE);
                MOVE(opponentLeft, move, target: playerLeft);
                MOVE(playerLeft, MOVE_ORDER_UP, target: opponentRight); }
     } SCENE {
+        MESSAGE("Dondozo transformed into the Psychic type!");
         MESSAGE("The opposing Wobbuffet used Haze!");
         if (move == MOVE_ENTRAINMENT)
         {
@@ -174,11 +179,7 @@ DOUBLE_BATTLE_TEST("Order Up is always boosted by Sheer Force", s16 damage)
         MESSAGE("Dondozo used Order Up!");
         HP_BAR(opponentRight, captureDamage: &results[i].damage);
     } FINALLY {
-        // Dondozo is Water/Dragon here: the same-type bonus on Order Up rounds once more, so 2 off is still 1.3 times.
-        for (u32 j = 1; j <= 2; j++)
-        {
-            EXPECT_GE(results[j].damage, results[0].damage * 13 / 10 - 2);
-            EXPECT_LE(results[j].damage, results[0].damage * 13 / 10 + 2);
-        }
+        EXPECT_MUL_EQ(results[0].damage, UQ_4_12(1.3), results[1].damage);
+        EXPECT_MUL_EQ(results[0].damage, UQ_4_12(1.3), results[2].damage);
     }
 }

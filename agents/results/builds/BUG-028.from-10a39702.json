@@ -1,0 +1,48 @@
+{
+ "ticket": "BUG-028",
+ "slot": 3,
+ "from": "10a39702fea1abcdab4d8a7fce61c55e5fb79b81",
+ "commit": "fe52868686f201af6d5b9fff72aafda087764160",
+ "summary": "order_up.c: Dondozo loses its types with Magic Powder in a turn before Order Up, so the same-type bonus does not enter. The base test's two EXPECT_MUL_EQ lines (1.3, tolerance 1 point) replace the 2-point range. Magic Powder and not Soak, because Storm Drain would draw Soak to Tatsugiri. A message check pins the type change. Damage: 97 plain, 127 boosted; 1.3 times 97 gives 126, so it passes at the edge of the 1 point, which is the base test's own.",
+ "checks": [
+  {
+   "command": "make check -j4 TESTS=\"Order Up\"  (final, committed work)",
+   "exit_code": 0,
+   "result": "Tests PASSED: 4 of 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Order up\"  (the fifth test of the file, unchanged)",
+   "exit_code": 0,
+   "result": "Tests PASSED: 1 of 1"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Order Up\"  with Sheer Force at 1.2 in app/src/battle_util.c, then put back",
+   "exit_code": 2,
+   "result": "FAIL as wanted: order_up.c:182: EXPECT_MUL_EQ(97, 1.300, 117) failed: 126 not in [116..118]"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Order Up\"  with Sheer Force at 1.4 in app/src/battle_util.c, then put back",
+   "exit_code": 2,
+   "result": "FAIL as wanted: order_up.c:182: EXPECT_MUL_EQ(97, 1.300, 136) failed: 126 not in [135..137]"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Order Up\"  without the Magic Powder turn and its message, then put back",
+   "exit_code": 2,
+   "result": "FAIL as wanted: order_up.c:180: EXPECT_MUL_EQ(145, 1.300, 190) failed: 188 not in [189..191]"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "fe52868686f201af6d5b9fff72aafda087764160",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "order_up.c: the boosted damage is 127 against an expected 126, so the test passes at the edge of the base test's 1-point tolerance; within what the ticket accepts",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The full make check was not run (only the Order Up tests of this file). No document needed a change.",
+ "minutes": 13
+}
