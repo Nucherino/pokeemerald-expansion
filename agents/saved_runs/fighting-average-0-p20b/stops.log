@@ -1,0 +1,2 @@
+noway 2157 RustboroCity_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='WINONA' target=('person', 'FortreeCity_Gym', 0, 'WINONA_1') party=[('MACHOP', 45), ('RIOLU', 40)]
+loop 4925 Route110 {'index': 0, 'local': 255, 'x': 16, 'y': 89, 'elevation': 3, 'facing': 1, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Mauville City' target=('maps', {'MauvilleCity'}, 'Mauville City') party=[('RIOLU', 44), ('MACHOP', 0)]

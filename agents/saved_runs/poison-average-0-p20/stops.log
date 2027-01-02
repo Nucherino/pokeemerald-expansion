@@ -1,0 +1,1 @@
+loop 5254 Route110 {'index': 0, 'local': 255, 'x': 16, 'y': 89, 'elevation': 3, 'facing': 1, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='MauvilleCity_Gym' target=('maps', {'MauvilleCity_Gym'}, 'MauvilleCity_Gym') party=[('IVYSAUR', 50), ('NIDORINA', 57), ('EKANS', 39)]

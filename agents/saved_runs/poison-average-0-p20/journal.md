@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter BULBASAUR:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Run poison-average-0-p20 (monotype POISON). Starter Bulbasaur. Beat MAY on Route 103 (Abra), got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Next: Route 102 to Petalburg gym (father Norman). Look for poison types to catch (Zubat, Nidoran, Ekans, Grimer, Koffing, Seedot no).
+- [0:15, 0 badges, PetalburgCity_Gym] Resumed at PetalburgCity_Gym entrance, 0 badges, Bulbasaur L9 alone, 5 Poke Balls. Norman is in the gym. Plan: catch poison types on Route 102/104, train before challenging Norman.
+- [0:23, 0 badges, Route104] (auto) Caught: EKANS:10. Party: BULBASAUR:12 EKANS:10.
+- [0:25, 0 badges, Route104] (auto) Caught: NIDORAN_F:10. Party: BULBASAUR:12 EKANS:10 NIDORAN_F:10.
+- [0:33, 0 badges, PetalburgCity_PokemonCenter_1F] Team: Bulbasaur L14 (lead), Ekans L12, Nidoran F L12. Trains slowly on Route 104 (party gets low quickly). Next: challenge Norman in Petalburg Gym, then Rustboro.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BULBASAUR:14 NIDORAN_F:13 EKANS:13. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BULBASAUR:15 NIDORAN_F:13 EKANS:13.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] Resumed at DewfordTown with Badge 1 (Stone). Party: Ivysaur L17 (lead, grass/poison), Nidorina L16, Ekans L14. Next: Brawly's gym in Dewford. Plan: heal, then challenge Brawly.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: EKANS:15 IVYSAUR:18 NIDORINA:17. Theirs: MEDITITE:12 HAWLUCHA:12 MACHOP:11 MAKUHITA:14.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: EKANS:15 IVYSAUR:18 NIDORINA:17.
+- [1:14, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle) won vs Brawly using auto. Healed in Dewford. Party: Ivysaur L18, Nidorina L17, Ekans L15. Next: Mr. Stone's letter to Steven in Granite Cave (Route 106). Consider more poison catches (Zubat, Grimer, Koffing, Venonat, Gulpin etc.).
+- [1:17, 2 badges, GraniteCave_StevensRoom] Got TM55 Poison Jab from Steven (Granite Cave). Letter delivered. Next: heal, then Petalburg Gym (Norman) is the next-ish gym; Wattson (Mauville) also open. Check state Next.
+- [1:18, 2 badges, DewfordTown_PokemonCenter_1F] Steven letter delivered, got TM55 Poison Jab (taught to Nidorina over Tail Whip). Party: Ivysaur L18, Nidorina L18 (Poison Jab), Ekans L15. Next: travel to Petalburg Gym (Norman) or Mauville (Wattson) via Slateport. Need more poison-type catches.
+- [1:19, 2 badges, PetalburgCity_Gym] Petalburg Norman gym door opens at 4 BADGES (he says). Have 2. Next: Mauville Gym (Wattson) and Lavaridge (Flannery) or other gyms. Poison types: need more catches (Zubat, Koffing, Grimer, Venonat...).
+- [1:48, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: GULPIN:21 VENONAT:21 ARBOK:23. Party: NIDORINA:21 EKANS:19 IVYSAUR:22.
+- [1:49, 2 badges, Route110] (auto) Caught: STUNKY:18. Party: NIDORINA:21 EKANS:19 IVYSAUR:22 STUNKY:18.

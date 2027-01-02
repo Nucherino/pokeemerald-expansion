@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: NIDORAN_F:5. Party: RIOLU:7.
+- [0:14, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: MACHOP:7. Party: RIOLU:9.
+- [0:14, 0 badges, LittlerootTown_BrendansHouse_1F] [0:14, whited out to Littleroot after losing to wild Machop Lv7 on Route 102 (Riolu L9 had been paralyzed and had no healing). Lesson: carry Potions, heal before wild fights when low. Now: buy Potions in Oldale, catch fighting-types only (Machop/Mankey etc.), head for Petalburg.]
+- [0:22, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: MACHOP:10. Party: RIOLU:12.
+- [0:23, 0 badges, LittlerootTown_BrendansHouse_1F] [0:23] Whited out twice: Machop Lv7 on R102 and Machop Lv10 on R104 (Revenge after Low Kick hit hard). Riolu L12, 34 HP, only party member. Heal at PCs; fight fighting-type carefully turn by turn. Wally caught Makuhita in Petalburg gym intro. Have Great Ball. Target: catch Machop on R104 by weakening to half HP.
+- [0:24, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: DROWZEE:10. Party: RIOLU:12.
+- [0:25, 0 badges, Route102] (auto) Caught: MAKUHITA:10. Party: RIOLU:13 MAKUHITA:10.
+- [0:27, 0 badges, Route104] (auto) Caught: MACHOP:11. Party: RIOLU:13 MACHOP:11.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MACHOP:14 RIOLU:16. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MACHOP:15 RIOLU:16.
+- [0:40, 1 badges, RustboroCity_Gym] [Rustboro] Stone Badge earned (Roxanne). Team: Machop L14 (Low Kick, Low Sweep, Revenge), Riolu L16. Next: Dewford/Mauville? Follow quest: Rustboro -> Petalburg/ Dewford. Keep catching fighting types (Machop, Makuhita, Meditite); heal at every centre. Rock Tomb TM06 in bag.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:18 RIOLU:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:18 RIOLU:19.
+- [1:06, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford. Team: Machop L18, Riolu L18 (only 2 members; catch fighting types: Makuhita, Meditite, Mankey, Hariyama, etc). Got POKENAV, TM44 Bulk Up, Devon parts delivered. Next: Letter for STEVEN (Dewford?), Mauville/Wattson gym; Petalburg gym optional. Heal at PCs.

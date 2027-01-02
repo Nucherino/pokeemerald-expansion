@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started fighting-monotype run with Riolu (Fighting). Beat May on Route 103 (Togepi). Got Pokédex, Dexnav, Exp Share, 5 Poké Balls from Birch's lab. Next: catch Fighting-friendly... only Fighting types allowed; catch Fighting Pokémon on routes (Makuhita on Route 103/Oldale area is Fighting).
+- [0:15, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MACHOP:8. Party: RIOLU:10.
+- [0:16, 0 badges, Route104] (auto) Caught: MACHOP:8. Party: RIOLU:11 MACHOP:8.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] [0:25] Resumed. Team: Machop L11, Riolu L13 (Fighting monotype). Heading to Rustboro Gym (Roxanne, Rock type, Fighting is super effective). Healing first.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MACHOP:12 RIOLU:14. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MACHOP:13 RIOLU:14.
+- [0:30, 1 badges, RustboroCity_Gym] [Badge 1: STONE from Roxanne, TM06 Rock Tomb] Team Machop L13 (Low Kick, Low Sweep), Riolu L14. Next: Rustboro story trouble, then Dewford (Brawly). DexNav not found in menus/Key Items.
+- [0:48, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:11 TOGEPI:13. Party: RIOLU:16 MACHOP:15.
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:11 TOGEPI:13. Party: RIOLU:16 MACHOP:16.
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] [0:52, 1 badge, RustboroCity_PokemonCenter_1F] Lost to May's Togepi (Fairy, Life Dew stall, Sweet Kiss/Charm). Fighting is resisted by Fairy; Riolu's METAL_CLAW (Steel) is the answer, so lead with Riolu vs Fairy. Team: Riolu L16, Machop L16. Need more Fighting types (catch). Next: Petalburg Woods/Route 104 for catches, then Dewford (Brawly).
+- [1:02, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:17 RIOLU:17. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:05, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: MACHOP:17 RIOLU:17.
+- [1:08, 1 badges, RustboroCity_PokemonCenter_1F] [1:05+, 1 badge, RustboroCity] Resumed in Rustboro with Machop L17 and Riolu L17 after losing to Brawly at Dewford (his team: Meditite 12, Mienfoo 12, Machop 12, Makuhita 15). Plan: heal, train for a few levels on the way, then retry Brawly.
+- [1:10, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MACHOP:16. Party: RIOLU:18 MACHOP:17.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: RIOLU:18 MACHOP:17. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RIOLU:18 MACHOP:17.
+- [1:15, 2 badges, DewfordTown_PokemonCenter_1F] [Badge 2, Knuckle, Dewford] Beat Brawly with Riolu L18 (learned TM03 Aerial Ace, replacing Endure): flying is super effective on all his Fighting team. Now Riolu: Aerial Ace, Quick Attack, Feint, Metal Claw. Machop L17: Low Kick, Low Sweep, Focus Energy, Revenge. Next: Mossdeep/Slateport/Wattson route; keep training, and a wild L16 Machop beat our L17s once, so don't trust auto.
+- [1:17, 2 badges, GraniteCave_1F] (auto) Caught: TYROGUE:15. Party: RIOLU:19 MACHOP:18 TYROGUE:15.

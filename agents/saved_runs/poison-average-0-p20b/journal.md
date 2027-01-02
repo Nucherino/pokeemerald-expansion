@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter BULBASAUR:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Run poison-average-0-p20b: starter Bulbasaur (Grass/Poison). Got Pokedex, 5 Balls, Exp Share from May/Birch. Beat May on Route 103. Next: Petalburg Gym via Route 102 (father). Plan: catch poison types (Ekans on Route 103, Zubat, Nidoran, Grimer, Koffing...).
+- [0:07, 0 badges, Route103] (auto) Caught: EKANS:4. Party: BULBASAUR:7 EKANS:4.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BULBASAUR:12 EKANS:7. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:9 AMAURA:10 NOSEPASS:12. Party: BULBASAUR:13 EKANS:8.
+- [0:38, 0 badges, Route104] (auto) Caught: NIDORAN_F:11. Party: BULBASAUR:14 EKANS:10 NIDORAN_F:11.
+- [0:39, 0 badges, RustboroCity_PokemonCenter_1F] Caught NIDORAN_F Lv11 on Route 104. Party: BULBASAUR 14, EKANS 10, NIDORAN_F 11. Lost once to Roxanne (Geodude/Amaura/Nosepass). Plan: heal, train to ~16-18, then retry Rustboro Gym.
+- [0:50, 0 badges, RustboroCity_PokemonCenter_1F] Bulbasaur evolved into IVYSAUR Lv16. Team: IVYSAUR 16, NIDORAN_F 13, EKANS 12. Healed in Rustboro. Next: retry ROXANNE at Rustboro Gym.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: EKANS:12 NIDORAN_F:13 IVYSAUR:16. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: EKANS:13 NIDORAN_F:13 IVYSAUR:16.
+- [1:06, 1 badges, RustboroCity_DevonCorp_1F] Badge 1 (Stone) from Roxanne. Rescued Devon Parts from Team Aqua grunt in Rusturf Tunnel (and Mr Briney's Peeko). Now delivering parts to Devon Corp (Rustboro). Team: IVYSAUR 17, NIDORAN_F 15, EKANS 14. Dewford needs Surf (Badge 5) later.
+- [1:11, 1 badges, DewfordTown_PokemonCenter_1F] Beat May again on Route 104 (Spoink/Abra, Ivysaur Lv18). Briney sailed us to Dewford; healed. Team: IVYSAUR 18, EKANS 14, NIDORAN_F 15. Next: deliver LETTER (Steven?), then Brawly gym Dewford. Need Surf later.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: IVYSAUR:18 EKANS:15 NIDORINA:16. Theirs: MEDITITE:12 HAWLUCHA:12 MACHOP:11 MAKUHITA:14.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: IVYSAUR:19 EKANS:16 NIDORINA:16.
+- [1:21, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle) from Brawly, Dewford. Ivysaur L19, Nidorina L16 (evolved), Ekans L16. Healed. Next: deliver LETTER to Steven in Granite Cave (Route 106 north of Dewford). Then Petalburg Gym (Norman) / Mauville Wattson. Avoid go("WALLY") - it sails you to Petalburg.
+- [1:23, 2 badges, GraniteCave_1F] (auto) Caught: VENONAT:15. Party: IVYSAUR:19 EKANS:16 NIDORINA:17 VENONAT:15.
+- [1:25, 2 badges, DewfordTown_PokemonCenter_1F] Delivered letter to Steven in Granite Cave: got TM55 Poison Jab (taught to Nidorina, replaced Growl). Caught VENONAT Lv15 (Bug/Poison) in Granite Cave. Team: IVYSAUR 19, EKANS 16, NIDORINA 17, VENONAT 15. Healed in Dewford. Next: Briney sails to Slateport from Dewford pier, then Mauville (Wattson) / Petalburg (Norman).
