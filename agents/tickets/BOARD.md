@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (31)
+## Review (32)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -22,6 +22,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-027](open/BUG-027-two-rematch-teams-send-one-species-twice.md) | bugs | engineering | Two rematch teams send one species twice: Wattson's and Flannery's | normal | 1 | normal | **yes** 2027-01-01 | coder-48 | bugs.reviewer-31 |
 | [BUG-028](open/BUG-028-the-order-up-test-allows-2-points-of-rou.md) | bugs | engineering | The Order Up test allows 2 points of rounding since Dondozo's retype; make it exact again | normal | 1 | small |  | coder-50 | bugs.reviewer-32 |
 | [BUG-030](open/BUG-030-the-first-battle-s-wild-pok-mon-stays-at.md) | bugs | engineering | The first battle's wild Pokémon stays at Lv. 2 under the new wild level rule | normal | 1 | small |  | coder-54 | bugs.reviewer-33 |
+| [BUG-032](open/BUG-032-the-badge-counter-changed-the-simulator.md) | bugs | engineering | The Badge counter changed the simulator's watched file, and the evidence check fails | normal | 1 | small |  | coder-62 | bugs.reviewer-35 |
 | [MAP-001](open/MAP-001-the-mirage-tower-always-stands-and-can-b.md) | maps | art | The Mirage Tower always stands, and can be climbed on foot | normal | 1 | normal | **yes** 2027-01-01 | coder-52 | maps.reviewer-9 |
 | [MAP-004](open/MAP-004-three-plans-of-a-small-ember-dig-as-pict.md) | maps | art | Three plans of a small Ember Dig, as pictures | normal | 1 | small | **yes** 2027-01-01 | art.environment-artist | maps.inspector-3 |
 | [TLS-181](open/TLS-181-the-seats-that-only-read-are-given-a-lis.md) | tools | engineering | The seats that only read are given a list of tools, and it is shown that each still does its work | normal | 1 | small | **yes** 2026-12-30 | coder-35 | tools.reviewer-23 |
@@ -38,11 +39,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-053](open/TXT-053-juan-s-badge-line-still-speaks-of-obedie.md) | text | player-experience | Juan's Badge line still speaks of obedience, and the boss text script would write Norman's old line back | normal | 1 | small |  | coder-57 | text.reviewer-17 |
 | [TXT-054](open/TXT-054-winona-says-one-true-sentence-about-her.md) | text | player-experience | Winona says one true sentence about her Badge | normal | 1 | small | **yes** 2027-01-02 | coder-58 | text.reviewer-18 |
 
-## Implementing (2)
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [BUG-032](open/BUG-032-the-badge-counter-changed-the-simulator.md) | bugs | engineering | The Badge counter changed the simulator's watched file, and the evidence check fails | normal | 1 | small |  | coder-62 |  |
 | [TLS-327](open/TLS-327-the-style-page-s-open-points-after-its-f.md) | tools | engineering | The style page's open points after its first review: by-eye judgements marked, the hack's own pictures kept out of comparisons, sheets for Pokémon and base screens made by a script | normal | 1 | normal |  | coder-63 |  |
 
 ## Approved (38)

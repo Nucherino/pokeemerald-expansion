@@ -35,8 +35,8 @@ its other new files are named `monotype*`. It changes the base where it must.
   `GetFirstMissingBadge` (`app/include/event_data.h`): the two differ when Badges are won out of order. A field move names
   its Badge's place in the list. What asks for one certain Badge (the quest log's steps, map scripts) names its flag.
   One exception: the simulator's start (`app/src/monotype/sim.c`) still sets the first eight flags by number, because
-  the evidence check watches that file's bytes; it moves to the list with the ticket that first needs a ninth Badge
-  there (BUG-031), on the owner's yes.
+  the evidence check watches that file's bytes; it moves to the list with BUG-031, on the owner's yes, before any
+  ticket raises the number of Badges (BUG-029 waits for it).
   A new Gym is a row there, a place in `enum BadgePlace` and one more in `NUM_BADGES`; the build then stops at most
   tables that need a row for it, and `tests/unit/monotype/rules.c` checks those that go by type first.
 - **Look**: scripts in `app/dev_scripts/monotype_*_gfx.py` read the original art from git and write the redrawn

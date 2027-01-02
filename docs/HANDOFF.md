@@ -8,6 +8,28 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 2, 2027, 05:47 UTC. **The sixteenth landing's first candidate was given up: the gate's check `evidence`
+  failed** (BUG-025 had changed two lines of `app/src/monotype/sim.c`, a file that check watches). Its five story
+  parts passed on the check machines and are recorded (`agents/results/rounds/landing-16-first`, in the `dev`
+  checkout; that queue commit was in its gate at this time and still needs the second party's word and the push).
+  **Put right:** BUG-032 (the file as `dev` holds it; accepted) is merged. **Before the second candidate:** TLS-327
+  (the style page's repair; a coder in a worktree) is merged and reviewed; one short QA of BUG-032, TLS-327 and
+  TLS-324 at one commit; then the order of `docs/WORKFLOWS.md` again from step 1 with `dev`'s new commit as BASE
+  (the five check sessions of slots 6 to 10 are kept and take the new jobs by a message with the new words; their
+  ids are in the scratch file of the landing, which a new session does not have: then start five new ones).
+  **QA's third look** found the batch ready at 71477640; an inspector read all eight Badge scenes: no fault.
+  **The owner, Jan 2 (ledger):** the style rules follow the base game (TLS-324, built; QA: not ready, repaired by
+  TLS-327); a new screen follows the base's look and an addition to a redrawn screen matches that screen
+  (`docs/DESIGN.md`, "Look"); the Porytiles result stays with its note (TLS-317, closed); BUG-031 may touch the
+  evidence check's table ("Give that ticket my approval to touch the evidence tables check"): it moves the
+  simulator to the Badge list and closes the last places that hold one entry a Gym, is hard, and comes before
+  BUG-029, which now waits for it. **Tool tickets filed today, all the orchestrator's to approve unless marked:**
+  TLS-322 (needs the owner: the smoke test counts a fled first battle as a fault), TLS-325 (the ticket tool's dead
+  end after an early yes), TLS-326 (the builder's brief on refusals), TLS-328 (two play runs can take one port),
+  TLS-329 (flag a ticket whose paths name a watched file; the builder runs the evidence check), TLS-330 (a
+  builder cannot hand in a fix round after publishing). **Lessons:** run `python3 tests/evidence_check.py` before
+  a candidate is built, and read a ticket's paths against the check's FILES; a builder machine publishes once, so
+  a fix round is a new job, never a message; nothing is committed in the `dev` checkout while its gate runs.
 - Jan 2, 2027, 04:05 UTC. **The sixteenth batch is whole on the session branch (head 71477640) and with QA for
   its third look; the landing follows on its word.** `dev` is at 5f99ad66 (queue records only since the fifteenth
   landing); `/home/user/wt/dev` holds five unpushed queue commits, which go with the landing's queue commit (run
@@ -16,7 +38,7 @@ the state it started from.
   found it at Lv. 3 and the smoke test losing), MAP-001 (the tower always stands), TXT-049 and TXT-051 to TXT-054
   (no Leader's Badge line promises a stat or speaks of obedience: the owner's "Option 3, do the same for all gyms
   as well"; Winona says "This BADGE is proof that you soared / higher than my bird POKéMON."), BUG-025 (every
-  count of Badges reads one list). QA's words: second look ready at 2d27e97b for BAL-051, BUG-030, MAP-001,
+  count of Badges reads one list, but for the simulator's start: BUG-032). QA's words: second look ready at 2d27e97b for BAL-051, BUG-030, MAP-001,
   TXT-049, TXT-051; the third look (BUG-025, TXT-052 to TXT-054; pictures of all eight Badge scenes into
   `/home/user/wt/qa16/agents/runs/qa16c-boxes/` for an inspector) is running. **After QA:** log its lines; close
   what the tool lets close; candidate build; plan with `gate_parts.py plan story 5 --first-slot 6`; five check
