@@ -3,7 +3,7 @@ id: BUG-025
 team: bugs
 owner_team: engineering
 title: Every count of Badges reads one list, in road order
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/campaign-piece-1.md, part 2 and CAMP-1; agents/wor
 depends_on: -
 paths: app/include/constants/flags.h, app/include/event_data.h, app/include/monotype.h, app/src/event_data.c, app/src/field_move.c, app/src/shop_criteria.c, app/src/menu.c, app/src/main_menu.c, app/src/trainer_card.c, app/src/tv.c, app/src/battle_script_commands.c, app/src/monotype/aura.c, app/src/monotype/mentor.c, app/src/monotype/monotype.c, app/src/monotype/quest_log.c, app/src/monotype/sim.c, app/src/monotype/trials.c, app/src/monotype/data/bosses.h, app/src/monotype/data/places.h, tests/unit/battle/capture.c, tests/unit/monotype/monotype_test.h, tests/unit/monotype/rules.c, tests/unit/monotype/exchange.c, tests/unit/monotype/mentor.c, tests/unit/monotype/quests.c, tests/unit/monotype/screens.c, tests/unit/monotype/shops.c, tests/unit/monotype/trials.c, tests/unit/monotype/wild.c, docs/ARCHITECTURE.md
 assignee: senior-coder-7
-reviewer: -
+reviewer: bugs.reviewer-34
 tests: make check -j4 TESTS="test/monotype/rules.c"; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -58,3 +58,8 @@ One table says which Badge is which. One function counts them, one finds the fir
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-02, the orchestrator: assignee set to 'senior-coder-7' (it was '-').
 - 2027-01-02, the orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: reviewer set to 'bugs.reviewer-34' (it was '-').
+- 2027-01-02, senior-coder-7: Built on a builder machine (slot 1, senior coder) in 145 minutes: every count of Badges inside the paths reads one list, gBadgeFlags, in road order, through CountBadges() and GetFirstMissingBadge() (event_data.h); nothing a player sees changes. Nine tables with a row per Badge or Gym, gBadgeFlags and two lists in mentor.c stop the build when a row is missing (each tried one row short). Flags 0x881 to 0x886 are named FLAG_BADGE09_GET to FLAG_BADGE14_GET; no number moved. Whole unit suite 5869 of 6307 passed, 0 failed; story check 18 of 18 types clean in 4540 s; smoke 55 of 55 in 11 of 12 runs (one first battle fled: the known fault BUG-030 has since fixed). Not done: no old save loaded; the counts of the main menu, Trainer Card, TV and white-out money have no unit test. Report: agents/results/builds/BUG-025.from-dbb1d40e.json.
+- 2027-01-02, bugs.reviewer-34: verdict accept for commit 8b7c18a42e9d936516901ad86f49cd9409064a74: Accept, no fix round by the ticket tool's count (two sentences that claimed too much were corrected before the verdict). Open, outside the ticket: the play tools still count badge_flag + i (TLS-313); app/src/caps.c has lists per Badge with no guard (those caps are off); AI_FirstBattle makes the first wild Pokémon flee when the starter has 20% HP or less and smoke.py counts that as a fault; monotype_gym_advice.py rewrites 21 lines of gym_advice.h on the base too.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.

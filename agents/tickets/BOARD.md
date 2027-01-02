@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (39)
+## Review (40)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,6 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-046](open/BAL-046-electric-variety-porygon-klink-and-elgye.md) | balance | balance | Electric variety: Porygon, Klink and Elgyem as second Electric types | normal | 1 | normal | **yes** 2027-01-01 | coder-20 | balance.reviewer-24 |
 | [BAL-050](open/BAL-050-a-retyped-pokemon-learns-the-tms-and-hms.md) | balance | balance | A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it | normal | 1 | small | **yes** 2027-01-01 | coder-45 | balance.reviewer-31 |
 | [BAL-051](open/BAL-051-wild-levels-the-gap-to-the-team-grows-2.md) | balance | balance | Wild levels: the gap to the team grows 2 levels a Badge | normal | 1 | normal | **yes** 2027-01-02 | coder-49 | balance.reviewer-40 |
+| [BUG-025](open/BUG-025-every-count-of-badges-reads-one-list-in.md) | bugs | engineering | Every count of Badges reads one list, in road order | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-7 | bugs.reviewer-34 |
 | [BUG-027](open/BUG-027-two-rematch-teams-send-one-species-twice.md) | bugs | engineering | Two rematch teams send one species twice: Wattson's and Flannery's | normal | 1 | normal | **yes** 2027-01-01 | coder-48 | bugs.reviewer-31 |
 | [BUG-028](open/BUG-028-the-order-up-test-allows-2-points-of-rou.md) | bugs | engineering | The Order Up test allows 2 points of rounding since Dondozo's retype; make it exact again | normal | 1 | small |  | coder-50 | bugs.reviewer-32 |
 | [BUG-030](open/BUG-030-the-first-battle-s-wild-pok-mon-stays-at.md) | bugs | engineering | The first battle's wild Pokémon stays at Lv. 2 under the new wild level rule | normal | 1 | small |  | coder-54 | bugs.reviewer-33 |
@@ -46,11 +47,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  | coder-41 | tools.reviewer-24 |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 | tools.reviewer-22 |
 
-## Implementing (2)
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [BUG-025](open/BUG-025-every-count-of-badges-reads-one-list-in.md) | bugs | engineering | Every count of Badges reads one list, in road order | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-7 |  |
 | [TXT-054](open/TXT-054-winona-says-one-true-sentence-about-her.md) | text | player-experience | Winona says one true sentence about her Badge | normal | 1 | small | **yes** 2027-01-02 | coder-58 |  |
 
 ## Approved (39)
@@ -149,7 +149,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (6)
+## Discovered (7)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -159,6 +159,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-066](open/DOC-066-three-pages-say-a-holder-that-is-only-ou.md) | docs | documentation | Three pages say a holder that is only outlived is stopped or reported in a way the lock script no longer does | normal | 1 | small |  |  |  |
 | [TLS-308](open/TLS-308-a-check-machine-gave-its-job-a-ten-minut.md) | tools | engineering | A check machine gave its job a ten-minute limit and the part was lost; the briefs give the limit as a number | normal | 1 | small |  |  |  |
 | [TLS-318](open/TLS-318-a-lock-test-counts-a-shell-s-child-befor.md) | tools | engineering | A lock test counts a shell's child before it has become sleep | normal | 1 | small | **yes** |  |  |
+| [TLS-322](open/TLS-322-the-smoke-test-counts-a-first-battle-tha.md) | tools | engineering | The smoke test counts a first battle that the wild Pokémon flees as a fault | normal | 1 | small | **yes** |  |  |
 
 ## Closed
 
