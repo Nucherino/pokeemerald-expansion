@@ -10,7 +10,8 @@ For each case it starts an emulator from saves/route101-bag.sav (standing at
 Birch's bag, facing it), picks the type and the starter, and fights the wild
 Zigzagoon with the starter's strongest move. It checks:
   - the starter is the one gMonotypeStarters lists, and has the picked type;
-  - the battle is won;
+  - the battle is won, or the wild Pokémon fled with the starter at 20% HP or less, which the first battle does by
+    design so that it cannot be lost (the run says how often);
   - the game gets back to the overworld afterwards.
 The first of these games then opens its starter's summary with stray data where a battle's aura leaves it, and
 checks that the header stays clean (UI-029).
@@ -41,6 +42,30 @@ SAVE = gba.SAVES / "route101-bag.sav"
 TIMEOUT_FRAMES = 20000  # per stage; a stuck game fails instead of hanging
 BATTLE_TIMEOUT_FRAMES = 100000  # a fight with no useful move only ends when PP runs out
 LONG_FIGHT_TURNS = 10  # more turns than this against a Lv2 Zigzagoon is worth a look
+B_OUTCOME_WON, B_OUTCOME_MON_FLED = 1, 6  # include/constants/battle.h
+
+
+def verdict(outcome: int, hp: int, max_hp: int) -> tuple[bool, bool, str]:
+    """(passed, fled, message) for how the first battle ended; hp and max_hp are the starter's. The wild Pokémon flees
+    once the starter has 20% HP or less (AI_FirstBattle, src/battle_ai_main.c), so that end passes too. The percentage
+    is GetHealthPercentage's (src/battle_ai_util.c): 100 * hp / maxHP rounded down, so 5 of 24 HP is 20%."""
+    if outcome == B_OUTCOME_WON:
+        return True, False, ""
+    if outcome == B_OUTCOME_MON_FLED and 100 * hp // max_hp <= 20:
+        return True, True, ""
+    return False, False, f"battle outcome {outcome} (1 = won)"
+
+
+def passed_line(fled: bool, party: str, turns: int) -> str:
+    if turns > LONG_FIGHT_TURNS:
+        return f"WARN {'fled' if fled else 'won'}, but took {turns} turns: {party}"
+    return f"ok   {'fled: ' if fled else ''}{party} ({turns} turns)"
+
+
+def fled_summary(results: list[str]) -> str:
+    """How many of the cases' lines say that the wild Pokémon fled and the case passed."""
+    fled = sum(result.startswith(("ok   fled", "WARN fled")) for result in results)
+    return f"{fled} of {len(results)} first battles ended with the wild Pokémon fled (starter at 20% HP or less)"
 
 
 def function_names() -> dict[int, str]:
@@ -206,17 +231,17 @@ def run_case(type_name: str, type_index: int, ball: int, expected: str, function
             case.shot("error")
             return f"FAIL no win after {turns} turns: can either side hit the other?"
         outcome = emu.read(emu.symbols["gBattleOutcome"], 1)[0]
+        slot = emu.read(emu.symbols["gParties"], gba.POKEMON_SIZE)  # now: Route 101's script heals the party soon after
         case.until(lambda: case.screen() == "CB2_Overworld", "press B 2 20")
         case.step("press B 2 20")
         case.shot("3-after-battle")
-        party = gba.describe_pokemon(emu.read(emu.symbols["gParties"], gba.POKEMON_SIZE), emu.types_of)
-        if outcome != 1:
-            return f"FAIL battle outcome {outcome} (1 = won) after {turns} turns: {party}"
+        party = gba.describe_pokemon(slot, emu.types_of)
+        passed, fled, message = verdict(outcome, *struct.unpack_from("<HH", slot, 86))  # hp, maxHP
+        if not passed:
+            return f"FAIL {message} after {turns} turns: {party}"
         if check_summary and (wrong := summary_header(case)):
             return f"FAIL {wrong}"
-        if turns > LONG_FIGHT_TURNS:
-            return f"WARN won, but took {turns} turns: {party}"
-        return f"ok   {party} ({turns} turns)"
+        return passed_line(fled, party, turns)
     except Exception as error:
         case.shot("error")
         return f"FAIL {type(error).__name__}: {error}"
@@ -300,8 +325,10 @@ def main() -> None:
     failed += searched.startswith("FAIL")
     print(f"Pokédex search        {searched}")
     total = len(results) + bool(search)
-    print(f"\n{total - failed}/{total} passed{'' if search else ', 1 skipped'} in {time.monotonic() - start:.0f}s")
+    print(f"\n{fled_summary([result for _, result in results])}")
+    print(f"{total - failed}/{total} passed{'' if search else ', 1 skipped'} in {time.monotonic() - start:.0f}s")
     sys.exit(1 if failed else 0)
 
 
-main()
+if __name__ == "__main__":  # check_smoke.py imports this file for verdict()
+    main()
