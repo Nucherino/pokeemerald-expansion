@@ -1,0 +1,11 @@
+{
+ "guard": "check-scripts",
+ "commit": "b805498ba1092caa342c9a4bec87d14fa0d6b2b4",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the story check's diff: it only adds a Mirage Tower walk with its own failure reports and makes paths refuse cracked floors, and no existing assertion or verdict changed; all 18 types passed in the stored parts.",
+ "paths": [
+  "tests/play/story_check.py"
+ ],
+ "recorded": "2027-01-02T07:18:53Z"
+}

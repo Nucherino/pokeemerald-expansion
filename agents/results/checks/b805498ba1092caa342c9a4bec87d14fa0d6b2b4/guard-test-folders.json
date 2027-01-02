@@ -1,0 +1,12 @@
+{
+ "guard": "test-folders",
+ "commit": "b805498ba1092caa342c9a4bec87d14fa0d6b2b4",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read both test diffs: only the seat counts and the style seat's strings follow TLS-316, with the same number of tests and assert lines as origin/dev and the same exact expectations.",
+ "paths": [
+  "agents/orchestrator/tests/test_check_config.py",
+  "agents/orchestrator/tests/test_seat_probe.py"
+ ],
+ "recorded": "2027-01-02T07:18:54Z"
+}

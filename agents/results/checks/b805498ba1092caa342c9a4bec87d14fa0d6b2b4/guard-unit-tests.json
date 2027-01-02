@@ -1,0 +1,24 @@
+{
+ "guard": "unit-tests",
+ "commit": "b805498ba1092caa342c9a4bec87d14fa0d6b2b4",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the whole tests/unit diff: each changed expectation follows BAL-051, BUG-025, BUG-027, BUG-028 or TXT-048, and the stored run shows eight more passing tests than dev with the known-failing, to-do, expected-failing and assumption-failed counts unchanged.",
+ "paths": [
+  "tests/unit/battle/capture.c",
+  "tests/unit/battle/move_effect_secondary/order_up.c",
+  "tests/unit/monotype/bosses.c",
+  "tests/unit/monotype/exchange.c",
+  "tests/unit/monotype/first_battle.c",
+  "tests/unit/monotype/mentor.c",
+  "tests/unit/monotype/monotype_test.h",
+  "tests/unit/monotype/quests.c",
+  "tests/unit/monotype/rules.c",
+  "tests/unit/monotype/screens.c",
+  "tests/unit/monotype/shops.c",
+  "tests/unit/monotype/story.c",
+  "tests/unit/monotype/trials.c",
+  "tests/unit/monotype/wild.c"
+ ],
+ "recorded": "2027-01-02T07:18:55Z"
+}
