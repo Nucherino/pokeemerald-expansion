@@ -11,3 +11,16 @@
 - [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNUBBULL:11 TOGEPI:13 SWABLU:10 CLEFFA:11 KLEFKI:11.
 - [0:41, 1 badges, RustboroCity_Gym] Stone Badge earned from Roxanne (Rustboro), ~0:40. Team: Snubbull L10, Togepi L12, Swablu L9, Cleffa L10, Klefki L10 (Exp Share). Healed at Rustboro PC. Next: Route 104 / Devon / Dewford? Check state Next. Fairy moves only neutral on Rock; Fairy attacks want Dragon/Fighting/Dark targets.
 - [0:53, 1 badges, RusturfTunnel] (auto) Caught: RALTS:12. Party: SNUBBULL:14 TOGEPI:15 SWABLU:11 CLEFFA:13 KLEFKI:13 RALTS:12.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNUBBULL:17 TOGEPI:16 SWABLU:12 CLEFAIRY:15 KLEFKI:15 RALTS:13. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNUBBULL:17 TOGEPI:17 SWABLU:13 CLEFAIRY:16 KLEFKI:15 RALTS:14.
+- [1:10, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle) from Brawly, Dewford, ~1:05. Briney sailed us to Dewford. Team: Snubbull L17, Togepi L16, Clefairy L15, Klefki L15, Swablu L12, Ralts L13. Got TM44 Bulk Up. Next: deliver Mr Stone's letter to Steven in Granite Cave (Route 106), then Route 104/Mossdeep/Slateport? Check state Next.
+- [1:12, 2 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:13. Party: SNUBBULL:17 TOGEPI:18 SWABLU:13 CLEFAIRY:16 KLEFKI:16 RALTS:14.
+- [1:24, 2 badges, SlateportCity_Mart] Resumed at SlateportCity_Mart, 2 badges, play time 1:24. Next: deliver DEVON's goods to CAPT. STERN (ask DOCK at Stern's Shipyard, Slateport). Team: Klefki 17, Togepi 18, Swablu 14, Clefairy 17, Ralts 15, Snubbull 18.
+- [1:27, 2 badges, SlateportCity_PokemonCenter_1F] [1:26, 2 badges, SlateportCity_OceanicMuseum_2F] Delivered Devon parts to Capt Stern after Team Aqua (Archie) raid; Aqua grunt beaten. Next: Route 110 north to Mauville (Wattson gym, 3rd badge).
+- [1:42, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: DEDENNE:22 SWABLU:22 KIRLIA:24. Party: CLEFAIRY:20 TOGEPI:21 SWABLU:16 RALTS:17 KLEFKI:20 SNUBBULL:21.
+- [1:42, 2 badges, MauvilleCity_PokemonCenter_1F] [1:42, 2 badges, MauvilleCity] LOST to WALLY (Dedenne L22, Swablu L22, Kirlia L24) before Mauville Gym (he wants a battle first). Team ~L16-21. Plan: train on Route 110/111 to ~L24+, then rematch Wally, then Wattson.
+- [1:45, 2 badges, Route110] (auto) Caught: IMPIDIMP:18. Party: TOGEPI:22 CLEFAIRY:20 SWABLU:16 RALTS:17 KLEFKI:20 SNUBBULL:21.
+- [1:50, 2 badges, Route110] (auto) Caught: TINKATINK:19. Party: SNUBBULL:22 CLEFAIRY:20 SWABLU:17 RALTS:18 KLEFKI:21 TOGEPI:23.
+- [2:14, 2 badges, MauvilleCity_PokemonCenter_1F] Beat Wally (rematch) at Mauville, ~1:55. Kirlia evolved from Ralts. Granbull L25, Togepi L25, Tinkatink L22, Klefki L23, Clefairy L22 (fainted once to Dedenne's Volt Switch/Draining Kiss; Dedenne tanky). Next: Wattson gym (Mauville).
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: KLEFKI:25 CLEFAIRY:24 KIRLIA:21 TINKATINK:23 TOGEPI:26 GRANBULL:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.

@@ -1,0 +1,1 @@
+noway 9836 MauvilleCity_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 10, 'y': 2, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Lavaridge' target=('maps', {'LavaridgeTown'}, 'Lavaridge') party=[('CLEFAIRY', 76), ('AZUMARILL', 88), ('GRANBULL', 85), ('MIMIKYU_DISGUISED', 60), ('TOGEPI', 54), ('TINKATINK', 49)]

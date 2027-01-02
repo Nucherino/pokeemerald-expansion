@@ -8,8 +8,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 8 | 7 | 1.1 | 2.1 | 22.8 |
-| BRAWLY | 6 | 5 | 1.0 | 1.2 | 6.8 |
-| WATTSON | 4 | 1 | 2.0 | 2.8 | 37.0 |
+| BRAWLY | 8 | 6 | 1.2 | 1.5 | 11.6 |
+| WATTSON | 8 | 5 | 1.5 | 1.2 | 26.1 |
 | FLANNERY | 4 | 0 | 2.2 | 2.5 | 33.5 |
 | NORMAN | 4 | 3 | 1.2 | 2.5 | 7.2 |
 
@@ -21,6 +21,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+1 above; before: 17 wild, 15 trainers, 40 min)
   - HOUNDOUR:16 PURRLOIN:15 NICKIT:15 POOCHYENA:14
   - against MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15
+- **WATTSON, try 1: won** (+0 above; before: 35 wild, 24 trainers, 88 min)
+  - LIEPARD:23 THIEVUL:25 MIGHTYENA:25 STUNKY:21 HOUNDOUR:23 MORPEKO_FULL_BELLY:23
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## dark-average-0-p20b
 
@@ -30,6 +33,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: lost** (+1 above; before: 2 wild, 16 trainers, 30 min)
   - NICKIT:16 HOUNDOUR:15 POOCHYENA:14 PURRLOIN:16
   - against MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15
+- **BRAWLY, try 2: won** (+5 above; before: 42 wild, 0 trainers, 38 min)
+  - THIEVUL:20 HOUNDOUR:19 MIGHTYENA:19 MURKROW:19 PURRLOIN:19
+  - against MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15
+- **WATTSON, try 1: won** (-1 above; before: 2 wild, 22 trainers, 41 min)
+  - LIEPARD:23 HOUNDOUR:22 MIGHTYENA:22 THIEVUL:24 STUNKY:19 MURKROW:23
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## dragon-average-0-p20
 
@@ -87,12 +96,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (+2 above; before: 15 wild, 21 trainers, 63 min)
   - CLEFFA:13 MIMIKYU_DISGUISED:11 SWABLU:9 TOGEPI:12 MARILL:11
   - against GEODUDE:8 AMAURA:9 NOSEPASS:11
+- **BRAWLY, try 1: lost** (-1 above; before: 2 wild, 14 trainers, 26 min)
+  - MARILL:15 MIMIKYU_DISGUISED:15 SWABLU:12 TOGEPI:16 CLEFAIRY:16
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
+- **BRAWLY, try 2: won** (+1 above; before: 12 wild, 0 trainers, 16 min)
+  - CLEFAIRY:17 MARILL:17 SWABLU:13 TOGEPI:18 MIMIKYU_DISGUISED:16 SNUBBULL:16
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (-1 above; before: 3 wild, 20 trainers, 46 min)
+  - CLEFAIRY:24 AZUMARILL:23 GRANBULL:23 SWABLU:18 MIMIKYU_DISGUISED:22 TOGEPI:24
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## fairy-average-0-p20b
 
 - **ROXANNE, try 1: won** (+1 above; before: 15 wild, 16 trainers, 39 min)
   - SNUBBULL:10 TOGEPI:12 SWABLU:9 CLEFFA:10 KLEFKI:10
   - against GEODUDE:8 AMAURA:9 NOSEPASS:11
+- **BRAWLY, try 1: won** (+0 above; before: 1 wild, 16 trainers, 24 min)
+  - SNUBBULL:17 TOGEPI:16 SWABLU:12 CLEFAIRY:15 KLEFKI:15 RALTS:13
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+1 above; before: 21 wild, 24 trainers, 75 min)
+  - KLEFKI:25 CLEFAIRY:24 KIRLIA:21 TINKATINK:23 TOGEPI:26 GRANBULL:26
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## ice-average-0-p20
 
