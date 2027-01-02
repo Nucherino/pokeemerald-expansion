@@ -470,3 +470,18 @@ unavoidable battles".
 - **The Ember Dig is plan B** (`ember-dig/plan-b.png`): two sandstone rooms and the braille seal. **Every grunt is
   a fight the player cannot walk round.** The plan is drawn again with the five grunts standing so. The pit's tile on
   Route 111 and Tabitha's words are still to be shown.
+
+## Jan 2, 2027, 01:58 UTC: the Trainer Card
+
+Asked: "Which Trainer Card, and how many places in part 1 (the seven pictures I sent)? 1. B, eight and six, with nine
+places in part 1 (recommended): no Badge moves, and five empty places would promise Gyms that are not there yet. 2.
+B, with all fourteen places shown from part 1 on. 3. A or C (say which), with nine or fourteen places." (A second
+question stood beside it: which words for the Ember Dig.)
+
+The owner's words, whole: "Option B makes the most sense but give me 3 new art choices for option B currently it's
+too cramped".
+
+Read as: the card is **B's arrangement** (Hoenn's eight in their row, a second row of six, the seal marks with
+them), but not as drawn: three new drawings of B with more room are owed. "Art choices" and "cramped" speak of the
+card, so this is not taken as an answer on the Ember Dig's words, and the number of places in part 1 is not taken
+as answered either: both are asked again with the new pictures.
