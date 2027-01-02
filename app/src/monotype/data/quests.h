@@ -25,148 +25,148 @@ enum
 
 static const struct StoryStep
 {
-    u8 badges;
+    u8 badges; // the first Badge missing, by its place on the road (enum BadgePlace); NUM_BADGES: none is
     u8 when;
     u16 done; // a flag, or a variable that has to reach `value`; 0: `when` knows, or never
     u16 value;
     const u8 *text;
 } sStorySteps[] =
 {
-    {0, STEP_ALWAYS, FLAG_DEFEATED_RIVAL_ROUTE103, 0,
+    {BADGE_STONE, STEP_ALWAYS, FLAG_DEFEATED_RIVAL_ROUTE103, 0,
      COMPOUND_STRING("Meet PROF. BIRCH's child on ROUTE\n103. Go north from LITTLEROOT TOWN:\lROUTE 101, OLDALE TOWN, then ROUTE\l103.")},
-    {0, STEP_ALWAYS, FLAG_SYS_POKEDEX_GET, 0,
+    {BADGE_STONE, STEP_ALWAYS, FLAG_SYS_POKEDEX_GET, 0,
      COMPOUND_STRING("Go back to PROF. BIRCH in his LAB\nin LITTLEROOT TOWN, south of OLDALE\lTOWN. He has something for you.")},
     // a boy walks you back from the west exit until you have been in (all seven runs of Dec 23 were lost here)
-    {0, STEP_ALWAYS, VAR_PETALBURG_CITY_STATE, 1,
+    {BADGE_STONE, STEP_ALWAYS, VAR_PETALBURG_CITY_STATE, 1,
      COMPOUND_STRING("Your father runs PETALBURG's GYM.\nFrom OLDALE TOWN take ROUTE 102\lwest. Go in and see him before you\lleave for ROUTE 104.")},
-    {0, STEP_GIFT_WAITING, FLAG_VISITED_RUSTBORO_CITY, 0,
+    {BADGE_STONE, STEP_GIFT_WAITING, FLAG_VISITED_RUSTBORO_CITY, 0,
      COMPOUND_STRING("PROF. BIRCH's aide in PETALBURG's\nPOKéMON CENTER has a free POKéMON\lfor you. Then go west to ROUTE 104\land north through PETALBURG WOODS\lto RUSTBORO CITY.")},
-    {0, STEP_ALWAYS, FLAG_VISITED_RUSTBORO_CITY, 0,
+    {BADGE_STONE, STEP_ALWAYS, FLAG_VISITED_RUSTBORO_CITY, 0,
      COMPOUND_STRING("Go to RUSTBORO CITY: west from\nPETALBURG CITY to ROUTE 104, then\lnorth through PETALBURG WOODS.")},
-    {0, STEP_GIFT_WAITING, FLAG_BADGE01_GET, 0,
+    {BADGE_STONE, STEP_GIFT_WAITING, FLAG_BADGE01_GET, 0,
      COMPOUND_STRING("Earn your first BADGE.\nROXANNE's GYM is in RUSTBORO CITY.\lBefore that, see the PROFESSOR's aide\lin PETALBURG's POKéMON CENTER. He\lhas a free POKéMON for you.")},
-    {0, STEP_ALWAYS, FLAG_BADGE01_GET, 0,
+    {BADGE_STONE, STEP_ALWAYS, FLAG_BADGE01_GET, 0,
      COMPOUND_STRING("Earn your first BADGE.\nROXANNE's GYM is in RUSTBORO CITY.")},
 
     // MR. BRINEY is at home only after DEVON's errand, which starts on the street just west of ROXANNE's GYM (players
     // went to his empty cottage). "Walk by the GYM", not "walk east": the way to ROUTE 116 need not cross that street.
-    {1, STEP_ALWAYS, VAR_RUSTBORO_CITY_STATE, 2,
+    {BADGE_KNUCKLE, STEP_ALWAYS, VAR_RUSTBORO_CITY_STATE, 2,
      COMPOUND_STRING("There is trouble in RUSTBORO CITY.\nWalk by ROXANNE's GYM before you\lset off for DEWFORD TOWN.")},
     // MR. BRINEY sails only after this (a run waited at his boat for half an hour)
-    {1, STEP_ALWAYS, FLAG_RECOVERED_DEVON_GOODS, 0,
+    {BADGE_KNUCKLE, STEP_ALWAYS, FLAG_RECOVERED_DEVON_GOODS, 0,
      COMPOUND_STRING("TEAM AQUA stole DEVON's GOODS.\nThe thief ran east along ROUTE 116,\linto RUSTURF TUNNEL.")},
-    {1, STEP_ALWAYS, FLAG_RECEIVED_POKENAV, 0,
+    {BADGE_KNUCKLE, STEP_ALWAYS, FLAG_RECEIVED_POKENAV, 0,
      COMPOUND_STRING("Take DEVON's GOODS back to their\nworker, outside in RUSTBORO's\lnorth-east. MR. STONE of DEVON\lCORP. knows a sailor who goes to\lDEWFORD TOWN.")},
-    {1, STEP_ALWAYS, FLAG_VISITED_DEWFORD_TOWN, 0,
+    {BADGE_KNUCKLE, STEP_ALWAYS, FLAG_VISITED_DEWFORD_TOWN, 0,
      COMPOUND_STRING("MR. BRINEY will sail you to DEWFORD\nTOWN, where BRAWLY's GYM is. His\lcottage is by the sea on ROUTE 104,\lsouth of PETALBURG WOODS.")},
-    {1, STEP_ALWAYS, FLAG_BADGE02_GET, 0,
+    {BADGE_KNUCKLE, STEP_ALWAYS, FLAG_BADGE02_GET, 0,
      COMPOUND_STRING("Earn your second BADGE.\nBRAWLY's GYM is in DEWFORD TOWN.")},
 
     // Hints, not a walkthrough: agent runs lost hours at Slateport and on the way to Lavaridge.
     // until then MR. BRINEY doesn't sail to SLATEPORT
-    {2, STEP_ALWAYS, FLAG_DELIVERED_STEVEN_LETTER, 0,
+    {BADGE_DYNAMO, STEP_ALWAYS, FLAG_DELIVERED_STEVEN_LETTER, 0,
      COMPOUND_STRING("MR. STONE's LETTER is for STEVEN.\nHe is deep in GRANITE CAVE, on\lROUTE 106 north of DEWFORD TOWN.")},
-    {2, STEP_ALWAYS, FLAG_VISITED_SLATEPORT_CITY, 0,
+    {BADGE_DYNAMO, STEP_ALWAYS, FLAG_VISITED_SLATEPORT_CITY, 0,
      COMPOUND_STRING("MR. BRINEY sails to SLATEPORT CITY\nnow. Ask him at DEWFORD's pier,\lthen walk north from the beach\lwhere you land.")},
     // Two steps (15 of 18 games asked for help here): until DOCK has spoken a line of grunts bars the MUSEUM.
-    {2, STEP_ALWAYS, FLAG_DOCK_REJECTED_DEVON_GOODS, 0,
+    {BADGE_DYNAMO, STEP_ALWAYS, FLAG_DOCK_REJECTED_DEVON_GOODS, 0,
      COMPOUND_STRING("DEVON's GOODS are for CAPT. STERN.\nAsk DOCK where he is, in STERN's\lSHIPYARD in SLATEPORT CITY.")},
-    {2, STEP_ALWAYS, FLAG_DELIVERED_DEVON_GOODS, 0,
+    {BADGE_DYNAMO, STEP_ALWAYS, FLAG_DELIVERED_DEVON_GOODS, 0,
      COMPOUND_STRING("CAPT. STERN is upstairs in\nSLATEPORT's OCEANIC MUSEUM. Bring\lhim DEVON's GOODS. TEAM AQUA blocks\lROUTE 110 until he has them.")},
-    {2, STEP_ALWAYS, FLAG_VISITED_MAUVILLE_CITY, 0,
+    {BADGE_DYNAMO, STEP_ALWAYS, FLAG_VISITED_MAUVILLE_CITY, 0,
      COMPOUND_STRING("The way north is free. Follow ROUTE\n110 from SLATEPORT CITY to MAUVILLE\lCITY.")},
     // he and his uncle bar the door until he has had his battle
-    {2, STEP_ALWAYS, FLAG_DEFEATED_WALLY_MAUVILLE, 0,
+    {BADGE_DYNAMO, STEP_ALWAYS, FLAG_DEFEATED_WALLY_MAUVILLE, 0,
      COMPOUND_STRING("WALLY stands before the GYM's door\nin MAUVILLE CITY. Talk to him: he\lwants a battle before you go in.")},
-    {2, STEP_ALWAYS, FLAG_BADGE03_GET, 0,
+    {BADGE_DYNAMO, STEP_ALWAYS, FLAG_BADGE03_GET, 0,
      COMPOUND_STRING("Earn your third BADGE.\nWATTSON's GYM is in MAUVILLE CITY.")},
 
-    {3, STEP_ALWAYS, FLAG_VISITED_FALLARBOR_TOWN, 0,
+    {BADGE_HEAT, STEP_ALWAYS, FLAG_VISITED_FALLARBOR_TOWN, 0,
      COMPOUND_STRING("TEAM MAGMA shuts the road to\nLAVARIDGE. Go round: ROUTE 111\lnorth of MAUVILLE (smash the\lrocks), ROUTE 112, FIERY PATH, then\lROUTE 113 west to FALLARBOR TOWN.")},
-    {3, STEP_ALWAYS, FLAG_MET_ARCHIE_METEOR_FALLS, 0,
+    {BADGE_HEAT, STEP_ALWAYS, FLAG_MET_ARCHIE_METEOR_FALLS, 0,
      COMPOUND_STRING("TEAM MAGMA went to METEOR FALLS.\nFollow them: west from FALLARBOR\lTOWN, then south down ROUTE 114.")},
-    {3, STEP_ALWAYS, FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY, 0,
+    {BADGE_HEAT, STEP_ALWAYS, FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY, 0,
      COMPOUND_STRING("TEAM MAGMA is on MT. CHIMNEY. Ride\nthe CABLE CAR on ROUTE 112 and stop\lthem. LAVARIDGE TOWN lies below.")},
-    {3, STEP_ALWAYS, FLAG_VISITED_LAVARIDGE_TOWN, 0,
+    {BADGE_HEAT, STEP_ALWAYS, FLAG_VISITED_LAVARIDGE_TOWN, 0,
      COMPOUND_STRING("The way down MT. CHIMNEY is free.\nFollow JAGGED PASS from its top to\lROUTE 112, then go west to\lLAVARIDGE TOWN.")},
-    {3, STEP_ALWAYS, FLAG_BADGE04_GET, 0,
+    {BADGE_HEAT, STEP_ALWAYS, FLAG_BADGE04_GET, 0,
      COMPOUND_STRING("Earn your fourth BADGE.\nFLANNERY's GYM is in LAVARIDGE.")},
 
-    {4, STEP_ALWAYS, FLAG_BADGE05_GET, 0,
+    {BADGE_BALANCE, STEP_ALWAYS, FLAG_BADGE05_GET, 0,
      COMPOUND_STRING("Earn your fifth BADGE. Your father\nbattles you now. FLY back to\lPETALBURG CITY: any POKéMON can,\lwith your third BADGE.")},
 
     // their lookouts hold ROUTE 119's bridge until the INSTITUTE is cleared (a run lost two hours there)
-    {5, STEP_ALWAYS, FLAG_HIDE_ROUTE_119_TEAM_AQUA, 0,
+    {BADGE_FEATHER, STEP_ALWAYS, FLAG_HIDE_ROUTE_119_TEAM_AQUA, 0,
      COMPOUND_STRING("TEAM AQUA holds the WEATHER\nINSTITUTE on ROUTE 119. SURF east\lover ROUTE 118 from MAUVILLE, then\lgo north. Their ADMIN SHELLY is on\lits top floor.")},
-    {5, STEP_ALWAYS, FLAG_VISITED_FORTREE_CITY, 0,
+    {BADGE_FEATHER, STEP_ALWAYS, FLAG_VISITED_FORTREE_CITY, 0,
      COMPOUND_STRING("The bridge by the INSTITUTE is\nfree. Follow ROUTE 119 on north,\lthen east to FORTREE CITY.")},
-    {5, STEP_ALWAYS, FLAG_RECEIVED_DEVON_SCOPE, 0,
+    {BADGE_FEATHER, STEP_ALWAYS, FLAG_RECEIVED_DEVON_SCOPE, 0,
      COMPOUND_STRING("Something unseen blocks the GYM in\nFORTREE CITY. STEVEN, on ROUTE 120\least of the city, can help.")},
-    {5, STEP_ALWAYS, FLAG_KECLEON_FLED_FORTREE, 0,
+    {BADGE_FEATHER, STEP_ALWAYS, FLAG_KECLEON_FLED_FORTREE, 0,
      COMPOUND_STRING("Go back to FORTREE CITY. Walk up to\nthe unseen thing before the GYM and\luse STEVEN's DEVON SCOPE on it.")},
-    {5, STEP_ALWAYS, FLAG_BADGE06_GET, 0,
+    {BADGE_FEATHER, STEP_ALWAYS, FLAG_BADGE06_GET, 0,
      COMPOUND_STRING("Earn your sixth BADGE.\nWINONA's GYM is in FORTREE CITY.")},
 
-    {6, STEP_ALWAYS, FLAG_RECEIVED_RED_OR_BLUE_ORB, 0,
+    {BADGE_MIND, STEP_ALWAYS, FLAG_RECEIVED_RED_OR_BLUE_ORB, 0,
      COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nFirst climb MT. PYRE to its summit:\lROUTE 120 and ROUTE 121 from\lFORTREE CITY, then SURF south on\lROUTE 122.")},
     // The hideout before the HARBOR: its last floor starts CAPT. STERN's scene (a run waited at the HARBOR for hours).
     // "on its lowest floor": a run left after the first one (TXT-013)
-    {6, STEP_ALWAYS, FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, 0,
+    {BADGE_MIND, STEP_ALWAYS, FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, 0,
      COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nRide the CABLE CAR up MT. CHIMNEY\land walk down JAGGED PASS. Your\lMAGMA EMBLEM opens the hideout:\lstop MAXIE on its lowest floor.")},
     // the scene itself. (Stern's own flag is set only after the hideout: the log never moved on.)
-    {6, STEP_ALWAYS, FLAG_MET_TEAM_AQUA_HARBOR, 0,
+    {BADGE_MIND, STEP_ALWAYS, FLAG_MET_TEAM_AQUA_HARBOR, 0,
      COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR, the big building in the\lnorth-east of SLATEPORT CITY.")},
-    {6, STEP_ALWAYS, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, 0,
+    {BADGE_MIND, STEP_ALWAYS, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, 0,
      COMPOUND_STRING("TEAM AQUA's WAILMER bars the sea to\nMOSSDEEP until you beat their\lhideout, a cave in the north-east\lof LILYCOVE CITY. SURF there.")},
-    {6, STEP_ALWAYS, FLAG_VISITED_MOSSDEEP_CITY, 0,
+    {BADGE_MIND, STEP_ALWAYS, FLAG_VISITED_MOSSDEEP_CITY, 0,
      COMPOUND_STRING("The sea is open. SURF east from\nLILYCOVE CITY over ROUTE 124 to\lMOSSDEEP CITY.")},
-    {6, STEP_ALWAYS, FLAG_BADGE07_GET, 0,
+    {BADGE_MIND, STEP_ALWAYS, FLAG_BADGE07_GET, 0,
      COMPOUND_STRING("Earn your seventh BADGE.\nThe twins' GYM is in MOSSDEEP CITY.")},
 
     // A grunt bars the cavern's door until both are done (Dec 23: four runs of four stood there, three for good).
     // The variable, not FLAG_DEFEATED_MAGMA_SPACE_CENTER: the rival's call soon after clears that flag again.
-    {7, STEP_ALWAYS, VAR_MOSSDEEP_CITY_STATE, 3,
+    {BADGE_RAIN, STEP_ALWAYS, VAR_MOSSDEEP_CITY_STATE, 3,
      COMPOUND_STRING("TEAM MAGMA is raiding the SPACE\nCENTER in MOSSDEEP CITY. STEVEN is\lupstairs. Join him against MAXIE.")},
-    {7, STEP_ALWAYS, FLAG_RECEIVED_HM_DIVE, 0,
+    {BADGE_RAIN, STEP_ALWAYS, FLAG_RECEIVED_HM_DIVE, 0,
      COMPOUND_STRING("STEVEN has something for you at his\nhouse, in the north-west of\lMOSSDEEP CITY.")},
-    {7, STEP_IN_CAVERN, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, 0,
+    {BADGE_RAIN, STEP_IN_CAVERN, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, 0,
      COMPOUND_STRING("ARCHIE is deep in this cave. Go on\nto its farthest room.")},
     // The dive ends in a small room with the stolen submarine and nothing else: nothing there says to come up.
-    {7, STEP_ALWAYS, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, 0,
+    {BADGE_RAIN, STEP_ALWAYS, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, 0,
      COMPOUND_STRING("TEAM AQUA went under the sea. DIVE\non ROUTE 128, south of MOSSDEEP,\land come up beside the sunken sub:\lthe SEAFLOOR CAVERN is there.")},
-    {7, STEP_ALWAYS, FLAG_VISITED_SOOTOPOLIS_CITY, 0,
+    {BADGE_RAIN, STEP_ALWAYS, FLAG_VISITED_SOOTOPOLIS_CITY, 0,
      COMPOUND_STRING("The weather has gone mad over\nSOOTOPOLIS CITY. SURF to ROUTE 126,\lwest of ROUTE 127, and DIVE there:\lcome up inside the city.")},
     // The CAVE OF ORIGIN can't be entered until STEVEN has walked the player there.
-    {7, STEP_ALWAYS, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN, 0,
+    {BADGE_RAIN, STEP_ALWAYS, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN, 0,
      COMPOUND_STRING("Talk to STEVEN in SOOTOPOLIS CITY.\nHe takes you to the CAVE OF ORIGIN,\lwhere WALLACE is.")},
-    {7, STEP_ALWAYS, FLAG_WALLACE_GOES_TO_SKY_PILLAR, 0,
+    {BADGE_RAIN, STEP_ALWAYS, FLAG_WALLACE_GOES_TO_SKY_PILLAR, 0,
      COMPOUND_STRING("Find WALLACE at the bottom of the\nCAVE OF ORIGIN, in the north of\lSOOTOPOLIS CITY.")},
     // the summit stays silent until the trials are done (Fire 2, Dec 17: two hours at the Gym door with 2 of 3), so where
     // the next one is, and how many are done (players looked for the trials for hours)
-    {7, STEP_TRIALS, VAR_MONOTYPE_TRIALS, 3,
+    {BADGE_RAIN, STEP_TRIALS, VAR_MONOTYPE_TRIALS, 3,
      COMPOUND_STRING("The SKY PILLAR answers only who has\npassed the THREE TRIALS: {STR_VAR_2} of 3.\pNext: {STR_VAR_3}")},
-    {7, STEP_ALWAYS, VAR_SOOTOPOLIS_CITY_STATE, 4,
+    {BADGE_RAIN, STEP_ALWAYS, VAR_SOOTOPOLIS_CITY_STATE, 4,
      COMPOUND_STRING("WALLACE waits at the SKY PILLAR.\nSURF south from ROUTE 128 to ROUTE\l129, then west over ROUTE 130 to\lROUTE 131: it stands in the north.")},
-    {7, STEP_ALWAYS, VAR_SKY_PILLAR_STATE, 1,
+    {BADGE_RAIN, STEP_ALWAYS, VAR_SKY_PILLAR_STATE, 1,
      COMPOUND_STRING("Climb the SKY PILLAR on ROUTE 131,\neast of PACIFIDLOG TOWN, to its top.\lThen return to SOOTOPOLIS CITY.")},
     // The summit's scene ends the climb, but the clash goes on until the player is back in the city.
-    {7, STEP_ALWAYS, VAR_SKY_PILLAR_STATE, 2,
+    {BADGE_RAIN, STEP_ALWAYS, VAR_SKY_PILLAR_STATE, 2,
      COMPOUND_STRING("The storm is not over. Go back to\nSOOTOPOLIS CITY.")},
     // the GYM's door opens once both have spoken (nothing in the scene says so)
-    {7, STEP_ALWAYS, FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, 0,
+    {BADGE_RAIN, STEP_ALWAYS, FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, 0,
      COMPOUND_STRING("The sky over SOOTOPOLIS is calm.\nMAXIE and ARCHIE stand by the GYM's\ldoor. Talk to them both.")},
     // he bars it until he has been spoken to
-    {7, STEP_ALWAYS, FLAG_RECEIVED_HM_WATERFALL, 0,
+    {BADGE_RAIN, STEP_ALWAYS, FLAG_RECEIVED_HM_WATERFALL, 0,
      COMPOUND_STRING("WALLACE stands before the GYM's\ndoor in SOOTOPOLIS CITY. Talk to\lhim: he has something for you and\llets you in.")},
-    {7, STEP_ALWAYS, FLAG_BADGE08_GET, 0,
+    {BADGE_RAIN, STEP_ALWAYS, FLAG_BADGE08_GET, 0,
      COMPOUND_STRING("Earn your last BADGE.\nJUAN's GYM is in SOOTOPOLIS CITY.")},
 
     // (before this one: BufferGateStep, the three legendary spots and four rematches)
-    {8, STEP_ALWAYS, FLAG_LEAGUE_GATE_OPEN, 0,
+    {NUM_BADGES, STEP_ALWAYS, FLAG_LEAGUE_GATE_OPEN, 0,
      COMPOUND_STRING("The official at VICTORY ROAD lets\nyou in now. SURF east on ROUTE 128,\lclimb the WATERFALL to EVER GRANDE\lCITY and talk to him.")},
-    {8, STEP_ALWAYS, FLAG_HIDE_EVER_GRANDE_CITY_RIVAL, 0,
+    {NUM_BADGES, STEP_ALWAYS, FLAG_HIDE_EVER_GRANDE_CITY_RIVAL, 0,
      COMPOUND_STRING("Cross VICTORY ROAD in EVER GRANDE\nCITY. WALLY waits inside, and your\lrival at the far end, before the\lPOKéMON LEAGUE's door.")},
-    {8, STEP_ALWAYS, FLAG_SYS_GAME_CLEAR, 0,
+    {NUM_BADGES, STEP_ALWAYS, FLAG_SYS_GAME_CLEAR, 0,
      COMPOUND_STRING("Challenge the POKéMON LEAGUE in\nEVER GRANDE CITY. Its hall has a\lshop: stock up on REVIVES before\lyou go in.")},
 
     {STEP_AFTER_CREDITS, STEP_ALWAYS, FLAG_RECEIVED_SS_TICKET, 0,

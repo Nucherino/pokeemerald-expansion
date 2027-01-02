@@ -368,3 +368,145 @@ TEST("Monotype: the type quest counts Raging Bull as its user's type")
     }
     ZeroPlayerPartyMons();
 }
+
+// BUG-026: the numbers below are a copy of what the game with eight Gyms had written in it, and nothing here asks the
+// game for them. Every set of the eight Badges, so also those won out of order.
+static u32 CopyOfPool(u32 type, u32 badges, u16 *dst)
+{
+    static const u16 sFinals[][2] =
+    {
+        {TYPE_FIGHTING, SPECIES_HAKAMO_O}, {TYPE_FLYING, SPECIES_DRAGONITE}, {TYPE_FLYING, SPECIES_SALAMENCE},
+        {TYPE_DARK, SPECIES_TYRANITAR}, {TYPE_STEEL, SPECIES_GOODRA_HISUI},
+    };
+    u16 all[MONOTYPE_POOL_SIZE + 2];
+    u32 count = 0, kinds = 0;
+
+    for (u32 i = 0; i < MONOTYPE_EARLY_PICKS; i++)
+        all[count++] = gMonotypeEarlyWildMons[type][i];
+    for (u32 row = 0; row < badges; row++)
+    {
+        for (u32 water = 0; water < 2; water++)
+        {
+            for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)
+            {
+                if (gMonotypeSegmentMons[type][row][i].waterOnly == water)
+                    all[count++] = gMonotypeSegmentMons[type][row][i].species;
+            }
+        }
+    }
+    if (badges >= 5)
+    {
+        all[count++] = gMonotypeStarters[type][1]; // the first was picked
+        all[count++] = gMonotypeStarters[type][2];
+        for (u32 i = 0; i < MONOTYPE_RARE_PICKS; i++)
+            all[count++] = gMonotypeRareMons[type][i];
+    }
+    for (u32 i = 0; badges == 8 && i < ARRAY_COUNT(sFinals); i++)
+    {
+        if (sFinals[i][0] == type)
+            all[count++] = sFinals[i][1];
+    }
+    for (u32 i = 0; i < count; i++) // each once, without the empty places
+    {
+        bool32 known = all[i] == SPECIES_NONE;
+
+        for (u32 j = 0; j < kinds; j++)
+            known |= dst[j] == all[i];
+        if (!known)
+            dst[kinds++] = all[i];
+    }
+    return kinds;
+}
+
+TEST("Monotype: for every set of the eight Badges the trial, the mentor, the wild level, the pool and Next Step are as they were")
+{
+    static const u8 sTrialsAt[] = {3, 5, 7}, sScenesAt[] = {0, 1, 2, 5, 6, 8}, sAces[] = {13, 18, 25, 33, 34, 42, 50, 57, 63};
+    static const u8 *const sSteps[] = // by the first Badge missing, with nothing of that part done
+    {
+        COMPOUND_STRING("Meet PROF. BIRCH's child"), COMPOUND_STRING("There is trouble in RUSTBORO"), COMPOUND_STRING("MR. STONE's LETTER"),
+        COMPOUND_STRING("TEAM MAGMA shuts the road"), COMPOUND_STRING("Earn your fifth BADGE"), COMPOUND_STRING("TEAM AQUA holds the WEATHER"),
+        COMPOUND_STRING("First climb MT. PYRE"), COMPOUND_STRING("TEAM MAGMA is raiding"), COMPOUND_STRING("VICTORY ROAD opens once"),
+    };
+    static const u16 sUndone[] =
+    {
+        FLAG_DEFEATED_RIVAL_ROUTE103, FLAG_DELIVERED_STEVEN_LETTER, FLAG_VISITED_FALLARBOR_TOWN, FLAG_HIDE_ROUTE_119_TEAM_AQUA,
+        FLAG_RECEIVED_RED_OR_BLUE_ORB, FLAG_LEAGUE_GATE_OPEN, FLAG_SYS_GAME_CLEAR,
+    };
+    u16 *pool = Alloc(2 * sizeof(u16) * MONOTYPE_POOL_SIZE), *copy = pool + MONOTYPE_POOL_SIZE;
+    u32 part = 0, map, species;
+
+    for (u32 i = 0; i < 8; i++) // in parts, for the test's time limit
+        PARAMETRIZE { part = i; }
+    for (u32 i = 0; i < ARRAY_COUNT(sUndone); i++)
+        FlagClear(sUndone[i]);
+    FlagSet(FLAG_MONOTYPE_MEGA_PRACTICE); // nothing but the Badges decides what the mentor does next
+    FlagSet(FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS);
+    VarSet(VAR_RUSTBORO_CITY_STATE, 0);
+    VarSet(VAR_MOSSDEEP_CITY_STATE, 0);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0xFFFF);
+    VarSet(VAR_STARTER_MON, 0);
+    SetMap(MAP_ROUTE101);
+    ZeroPlayerPartyMons();
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_CHARIZARD, 80, 0, OTID_STRUCT_PLAYER_ID);
+    for (u32 set = part * 32; set < part * 32 + 32; set++)
+    {
+        u32 badges = 0, missing = 0, heard = 0, type = TYPE_NORMAL + set % (NUMBER_OF_MON_TYPES - TYPE_NORMAL), count;
+
+        if (gMonotypeStarters[type][0] == SPECIES_NONE)
+            type = TYPE_FIRE;
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 i = 0; i < 8; i++)
+        {
+            (set >> i) & 1 ? FlagSet(gBadgeFlags[i]) : FlagClear(gBadgeFlags[i]);
+            badges += (set >> i) & 1;
+        }
+        while ((set >> missing) & 1)
+            missing++;
+
+        for (u32 stage = 0; stage < 3; stage++)
+        {
+            VarSet(VAR_MONOTYPE_TRIALS, stage);
+            EXPECT_EQ(GetMonotypeOpenTrial(&map, &species), badges >= sTrialsAt[stage]);
+        }
+
+        while (heard < 6 && badges >= sScenesAt[heard])
+            heard++;
+        for (u32 seen = 0; seen <= heard; seen++) // the visits a player with these Badges can have behind them
+        {
+            VarSet(VAR_MONOTYPE_MENTOR, seen);
+            for (gSpecialVar_0x8004 = 0; gSpecialVar_0x8004 < 6; gSpecialVar_0x8004++)
+                EXPECT_EQ(SetUpMonotypeMentor(), seen < heard && gSpecialVar_0x8004 == heard - 1);
+        }
+        // What the log says of the next one, all those heard (VAR_MONOTYPE_MENTOR is `heard` now).
+        VarSet(VAR_MONOTYPE_TRIALS, 3);
+        FlagSet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+        BufferMonotypeQuestEntry(QUEST_MENTOR);
+        EXPECT(TextContains(gStringVar4, badges == 2 || badges == 4 || badges == 6 ? COMPOUND_STRING("will phone you once you")
+                                       : badges == 3 ? COMPOUND_STRING("in PETALBURG CITY's\lPOKéMON CENTER, with advice\lbefore NORMAN.")
+                                       : badges == 8 ? COMPOUND_STRING("will be in LITTLEROOT") : COMPOUND_STRING("rival's fight and a gift.")));
+        VarSet(VAR_MONOTYPE_TRIALS, 1);
+        BufferMonotypeQuestEntry(QUEST_MENTOR);
+        EXPECT_EQ(TextContains(gStringVar4, COMPOUND_STRING("your second trial")), badges >= 5);
+        FlagClear(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+        BufferMonotypeQuestEntry(QUEST_MENTOR);
+        EXPECT_EQ(TextContains(gStringVar4, COMPOUND_STRING("will be on SOOTOPOLIS")), badges == 7);
+
+        CreateWildMon(SPECIES_TAUROS, 3);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL), sAces[badges] - (badges >= 5 && badges < 8 ? 8 : 2));
+
+        count = CopyOfPool(type, badges, copy);
+        EXPECT_EQ(GetMonotypePool(type, badges, pool), count);
+        EXPECT_EQ(memcmp(pool, copy, count * sizeof(u16)), 0);
+
+        BufferMonotypeQuestEntry(QUEST_STORY);
+        EXPECT(TextContains(gStringVar4, sSteps[missing]));
+    }
+    Free(pool);
+    SetBadges(0);
+    FlagClear(FLAG_MONOTYPE_MEGA_PRACTICE);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    ZeroPlayerPartyMons();
+}

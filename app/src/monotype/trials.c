@@ -17,7 +17,8 @@
 #include "constants/items.h"
 #include "constants/map_groups.h"
 
-// The legendary questline: three trials at places that fit the player's type, opened by badges 3, 5 and 7.
+// The legendary questline: three trials at places that fit the player's type, opened by the badges of
+// WATTSON, NORMAN and TATE AND LIZA (3, 5 and 7).
 // At each a guardian Pokémon of the type waits, boosted like a totem (data/scripts/monotype_trials.inc). Beaten
 // or caught, it joins the player and leaves a relic: the type's Plate, then its own Mega Stone with the Mega
 // Ring, then the Poké Flute (it wakes what sleeps on the Sky Pillar). VAR_MONOTYPE_TRIALS counts the trials done; the Sky Pillar needs all three.
@@ -31,7 +32,8 @@ struct Trial
     u16 relic;
 };
 
-static const u8 sTrialBadges[MONOTYPE_TRIALS] = {3, 5, 7};
+// Whose Gym each comes after: as many Badges as the road asks for up to there, whichever they are.
+static const u8 sTrialLeaders[MONOTYPE_TRIALS] = {MONOTYPE_MEMORY_WATTSON, MONOTYPE_MEMORY_NORMAN, MONOTYPE_MEMORY_TATE_AND_LIZA};
 // The least level of each guardian. It meets the player at the party's average level (it joins the party, so
 // no high fixed level) and has perfect IVs.
 static const u8 sTrialLevels[MONOTYPE_TRIALS] = {25, 36, 46};
@@ -65,7 +67,7 @@ static const struct Trial *GetOpenTrial(void)
     u32 type = VarGet(VAR_MONOTYPE), stage = VarGet(VAR_MONOTYPE_TRIALS);
 
     if (type >= NUMBER_OF_MON_TYPES || stage >= MONOTYPE_TRIALS || sTrials[type][stage].species == SPECIES_NONE
-     || CountBadges() < sTrialBadges[stage])
+     || CountBadges() < GetMonotypeTrialBadges(stage))
         return NULL;
     return &sTrials[type][stage];
 }
@@ -221,7 +223,7 @@ bool32 GetMonotypeOpenTrial(u32 *map, u32 *species)
 // The badges a trial needs, for the quest log.
 u32 GetMonotypeTrialBadges(u32 stage)
 {
-    return sTrialBadges[stage];
+    return GetMonotypeBadgesWith(sTrialLeaders[stage]);
 }
 
 // For the tests.

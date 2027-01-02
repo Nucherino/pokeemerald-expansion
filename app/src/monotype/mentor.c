@@ -47,9 +47,16 @@ struct Mentor
     u16 gifts[MENTOR_SCENES - 1];
 };
 
-// The badges each scene needs: it plays in the Center before that rival fight, not earlier.
+// The Leader each scene comes after, 1 ROXANNE to 8 JUAN (enum MonotypeMemory + 1), 0 from the start: it plays in the
+// Center before that rival fight, not earlier. Today that is also how many badges it takes, and two scripts read it so
+// (dev_scripts/monotype_gym_advice.py, agents/mcp/play/story.py); the game asks GetSceneBadges.
 // Oldale, Rustboro, Slateport, Mauville (for Route 119), Lilycove, Ever Grande.
 static const u8 sSceneBadges[MENTOR_SCENES] = {0, 1, 2, 5, 6, 8};
+
+static u32 GetSceneBadges(u32 scene)
+{
+    return sSceneBadges[scene] == 0 ? 0 : GetMonotypeBadgesWith(sSceneBadges[scene] - 1);
+}
 
 #define MENTOR(type, mentorGfx, ...) {.name = COMPOUND_STRING(MENTOR_NAME_##type), .scenes = sMentorScenes_##type, .mega = sMentorMega_##type, .gfx = mentorGfx, .gifts = {__VA_ARGS__}}
 static const struct Mentor sMentors[NUMBER_OF_MON_TYPES] =
@@ -98,7 +105,7 @@ static u32 GetNextMentorScene(u32 badges)
 {
     u32 scene = VarGet(VAR_MONOTYPE_MENTOR);
 
-    while (scene + 1 < MENTOR_SCENES && badges >= sSceneBadges[scene + 1])
+    while (scene + 1 < MENTOR_SCENES && badges >= GetSceneBadges(scene + 1))
         scene++;
     return scene;
 }
@@ -109,7 +116,7 @@ static u32 GetMentorScene(u32 site)
     u32 type = VarGet(VAR_MONOTYPE), badges = CountBadges(), scene = GetNextMentorScene(badges);
 
     if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL || scene != site || scene >= MENTOR_SCENES
-     || badges < sSceneBadges[scene])
+     || badges < GetSceneBadges(scene))
         return MENTOR_SCENES;
     return scene;
 }
@@ -270,25 +277,23 @@ const struct MonotypeGymAdvice *GetMonotypeGymAdvice(u32 type, u32 gym)
     return sGymAdvice[type][gym];
 }
 
-#define ADVICE_HEARD(gym) (1 << (8 + (gym))) // in VAR_MONOTYPE_GYM_TIPS
-
 // The advice for the next Gym that the player has yet to hear, or NUM_BADGES. Roxanne's is part of Oldale's scene.
 static u32 GetWaitingGymAdvice(void)
 {
     u32 gym = GetFirstMissingBadge();
 
-    if (gym == 0 || gym >= NUM_BADGES || (VarGet(VAR_MONOTYPE_GYM_TIPS) & ADVICE_HEARD(gym)))
+    if (gym == 0 || gym >= NUM_BADGES || GetMonotypeGymTip(GetMonotypeRoadLeader(gym), TRUE))
         return NUM_BADGES;
     return gym;
 }
 
-// Special (VAR_0x8004: the Gym, 1 to 7): TRUE if the mentor waits in this city's Center with advice, sprite set.
+// Special (VAR_0x8004: the Leader, enum MonotypeMemory): TRUE if the mentor waits in this city's Center with advice, sprite set.
 bool8 SetUpMonotypeGymTip(void)
 {
-    u32 type = VarGet(VAR_MONOTYPE);
+    u32 type = VarGet(VAR_MONOTYPE), gym = GetMonotypeRoadPlace(gSpecialVar_0x8004);
 
-    if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL || gSpecialVar_0x8004 >= NUM_BADGES
-     || GetWaitingGymAdvice() != gSpecialVar_0x8004 || IsMonotypeLossTalkWaiting())
+    if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL || gym >= NUM_BADGES
+     || GetWaitingGymAdvice() != gym || IsMonotypeLossTalkWaiting())
         return FALSE;
     VarSet(VAR_OBJ_GFX_ID_4, sMentors[type].gfx);
     return TRUE;
@@ -331,11 +336,11 @@ static u8 *CopyAdvisedName(u8 *dest, enum Species species)
     return dest + StringLength(dest);
 }
 
-// Special (VAR_0x8004: the Gym): the mentor's advice to gStringVar4, made from the generated table: the Leader's type, then
+// Special (VAR_0x8004: the Leader): the mentor's advice to gStringVar4, made from the generated table: the Leader's type, then
 // a box for each Pokémon (the form the grass shows now) and its TM, and where the TMs are sold.
 void BufferMonotypeGymTip(void)
 {
-    u32 type = VarGet(VAR_MONOTYPE), gym = gSpecialVar_0x8004, tms = 0, strong = 0;
+    u32 type = VarGet(VAR_MONOTYPE), gym = GetMonotypeRoadPlace(gSpecialVar_0x8004), tms = 0, strong = 0;
     const struct MonotypeGymAdvice *advice = sGymAdvice[type][gym];
     const u8 *count;
 
@@ -377,16 +382,16 @@ void BufferMonotypeGymTip(void)
     }
     count = tms == 1 ? COMPOUND_STRING("that TM") : tms == 2 ? COMPOUND_STRING("both TMs") : COMPOUND_STRING("all three TMs");
     StringCopy(gStringVar1, count);
-    AppendBox(gym == 1 // Dewford has no Mart; Petalburg's is the nearest to MR. BRINEY's cottage
+    AppendBox(gSpecialVar_0x8004 == MONOTYPE_MEMORY_BRAWLY // Dewford has no Mart; Petalburg's is the nearest to MR. BRINEY's cottage
         ? COMPOUND_STRING("DEWFORD has no POKé MART. The one in PETALBURG sells {STR_VAR_1}.")
         : COMPOUND_STRING("The POKé MART sells {STR_VAR_1}."));
     AppendBox(COMPOUND_STRING("It won't win the BADGE for you, but it evens the odds. Good luck!"));
 }
 
-// Special: the advice for this Gym is heard.
+// Special (VAR_0x8004: the Leader): the advice for this Gym is heard.
 void SetMonotypeGymAdviceHeard(void)
 {
-    VarSet(VAR_MONOTYPE_GYM_TIPS, VarGet(VAR_MONOTYPE_GYM_TIPS) | ADVICE_HEARD(gSpecialVar_0x8004));
+    SetMonotypeGymTip(gSpecialVar_0x8004, TRUE);
 }
 
 // Special: Steven's thanks for the letter, VAR_0x8005: a TM of the player's own type, picked like the Gym TMs
@@ -399,10 +404,10 @@ void BufferMonotypeStevenTm(void)
     gSpecialVar_0x8006 = GetItemTMHMMoveId(gSpecialVar_0x8005);
 }
 
-// Special: the TM for this Gym is handed over (after a loss).
+// Special (VAR_0x8004: the Leader): the TM for this Gym is handed over (after a loss).
 void SetMonotypeGymTipGiven(void)
 {
-    VarSet(VAR_MONOTYPE_GYM_TIPS, VarGet(VAR_MONOTYPE_GYM_TIPS) | (1 << gSpecialVar_0x8004));
+    SetMonotypeGymTip(gSpecialVar_0x8004, FALSE);
 }
 
 // For the tests: the mentor's gift in each scene.
@@ -515,7 +520,7 @@ static bool32 BufferLeagueStep(void)
     return TRUE;
 }
 
-// Special, for the mentor's phone call about a trial (after badges 3, 5 and 7, or when one trial ends with the
+// Special, for the mentor's phone call about a trial (as the badges open one, GetMonotypeTrialBadges, or when one trial ends with the
 // next already open): STR_VAR_1 the mentor, STR_VAR_2 the place, STR_VAR_3 the guardian. FALSE if no trial is open.
 bool8 BufferMonotypeTrialCall(void)
 {
@@ -585,13 +590,14 @@ static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state)
     };
     _Static_assert(ARRAY_COUNT(sGymTowns) == NUM_BADGES, "a row for every Gym"); // in a function STATIC_ASSERT warns
     u32 scene = GetNextMentorScene(badges), gym = GetWaitingGymAdvice(), trials = VarGet(VAR_MONOTYPE_TRIALS);
+    bool32 beforeJuan = badges == GetMonotypeBadgesWith(MONOTYPE_MEMORY_TATE_AND_LIZA), callsNext = FALSE;
 
     *state = QUEST_OPEN;
     StringCopy(gStringVar1, sMentors[type].name);
     if (FlagGet(FLAG_SYS_GAME_CLEAR) && !FlagGet(FLAG_MENTOR_SAID_GOODBYE))
         return COMPOUND_STRING("{STR_VAR_1} waits in LITTLEROOT\nTOWN, between the two houses, to\lsay goodbye to the CHAMPION.");
     // A talk that waits now.
-    if (scene < MENTOR_SCENES && badges >= sSceneBadges[scene])
+    if (scene < MENTOR_SCENES && badges >= GetSceneBadges(scene))
     {
         StringCopy(gStringVar2, sMentorTowns[scene]);
         if (VarGet(VAR_MONOTYPE_MENTOR) == 0) // not met yet: who they are, as PROF. BIRCH told it in the LAB
@@ -603,9 +609,9 @@ static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state)
         return COMPOUND_STRING("{STR_VAR_1} is waiting for you.\nPOKéMON CENTER, {STR_VAR_2}.\l{STR_VAR_3}");
     }
     // The shore, while the two legendary Pokémon clash over the city; before it, what leads there.
-    if (badges == 7 && !FlagGet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN))
+    if (beforeJuan && !FlagGet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN))
         return COMPOUND_STRING("{STR_VAR_1} will be on SOOTOPOLIS\nCITY's east shore, to help you there.\lFirst follow TEAM AQUA into the\lSEAFLOOR CAVERN.");
-    if (badges == 7 && !FlagGet(FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS))
+    if (beforeJuan && !FlagGet(FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS))
         return COMPOUND_STRING("{STR_VAR_1} is on SOOTOPOLIS CITY's\neast shore with four GYM LEADERS.\lHear what they make of the storm.");
     if (gym < NUM_BADGES)
     {
@@ -615,18 +621,22 @@ static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state)
     }
     if (IsMonotypeMegaPracticeDue()) // declined after the second trial
         return COMPOUND_STRING("{STR_VAR_1} still has a practice fight\nfor you, with MEGA EVOLUTION. Talk\lto them in the TOTEM DEN, in the\lwoods on ROUTE 118.");
-    if (badges >= 5 && trials < 2)
+    if (badges >= GetMonotypeTrialBadges(1) && trials < 2)
         return COMPOUND_STRING("{STR_VAR_1} comes to you right after\nyour second trial, for a practice\lfight with MEGA EVOLUTION.");
     // What the next Badge brings.
     if (badges < NUM_BADGES && scene < MENTOR_SCENES)
     {
         StringCopy(gStringVar3, sGymLeaders[GetFirstMissingBadge()]); // not by the count: WATTSON can fall before BRAWLY
-        if (badges == 2 || badges == 4 || badges == 6) // GetMonotypeTrialBadges: 3, 5, 7
+        for (u32 i = 0; i < MONOTYPE_TRIALS; i++)
+            callsNext |= badges + 1 == GetMonotypeTrialBadges(i);
+        if (callsNext)
             return COMPOUND_STRING("{STR_VAR_1} will phone you once you\nhave {STR_VAR_3}'s BADGE,\lto say where your next trial waits.");
-        if (badges == 3)
+        if (badges + 1 < GetSceneBadges(scene)) // that Badge brings no scene: the advice before the Gym after it
         {
-            StringCopy(gStringVar2, sGymTowns[4]);
-            return COMPOUND_STRING("Next, once you have {STR_VAR_3}'s\nBADGE: {STR_VAR_1} in {STR_VAR_2}'s\lPOKéMON CENTER, with advice\lbefore NORMAN.");
+            StringCopy(gStringVar2, sGymTowns[badges + 1]);
+            StringAppend(gStringVar2, COMPOUND_STRING("'s\lPOKéMON CENTER, with advice\lbefore "));
+            StringAppend(gStringVar2, sGymLeaders[badges + 1]);
+            return COMPOUND_STRING("Next, once you have {STR_VAR_3}'s\nBADGE: {STR_VAR_1} in {STR_VAR_2}.");
         }
         StringCopy(gStringVar2, sMentorTowns[scene]);
         return COMPOUND_STRING("Next, once you have {STR_VAR_3}'s\nBADGE: {STR_VAR_1} in\l{STR_VAR_2}'s\lPOKéMON CENTER, with advice for\lyour rival's fight and a gift.");

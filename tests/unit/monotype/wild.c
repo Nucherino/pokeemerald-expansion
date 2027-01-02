@@ -471,3 +471,44 @@ TEST("Monotype: a Repel judges a walking wild Pokemon by the map's level, as in 
     FreeAllSpritePalettes();
     ZeroPlayerPartyMons();
 }
+
+// BUG-026: a made-up road with one more Gym, in Norman's stretch, between Flannery and him.
+TEST("Monotype: the wild level rule and the pool stay with their Leaders when a Gym is added before Norman")
+{
+    static const struct MonotypeRoadGym sLongerRoad[] =
+    {
+        {MONOTYPE_MEMORY_ROXANNE, 0}, {MONOTYPE_MEMORY_BRAWLY, 1}, {MONOTYPE_MEMORY_WATTSON, 2}, {MONOTYPE_MEMORY_FLANNERY, 3},
+        {MONOTYPE_MEMORY_LATER_GYMS, 4}, {MONOTYPE_MEMORY_NORMAN, 4}, {MONOTYPE_MEMORY_WINONA, 5},
+        {MONOTYPE_MEMORY_TATE_AND_LIZA, 6}, {MONOTYPE_MEMORY_JUAN, 7},
+    };
+    static const u8 sAces[] = {13, 18, 25, 33, 34, 42, 50, 57, 63}; // sNextAces, which has no row for the new Gym
+    u16 *today = Alloc(2 * sizeof(u16) * MONOTYPE_POOL_SIZE), *longer = today + MONOTYPE_POOL_SIZE;
+
+    SetMap(MAP_ROUTE101);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    VarSet(VAR_STARTER_MON, 0);
+    ZeroPlayerPartyMons();
+    CreatePartyMon(0, SPECIES_CHARIZARD);
+    SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL, &(u32){80});
+    for (u32 badges = 0; badges <= ARRAY_COUNT(sLongerRoad); badges++)
+    {
+        u32 count, as = badges <= 4 ? badges : badges - 1; // what eight Gyms give for the same Leaders
+
+        gMonotypeTestRoad = NULL;
+        count = GetMonotypePool(TYPE_FIRE, as, today);
+        gMonotypeTestRoad = sLongerRoad;
+        gMonotypeTestRoadGyms = ARRAY_COUNT(sLongerRoad);
+        EXPECT_EQ(GetMonotypePool(TYPE_FIRE, badges, longer), count);
+        EXPECT_EQ(memcmp(today, longer, count * sizeof(u16)), 0);
+        if (badges > NUM_BADGES)
+            continue; // (the flags of this build end at eight)
+        SetBadges(badges);
+        CreateWildMon(SPECIES_TAUROS, 3);
+        EXPECT_EQ(WildLevel(), sAces[badges] - (badges >= 6 ? 8 : 2)); // 8 under from Norman's Badge on: 5 today
+    }
+    gMonotypeTestRoad = NULL;
+    Free(today);
+    SetBadges(0);
+    ZeroPlayerPartyMons();
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}

@@ -618,3 +618,116 @@ TEST("Monotype: every line the mentor says after a loss fits, for every Gym and 
         EXPECT(TextFits(sTexts[i]));
     }
 }
+
+// BUG-026: a save from before the later Gyms. The bits and places are written as that game did, by number.
+TEST("Monotype: what is remembered of each Leader keeps its place in the save, and the later Gyms have places of their own")
+{
+    static const u16 sLaterVars[] = {0x4055, 0x4056, 0x4059, 0x405B, 0x405C, 0x405F};
+
+    // each Leader's two bits and their record alone, then all the records together
+    for (u32 leader = 0; leader < 8; leader++)
+    {
+        VarSet(0x40A1, 1 << leader);
+        for (u32 other = 0; other < 8; other++)
+        {
+            EXPECT_EQ(GetMonotypeGymTip(other, FALSE), other == leader);
+            EXPECT(!GetMonotypeGymTip(other, TRUE));
+        }
+        VarSet(0x40A1, 1 << (8 + leader));
+        for (u32 other = 0; other < 8; other++)
+        {
+            EXPECT(!GetMonotypeGymTip(other, FALSE));
+            EXPECT_EQ(GetMonotypeGymTip(other, TRUE), other == leader);
+        }
+        VarSet(0x40F7 + leader, SPECIES_GEODUDE + leader);
+    }
+    for (u32 leader = 0; leader < 8; leader++)
+    {
+        EXPECT_EQ(GetMonotypeRemembered(leader), SPECIES_GEODUDE + leader);
+        EXPECT_EQ(GetMonotypeBeatenBy(leader), SPECIES_GEODUDE + leader);
+    }
+    for (u32 who = 0; who < 8; who++) // the rival, Maxie, Archie, then the League: one var, counted from 1
+    {
+        VarSet(0x40FF, (who + 1) << 11 | SPECIES_NOSEPASS);
+        for (u32 other = 0; other < 8; other++)
+            EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_RIVAL + other), other == who ? SPECIES_NOSEPASS : SPECIES_NONE);
+        SetMonotypeRemembered(MONOTYPE_MEMORY_RIVAL + who, SPECIES_ARON);
+        EXPECT_EQ(VarGet(0x40FF), (who + 1) << 11 | SPECIES_ARON); // and written the same
+    }
+
+    // six later Gyms write theirs
+    VarSet(0x40A1, 0xA55A);
+    VarSet(0x4052, 0);
+    for (u32 i = 0; i < ARRAY_COUNT(sLaterVars); i++)
+    {
+        u32 leader = MONOTYPE_MEMORY_LATER_GYMS + i;
+
+        VarSet(sLaterVars[i], SPECIES_NONE);
+        EXPECT(!GetMonotypeGymTip(leader, FALSE));
+        SetMonotypeGymTip(leader, FALSE);
+        EXPECT(GetMonotypeGymTip(leader, FALSE));
+        EXPECT(!GetMonotypeGymTip(leader, TRUE));
+        SetMonotypeGymTip(leader, TRUE);
+        EXPECT(GetMonotypeGymTip(leader, TRUE));
+        EXPECT_EQ(GetMonotypeRemembered(leader), SPECIES_NONE);
+        SetMonotypeRemembered(leader, SPECIES_LAIRON + i);
+        EXPECT_EQ(VarGet(sLaterVars[i]), SPECIES_LAIRON + i);
+    }
+    EXPECT_EQ(VarGet(0x4052), 0x3F3F);
+    EXPECT_EQ(VarGet(0x40A1), 0xA55A);
+    EXPECT_EQ(VarGet(0x40FF), 8 << 11 | SPECIES_ARON);
+    for (u32 leader = 0; leader < 8; leader++)
+    {
+        EXPECT_EQ(GetMonotypeRemembered(leader), SPECIES_GEODUDE + leader);
+        SetMonotypeRemembered(leader, SPECIES_NONE);
+        EXPECT_EQ(VarGet(0x40F7 + leader), SPECIES_NONE);
+    }
+    for (u32 i = 0; i < ARRAY_COUNT(sLaterVars); i++)
+    {
+        EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_LATER_GYMS + i), SPECIES_LAIRON + i);
+        VarSet(sLaterVars[i], 0);
+    }
+    VarSet(0x4052, 0);
+    VarSet(0x40A1, 0);
+    VarSet(0x40FF, 0);
+}
+
+TEST("Monotype: with a Gym added before Norman a lost fight against a Leader is still theirs")
+{
+    bool8 SetUpMonotypeLossTalk(void);
+    void ClearMonotypeLossTalk(void);
+    static const struct MonotypeRoadGym sLongerRoad[] = // the trainers stay as built: Norman is the fifth of them
+    {
+        {MONOTYPE_MEMORY_ROXANNE, 0}, {MONOTYPE_MEMORY_BRAWLY, 1}, {MONOTYPE_MEMORY_WATTSON, 2}, {MONOTYPE_MEMORY_FLANNERY, 3},
+        {MONOTYPE_MEMORY_LATER_GYMS, 4}, {MONOTYPE_MEMORY_NORMAN, 4}, {MONOTYPE_MEMORY_WINONA, 5},
+        {MONOTYPE_MEMORY_TATE_AND_LIZA, 6}, {MONOTYPE_MEMORY_JUAN, 7},
+    };
+    static const enum Species theirs[] = {SPECIES_GEODUDE, SPECIES_NOSEPASS};
+    u32 winona = GetMonotypeGymTrainerId(5), fifth = GetMonotypeGymTrainerId(4);
+
+    SetUpRememberedFight(fifth, theirs, ARRAY_COUNT(theirs));
+    for (u32 leader = 0; leader < 8; leader++)
+        SetMonotypeRemembered(leader, SPECIES_NONE);
+    SetMonotypeRemembered(MONOTYPE_MEMORY_LATER_GYMS, SPECIES_NONE);
+    gMonotypeTestRoad = sLongerRoad;
+    gMonotypeTestRoadGyms = ARRAY_COUNT(sLongerRoad);
+    LoseAndRemember(fifth, 1); // the trainer in the new Gym's place
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_LATER_GYMS), SPECIES_NOSEPASS);
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_BEATEN_BY_9), SPECIES_NOSEPASS);
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_BEATEN_BY_5), SPECIES_NONE);
+    EXPECT(SetUpMonotypeLossTalk());
+    EXPECT_EQ(gSpecialVar_0x8004, MONOTYPE_MEMORY_LATER_GYMS);
+    LoseAndRemember(winona, 0); // the one in Norman's place: his number, in the save and for the scripts
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_BEATEN_BY_5), SPECIES_GEODUDE);
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_BEATEN_BY_6), SPECIES_NONE);
+    EXPECT(SetUpMonotypeLossTalk());
+    EXPECT_EQ(gSpecialVar_0x8004, MONOTYPE_MEMORY_NORMAN);
+    WinAgainst(winona);
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_BEATEN_BY_5), SPECIES_NONE);
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_BEATEN_BY_9), SPECIES_NOSEPASS);
+    gMonotypeTestRoad = NULL;
+    VarSet(VAR_MONOTYPE_BEATEN_BY_9, SPECIES_NONE);
+    ClearMonotypeLossTalk();
+    TRY_FREE_AND_SET_NULL(gBattleStruct);
+    gBattlersCount = 0;
+}

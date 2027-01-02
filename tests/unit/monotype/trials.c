@@ -286,3 +286,63 @@ TEST("Monotype: every line of the practice fight fits the message box, for every
             EXPECT(TextFits(sTexts[i]));
     }
 }
+
+// BUG-026: a made-up road with one more Gym between Flannery and Norman.
+static const struct MonotypeRoadGym sLongerRoad[] =
+{
+    {MONOTYPE_MEMORY_ROXANNE, 0}, {MONOTYPE_MEMORY_BRAWLY, 1}, {MONOTYPE_MEMORY_WATTSON, 2}, {MONOTYPE_MEMORY_FLANNERY, 3},
+    {MONOTYPE_MEMORY_LATER_GYMS, 4}, {MONOTYPE_MEMORY_NORMAN, 4}, {MONOTYPE_MEMORY_WINONA, 5},
+    {MONOTYPE_MEMORY_TATE_AND_LIZA, 6}, {MONOTYPE_MEMORY_JUAN, 7},
+};
+
+TEST("Monotype: the trials stay after Wattson, Norman and Tate and Liza when a Gym is added before Norman")
+{
+    static const u8 sOpensAt[MONOTYPE_TRIALS] = {3, 6, 8}; // 3, 5 and 7 today
+    u32 map, species;
+
+    gMonotypeTestRoad = sLongerRoad;
+    gMonotypeTestRoadGyms = ARRAY_COUNT(sLongerRoad);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    for (u32 stage = 0; stage < MONOTYPE_TRIALS; stage++)
+    {
+        VarSet(VAR_MONOTYPE_TRIALS, stage);
+        EXPECT_EQ(GetMonotypeTrialBadges(stage), sOpensAt[stage]);
+        for (u32 badges = 0; badges <= NUM_BADGES; badges++)
+        {
+            SetBadges(badges);
+            EXPECT_EQ(GetMonotypeOpenTrial(&map, &species), badges >= sOpensAt[stage]);
+        }
+    }
+    VarSet(VAR_MONOTYPE_TRIALS, 1); // the quest log says which Badge the next one waits for
+    SetBadges(5);
+    BufferMonotypeQuestEntry(QUEST_TRIALS);
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("BADGE number 6")));
+    gMonotypeTestRoad = NULL;
+    SetBadges(0);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: the road has every Leader once, each in the place of their own Badge")
+{
+    static const u16 sBadges[] = // by enum MonotypeMemory
+    {
+        [MONOTYPE_MEMORY_ROXANNE] = FLAG_BADGE01_GET, [MONOTYPE_MEMORY_BRAWLY] = FLAG_BADGE02_GET,
+        [MONOTYPE_MEMORY_WATTSON] = FLAG_BADGE03_GET, [MONOTYPE_MEMORY_FLANNERY] = FLAG_BADGE04_GET,
+        [MONOTYPE_MEMORY_NORMAN] = FLAG_BADGE05_GET, [MONOTYPE_MEMORY_WINONA] = FLAG_BADGE06_GET,
+        [MONOTYPE_MEMORY_TATE_AND_LIZA] = FLAG_BADGE07_GET, [MONOTYPE_MEMORY_JUAN] = FLAG_BADGE08_GET,
+    };
+
+    EXPECT_EQ(GetMonotypeRoadGyms(), NUM_BADGES);
+    for (u32 leader = 0; leader < ARRAY_COUNT(sBadges); leader++)
+    {
+        u32 place = GetMonotypeRoadPlace(leader);
+
+        EXPECT_LT(place, NUM_BADGES);
+        EXPECT_EQ(gBadgeFlags[place], sBadges[leader]);
+        EXPECT_EQ(GetMonotypeMemory(GetMonotypeGymTrainerId(place)), leader);
+    }
+    for (u32 gym = 0; gym < NUM_BADGES; gym++)
+        EXPECT_EQ(GetMonotypeRoadPlace(GetMonotypeRoadLeader(gym)), gym);
+    EXPECT_EQ(GetMonotypeRoadPlace(MONOTYPE_MEMORY_RIVAL), NUM_BADGES); // not on it
+}

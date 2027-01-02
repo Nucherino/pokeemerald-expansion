@@ -30,7 +30,7 @@ static EWRAM_DATA u8 sKnockouts[PARTY_SIZE] = {0};  // of yours, by each of the 
 // Kept as they knock yours out: the trainer's party is already empty when a lost battle ends.
 static EWRAM_DATA struct { enum Species species; enum Ability ability; u8 level; } sFoes[PARTY_SIZE] = {0};
 static EWRAM_DATA u8 sTopLevel = 0;                 // of the trainer's team, in this battle
-// The lost fight the mentor still has to talk about: its memory + 1 (the Gym, or MONOTYPE_MEMORY_RIVAL), 0 if none.
+// The lost fight the mentor still has to talk about: its memory + 1 (a Leader's, or MONOTYPE_MEMORY_RIVAL), 0 if none.
 static EWRAM_DATA u8 sTalk = 0;
 static EWRAM_DATA u8 sTalkKnockouts = 0;
 static EWRAM_DATA u8 sTalkLevel = 0;                // the rival's strongest; a Leader's is read off the team
@@ -78,9 +78,9 @@ u32 GetMonotypeKnockouts(u32 partyIndex)
     return sKnockouts[partyIndex];
 }
 
-u32 GetMonotypeBeatenBy(u32 gym)
+u32 GetMonotypeBeatenBy(u32 leader)
 {
-    return VarGet(VAR_MONOTYPE_BEATEN_BY_1 + gym);
+    return GetMonotypeRemembered(leader);
 }
 
 // The level of the Leader's strongest Pokémon against your type, and in `species` what it is.
@@ -94,14 +94,14 @@ static u32 GetGymAce(u32 gym, enum Species *species)
 // against a Leader or the rival the mentor talks about it.
 void MonotypeEndTrainerBattle(bool32 lost)
 {
-    s32 memory = GetMonotypeMemory(TRAINER_BATTLE_PARAM.opponentA); // the Gym, for the first eight
+    s32 memory = GetMonotypeMemory(TRAINER_BATTLE_PARAM.opponentA), gym = GetMonotypeGym(TRAINER_BATTLE_PARAM.opponentA);
     bool32 rival = GetMonotypeRivalFight(TRAINER_BATTLE_PARAM.opponentA) >= 0; // Route 103 too, which keeps no memory
     u32 best = 0, bestScore = 0;
     enum Species species;
 
     if (memory < 0 && !rival)
         return;
-    if (rival || memory < NUM_BADGES)
+    if (rival || gym >= 0)
         sTalk = 0;
     if (!lost)
     {
@@ -120,9 +120,9 @@ void MonotypeEndTrainerBattle(bool32 lost)
         }
     }
     species = sFoes[best].species;
-    if (memory >= NUM_BADGES) // nothing to remember if none of theirs felled one
+    if (gym < 0 && memory >= 0) // nothing to remember if none of theirs felled one
         SetMonotypeRemembered(memory, sKnockouts[best] != 0 ? species : SPECIES_NONE);
-    if (!rival && memory >= NUM_BADGES)
+    if (!rival && gym < 0)
         return; // no mentor's talk for the others
     sTalkAbility = sFoes[best].ability;
     sTalkKnockouts = sKnockouts[best];
@@ -131,12 +131,12 @@ void MonotypeEndTrainerBattle(bool32 lost)
         return;
     if (sTalkKnockouts == 0) // yours went down some other way: the Leader's strongest
     {
-        GetGymAce(memory, &species);
+        GetGymAce(gym, &species);
         sTalkAbility = GetSpeciesAbility(species, 0);
     }
     sTalkSpecies = species;
     if (!rival)
-        VarSet(VAR_MONOTYPE_BEATEN_BY_1 + memory, species);
+        SetMonotypeRemembered(memory, species);
     sTalk = (rival ? MONOTYPE_MEMORY_RIVAL : memory) + 1;
 }
 
@@ -188,7 +188,7 @@ void MonotypeShowLossMentor(bool32 atHome)
                                          LOSS_MENTOR_X + MAP_OFFSET, LOSS_MENTOR_Y + MAP_OFFSET, 3);
 }
 
-// Special: TRUE if the mentor has a lost fight to talk about; VAR_0x8004 the Gym, or MONOTYPE_MEMORY_RIVAL.
+// Special: TRUE if the mentor has a lost fight to talk about; VAR_0x8004 the Leader (enum MonotypeMemory), or MONOTYPE_MEMORY_RIVAL.
 bool8 SetUpMonotypeLossTalk(void)
 {
     if (!IsMonotypeLossTalkWaiting())
@@ -215,25 +215,26 @@ static void CopyInCapitals(u8 *dest, const u8 *src)
 // is the rival's type and STR_VAR_3 yours.
 void BufferMonotypeLossBoss(void)
 {
-    u32 gym = gSpecialVar_0x8004, type = VarGet(VAR_MONOTYPE);
+    u32 type = VarGet(VAR_MONOTYPE), gym;
 
     StringCopy(gStringVar1, GetMonotypeMentorName(type));
-    if (gym == MONOTYPE_MEMORY_RIVAL)
+    if (gSpecialVar_0x8004 == MONOTYPE_MEMORY_RIVAL)
     {
         CopyInCapitals(gStringVar2, gTypesInfo[GetMonotypeRivalType(type)].name);
         CopyInCapitals(gStringVar3, gTypesInfo[type].name);
         return;
     }
+    gym = GetMonotypeRoadPlace(gSpecialVar_0x8004);
     StringCopy(gStringVar2, GetMonotypeGymLeaderName(gym));
     CopyInCapitals(gStringVar3, gTypesInfo[gMonotypeGymTypes[gym]].name);
 }
 
-// Special (VAR_0x8004: the Gym): STR_VAR_1 the level of the Leader's strongest Pokémon.
+// Special (VAR_0x8004: the Leader, enum MonotypeMemory): STR_VAR_1 the level of the Leader's strongest Pokémon.
 void BufferMonotypeGymAce(void)
 {
     enum Species species = SPECIES_NONE;
 
-    ConvertIntToDecimalStringN(gStringVar1, GetGymAce(gSpecialVar_0x8004, &species), STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(gStringVar1, GetGymAce(GetMonotypeRoadPlace(gSpecialVar_0x8004), &species), STR_CONV_MODE_LEFT_ALIGN, 3);
 }
 
 // Special: STR_VAR_1 the level to aim for (the Leader's or the rival's strongest), STR_VAR_2 the Pokémon that felled the most of yours, STR_VAR_3 how many.
@@ -391,12 +392,12 @@ static enum MonotypeLossAnswer BufferRivalAnswer(u32 type, enum Species foe, enu
     return MONOTYPE_ANSWER_TRAIN;
 }
 
-// The mentor's answer to `foe` in the lost fight `gym` (a Gym, or MONOTYPE_MEMORY_RIVAL). A super effective move in the party, or else in the PC: STR_VAR_1 the
+// The mentor's answer to `foe` in the lost fight `memory` (a Leader's, or MONOTYPE_MEMORY_RIVAL). A super effective move in the party, or else in the PC: STR_VAR_1 the
 // Pokémon, STR_VAR_2 the move. Or his TM for the Gym: not yet given, VAR_0x8005 is the one to give; or given and
 // someone could still learn it (STR_VAR_1 who, STR_VAR_2 the move). Or training: STR_VAR_1 the level.
-enum MonotypeLossAnswer BufferMonotypeLossAnswerFor(u32 gym, enum Species foe, enum Ability ability)
+enum MonotypeLossAnswer BufferMonotypeLossAnswerFor(u32 memory, enum Species foe, enum Ability ability)
 {
-    u32 type = VarGet(VAR_MONOTYPE), best = 0, score;
+    u32 type = VarGet(VAR_MONOTYPE), best = 0, score, gym;
     struct BoxPokemon *answerer = NULL;
     enum Move move = MOVE_NONE, found = MOVE_NONE;
 
@@ -439,10 +440,11 @@ enum MonotypeLossAnswer BufferMonotypeLossAnswerFor(u32 gym, enum Species foe, e
         BufferAnswer(answerer, move);
         return MONOTYPE_ANSWER_PC;
     }
-    if (gym == MONOTYPE_MEMORY_RIVAL)
+    if (memory == MONOTYPE_MEMORY_RIVAL)
         return BufferRivalAnswer(type, foe, ability);
 
-    if (!(VarGet(VAR_MONOTYPE_GYM_TIPS) & (1 << gym)))
+    gym = GetMonotypeRoadPlace(memory);
+    if (!GetMonotypeGymTip(memory, FALSE))
     {
         gSpecialVar_0x8005 = GetMonotypeGymTm(type, gym);
         gSpecialVar_0x8006 = GetItemTMHMMoveId(gSpecialVar_0x8005);

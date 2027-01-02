@@ -105,20 +105,20 @@
 #define VAR_LOTAD_SIZE_RECORD                            0x404F
 #define VAR_LITTLEROOT_TOWN_STATE                        0x4050
 #define VAR_OLDALE_TOWN_STATE                            0x4051
-#define VAR_DEWFORD_TOWN_STATE                           0x4052 // Unused Var
+#define VAR_MONOTYPE_GYM_TIPS_LATER                      0x4052 // Monotype: VAR_MONOTYPE_GYM_TIPS for the six later Gyms: bits 0-5 and 8-13; was VAR_DEWFORD_TOWN_STATE, unused
 #define VAR_LAVARIDGE_TOWN_STATE                         0x4053
 #define VAR_CURRENT_SECRET_BASE                          0x4054 // was probably allocated for VAR_FALLARBOR_TOWN_STATE at one point
-#define VAR_VERDANTURF_TOWN_STATE                        0x4055 // Unused Var
-#define VAR_PACIFIDLOG_TOWN_STATE                        0x4056 // Unused Var
+#define VAR_MONOTYPE_BEATEN_BY_9                         0x4055 // Monotype: VAR_MONOTYPE_BEATEN_BY_1 to _8 go on for the six later Gyms (monotype/revenge.c); was VAR_VERDANTURF_TOWN_STATE, unused
+#define VAR_MONOTYPE_BEATEN_BY_10                        0x4056 // Monotype: the same; was VAR_PACIFIDLOG_TOWN_STATE, unused
 #define VAR_PETALBURG_CITY_STATE                         0x4057
 #define VAR_SLATEPORT_CITY_STATE                         0x4058
-#define VAR_MAUVILLE_CITY_STATE                          0x4059 // Unused Var
+#define VAR_MONOTYPE_BEATEN_BY_11                        0x4059 // Monotype: the same; was VAR_MAUVILLE_CITY_STATE, unused
 #define VAR_RUSTBORO_CITY_STATE                          0x405A
-#define VAR_FORTREE_CITY_STATE                           0x405B // Unused Var
-#define VAR_LILYCOVE_CITY_STATE                          0x405C // Unused Var
+#define VAR_MONOTYPE_BEATEN_BY_12                        0x405B // Monotype: the same; was VAR_FORTREE_CITY_STATE, unused
+#define VAR_MONOTYPE_BEATEN_BY_13                        0x405C // Monotype: the same; was VAR_LILYCOVE_CITY_STATE, unused
 #define VAR_MOSSDEEP_CITY_STATE                          0x405D
 #define VAR_SOOTOPOLIS_CITY_STATE                        0x405E
-#define VAR_EVER_GRANDE_CITY_STATE                       0x405F // Unused Var
+#define VAR_MONOTYPE_BEATEN_BY_14                        0x405F // Monotype: the same; was VAR_EVER_GRANDE_CITY_STATE, unused
 #define VAR_ROUTE101_STATE                               0x4060
 #define VAR_ROUTE102_STATE                               0x4061 // Unused Var
 #define VAR_ROUTE103_STATE                               0x4062 // Unused Var
@@ -184,7 +184,7 @@
 #define VAR_MOSSDEEP_SPACE_CENTER_STAIR_GUARD_STATE      0x409E
 #define VAR_MOSSDEEP_SPACE_CENTER_STATE                  0x409F
 #define VAR_SLATEPORT_HARBOR_STATE                       0x40A0
-#define VAR_MONOTYPE_GYM_TIPS                            0x40A1 // Monotype: bits 0-7 the Gyms whose TM the mentor has handed over (after a loss), 8-15 those whose advice was heard
+#define VAR_MONOTYPE_GYM_TIPS                            0x40A1 // Monotype: a bit per Leader of the first eight (enum MonotypeMemory), 0-7 those whose TM the mentor has handed over (after a loss), 8-15 those whose advice was heard
 #define VAR_SEAFLOOR_CAVERN_STATE                        0x40A2
 #define VAR_CABLE_CAR_STATION_STATE                      0x40A3
 #define VAR_SAFARI_WARP_STATE                            0x40A4 // see include/constants/safaris.h
@@ -270,7 +270,7 @@
 #define VAR_ROXANNE_CALL_STEP_COUNTER                    0x40F4
 #define VAR_SCOTT_BF_CALL_STEP_COUNTER                   0x40F5
 #define VAR_RIVAL_RAYQUAZA_CALL_STEP_COUNTER             0x40F6
-#define VAR_MONOTYPE_BEATEN_BY_1                         0x40F7 // Monotype: per Gym (1-8), the species that felled the most of yours in your last lost fight; 0 once beaten (monotype/loss.c)
+#define VAR_MONOTYPE_BEATEN_BY_1                         0x40F7 // Monotype: per Leader, ROXANNE to JUAN, wherever their Gym is on the road: the species that felled the most of yours in your last lost fight; 0 once beaten (monotype/loss.c)
 #define VAR_MONOTYPE_BEATEN_BY_2                         0x40F8
 #define VAR_MONOTYPE_BEATEN_BY_3                         0x40F9
 #define VAR_MONOTYPE_BEATEN_BY_4                         0x40FA

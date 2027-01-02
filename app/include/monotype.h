@@ -164,6 +164,21 @@ bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 
 s32 GetMonotypeBossLevelShift(const struct Trainer *trainer);
 s32 GetMonotypeGym(u32 trainerId);
 u32 GetMonotypeGymTrainerId(u32 gym);
+// The road (sRoad, monotype/data/places.h): a Gym a Badge, in the order of gBadgeFlags. What comes after a Leader asks
+// for as many Badges as it takes to have theirs on the straight road, not for that very Badge: they can be won out of order.
+struct MonotypeRoadGym
+{
+    u8 leader;  // enum MonotypeMemory
+    u8 stretch; // the wild stretch the player is in on the way to this Gym (sPlaces)
+};
+#if TESTING
+extern const struct MonotypeRoadGym *gMonotypeTestRoad; // a made-up road instead of the game's; NULL: none
+extern u32 gMonotypeTestRoadGyms;
+#endif
+u32 GetMonotypeRoadGyms(void);
+u32 GetMonotypeRoadLeader(u32 gym);
+u32 GetMonotypeRoadPlace(u32 leader);
+u32 GetMonotypeBadgesWith(u32 leader);
 u32 GetMonotypeGymAceLevel(u32 gym, const struct Trainer *trainer, enum Species *species);
 // monotype/loss.c: what happens after a lost fight
 enum MonotypeLossAnswer // the mentor's answer to the Pokémon that felled yours; also in data/scripts/monotype_mentor.inc
@@ -182,13 +197,13 @@ u32 GetMonotypeKnockouts(u32 partyIndex);
 void MonotypeEndTrainerBattle(bool32 lost);
 bool32 IsMonotypeBossClass(u32 trainerClass);
 bool32 IsMonotypeBossBattle(void);
-u32 GetMonotypeBeatenBy(u32 gym);
+u32 GetMonotypeBeatenBy(u32 leader);
 bool32 IsMonotypeLossTalkWaiting(void);
 void MonotypeShowLossMentor(bool32 atHome);
-enum MonotypeLossAnswer BufferMonotypeLossAnswerFor(u32 gym, enum Species foe, enum Ability ability);
+enum MonotypeLossAnswer BufferMonotypeLossAnswerFor(u32 memory, enum Species foe, enum Ability ability);
 // monotype/revenge.c: "the one that beat you"
-enum MonotypeMemory // whose lost fight is remembered; the eight Leaders are 0-7, their Gym
-{
+enum MonotypeMemory // whose lost fight is remembered. A number here belongs to the person, never to a place on the road:
+{                   // saves and scripts (VAR_0x8004 in data/scripts/monotype_mentor.inc) hold it, so none ever changes
     MONOTYPE_MEMORY_ROXANNE,
     MONOTYPE_MEMORY_BRAWLY,
     MONOTYPE_MEMORY_WATTSON,
@@ -197,7 +212,7 @@ enum MonotypeMemory // whose lost fight is remembered; the eight Leaders are 0-7
     MONOTYPE_MEMORY_WINONA,
     MONOTYPE_MEMORY_TATE_AND_LIZA,
     MONOTYPE_MEMORY_JUAN,
-    MONOTYPE_MEMORY_RIVAL, // here on they share one var (NUM_BADGES of them are Gyms)
+    MONOTYPE_MEMORY_RIVAL, // from here to WALLACE they share one var
     MONOTYPE_MEMORY_MAXIE,
     MONOTYPE_MEMORY_ARCHIE,
     MONOTYPE_MEMORY_SIDNEY,
@@ -205,11 +220,17 @@ enum MonotypeMemory // whose lost fight is remembered; the eight Leaders are 0-7
     MONOTYPE_MEMORY_GLACIA,
     MONOTYPE_MEMORY_DRAKE,
     MONOTYPE_MEMORY_WALLACE,
-    MONOTYPE_MEMORIES,
+    MONOTYPE_MEMORIES, // (a word for your revenge each: sRevengeLines, lines.c)
+    // The Leaders of the six later Gyms have their places in the save from here on. One who joins the road gets a name
+    // before MONOTYPE_MEMORIES, in the order they join.
+    MONOTYPE_MEMORY_LATER_GYMS = MONOTYPE_MEMORY_WALLACE + 1,
+    MONOTYPE_MEMORY_PLACES = MONOTYPE_MEMORY_LATER_GYMS + 6,
 };
 s32 GetMonotypeMemory(u32 trainerId);
 enum Species GetMonotypeRemembered(u32 memory);
 void SetMonotypeRemembered(u32 memory, enum Species species);
+bool32 GetMonotypeGymTip(u32 leader, bool32 heard);
+void SetMonotypeGymTip(u32 leader, bool32 heard);
 void MonotypeResetRevenge(void);
 bool32 TakeMonotypeBeatYouLine(enum BattlerId battler);
 bool32 TakeMonotypeRevenge(enum BattlerId battler);

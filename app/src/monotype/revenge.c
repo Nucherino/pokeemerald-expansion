@@ -15,10 +15,19 @@
 #include "trainer_slide.h"
 #include "constants/opponents.h"
 
-// The Leaders' memories are in VAR_MONOTYPE_BEATEN_BY_1..8, which the mentor reads too. The others share one var, for
+// Each Leader's memory has a var of its own (GetLeaderVar), which the mentor reads too. The others share one, for
 // the last of them to beat you: who, above the species.
 #define OTHER_SHIFT 11
 STATIC_ASSERT(NUM_SPECIES <= (1 << OTHER_SHIFT), sMonotypeSpeciesFitsTheMemory);
+STATIC_ASSERT(MONOTYPE_MEMORY_RIVAL == 8 && MONOTYPE_MEMORY_WALLACE == 15, sMonotypeMemoriesKeepTheirPlacesInTheSave);
+
+// The save's places for the six Gyms after the first eight (vars that had no use).
+static const u16 sLaterLeaderVars[] =
+{
+    VAR_MONOTYPE_BEATEN_BY_9, VAR_MONOTYPE_BEATEN_BY_10, VAR_MONOTYPE_BEATEN_BY_11,
+    VAR_MONOTYPE_BEATEN_BY_12, VAR_MONOTYPE_BEATEN_BY_13, VAR_MONOTYPE_BEATEN_BY_14,
+};
+STATIC_ASSERT(ARRAY_COUNT(sLaterLeaderVars) == MONOTYPE_MEMORY_PLACES - MONOTYPE_MEMORY_LATER_GYMS, sMonotypeEveryLaterGymHasAMemory);
 
 static const struct
 {
@@ -40,6 +49,37 @@ static const struct
 static EWRAM_DATA u8 sNamed = 0; // in this battle: the party slot + 1 of the one that has been named
 static EWRAM_DATA u8 sLine[POKEMON_NAME_LENGTH + 32] = {0};
 
+// The var of this Leader's memory, 0 for the rival, Maxie, Archie and the League.
+static u32 GetLeaderVar(u32 memory)
+{
+    if (memory < MONOTYPE_MEMORY_RIVAL)
+        return VAR_MONOTYPE_BEATEN_BY_1 + memory;
+    return memory >= MONOTYPE_MEMORY_LATER_GYMS ? sLaterLeaderVars[memory - MONOTYPE_MEMORY_LATER_GYMS] : 0;
+}
+
+// What the mentor has done for this Leader's Gym: his advice was heard, or (not `heard`) his TM handed over after a loss.
+static u32 GetGymTipBit(u32 leader, bool32 heard, u32 *var)
+{
+    bool32 later = leader >= MONOTYPE_MEMORY_LATER_GYMS;
+
+    *var = later ? VAR_MONOTYPE_GYM_TIPS_LATER : VAR_MONOTYPE_GYM_TIPS;
+    return 1 << ((later ? leader - MONOTYPE_MEMORY_LATER_GYMS : leader) + (heard ? 8 : 0));
+}
+
+bool32 GetMonotypeGymTip(u32 leader, bool32 heard)
+{
+    u32 var, bit = GetGymTipBit(leader, heard, &var);
+
+    return (VarGet(var) & bit) != 0;
+}
+
+void SetMonotypeGymTip(u32 leader, bool32 heard)
+{
+    u32 var, bit = GetGymTipBit(leader, heard, &var);
+
+    VarSet(var, VarGet(var) | bit);
+}
+
 // Whose memory a fight against this trainer is (enum MonotypeMemory), -1 for one that keeps none.
 s32 GetMonotypeMemory(u32 trainerId)
 {
@@ -49,7 +89,7 @@ s32 GetMonotypeMemory(u32 trainerId)
         return -1;
     gym = GetMonotypeGym(trainerId);
     if (gym >= 0)
-        return gym;
+        return GetMonotypeRoadLeader(gym);
     for (u32 i = 0; i < ARRAY_COUNT(sOthers); i++)
     {
         if (sOthers[i].trainer == trainerId)
@@ -60,21 +100,23 @@ s32 GetMonotypeMemory(u32 trainerId)
 
 enum Species GetMonotypeRemembered(u32 memory)
 {
-    u32 other;
+    u32 other, var = GetLeaderVar(memory);
 
-    if (memory < NUM_BADGES)
-        return GetMonotypeBeatenBy(memory);
+    if (var != 0)
+        return VarGet(var);
     other = VarGet(VAR_MONOTYPE_BEATEN_BY_OTHER);
-    return (other >> OTHER_SHIFT) == memory - NUM_BADGES + 1 ? other & ((1 << OTHER_SHIFT) - 1) : SPECIES_NONE;
+    return (other >> OTHER_SHIFT) == memory - MONOTYPE_MEMORY_RIVAL + 1 ? other & ((1 << OTHER_SHIFT) - 1) : SPECIES_NONE;
 }
 
 // SPECIES_NONE forgets, and only this fight's memory.
 void SetMonotypeRemembered(u32 memory, enum Species species)
 {
-    if (memory < NUM_BADGES)
-        VarSet(VAR_MONOTYPE_BEATEN_BY_1 + memory, species);
+    u32 var = GetLeaderVar(memory);
+
+    if (var != 0)
+        VarSet(var, species);
     else if (species != SPECIES_NONE)
-        VarSet(VAR_MONOTYPE_BEATEN_BY_OTHER, (memory - NUM_BADGES + 1) << OTHER_SHIFT | species);
+        VarSet(VAR_MONOTYPE_BEATEN_BY_OTHER, (memory - MONOTYPE_MEMORY_RIVAL + 1) << OTHER_SHIFT | species);
     else if (GetMonotypeRemembered(memory) != SPECIES_NONE)
         VarSet(VAR_MONOTYPE_BEATEN_BY_OTHER, SPECIES_NONE);
 }

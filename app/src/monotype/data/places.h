@@ -2,7 +2,7 @@
 // The number of places that show all of a stretch's picks is indexed by the stretch, then 0 land, 1 water.
 // No script reads or writes it.
 
-// S7: the gym stretch a map belongs to (n = reached after n badges; pre-gym routes are 0) and its place in the
+// S7: the gym stretch a map belongs to (pre-gym routes are 0; which Gym a stretch leads to: sRoad) and its place in the
 // stretch, for grass and caves and for the water. Each place has its own mix of the stretch's picks (GetPlacePicks).
 // The first places of a stretch (sStretchPlaces) show all of its picks between them, so they must be easy to reach:
 // Route 115's, Route 118's and New Mauville's grass needs Surf, and Mirage Tower crumbles. Those come after them.
@@ -15,7 +15,22 @@ struct MonotypePlace
 };
 
 static const u8 sStretchPlaces[][2] = {{1, 1}, {4, 1}, {2, 2}, {5, 2}, {1, 1}, {2, 2}, {5, 4}, {3, 3}, {3, 1}};
-STATIC_ASSERT(ARRAY_COUNT(sStretchPlaces) == NUM_BADGES + 1, EveryBadgeCountHasAStretch);
+#define MONOTYPE_LAST_STRETCH (ARRAY_COUNT(sStretchPlaces) - 1) // with every Badge, before the League
+
+// The Gyms in road order (as gBadgeFlags has their Badges): who leads each, and the stretch on the way to it. A new Gym is
+// a row in its place here; the others keep their Leaders and stretches. Two Gyms may share a stretch.
+static const struct MonotypeRoadGym sRoad[] =
+{
+    {MONOTYPE_MEMORY_ROXANNE, 0},
+    {MONOTYPE_MEMORY_BRAWLY, 1},
+    {MONOTYPE_MEMORY_WATTSON, 2},
+    {MONOTYPE_MEMORY_FLANNERY, 3},
+    {MONOTYPE_MEMORY_NORMAN, 4},
+    {MONOTYPE_MEMORY_WINONA, 5},
+    {MONOTYPE_MEMORY_TATE_AND_LIZA, 6},
+    {MONOTYPE_MEMORY_JUAN, 7},
+};
+STATIC_ASSERT(ARRAY_COUNT(sRoad) == NUM_BADGES, EveryGymIsOnTheRoad);
 
 static const struct MonotypePlace sPlaces[] =
 {

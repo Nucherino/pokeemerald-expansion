@@ -547,3 +547,102 @@ TEST("Monotype: the mentor's words before a Gym name the table's Pokémon, place
     SetBadges(0);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
+
+// BUG-026: a made-up road with one more Gym between Flannery and Norman.
+static const struct MonotypeRoadGym sLongerRoad[] =
+{
+    {MONOTYPE_MEMORY_ROXANNE, 0}, {MONOTYPE_MEMORY_BRAWLY, 1}, {MONOTYPE_MEMORY_WATTSON, 2}, {MONOTYPE_MEMORY_FLANNERY, 3},
+    {MONOTYPE_MEMORY_LATER_GYMS, 4}, {MONOTYPE_MEMORY_NORMAN, 4}, {MONOTYPE_MEMORY_WINONA, 5},
+    {MONOTYPE_MEMORY_TATE_AND_LIZA, 6}, {MONOTYPE_MEMORY_JUAN, 7},
+};
+
+TEST("Monotype: the mentor's visits stay after their Leaders when a Gym is added before Norman")
+{
+    static const u8 sOpensAt[] = {0, 1, 2, 6, 7, 9}; // 0, 1, 2, 5, 6 and 8 today
+
+    gMonotypeTestRoad = sLongerRoad;
+    gMonotypeTestRoadGyms = ARRAY_COUNT(sLongerRoad);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    for (u32 scene = 0; scene < ARRAY_COUNT(sOpensAt); scene++)
+    {
+        VarSet(VAR_MONOTYPE_MENTOR, scene); // the ones before it are behind the player
+        gSpecialVar_0x8004 = scene;
+        for (u32 badges = 0; badges <= NUM_BADGES; badges++)
+        {
+            bool32 waits = badges >= sOpensAt[scene] && (scene + 1 == ARRAY_COUNT(sOpensAt) || badges < sOpensAt[scene + 1]);
+
+            SetBadges(badges);
+            EXPECT_EQ(SetUpMonotypeMentor(), waits);
+        }
+    }
+
+    // What the quest log says of the next meeting, with every talk of these Badges heard.
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0xFFFF);
+    VarSet(VAR_MONOTYPE_GYM_TIPS_LATER, 0xFFFF);
+    FlagSet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+    FlagSet(FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS);
+    FlagClear(FLAG_SYS_GAME_CLEAR);
+    for (u32 badges = 0; badges <= NUM_BADGES; badges++)
+    {
+        u32 heard = 0;
+
+        while (heard < ARRAY_COUNT(sOpensAt) && badges >= sOpensAt[heard])
+            heard++;
+        SetBadges(badges);
+        VarSet(VAR_MONOTYPE_MENTOR, heard);
+        VarSet(VAR_MONOTYPE_TRIALS, 3);
+        BufferMonotypeQuestEntry(QUEST_MENTOR);
+        EXPECT_EQ(TextContains(gStringVar4, COMPOUND_STRING("will phone you")), badges == 2 || badges == 5 || badges == 7);
+        EXPECT_EQ(TextContains(gStringVar4, COMPOUND_STRING("with advice\lbefore")), badges == 3 || badges == 4);
+        VarSet(VAR_MONOTYPE_TRIALS, 1);
+        BufferMonotypeQuestEntry(QUEST_MENTOR);
+        EXPECT_EQ(TextContains(gStringVar4, COMPOUND_STRING("your second trial")), badges >= 6);
+        FlagClear(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+        BufferMonotypeQuestEntry(QUEST_MENTOR);
+        EXPECT_EQ(TextContains(gStringVar4, COMPOUND_STRING("will be on SOOTOPOLIS")), badges == 8);
+        FlagSet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+    }
+    gMonotypeTestRoad = NULL;
+    SetBadges(0);
+    FlagClear(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+    VarSet(VAR_MONOTYPE_GYM_TIPS_LATER, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: with a Gym added before Norman the advice and the TM are still noted for the Leader they were for")
+{
+    bool8 SetUpMonotypeGymTip(void);
+    void SetMonotypeGymAdviceHeard(void);
+    void SetMonotypeGymTipGiven(void);
+
+    gMonotypeTestRoad = sLongerRoad;
+    gMonotypeTestRoadGyms = ARRAY_COUNT(sLongerRoad);
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+    VarSet(VAR_MONOTYPE_GYM_TIPS_LATER, 0);
+    SetBadges(4); // the new Gym is the next one
+    gSpecialVar_0x8004 = MONOTYPE_MEMORY_NORMAN; // as Petalburg's Center asks
+    EXPECT(!SetUpMonotypeGymTip());
+    gSpecialVar_0x8004 = MONOTYPE_MEMORY_LATER_GYMS;
+    EXPECT(SetUpMonotypeGymTip());
+    SetMonotypeGymAdviceHeard();
+    EXPECT(!SetUpMonotypeGymTip());
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_GYM_TIPS), 0);
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_GYM_TIPS_LATER), 1 << 8);
+    SetBadges(5); // now Norman's
+    gSpecialVar_0x8004 = MONOTYPE_MEMORY_NORMAN;
+    EXPECT(SetUpMonotypeGymTip());
+    SetMonotypeGymAdviceHeard();
+    EXPECT(!SetUpMonotypeGymTip());
+    SetMonotypeGymTipGiven();
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_GYM_TIPS), (1 << 12) | (1 << 4)); // his bits of today
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_GYM_TIPS_LATER), 1 << 8);
+    gMonotypeTestRoad = NULL;
+    SetBadges(0);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+    VarSet(VAR_MONOTYPE_GYM_TIPS_LATER, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}

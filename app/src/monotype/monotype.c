@@ -43,10 +43,61 @@ u16 GetMonotypeEggSpecies(void)
 
 #define MONOTYPE_WILD_CHANCE  40 // percent of encounters on S7 maps that are your type's (25 before)
 #define MONOTYPE_BACK_CHANCE  10 // of those 40: picks from earlier stretches
-#define MONOTYPE_RARE_CHANCE  10 // of those 40, from gym 5 on (S7 segments 5-8), in grass and caves
-#define MONOTYPE_RARE_SEGMENT 5
+#define MONOTYPE_RARE_CHANCE  10 // of those 40, after NORMAN (S7 segments 5-8), in grass and caves
+#define MONOTYPE_RARE_SEGMENT 5 // WINONA's (a stretch keeps its number whatever Gym is added)
 
 #include "data/places.h"
+
+#if TESTING
+EWRAM_DATA const struct MonotypeRoadGym *gMonotypeTestRoad = NULL;
+EWRAM_DATA u32 gMonotypeTestRoadGyms = 0;
+#endif
+
+static const struct MonotypeRoadGym *GetRoad(void)
+{
+#if TESTING
+    if (gMonotypeTestRoad != NULL)
+        return gMonotypeTestRoad;
+#endif
+    return sRoad;
+}
+
+u32 GetMonotypeRoadGyms(void)
+{
+#if TESTING
+    if (gMonotypeTestRoad != NULL)
+        return gMonotypeTestRoadGyms;
+#endif
+    return ARRAY_COUNT(sRoad);
+}
+
+// Who leads the Gym at this place of the road (from 0), as enum MonotypeMemory.
+u32 GetMonotypeRoadLeader(u32 gym)
+{
+    return GetRoad()[gym].leader;
+}
+
+// The place of this Leader's Gym on the road, from 0; the number of Gyms for someone who has none there.
+u32 GetMonotypeRoadPlace(u32 leader)
+{
+    u32 place = 0;
+
+    while (place < GetMonotypeRoadGyms() && GetRoad()[place].leader != leader)
+        place++;
+    return place;
+}
+
+// How many Badges a player has who won them in order and has just beaten this Leader.
+u32 GetMonotypeBadgesWith(u32 leader)
+{
+    return GetMonotypeRoadPlace(leader) + 1;
+}
+
+// The stretch a player with this many Badges is in.
+static u32 GetReachedStretch(u32 badges)
+{
+    return badges < GetMonotypeRoadGyms() ? GetRoad()[badges].stretch : MONOTYPE_LAST_STRETCH;
+}
 
 static const struct MonotypePlace *GetPlace(u32 mapGroup, u32 mapNum)
 {
@@ -314,13 +365,14 @@ STATIC_ASSERT(ARRAY_COUNT(sNextAces) == NUM_BADGES + 1, EveryBadgeCountHasANextA
 
 // Wild levels follow the team: a wild Pokémon is never more than 2 levels a Badge under the party's
 // strongest (2 before the first Badge too; the owner, Jan 2, 2027), up to 2 under the next number in sNextAces
-// (after Badge 8 the League's), or 8 under it for the three Leaders raised later (Winona, Tate and Liza, Juan;
+// (after the last Badge the League's), or 8 under it for the Leaders after Norman, raised later (Winona, Tate and Liza, Juan;
 // Juan's number is already 2 under his ace, so 10 in all). A catch joins not too far behind the team, and after a
 // loss there is somewhere to train. It only raises. (Agents' logs: Roxanne was met with a Lv16 starter and Lv10
 // catches, and lost 46 times in 62.)
 static u32 GetTeamWildLevel(u32 level)
 {
     u32 best = 0, badges = CountBadges(), gap = 2 * max(badges, 1u);
+    bool32 raisedLater = badges >= GetMonotypeBadgesWith(MONOTYPE_MEMORY_NORMAN) && badges < GetMonotypeRoadGyms();
 
     if (GetMonotype() == TYPE_NONE)
         return level;
@@ -333,7 +385,7 @@ static u32 GetTeamWildLevel(u32 level)
     }
     if (best <= gap)
         return level;
-    return max(level, min(best - gap, sNextAces[badges] - (badges >= 5 && badges < NUM_BADGES ? 8u : 2u)));
+    return max(level, min(best - gap, sNextAces[badges] - (raisedLater ? 8u : 2u)));
 }
 
 // The level a wild Pokémon appears at: the team's rule, but not raised past the level before its own
@@ -936,13 +988,13 @@ static u32 AddToPool(u16 *dst, u32 count, u32 species)
 }
 
 // The type's Pokémon for a player with this many badges: the early ones, the picks of every stretch reached,
-// the rares from badge 5 and (lateFinals) the finals above at eight. dst holds MONOTYPE_POOL_SIZE.
+// the rares once NORMAN is beaten and (lateFinals) the finals above with every badge. dst holds MONOTYPE_POOL_SIZE.
 static u32 BuildPool(u32 type, u32 badges, bool32 lateFinals, u16 *dst)
 {
     u16 picks[MONOTYPE_MAX_MAP_PICKS];
-    u32 count = 0, n;
+    u32 count = 0, n, reached = GetReachedStretch(badges);
 
-    for (u32 segment = 0; segment <= badges; segment++)
+    for (u32 segment = 0; segment <= reached; segment++)
     {
         for (u32 water = 0; water < 2; water++)
         {
@@ -951,13 +1003,13 @@ static u32 BuildPool(u32 type, u32 badges, bool32 lateFinals, u16 *dst)
                 count = AddToPool(dst, count, picks[i]);
         }
     }
-    if (badges >= 5)
+    if (badges >= GetMonotypeBadgesWith(MONOTYPE_MEMORY_NORMAN))
     {
         n = GetRareMons(type, picks);
         for (u32 i = 0; i < n; i++)
             count = AddToPool(dst, count, picks[i]);
     }
-    for (u32 i = 0; lateFinals && badges >= NUM_BADGES && i < ARRAY_COUNT(sLateFinals); i++)
+    for (u32 i = 0; lateFinals && badges >= GetMonotypeRoadGyms() && i < ARRAY_COUNT(sLateFinals); i++)
     {
         if (sLateFinals[i][0] == type)
             count = AddToPool(dst, count, sLateFinals[i][1]);
@@ -967,7 +1019,7 @@ static u32 BuildPool(u32 type, u32 badges, bool32 lateFinals, u16 *dst)
 
 u32 GetMonotypePool(u32 type, u32 badges, u16 *dst)
 {
-    return BuildPool(type, min(badges, NUM_BADGES), TRUE, dst);
+    return BuildPool(type, badges, TRUE, dst);
 }
 
 // A pick counts as caught once it or anything it evolves into is: late stretches spawn picks already evolved.
@@ -990,7 +1042,7 @@ static bool32 IsLineCaught(enum Species species)
 u32 GetMonotypeTypeDex(u32 type, u32 *caught)
 {
     u16 pool[MONOTYPE_POOL_SIZE];
-    u32 count = BuildPool(type, NUM_BADGES, FALSE, pool);
+    u32 count = BuildPool(type, GetMonotypeRoadGyms(), FALSE, pool);
 
     for (u32 i = 0; i < 3; i++)
         count = AddToPool(pool, count, gMonotypeStarters[type][i]);
