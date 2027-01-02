@@ -3715,18 +3715,71 @@
     "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.] You have free rein to as manyVMs as you need [The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side. The orchestrator then told the owner it would raise the pool from five to ten.]",
     "digest": "f16d498a889b7f36fc30d7eb902d0e301bbfe6c8ad9aca7d9bde823c82909bf2"
    },
-   "state": "running",
+   "state": "done",
    "tries": 0,
-   "slot": 3,
+   "slot": null,
    "added": "2027-01-02T01:36:42Z",
    "history": [
     "2027-01-02T01:36:42Z queued",
     "2027-01-02T01:36:42Z assigned to slot 3",
-    "2027-01-02T01:37:12Z started on slot 3"
+    "2027-01-02T01:37:12Z started on slot 3",
+    "2027-01-02T02:02:56Z done"
    ],
    "assigned": "2027-01-02T01:36:42Z",
    "started": "2027-01-02T01:37:12Z",
-   "heartbeat": "2027-01-02T01:37:12Z"
+   "heartbeat": "2027-01-02T01:37:12Z",
+   "ended": "2027-01-02T02:02:56Z"
+  },
+  {
+   "id": "build-bug-030",
+   "kind": "ticket-build",
+   "where": "pool",
+   "commit": "7991a35927cf0565583b6341e44b8ba761011329",
+   "rom_sha1": "71343b6db1ae8f8db18d9100de84b029ffcb3ca4",
+   "command": [],
+   "key": "ticket-build BUG-030 from 7991a35927cf0565583b6341e44b8ba761011329",
+   "owner_yes": {
+    "date": "2027-01-01",
+    "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.] You have free rein to as manyVMs as you need [The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side. The orchestrator then told the owner it would raise the pool from five to ten.]",
+    "digest": "e881a490040f833ea55e1b0dff92631536397cc029d0b608939d2cdb2eb275ab"
+   },
+   "state": "withdrawn",
+   "tries": 0,
+   "slot": null,
+   "added": "2027-01-02T02:24:57Z",
+   "history": [
+    "2027-01-02T02:24:57Z queued",
+    "2027-01-02T02:24:57Z assigned to slot 3",
+    "2027-01-02T02:26:09Z withdrawn by the orchestrator (queued at a commit before the ticket's paths were narrowed; no session was started for it; queued again as build-bug-030-b); it had slot 3, and its session was ended"
+   ],
+   "assigned": "2027-01-02T02:24:57Z",
+   "reason": "queued at a commit before the ticket's paths were narrowed; no session was started for it; queued again as build-bug-030-b"
+  },
+  {
+   "id": "build-bug-030-b",
+   "kind": "ticket-build",
+   "where": "pool",
+   "commit": "c1d4ea037f0ceac2bbf2aac364d6b4d49d3ff8c2",
+   "rom_sha1": "71343b6db1ae8f8db18d9100de84b029ffcb3ca4",
+   "command": [],
+   "key": "ticket-build BUG-030 from c1d4ea037f0ceac2bbf2aac364d6b4d49d3ff8c2",
+   "owner_yes": {
+    "date": "2027-01-01",
+    "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.] You have free rein to as manyVMs as you need [The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side. The orchestrator then told the owner it would raise the pool from five to ten.]",
+    "digest": "8953c599fe172b922689d3096b45d26021a86e2c03234ecf2895803a97657189"
+   },
+   "state": "running",
+   "tries": 0,
+   "slot": 5,
+   "added": "2027-01-02T02:26:05Z",
+   "history": [
+    "2027-01-02T02:26:05Z queued",
+    "2027-01-02T02:26:05Z assigned to slot 5",
+    "2027-01-02T02:26:41Z started on slot 5"
+   ],
+   "assigned": "2027-01-02T02:26:05Z",
+   "started": "2027-01-02T02:26:41Z",
+   "heartbeat": "2027-01-02T02:26:41Z"
   }
  ]
 }
