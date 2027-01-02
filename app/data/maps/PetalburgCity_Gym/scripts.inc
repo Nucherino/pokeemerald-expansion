@@ -1302,8 +1302,8 @@ PetalburgCity_Gym_Text_ReceivedBalanceBadge:
 
 PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis:
 	.string "DAD: That BADGE lets your POKéMON\n"
-	.string "carry you over water. The BADGE is all\l"
-	.string "they need: they don't have to\l"
+	.string "carry you over water. The BADGE is\l"
+	.string "all they need: they don't have to\l"
 	.string "learn SURF.\p"
 	.string "This is my gift to you. {PLAYER},\n"
 	.string "I'm sure you can use it correctly.$"
