@@ -40,14 +40,21 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-053](open/TXT-053-juan-s-badge-line-still-speaks-of-obedie.md) | text | player-experience | Juan's Badge line still speaks of obedience, and the boss text script would write Norman's old line back | normal | 1 | small |  | coder-57 | text.reviewer-17 |
 | [TXT-054](open/TXT-054-winona-says-one-true-sentence-about-her.md) | text | player-experience | Winona says one true sentence about her Badge | normal | 1 | small | **yes** 2027-01-02 | coder-58 | text.reviewer-18 |
 
-## Approved (44)
+## Implementing (3)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [BAL-047](open/BAL-047-milcery-a-fairy-exchange-pick-cannot-evo.md) | balance | balance | Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had | normal | 1 | small | **yes** 2027-01-01 | coder-64 |  |
+| [TLS-322](open/TLS-322-the-smoke-test-counts-a-first-battle-tha.md) | tools | engineering | The smoke test counts a first battle that the wild Pokémon flees as a fault | normal | 1 | small | **yes** 2027-01-02 | coder-65 |  |
+| [TLS-325](open/TLS-325-the-ticket-tool-records-a-yes-on-a-ticke.md) | tools | engineering | The ticket tool records a yes on a ticket it then cannot move, change or take the yes from | normal | 1 | small |  | coder-66 |  |
+
+## Approved (41)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-035](open/BAL-035-what-play-is-worth-four-levels-above-the.md) | balance | balance | What play is worth four levels above the League's aces: the one number the pick lacks that needs no build | high | 1 | small | **yes** 2026-12-31 | orchestrator |  |
 | [TXT-044](open/TXT-044-after-an-in-game-trade-four-people-still.md) | text | player-experience | After an in-game trade four people still name Emerald's species, not the one the type received | normal | 2 | small |  |  |  |
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
-| [BAL-047](open/BAL-047-milcery-a-fairy-exchange-pick-cannot-evo.md) | balance | balance | Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had | normal | 1 | small | **yes** 2027-01-01 |  |  |
 | [BAL-052](open/BAL-052-the-mentor-gives-a-battle-item-or-a-mega.md) | balance | balance | The mentor gives a Mega Stone after the eighth and the fourteenth Badge | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [BAL-053](open/BAL-053-the-mart-sells-battle-items-from-the-sev.md) | balance | balance | The Mart sells battle items from the seventh Badge on, one of each | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [BAL-054](open/BAL-054-everyone-after-gym-5-is-raised.md) | balance | balance | Everyone after Gym 5 is raised | normal | 1 | normal | **yes** 2027-01-02 |  |  |
@@ -72,8 +79,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-313](open/TLS-313-the-players-tools-and-the-play-checks-re.md) | tools | engineering | The players' tools and the play checks read the Badges from the built game | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-320](open/TLS-320-the-simulator-s-player-can-hold-the-ment.md) | tools | engineering | The simulator's player can hold the mentor's late gifts | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [TLS-321](open/TLS-321-the-simulator-knows-nine-badges-brandon.md) | tools | engineering | The simulator knows nine Badges, Brandon, Tabitha and the first sleeper | normal | 1 | normal | **yes** 2027-01-01 |  |  |
-| [TLS-322](open/TLS-322-the-smoke-test-counts-a-first-battle-tha.md) | tools | engineering | The smoke test counts a first battle that the wild Pokémon flees as a fault | normal | 1 | small | **yes** 2027-01-02 |  |  |
-| [TLS-325](open/TLS-325-the-ticket-tool-records-a-yes-on-a-ticke.md) | tools | engineering | The ticket tool records a yes on a ticket it then cannot move, change or take the yes from | normal | 1 | small |  |  |  |
 | [TLS-326](open/TLS-326-the-builder-s-brief-says-that-a-refusal.md) | tools | engineering | The builder's brief says that a refusal covers every address of the host's repository, and that a site's robots file is read before any of its pages | normal | 1 | small |  |  |  |
 | [TLS-328](open/TLS-328-two-play-runs-started-together-can-take.md) | tools | engineering | Two play runs started together can take the same port: one smoke run of four ended with 'address in use' | normal | 1 | normal |  |  |  |
 | [TLS-329](open/TLS-329-a-ticket-whose-paths-name-a-file-the-evi.md) | tools | engineering | A ticket whose paths name a file the evidence check watches is flagged when it is written, and the builder's brief runs the evidence check | normal | 1 | normal |  |  |  |

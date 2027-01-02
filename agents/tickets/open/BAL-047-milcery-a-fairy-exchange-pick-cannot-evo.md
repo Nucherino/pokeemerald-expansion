@@ -3,7 +3,7 @@ id: BAL-047
 team: balance
 owner_team: balance
 title: Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: balance.reviewer
 evidence: -
 depends_on: -
 paths: app/data/maps/*/scripts.inc, app/data/scripts/*.inc, app/src/data/items.h, tests/unit/monotype/shops.c, docs/DESIGN.md
-assignee: -
+assignee: coder-64
 reviewer: -
 tests: make check -j4 TESTS="test/monotype/shops.c"; make check -j4
 tokens: 0
@@ -47,3 +47,5 @@ The shop's list holds the Strawberry Sweet; the unit test of shop evolution item
 - 2027-01-01, the orchestrator: discovered to analyzed.
 - 2027-01-01, the orchestrator: analyzed to proposed.
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-02, the orchestrator: assignee set to 'coder-64' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

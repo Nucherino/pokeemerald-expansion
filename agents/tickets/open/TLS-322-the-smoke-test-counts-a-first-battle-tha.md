@@ -3,7 +3,7 @@ id: TLS-322
 team: tools
 owner_team: engineering
 title: The smoke test counts a first battle that the wild Pokémon flees as a fault
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: bugs.reviewer-34
 evidence: agents/results/builds/BUG-025.from-dbb1d40e.json, the review's findings: AI_FirstBattle (app/src/battle_ai_main.c) makes the wild Pokémon flee when the starter has 20% HP or less; smoke.py reports battle outcome 6 as a failure
 depends_on: -
 paths: tests/play/smoke.py, tests/README.md, tests/play/check_smoke.py
-assignee: -
+assignee: coder-65
 reviewer: -
 tests: uv run tests/play/smoke.py -j 4; python3 tests/docs_check.py; python3 tests/evidence_check.py
 tokens: 0
@@ -46,3 +46,5 @@ A test of the verdict's function (no emulator): won passes; fled at 20% passes a
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Count it as passed when the wild Pokémon fled and the starter was at 20% HP or less, and print how often it happened (heavily recommended: the usual practice and the best fit)"
 - 2027-01-02, orchestrator: proposed to approved. The owner's yes of Jan 2, 2027, on the question with its three options.
+- 2027-01-02, the orchestrator: assignee set to 'coder-65' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

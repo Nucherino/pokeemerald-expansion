@@ -3,7 +3,7 @@ id: TLS-325
 team: tools
 owner_team: engineering
 title: The ticket tool records a yes on a ticket it then cannot move, change or take the yes from
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: TLS-323: 'yes' was accepted while the ticket was analyzed with nothing under 'What'; after it 'section' is refused (yes recorded), 'unyes' is refused (analyzed) and 'move proposed' is refused (nothing under 'What')
 depends_on: -
 paths: agents/tickets/ticket.py, agents/tickets/README.md, agents/orchestrator/tests/test_tickets.py
-assignee: -
+assignee: coder-66
 reviewer: -
 tests: python3 -m unittest agents.orchestrator.tests.test_tickets; python3 agents/tickets/ticket.py check; python3 tests/docs_check.py
 tokens: 0
@@ -46,3 +46,5 @@ A test in agents/orchestrator/tests/test_tickets.py plays TLS-323's steps (new, 
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. A tool ticket that makes a check stricter (the owner's standing yes, Jan 1, 2027): the tool refuses one more thing and lets nothing new pass.
+- 2027-01-02, the orchestrator: assignee set to 'coder-66' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
