@@ -33,14 +33,18 @@ You are given:
 - for a Pokémon, tiles or a map, a move's animation or a screen: what that rule set lists under "What you are given",
   and one or two sentences that say what the new thing is (the species and its size; the place; the move, its type,
   power, category and side; the screen);
+- for a kind under "Not covered yet": pictures of the new work beside the game's own of the same kind;
 - from the second round on, your own earlier list of faults.
 
 You are not given the artist's reasons. You need no shell: the orchestrator runs the kit and makes the sheets.
 
 You may open the pictures a rule names (the `.png` files) with Read. A PNG opened by itself shows the palette stored in
 it: the flat colour behind a picture is its clear slot, and a Pokémon's `back.png` may open in other colours than its
-`normal.pal` gives (Machamp's opens green). Judge shape and shading there, and colour from the sheets you are given. A
-rule that names a map (`map.bin`), a tilemap or a script shows it there; you need not open those.
+`normal.pal` gives (Machamp's opens green). Judge shape and shading there, and colour from the sheets you are given.
+Some files show less than their rule says: the tilesets' `tiles.png` open in greyscale;
+`app/graphics/shop/menu.png`, `app/graphics/naming_screen/menu.png` and `app/graphics/easy_chat/window.png` open as
+loose tiles, and the battle backgrounds as sheets of pieces. What you are given stands in their place. A rule that
+names a map (`map.bin`), a tilemap or a script shows it there; you need not open those.
 
 Answer:
 
@@ -69,8 +73,9 @@ Each can be seen in the game's pictures of the eight Leaders, the Elite Four and
 3. **The figure stands free:** arms and legs leave gaps of background. In a battle picture the figure fills 20 to 47 in
    100 of the frame, the lowest and highest of the game's 13 pictures
    ([`art-measures.csv`](art-measures.csv); 20 is `app/graphics/trainers/front_pics/leader_roxanne.png`, 47 is
-   `app/graphics/trainers/front_pics/champion_wallace.png`). The other twelve are 36 or less. A wide cape or hair is
-   the exception and then the gesture's own line (`app/graphics/trainers/front_pics/champion_wallace.png`,
+   `app/graphics/trainers/front_pics/champion_wallace.png`). The other twelve are 36 or less. A wide cape or long hair
+   is the exception to the gaps, not to the 20 to 47: it may be one solid shape with no gaps in it, drawn along the
+   gesture's own line (`app/graphics/trainers/front_pics/champion_wallace.png`,
    `app/graphics/trainers/front_pics/leader_winona.png`). The kit prints a narrower "usual range", 21 to 36, which
    leaves out the lowest and the highest picture: its miss alone, between 20 and 47, is no fault.
 4. **The person is the picture.** None of the 13 pictures has ground, furniture or scenery, and the only thing any of
@@ -106,10 +111,16 @@ by them. A number is the median, with the 5th to 95th percentile in brackets. Me
 - The back beside its own front, and beside two base backs, at 4x.
 - Front and back at 1x on a battle background, opposite a base species, with its y offsets applied.
 - The icon, both frames at 4x, beside three base icons on the same icon palette. Normal and shiny side by side.
+- For a new species: its `footprint.png` and two base footprints, at 8x (Pokémon 1).
+- For Pokémon 7's timing: the species' `.frontAnimFrames` lines from `app/src/data/pokemon/species_info/`, as text
+  (each `ANIMCMD_FRAME` is a frame and its ticks). No picture shows it.
 - Numbers: colours used; width, height, frame filled; lowest row and the y offset; near-black share of each side of the
   outline; pixels that differ between the two frames; the width of the back's bottom row; the icon's palette.
 - All of it through the same palette transform as the build (`app/dev_scripts/monotype_rich_palettes.py`). The kit takes
-  people only, so these sheets are made for the round.
+  people only and no script makes these sheets or counts these numbers yet: the orchestrator does it for the round
+  with Pillow.
+- No picture beside the candidate is one the hack redrew: leave out the species in `IN_GAME`
+  (`app/dev_scripts/monotype_sprite_looks.py`).
 
 ### Rules
 
@@ -126,8 +137,9 @@ by them. A number is the median, with the 5th to 95th percentile in brackets. Me
   `app/graphics/pokemon/lucario/anim_front.png`, `app/graphics/pokemon/aggron/anim_front.png`.
 - **Pokémon 3. The creature alone, turned to its opponent.** No ground, shadow, scenery, frame or text. Anything extra
   is part of the body or its power (flame, slime, water), drawn solid with an outline. The front looks to the viewer's
-  left, three-quarter or straight out, rarely side-flat. Gaps of background between limbs, tail and body where the
-  species has them. `app/graphics/pokemon/poochyena/anim_front.png`, `app/graphics/pokemon/chandelure/anim_front.png`.
+  left, three-quarter or straight out, rarely side-flat (by eye). Gaps of background between limbs, tail and body where
+  the species has them (by eye). `app/graphics/pokemon/poochyena/anim_front.png`,
+  `app/graphics/pokemon/chandelure/anim_front.png`.
 - **Pokémon 4. A selective outline, dark and heavy below and right.** The darkest colour is near black (16,16,16 in 72
   in 100 fronts, pure black in 19). Near black on the edge: top 0.20, left 0.36, right 0.65, bottom 0.80 of its pixels;
   dim at all (brightness under 80): 0.69, 0.76, 0.91, 0.96. So the lit side takes a dark shade of the material and the
@@ -138,8 +150,8 @@ by them. A number is the median, with the 5th to 95th percentile in brackets. Me
 - **Pokémon 5. Light from the upper left, in flat blocks.** The upper left third is brighter than the lower right (by 13
   of 255; 73 in 100 fronts, the rest carry dark markings or pale bellies). Hard-edged blocks that follow the form; no
   smooth fade, no shading that only rings the edge. A front has 3 hue families (2 to 5), the largest of 6 colours (4 to
-  10); a material is a light, a middle, a shade and its line. Glints are a few pixels on the upper left (the lightest
-  colour covers 2 in 100) and one or two white ones in the eye. `app/graphics/pokemon/gyarados/anim_front.png`,
+  10); a material is a light, a middle, a shade and its line (by eye). Glints are a few pixels on the upper left (the
+  lightest colour covers 2 in 100) and one or two white ones in the eye. `app/graphics/pokemon/gyarados/anim_front.png`,
   `app/graphics/pokemon/machamp/anim_front.png`, `app/graphics/pokemon/snivy/anim_front.png`.
 - **Pokémon 6. Almost no dithering, no soft edges, no noise.** No checked 3x3 patch in the median front; 1 in 20 has
   more than 3 in 100 of its pixels in them. The edge against the background is hard, with no half-tones. Single pixels
@@ -148,10 +160,10 @@ by them. A number is the median, with the 5th to 95th percentile in brackets. Me
   `app/graphics/pokemon/froakie/anim_front.png`, `app/graphics/pokemon/treecko/anim_front.png` (the tail).
 - **Pokémon 7. The second frame is a new moment of the same pose:** redrawn in parts, not the whole picture slid and not
   a copy. 1000 pixels differ (350 to 2150); about 70 in 100 of frame two is found again in frame one, moved up to 4
-  pixels (32 to 91). One thing is readable: arms lift, mouth opens, eyes shut, tail swings, flame changes. At most one
-  new colour. The lowest row stays put (63 in 100) or moves by -3 to +2. Timing: 4 steps (2 to 10) of 10 ticks (1 to
-  40), 61 ticks in all (31 to 120), shows frame two and ends on frame one. A new picture has two frames, though most of
-  Generations 8 and 9 have one. `app/graphics/pokemon/treecko/anim_front.png`,
+  pixels (32 to 91). One thing is readable: arms lift, mouth opens, eyes shut, tail swings, flame changes. In 95 of 100
+  the second frame has at most one new colour. The lowest row stays put (63 in 100) or moves by -3 to +2. Timing: 4
+  steps (2 to 10) of 10 ticks (1 to 40), 61 ticks in all (31 to 120), shows frame two and ends on frame one. A new
+  picture has two frames, though most of Generations 8 and 9 have one. `app/graphics/pokemon/treecko/anim_front.png`,
   `app/graphics/pokemon/wooper/anim_front.png`, `app/graphics/pokemon/vulpix/alola/anim_front.png`.
 - **Pokémon 8. The back is a close-up from behind, cut flat at the bottom.** From behind and a little to the left,
   looking up to the right; not a mirrored front. It fills 0.41 of the frame (0.23 to 0.61), 1.26 times the front's, and
@@ -168,24 +180,24 @@ by them. A number is the median, with the 5th to 95th percentile in brackets. Me
   on purpose. `app/graphics/pokemon/treecko/icon.png`, `app/graphics/pokemon/wailord/icon.png`,
   `app/graphics/pokemon/zigzagoon/icon.png`.
 - **Pokémon 10. An icon is drawn small on its own and bobs one pixel.** Not a shrunk front: a big head or one telling
-  shape, eyes of 2 pixels at most, few parts. About 23x22 (width 15 to 32, height 16 to 30) in a 32x32 frame, centred,
-  bottom on row 27 to 31. Frame two is mostly frame one sunk or raised one pixel (1 down fits best in half of 1017),
-  with a few parts redrawn (184 pixels differ, 92 to 321); never two identical frames. A big species gets a bigger icon,
-  much less so than in battle. `app/graphics/pokemon/joltik/icon.png`, `app/graphics/pokemon/steelix/icon.png`,
-  `app/graphics/pokemon/pikachu/icon.png`.
+  shape, eyes of 2 pixels at most, few parts (by eye). About 23x22 (width 15 to 32, height 16 to 30) in a 32x32 frame,
+  centred, bottom on row 27 to 31. Frame two is mostly frame one sunk or raised one pixel (1 down fits best in half of
+  1017), with a few parts redrawn (184 pixels differ, 92 to 321); never two identical frames. A big species gets a
+  bigger icon, much less so than in battle (by eye). `app/graphics/pokemon/joltik/icon.png`,
+  `app/graphics/pokemon/steelix/icon.png`, `app/graphics/pokemon/pikachu/icon.png`.
 - **Pokémon 11. A shiny is a recolour by material.** Same pixels; `shiny.pal` changes 9 of the slots used (3 to 13), two
   thirds of them. The order of light and dark stays (99 in 100 colour pairs), so the shading still reads; the outline
-  colour stays in 89 in 100 and is dim in 99; whites, eyes and teeth usually stay. One or two materials get a clearly
-  new hue, some species only a little. `app/graphics/pokemon/gyarados/shiny.pal`,
+  colour stays in 89 in 100 and is dim in 99; whites, eyes and teeth usually stay (by eye). One or two materials get a
+  clearly new hue, some species only a little. `app/graphics/pokemon/gyarados/shiny.pal`,
   `app/graphics/pokemon/poochyena/shiny.pal`, `app/graphics/pokemon/treecko/shiny.pal`.
 - **Pokémon 12. Forms and variants.** A regional form is a new drawing with a new palette (15 slots changed) in the same
-  size class (filled differs by 0.01, -0.07 to 0.11), the species still known by its body plan. A Mega is a new drawing,
-  bigger (+0.09 filled, -0.01 to 0.28), with its own palette. A female difference is a touch (47 pixels, 7 to 387, in 90
-  files; `pyroar` and `jellicent` redraw it). Each form keeps Pokémon 1 to 11, with its own icon and shiny where it
-  looks different. `app/graphics/pokemon/vulpix/alola/anim_front.png`, `app/graphics/pokemon/aggron/mega/front.png`,
-  `app/graphics/pokemon/pikachu/anim_frontf.png`.
+  size class (filled differs by 0.01, -0.07 to 0.11), the species still known by its body plan (by eye). A Mega is a new
+  drawing, bigger (+0.09 filled, -0.01 to 0.28), with its own palette. A female difference is a touch (47 pixels, 7 to
+  387, in 90 files; `pyroar` and `jellicent` redraw it). Each form keeps Pokémon 1 to 11, with its own icon and shiny
+  where it looks different. `app/graphics/pokemon/vulpix/alola/anim_front.png`,
+  `app/graphics/pokemon/aggron/mega/front.png`, `app/graphics/pokemon/pikachu/anim_frontf.png`.
 
-### Theme
+### Theme (by eye)
 
 - A living creature, alone, alert or in a small action: a stance, a roar, a wave, a curl.
 - Lively and readable for all ages. Fierce ones bare teeth and claws; no blood, wound or gore.
@@ -203,13 +215,23 @@ the `_frlg` ones. Method and what was not measured: [tiles-and-maps.md](../work/
 
 - For a tile or tileset change: the new squares with their numbers
   (`python3 agents/orchestrator/map_sketch.py --tiles PRIMARY SECONDARY --out FILE.png`) beside the same sheet of the
-  base tileset they sit in, at 2x; and one screen of a map that uses them, at 1x and 3x.
+  base tileset they sit in, at 2x; and one screen of a map that uses them, at 1x and 3x. This coloured sheet stands in
+  for a tileset's `tiles.png`, which opens in greyscale.
 - For a map: the whole map drawn (`python3 agents/orchestrator/map_table.py --draw NAME --out FILE.png`, or
   `map_sketch.py --plan` for one not built) beside two base maps of the same kind and tilesets at the same scale, once
   with events marked (`--with-events`).
 - A 15x10 screen crop at 3x of the new place beside one of a base map.
+- The base maps that a rule names, drawn the same way where the rule is to be seen: Tiles 3, 4 and 8 to 10 name only
+  maps, layouts and events, which open as no picture.
 - Numbers: size; colours per new tile; palettes added; pure black outdoors (yes or no); tall grass share; path widths;
-  trainers, items, signs; for a Gym where the door, statues and Leader are; for a moving tile its frames and timing.
+  trainers, items, signs; for a Gym where the door, statues and Leader are.
+- For a moving tile (Tiles 7): its frames (the PNG files in the tileset's `anim/` folder) and the lines of
+  `app/src/tileset_anims.c` that give their order and speed. No drawing shows them move.
+- Tiles 1's two layers show on no drawing (both map tools paint them as one). For a square a person can walk behind,
+  a screenshot of the running game with a person behind it (the emulator tools, [`agents/mcp/`](../mcp/README.md)).
+  The reviewer does not judge the rule's counts of tiles, squares and layers.
+- No picture beside the candidate is the hack's: not `TotemDen`, `Route118` or `MirageTower_2F`, and on `Route110` not
+  the Trial's guardian (the one object the hack added there).
 
 ### Rules
 
@@ -221,18 +243,19 @@ the `_frlg` ones. Method and what was not measured: [tiles-and-maps.md](../work/
 - **Tiles 2. Few colours, in shared palettes.** Colour 0 is clear, and a tile uses one palette of 16. The primary
   tileset owns slots 0 to 5; a secondary owns 1 to 6 palettes from slot 6 up (median 4) and mostly borrows the primary's
   too (56 of 64). One tile has 4 colours (median), 92 in 100 have 6 or fewer, almost none more than 9. A material has 3
-  to 5 steps from light to dark. `app/data/tilesets/primary/general/palettes/02.pal`,
+  to 5 steps from light to dark (by eye). `app/data/tilesets/primary/general/palettes/02.pal`,
   `app/data/tilesets/secondary/rustboro/tiles.png`.
 - **Tiles 3. No pure black lines: an outline is a dark colour with a hue.** Navy (41,49,90) or slate (66,74,107) on
   buildings and stone, dark brown (66,57,49) on wood, dark green (57,82,0) on leaves. Pure black is under 0.02 in 100
   pixels on each of the 56 town, city and route maps; indoors, black is the empty space outside the room. Objects have a
-  1 pixel dark edge, flat ground none. `app/data/layouts/PetalburgCity/map.bin`,
+  1 pixel dark edge, flat ground none (by eye). `app/data/layouts/PetalburgCity/map.bin`,
   `app/data/layouts/RustboroCity/map.bin`.
 - **Tiles 4. Light from above and the upper left, in flat bands.** Buildings, counters, walls and furniture throw a flat
-  darker shadow to the right and down, often with a slanted corner. Tops are lighter than feet: the General tree's top
-  half has brightness 140, its bottom 109, left and right equal, so round things are lit from above. Clear steps that
-  follow the form, no soft fade, no checked dithering (4x4 checker patches under 1 in 100 in all 74 tilesets).
-  `app/data/layouts/RustboroCity/map.bin`, `app/data/layouts/Mart/map.bin`, `app/data/layouts/RustboroCity_Gym/map.bin`.
+  darker shadow to the right and down, often with a slanted corner (by eye). Tops are lighter than feet: the General
+  tree's top half has brightness 140, its bottom 109, left and right equal, so round things are lit from above. Clear
+  steps that follow the form, no soft fade, no checked dithering (4x4 checker patches under 1 in 100 in all 74
+  tilesets). `app/data/layouts/RustboroCity/map.bin`, `app/data/layouts/Mart/map.bin`,
+  `app/data/layouts/RustboroCity_Gym/map.bin`.
 - **Tiles 5. The ground is quiet and tiles with no seam.** The most used walkable square of a map has 4 colours or fewer
   (141 of 156), its darkest to lightest 56 of 255 (a tree: about 150). One base colour fills most of it (General grass
   86 in 100, dirt path 93, water 92); the rest is a few flecks set so that the repeat does not read as a grid.
@@ -260,21 +283,21 @@ the `_frlg` ones. Method and what was not measured: [tiles-and-maps.md](../work/
 - **Tiles 10. The edge of the world is closed by something one can see:** trees, rock or water (median 98 in 100 edge
   squares blocked on routes, 97 in cities; towns down to 33, with the tree wall just outside the map). The border beyond
   a route repeats trees, water or rock and sand; beyond a cave, one solid square of rock. Forest edges are whole trees
-  in ranks, at least one tree deep, mostly two: no half trees, no lone fence of single squares.
+  in ranks, at least one tree deep, mostly two (by eye): no half trees, no lone fence of single squares.
   `app/data/layouts/Route102/border.bin`, `app/data/layouts/Route102/map.bin`,
   `app/data/layouts/GraniteCave_B1F/border.bin`.
 - **Tiles 11. A route gives its things room and a rhythm** (the 17 mostly-land named routes). Tall grass is 13 in 100 of
   the walkable squares (most routes 0 to 38, never above 41), in solid blocks with stepped edges, beside a clear way or
   across it, not as salt and pepper. Trainers 0 to 17 (median 10), item balls 0 to 9 (3), hidden items 0 to 5, signs 0
   to 7. 13 of 17 use ledges, which drop south (403 squares), west (131) or east (91), never north; a south ledge runs 4
-  squares (1 to 14). Every route joins 2 or more maps. Items sit off the straight way; water routes are broken by small
-  islands and rocks. `app/data/layouts/Route102/map.bin`, `app/data/layouts/Route114/map.bin`,
+  squares (1 to 14). Every route joins 2 or more maps. Items sit off the straight way (by eye); water routes are broken
+  by small islands and rocks (by eye). `app/data/layouts/Route102/map.bin`, `app/data/layouts/Route114/map.bin`,
   `app/data/maps/Route110/map.json`.
 - **Tiles 12. A Gym is one idea, entered from below, with the Leader at the far end** (all 8). A 2 square door and mat
   at the bottom edge; two statues, one each side of it, 1 to 4 rows up; the guide near the door, within 3 squares up and
   3 across; the Leader far from the door (in six Gyms in row 2 or 3, in six in the door's column), on a raised platform
-  with an emblem on the wall behind. One floor, one wall family, one puzzle and one colour mood; the room need not be
-  mirrored (65 to 100 in 100 squares match their mirror). `app/data/layouts/RustboroCity_Gym/map.bin`,
+  with an emblem on the wall behind (by eye). One floor, one wall family, one puzzle and one colour mood; the room need
+  not be mirrored (65 to 100 in 100 squares match their mirror). `app/data/layouts/RustboroCity_Gym/map.bin`,
   `app/data/layouts/MauvilleCity_Gym/map.bin`, `app/data/layouts/SootopolisCity_Gym_1F/map.bin`.
 
 ### Theme
@@ -299,13 +322,16 @@ up). "Emerald moves" are Emerald's own, Pound to Psycho Boost. Moves are named b
 
 ### What you are given
 
-- The candidate's sheet and GIF (`uv run tests/play/anim_sheet.py MOVE`, and again with `--side foe`), with `--step 1`
-  or `--step 2` round the hit, a flash or a shake; the frame count printed, and the frame the script starts.
+- The candidate's sheets (`uv run tests/play/anim_sheet.py MOVE`, and again with `--side foe`), and one with `--step 1`
+  or `--step 2` where a hit, a flash or a shake is judged. Timing is read from them: each picture has its frame number,
+  and the title and the printed line give the frames, the seconds and the frame the script starts. The GIF the tool also
+  writes is for a person to watch.
 - The same sheets of two or three base moves of the same type and kind that the hack did not change (weak: Pound;
   strong: Fire Blast, Hydro Pump or Hyper Beam; bite: Crunch; status: Swords Dance; field: Rain Dance).
 - For a new sprite sheet: the sheet at 1x and 4x on a mid-green or grey ground beside two stock sheets of the same sort
   (energy beside energy, solid beside solid), with the colour count and the share of black on the edge.
-- For a new background: the full 240x112 view at 2x beside a base one.
+- For a new background: the candidate's sheets show it in use; beside them the sheet of a base move with one
+  (Sheer Cold for ice, Psycho Boost for psychic, Searing Shot for fire).
 - The move's type, power and category, the side, and its script's lines (the sheets have no sound).
 
 ### Rules
@@ -315,8 +341,8 @@ up). "Emerald moves" are Emerald's own, Pound to Psycho Boost. Moves are named b
   damaging move, one for a status move); size is made by repeating a small sprite (between two waits a median of 6
   start, 90th percentile 26). `gBattleAnimMove_Pound`, `gBattleAnimMove_FireBlast`, `gBattleAnimMove_HydroPump`.
 - **Animation 2. Few colours in flat steps.** One 16 colour palette, slot 0 transparent; a sheet uses 6 colours (10th to
-  90th percentile 2 to 11, at most 15; a Pokémon picture 14). 2 to 4 hard-edged steps of one hue, little or no dithering
-  (193 of 248 sheets have under 2 in 100 checker blocks), no soft gradient. See-through is the hardware's
+  90th percentile 2 to 11, at most 15; a Pokémon picture 14). 2 to 4 hard-edged steps of one hue (by eye), little or no
+  dithering (193 of 248 sheets have under 2 in 100 checker blocks), no soft gradient. See-through is the hardware's
   (`setalpha 12, 8` is usual), not drawn. `app/graphics/battle_anims/sprites/embers.png`,
   `app/graphics/battle_anims/sprites/water_impact.png`, `app/graphics/battle_anims/sprites/impact.png`.
 - **Animation 3. Light and energy have no black outline.** Fire, water, electricity, light, rings, stars and splashes
@@ -338,13 +364,13 @@ up). "Emerald moves" are Emerald's own, Pound to Psycho Boost. Moves are named b
 - **Animation 6. The bodies move a little, and come back.** The attacker of a contact move lunges or slides (107 of 330
   physical moves, 13 of 214 special, 8 of 269 status): a lunge is about 20 pixels, 4 frames out and 4 back, a slide
   about 24 pixels in 3 to 6 frames. A special move may shake or scale the attacker instead. Both bodies end where they
-  began. `gBattleAnimMove_HydroPump`, `gBattleAnimMove_HyperBeam`.
+  began. `gBattleAnimMove_Tackle` (a lunge), `gBattleAnimMove_Slam` (a slide).
 - **Animation 7. Length: one to four seconds of the move itself,** near 2.5 in the middle (from the announcement to the
   end of the HP bar, 33 base damaging moves ran 169 to 499 frames, median 313, of which about 160 are the name and the
-  bar; those moves were picked as weak or slow, so the figures lean long). The script's own `delay` frames, a lower
-  bound, median (90th percentile): weak 24 (70), middle 32 (95), strong 49 (116), status 35 (116), weather and field 71
-  (140), signature 81 (142); its waits, median: 2, 2, 3, 1, 1 and 3 in that order. Weak is shorter and simpler than
-  strong. `gBattleAnimMove_Pound`, `gBattleAnimMove_HyperBeam`.
+  bar; those moves were picked as weak or slow, so by eye the figures lean long). The script's own `delay` frames, a
+  lower bound, median (90th percentile): weak 24 (70), middle 32 (95), strong 49 (116), status 35 (116), weather and
+  field 71 (140), signature 81 (142); its waits, median: 2, 2, 3, 1, 1 and 3 in that order. Weak is shorter and simpler
+  than strong. `gBattleAnimMove_Pound`, `gBattleAnimMove_HyperBeam`.
 - **Animation 8. The screen answers in step with strength.** Damaging Emerald moves that touch the background at all:
   weak 12 of 65, middle 24 of 71, strong 27 of 39. A screen shake is rare even when strong (25 of 813 moves, 11 of 336
   Emerald; up to 13 pixels, for about 5 to 50 counts of the shake task): on a weak move it is a fault unless the ground
@@ -396,27 +422,37 @@ up). "Emerald moves" are Emerald's own, Pound to Psycho Boost. Moves are named b
   simple props as a joke or a symbol (bell, coin, egg, cards, bottle, hammer, pencil, duck).
 - Bright, quick, readable, playful. Even dark and ghost moves use shapes and colour, not horror.
 - No blood, wounds or damage left on a Pokémon; no realistic weapons or war gear as the point of a move; no people as
-  actors, written words or scenery that says where the fight is.
+  actors, written words or scenery that says where the fight is (by eye).
 - A child can name each shape in the half second it is on screen.
 
 ## The rules, fifth set: screens
 
-The rules below describe the base game's screens (windows, menus, cards, badges, icons, battle panels); how they apply
-to the hack's redrawn screens ([`docs/DESIGN.md`](../../docs/DESIGN.md), "Look") waits for the owner's word. Method and
-what was not measured: [screens.md](../work/ideas-1/style-rules/screens.md).
+The rules below describe the base game's screens (windows, menus, cards, badges, icons, battle panels). Which look a
+screen follows (the owner, Jan 2, 2027; [`docs/DESIGN.md`](../../docs/DESIGN.md), "Look"): a new screen is judged by
+these rules beside the base's screens; an addition to a screen the hack has redrawn matches that screen and is judged
+beside it. No redrawn screen is redone for this, and no screen mixes the two looks. Method and what was not measured:
+[screens.md](../work/ideas-1/style-rules/screens.md).
 
 ### What you are given
 
+- Which the candidate is: a new screen, or an addition to a redrawn screen.
 - The candidate as the game would show it: 240x160 at 1x and at 3x, with the longest text that can appear.
-- Beside it, one or two base screens of the same kind at the same zoom. The repository holds no pictures of the base's
-  screens: they are drawn for the round from tiles, tilemap and palette (list or shop: `app/graphics/shop/`,
-  `app/graphics/bag/`; entry: `app/graphics/naming_screen/`; card or pass: `app/graphics/frontier_pass/`). Nothing the
-  hack redrew goes beside the candidate, here or below: leave out every file that
-  [screens.md](../work/ideas-1/style-rules/screens.md) lists under "Left out as a standard".
+- For a new screen: beside it one or two base screens of a like kind at the same zoom, taken in the running game from
+  those still in Emerald's style (`docs/DESIGN.md`, "Look"): the naming screen (the emulator tools,
+  [`agents/mcp/`](../mcp/README.md)), the PC box (`uv run tests/play/screens.py OUT box`), a PokéNav sub-screen or the
+  Frontier Pass (the emulator tools, where a saved game reaches it). The text frame and lower case letters in them, and
+  the PC's background colours, are the hack's and no standard. No redrawn screen goes beside a new one (the Mart is
+  redrawn), nor any file that [screens.md](../work/ideas-1/style-rules/screens.md) lists under "Left out as a standard".
+- For an addition: the redrawn screen it joins, as it is today and with the addition (`screens.py` or the emulator
+  tools). Where a rule and that screen differ (Screens 6 to 8 most), the screen holds.
+- `shop/menu.png`, `naming_screen/menu.png` and `easy_chat/window.png` open as loose tiles: the pictures from the game
+  stand in their place. No script draws a base screen from its tiles. Where the game has no screen of a like kind in
+  Emerald's style (a shop, a list), the nearest one is given and the reviewer says so.
 - A window: the candidate beside base frames, `2.png` to `20.png` or `std.png` of `app/graphics/text_window/` (its
   `1.png`, `message_box.png` and `signpost.png` are the hack's), each drawn as one 12x6 tile box, at 3x.
 - An icon: at 1x and 6x on the panel colour it will sit on, between three base icons of its kind.
-- A battle panel: at 4x beside a base health box or pop-up.
+- A battle panel: at 4x beside a base health box or pop-up. Sheets that no script makes are made for the round with
+  Pillow.
 - Numbers: size and whether it is a multiple of 8; colours per bank, slot 0 and how many banks the screen uses; for an
   icon its drawn box, centre, colour count and outline colour; for a screen the windows' places and sizes in tiles, the
   lines of text and the brightness step of the background pattern; the text colours and fonts.
@@ -444,25 +480,26 @@ what was not measured: [screens.md](../work/ideas-1/style-rules/screens.md).
   lines in a 27x4 tile window at tile (2,15); a menu has the cursor at x 0, the words at x 8, 16 pixels a row; a
   description box is 3 lines at most in 48 pixels. Nothing is lettered by hand where a font does the job.
   `app/src/menu.c`, `app/src/item_menu.c`, `app/graphics/fonts/latin_narrow.png` (capitals, as in Screens 4).
-- **Screens 6. A panel is a flat card with a built edge:** a flat fill (white, cream or one pale tint), a 1 or 2 pixel
-  darker edge, often a 1 pixel lighter or middle line inside, corners cut in a pixel staircase of 2 to 5 pixels. Depth
-  comes from these two to four steps, never from a smooth gradient. `app/graphics/frontier_pass/bg.png`,
-  `app/graphics/shop/menu.png`, `app/graphics/naming_screen/menu.png`.
+- **Screens 6. A panel is a flat card with a built edge** (by eye): a flat fill (white, cream or one pale tint), a 1 or
+  2 pixel darker edge, often a 1 pixel lighter or middle line inside, corners cut in a pixel staircase of 2 to 5 pixels.
+  Depth comes from these two to four steps, never from a smooth gradient. `app/graphics/frontier_pass/bg.png`; the
+  naming screen in the game (`app/graphics/naming_screen/menu.png` opens as loose tiles).
 - **Screens 7. The ground is quiet pattern, not a picture:** thin stripes, a fine grid or a faint repeating Ball in two
   tones of one family, 10 to 66 apart in brightness (of 255), mostly under 35 (the PC's page 10, Easy Chat's grid 14,
   the Pokédex's stripes 60). Text sits on a panel, not on the pattern; a few pages are flat.
-  `app/graphics/pokemon_storage/scrolling_bg.png`, `app/graphics/easy_chat/window.png`,
-  `app/graphics/naming_screen/background.bin`.
+  `app/graphics/pokemon_storage/scrolling_bg.png`; the naming screen in the game
+  (`app/graphics/naming_screen/background.bin`). `app/graphics/easy_chat/window.png` opens as loose tiles.
 - **Screens 8. One ground colour per screen, picked for the screen** (Bag blue with purple for the boy, red for the
   girl, green in the Pyramid; shop purple; Pokédex green, greyer for the National; Frontier Pass blue; naming and Easy
   Chat pale cream), with panels white or cream; a header may add one or two colours. Cursors, scroll arrows and
   selection boxes are red-orange (255,82,0) with a dark red-brown shade (131,32,0).
   `app/graphics/interface/arrow_cursor.png`, `app/graphics/interface/outline_cursor.png`,
   `app/graphics/bag/menu_female.pal`.
-- **Screens 9. An item icon is 24x24 with one dark outline all round,** 1 pixel, mostly (49,49,49) (598 of 619; unlike
-  the people's rules). Light from the upper left, 2 to 3 steps a colour and a few white glints (upper left lighter in 67
-  in 100, darker in 10); 2 to 15 colours, median 10; centred at (12,12), about 20x19, often tilted. No ground, cast
-  shadow or words. `app/graphics/items/icons/potion.png`, `app/graphics/items/icons/rare_candy.png`,
+- **Screens 9. An item icon is 24x24 with one dark outline all round,** 1 pixel, mostly (49,49,49). 598 of 619 icons
+  have a dark neutral (that one or another) as their main edge colour; this is unlike the people's rules. Light from the
+  upper left, 2 to 3 steps a colour and a few white glints (upper left lighter in 67 in 100, darker in 10); 2 to 15
+  colours, median 10; centred at (12,12), about 20x19, often tilted. No ground, cast shadow or words.
+  `app/graphics/items/icons/potion.png`, `app/graphics/items/icons/rare_candy.png`,
   `app/graphics/items/icons/fire_stone.png`.
 - **Screens 10. A Pokémon icon on a screen** is 32x32 in two frames (a 32x64 file) with the same kind of outline, in
   (65,65,65) (1021 of 1027); 3 to 13 colours (median 9), about 22x22, the largest fill the frame. Drawing one: Pokémon 9
@@ -475,7 +512,7 @@ what was not measured: [screens.md](../work/ideas-1/style-rules/screens.md).
 - **Screens 12. States and counts have fixed signs.** A count is "×12"; where there is nothing to show it is "-", "--",
   "---" or "NONE". An empty slot is a sunken grey shape of what goes there. Pages are a row of small dots, the current
   one white or bright. An HP bar has two tones per colour (green, then yellow, then red) after an orange "HP". A chosen
-  thing changes its frame or colour and does not grow. `app/graphics/frontier_pass/bg.png`,
+  thing changes its frame or colour and does not grow (by eye). `app/graphics/frontier_pass/bg.png`,
   `app/graphics/battle_interface/ball_display.png`, `app/graphics/bag/menu.bin`.
 - **Screens 13. Battle panels.** A health box is cream (255,255,222) with a dark olive edge (32,57,0), a tan inner band,
   clipped corners and a flat dark teal shape (82,106,90) on one side below: it and the triggers beside it are the one
@@ -483,7 +520,7 @@ what was not measured: [screens.md](../work/ideas-1/style-rules/screens.md).
   `app/graphics/battle_interface/healthbox_singles_opponent.png`, `app/graphics/battle_interface/ability_pop_up.png`,
   `app/graphics/battle_interface/move_info_window_l.png`.
 
-### Theme
+### Theme (by eye)
 
 - A screen is a thing a young Trainer holds or visits: a bag, a card, a letter, a diploma, a pocket device, a shop
   counter, a PC box.
@@ -496,7 +533,9 @@ what was not measured: [screens.md](../work/ideas-1/style-rules/screens.md).
 
 ## Not covered yet
 
-No rules here for: a Pokémon that walks behind the player on the map (`overworld.png`), a trainer's back picture, the
-ground a battle stands on, the title and credits screens, minigames and contests, PC wallpapers, and the effects of a
-status condition, a stat arrow or a thrown Ball. The reviewer judges those only on "does it look like the game beside
-it" and says that it had no rules. The kit measures people only.
+No rules here for: map objects that are not people (a Pokémon standing on the map or walking behind the player,
+`overworld.png`; item balls; boulders), a trainer's back picture, the ground a battle stands on, the title and credits
+screens, minigames and contests, PC wallpapers, and the effects of a status condition, a stat arrow or a thrown Ball.
+For these too the reviewer is given pictures of the new work beside the game's own of the same kind (none that the hack
+drew or redrew). It judges only on "does it look like the game beside it" and says that it had no rules. The kit
+measures people only.

@@ -8,7 +8,9 @@ Paths below are under `app/graphics/`.
 
 The hack has redrawn some screens in its own look (`docs/DESIGN.md`, "Look": white cards on a flat page, the type's
 colour as accent). These rules are the base's and do not describe that look. A new element that stands on a redrawn
-screen would fail rules 6 to 8. Which standard holds there is the owner's call and is not settled here.
+screen would fail rules 6 to 8. The owner decided which holds (Jan 2, 2027;
+`docs/DESIGN.md`, "Look"): a new screen follows the base's look, and an addition to a redrawn screen matches that
+screen.
 
 ## Left out as a standard
 

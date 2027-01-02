@@ -30,8 +30,8 @@ script starts a median of 6 sprites (90th percentile 26).
 ### 2. Few colours in flat steps
 One 16-colour palette, slot 0 transparent. Colours used in a sheet: median 6, 10th to 90th percentile 2 to 11, most
 15. Pokémon pictures use a median of 14. Shading is 2 to 4 hard-edged steps of one hue (by eye). Little or no
-dithering: 193 of 248 sheets have under 2% checker blocks. No soft gradient. See-through is done by the hardware (`setalpha 12, 8`, the
-usual value), not drawn into the picture. Palettes are often borrowed from another sheet.
+dithering: 193 of 248 sheets have under 2% checker blocks. No soft gradient. See-through is done by the hardware
+    (`setalpha 12, 8`, the usual value), not drawn into the picture. Palettes are often borrowed from another sheet.
 - `app/graphics/battle_anims/sprites/embers.png`, `water_impact.png`, `impact.png`
 
 ### 3. Light and energy have no black outline
@@ -59,7 +59,7 @@ physical moves, used by 240 moves in all); it lives 8 frames. Splash, shake and 
 The attacker lunges or slides for a contact move: 107 of 330 physical moves, 13 of 214 special, 8 of 269 status.
 A lunge is about 20 pixels (16 to 24) over 4 frames out and 4 back. A slide is about 24 pixels (15 to 32) in 3 to 6
 frames. A special move may shake or scale the attacker instead. Both end where they began.
-- `gBattleAnimMove_HydroPump` (attacker shakes), `gBattleAnimMove_HyperBeam`
+- `gBattleAnimMove_Tackle` (a lunge), `gBattleAnimMove_Slam` (a slide)
 
 ### 7. Length: one to four seconds of the move itself
 Measured on the screen, from the announcement to the end of the HP bar, 33 base damaging moves ran 169 to 499 frames
@@ -171,7 +171,8 @@ are `SOUND_PAN_ATTACKER` and `SOUND_PAN_TARGET`. Repeated hits repeat the sound 
 - The frame count printed for each, and the frame the script starts.
 - For a new sprite sheet: the sheet at 1x and 4x on a mid-green or grey ground, beside two stock sheets of the same
   sort (energy beside energy, solid beside solid), with the colour count and the share of black on the edge.
-- For a new background: the full 240x112 view at 2x beside `fire1`, `ice` or `psychic`.
+- For a new background: the candidate's sheets show it in use, beside those of a base move with one (Sheer Cold,
+  Psycho Boost, Searing Shot). The background files open as sheets of pieces.
 - The type, power and category of the move, and whether it is the player's or the foe's side.
 
 ## Not measured
