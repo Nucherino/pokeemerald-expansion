@@ -37,3 +37,19 @@
 - [2:30, 2 badges, Route110] [2:30] Resumed on Route110. Team: Lucario L29, Crabrawler L25, Machop L26, Meditite L24, Falinks L23. Wattson rematch pending (Emolga Aerial Ace is the problem). Plan: train on Route 117, Rock Tomb on Lucario for Flying/Electric targets, then rematch.
 - [2:30, 2 badges, Route117] (auto) Caught: MAKUHITA:23. Party: LUCARIO:29 CRABRAWLER:25 MACHOP:26 MEDITITE:24 FALINKS:23 MAKUHITA:23.
 - [2:33, 2 badges, Route117] (auto) Caught: FARFETCHD:23. Party: LUCARIO:30 CRABRAWLER:26 MACHOP:26 MEDITITE:24 FALINKS:23 MAKUHITA:23.
+- [2:39, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 3. Party: LUCARIO:30 CRABRAWLER:26 MACHOP:27 MEDITITE:25 FALINKS:24 MAKUHITA:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:40, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:40, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LUCARIO:31 CRABRAWLER:26 MACHOP:27 MEDITITE:25 FALINKS:24 HARIYAMA:24.
+- [2:41, 3 badges, MauvilleCity_Gym] [~2:40, 3 badges (Dynamo, Wattson beaten)] Beat Wattson with Lucario L31 (Aura Sphere vs Chinchou/Manectric, Rock Tomb vs Emolga). Makuhita evolved to Hariyama. TM41 Volt Switch received. Next: Chuck's Granite Cave Hawlucha guardian (Route 106), Totem Den (Route 118) and Fortree gym. Reports filed for badge 3 review, bag UI, and story.
+- [3:09, 3 badges, Route114] (auto) Caught: SAWK:28. Party: LUCARIO:34 CRABRAWLER:30 MACHOKE:30 MEDITITE:28 FALINKS:28 HARIYAMA:28.
+- [3:10, 3 badges, Route114] (auto) Caught: CROAGUNK:28. Party: LUCARIO:34 CRABRAWLER:30 MACHOKE:30 MEDITITE:28 FALINKS:28 HARIYAMA:28.
+- [3:11, 3 badges, Route114] (auto) Caught: SCRAGGY:28. Party: LUCARIO:34 CRABRAWLER:30 MACHOKE:30 MEDITITE:28 FALINKS:28 HARIYAMA:28.
+- [3:20, 3 badges, MtChimney] [3:20, 3 badges, MtChimney] Beat Maxie (Magma) on Mt Chimney with auto; Archie arrived and thanked us. Note: heal() flew us to Mauville when a boss was nearby — use heal only when ready to leave. Next: Lavaridge Gym (Flannery, fire), then Route 112 etc.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LUCARIO:36 CRABRAWLER:32 MACHOKE:31 MEDITITE:30 FALINKS:29 HARIYAMA:29. Theirs: PONYTA:34 CAMERUPT:34 NUMEL:32 SLUGMA:32 TORKOAL:34.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUCARIO:36 CRABRAWLER:33 MACHOKE:32 MEDITITE:30 FALINKS:30 HARIYAMA:30.
+- [3:31, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:25, 4 badges, Lavaridge] Beat Flannery (Heat badge) with auto; Lucario, Crabrawler, Meditite fainted (auto went in at low HP — heal before bosses, and check HP). TM99 Overheat got. Next: Mossdeep/Slateport/Route 118 etc; check state Next.
+- [3:43, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUCARIO:38 CRABRAWLER:34 MACHOKE:33 MEDITITE:31 FALINKS:31 HARIYAMA:31. Theirs: GIRAFARIG:33 BIBAREL:33 KECLEON:33 LINOONE:34 SLAKING:35.
+- [3:45, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:45, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUCARIO:38 CRABRAWLER:35 MACHOKE:34 MEDITITE:33 FALINKS:32 HARIYAMA:32.
+- [3:46, 5 badges, PetalburgCity_WallysHouse] [3:35, 5 badges (Balance from Norman), Petalburg Wally's House] RUN OVER reached. Team: Lucario L38, Machoke L33, Hariyama L31, Crabrawler L34, Falinks L31, Meditite L31. Got HM03 Surf, Vs Seeker, TM34 Facade. Next for any successor: Fortree (Winona), then Mossdeep, Sootopolis, Ever Grande. Use Surf on water routes.

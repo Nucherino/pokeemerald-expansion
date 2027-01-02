@@ -1,0 +1,13 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter VENIPEDE:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: SURSKIT:5. Party: VENIPEDE:8 SURSKIT:5.
+- [0:10, 0 badges, Route103] Started bug-monotype run. Team: Venipede (Lv7, Poison Sting/Defense Curl/Rollout/Protect) and Surskit (Lv5, caught Route 103). Beat rival May on Route 103 (she used Rookidee); got Pokedex, Exp Share, 5 Poke Balls from Birch's lab. Next: Route 102 to Petalburg (Dad's gym, Norman).
+- [0:14, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to TIANA: ZIGZAGOON:4 SHROOMISH:4. Party: SURSKIT:6 VENIPEDE:9.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:9 VENIPEDE:12. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:10 VENIPEDE:12. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:10 VENIPEDE:13.
+- [0:32, 1 badges, RustboroCity_Gym] Badge 1 (Stone Badge) won from Roxanne, Rustboro. Team: Venipede Lv12 (Rollout is the finisher vs Rock; Poison Tail resisted by Rock), Surskit Lv10 (fainted to Rock Throw). Filed review 8/10 and ui on bag tabs. Next: trouble in Rustboro, then Dewford Town (Brawly). Need more bug types and Rock/Ground counters.
+- [0:34, 1 badges, Route116] (auto) Caught: NINCADA:11. Party: SURSKIT:10 VENIPEDE:13 NINCADA:11.
+- [0:41, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to DEVAN: GEODUDE:8 GEODUDE:8. Party: VENIPEDE:14 SURSKIT:11 NINCADA:11.
+- [0:47, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JANICE: MARILL:9. Party: NINCADA:11 SURSKIT:11 VENIPEDE:14.
+- [0:51, 1 badges, Route116] (auto) Caught: BUTTERFREE:13. Party: VENIPEDE:15 SURSKIT:13 NINCADA:11 BUTTERFREE:13.

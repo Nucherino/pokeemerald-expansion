@@ -1,0 +1,1 @@
+- [0:32, 1 badges] Q:  | A: Professor Birch gave me a Venipede in Littleroot, and I beat my rival May on Route 103 after catching a Surskit, then took on Roxanne in Rustboro for the Stone Badge. Next I'm going to Dewford Town, as the quest log says, and the trouble in Rustboro has to be looked into first.

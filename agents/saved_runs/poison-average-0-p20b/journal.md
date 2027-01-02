@@ -35,3 +35,23 @@
 - [2:25, 2 badges, Route110] (auto) Caught: GULPIN:20. Party: IVYSAUR:25 ARBOK:22 NIDORINA:23 VENONAT:20 SHROODLE:20 STUNKY:20.
 - [2:42, 2 badges, MauvilleCity_PokemonCenter_1F] [2:35, 2 badges, Mauville] Beat WALLY (rival-ish, Mauville gym door) on the 5th try: Arbok (ours) fell, Ivysaur Take Down + Super Potion loop, then Shroodle Slash crit KO'd their Arbok; Stunky died to Venonat Bug Bite; Nidorina Scratch finished Venonat. Used 5 Super Potions. Next: Mauville Gym (Wattson is Electric; Poison team: Nidorina/Ivysaur weak to ground/psychic, use Shroodle/Stunky/Arbok).
 - [2:50, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SHROODLE:24 ARBOK:25 NIDORINA:25 VENONAT:23 IVYSAUR:27 STUNKY:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SHROODLE:24 ARBOK:25 NIDORINA:25 VENONAT:23 IVYSAUR:27 STUNKY:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SHROODLE:25 ARBOK:26 NIDORINA:26 VENONAT:23 IVYSAUR:27 STUNKY:23.
+- [2:53, 3 badges, MauvilleCity_Gym] [2:52, 3 badges (Dynamo), MauvilleCity_Gym] Beat WATTSON (auto, 9 turns; Arbok Rock Tomb 2x vs Emolga). Got TM41 Volt Switch. Team: Shroodle L25, Arbok L26, Nidorina L26, Venonat L23, Ivysaur L27, Stunky L23. Next: heal, then Fly/Route 104 Toxicroak guardian (Petalburg Woods) and Route 118 totem den; then Abandoned... next gym Fortree/Winona per quest log.
+- [3:15, 3 badges, Route114] (auto) Caught: DUSTOX:23. Party: SHROODLE:27 ARBOK:28 VENONAT:25 STUNKY:26 IVYSAUR:29 NIDORINA:28.
+- [3:21, 3 badges, Route114] (auto) Caught: CROAGUNK:23. Party: GRAFAIAI:28 ARBOK:28 VENONAT:25 STUNKY:26 IVYSAUR:30 NIDORINA:28.
+- [3:34, 3 badges, PetalburgCity_PokemonCenter_1F] Took over at 3:34, 3 badges (Dynamo). Team: Ivysaur L30, Arbok L29, Venonat L27, Stunky L27, Nidorina L30, Grafaiai L29. Next: Route 112 cable car, Team Magma on Mt Chimney, then Lavaridge / Flannery gym.
+- [4:03, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: VENUSAUR:33 ARBOK:31 VENONAT:28 STUNKY:29 NIDORINA:31 GRAFAIAI:32. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:32.
+- [4:07, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:32. Party: VENUSAUR:33 ARBOK:31 VENONAT:28 STUNKY:29 NIDORINA:32 GRAFAIAI:32.
+- [4:09, 3 badges, Route112] (auto) Caught: WEEPINBELL:27. Party: ARBOK:32 VENUSAUR:33 VENONAT:29 STUNKY:30 NIDORINA:32 GRAFAIAI:32.
+- [4:11, 3 badges, Route112] (auto) Caught: TRUBBISH:27. Party: ARBOK:32 VENUSAUR:33 VENONAT:29 STUNKY:30 NIDORINA:32 GRAFAIAI:32.
+- [4:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: ARBOK:33 VENUSAUR:33 VENONAT:30 STUNKY:30 NIDORINA:32 GRAFAIAI:32. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:32.
+- [4:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: ARBOK:33 VENUSAUR:33 VENONAT:30 STUNKY:30 NIDORINA:32 GRAFAIAI:32. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:32.
+- [4:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ARBOK:33 VENUSAUR:34 VENONAT:30 STUNKY:31 NIDORINA:33 GRAFAIAI:33.
+- [4:23, 4 badges, LavaridgeTown_Gym_1F] Beat Flannery (Heat Badge, 4 badges). Got TM99 Overheat. Team: Arbok L33, Venusaur L34, Venonat L30, Stunky L31, Nidorina L33, Grafaiai L33. Next: heal, then Route 113/ Fortree / Winona route (Rustboro-Dewford-Mossdeep etc. per Next).
+- [4:40, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRAFAIAI:34 VENUSAUR:35 STUNKY:32 ARBOK:34 NIDORINA:34 VENOMOTH:31. Theirs: DELCATTY:30 LOUDRED:30 KECLEON:32 LINOONE:33 SLAKING:34.
+- [4:44, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:44, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAFAIAI:34 VENUSAUR:36 STUNKY:33 ARBOK:35 NIDORINA:35 VENOMOTH:31.
+- [4:45, 5 badges, PetalburgCity_WallysHouse] RUN OVER at 5 badges (Balance Badge from Norman; also got Surf HM03, TM34 Facade, Vs. Seeker, Heat Badge & TM99 Overheat). Team at end: Arbok L34, Venusaur L35, Venomoth L31, Stunky L32, Nidorina L34, Grafaiai L34. Next for any successor: Wally's house in Petalburg, Surf to Dewford/Sootopolis routes, Winona's Fortree gym.

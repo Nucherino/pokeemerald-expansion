@@ -1,0 +1,12 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter VENIPEDE:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: CATERPIE:6. Party: VENIPEDE:9 CATERPIE:6.
+- [0:13, 0 badges, Route102] (auto) Caught: SURSKIT:7. Party: VENIPEDE:9 CATERPIE:6 SURSKIT:7.
+- [0:14, 0 badges, Route102] Started BUG monotype run. Team: Venipede (starter, Lv9), Caterpie, Surskit. Got Pokedex, Exp Share, 5 balls from rival May (beat her on Route 103). Healed Petalburg PC. Next: see dad Norman at Petalburg Gym, then Route 104.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:10 METAPOD:9 VENIPEDE:12. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:9 AMAURA:10 NOSEPASS:12. Party: SURSKIT:10 BUTTERFREE:10 VENIPEDE:13.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne (Rustboro gym, Rock type: Geodude 9, Amaura 10, Nosepass 12). Team: Surskit 10, Butterfree 10, Venipede 13. Plan: train up on nearby wild Pokemon, then rematch. Surskit Water Gun is the best answer to rock.
+- [0:42, 0 badges, Route116] (auto) Caught: NINCADA:11. Party: VENIPEDE:15 SURSKIT:12 BUTTERFREE:12 NINCADA:11.
+- [0:50, 0 badges, RustboroCity_PokemonCenter_1F] Trained on Route 116 to Venipede 16, Butterfree 15, Surskit 13, Nincada 12 (caught Nincada on R116). Healed at Rustboro PC. Next: rematch ROXANNE at gym.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: VENIPEDE:16 BUTTERFREE:15 SURSKIT:13 NINCADA:12. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:54, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:9 AMAURA:10 NOSEPASS:12. Party: VENIPEDE:16 BUTTERFREE:15 SURSKIT:13 NINCADA:12.
+- [0:57, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: SURSKIT:14 BUTTERFREE:15 VENIPEDE:16 NINCADA:12 WURMPLE:6.

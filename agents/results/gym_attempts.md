@@ -7,9 +7,29 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 4 | 3 | 1.2 | 3.5 | 15.8 |
+| ROXANNE | 6 | 4 | 1.5 | 3.2 | 15.7 |
 | BRAWLY | 4 | 3 | 1.2 | 3.5 | 2.5 |
 | WATTSON | 4 | 2 | 2.0 | 3.2 | 24.2 |
+| FLANNERY | 4 | 2 | 1.5 | 1.5 | 14.5 |
+| NORMAN | 4 | 4 | 1.0 | 1.8 | 1.2 |
+
+## bug-average-0-p20
+
+- **ROXANNE, try 1: won** (+0 above; before: 4 wild, 15 trainers, 30 min)
+  - SURSKIT:10 VENIPEDE:12
+  - against GEODUDE:9 AMAURA:10 NOSEPASS:12
+
+## bug-average-0-p20b
+
+- **ROXANNE, try 1: lost** (+0 above; before: 5 wild, 15 trainers, 30 min)
+  - SURSKIT:10 METAPOD:9 VENIPEDE:12
+  - against GEODUDE:9 AMAURA:10 NOSEPASS:12
+- **ROXANNE, try 2: lost** (+4 above; before: 17 wild, 1 trainers, 17 min)
+  - VENIPEDE:16 BUTTERFREE:15 SURSKIT:13 NINCADA:12
+  - against GEODUDE:9 AMAURA:10 NOSEPASS:12
+- **ROXANNE, try 3: won** (+5 above; before: 5 wild, 6 trainers, 15 min)
+  - SURSKIT:14 BUTTERFREE:15 CASCOON:9 NINCADA:13 VENIPEDE:17
+  - against GEODUDE:9 AMAURA:10 NOSEPASS:12
 
 ## fighting-average-0-p20
 
@@ -31,6 +51,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 3: won** (+3 above; before: 0 wild, 10 trainers, 10 min)
   - LUCARIO:28 CRABRAWLER:23 HITMONLEE:23 MACHOP:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+0 above; before: 7 wild, 39 trainers, 51 min)
+  - HITMONLEE:30 CRABRAWLER:31 MACHOKE:30 LUCARIO:34 PAWMO:28
+  - against PONYTA:34 CAMERUPT:34 NUMEL:32 SLUGMA:32 TORKOAL:34
+- **FLANNERY, try 2: won** (+1 above; before: 16 wild, 0 trainers, 12 min)
+  - CRABRAWLER:33 HITMONLEE:32 MACHOKE:32 LUCARIO:35 PAWMO:30 SCRAGGY:30
+  - against PONYTA:34 CAMERUPT:34 NUMEL:32 SLUGMA:32 TORKOAL:34
+- **NORMAN, try 1: won** (+2 above; before: 1 wild, 10 trainers, 16 min)
+  - CRABRAWLER:34 HITMONLEE:34 MACHOKE:33 LUCARIO:37 SCRAGGY:31 PAWMO:32
+  - against GIRAFARIG:33 BIBAREL:33 KECLEON:33 LINOONE:34 SLAKING:35
 
 ## fighting-average-0-p20b
 
@@ -49,6 +78,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 3: won** (+5 above; before: 6 wild, 0 trainers, 10 min)
   - LUCARIO:30 CRABRAWLER:26 MACHOP:27 MEDITITE:25 FALINKS:24 MAKUHITA:23
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 8 wild, 39 trainers, 46 min)
+  - LUCARIO:36 CRABRAWLER:32 MACHOKE:31 MEDITITE:30 FALINKS:29 HARIYAMA:29
+  - against PONYTA:34 CAMERUPT:34 NUMEL:32 SLUGMA:32 TORKOAL:34
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 11 trainers, 12 min)
+  - LUCARIO:38 CRABRAWLER:34 MACHOKE:33 MEDITITE:31 FALINKS:31 HARIYAMA:31
+  - against GIRAFARIG:33 BIBAREL:33 KECLEON:33 LINOONE:34 SLAKING:35
 
 ## poison-average-0-p20
 
@@ -61,6 +96,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 33 wild, 33 trainers, 103 min)
   - VENONAT:24 IVYSAUR:28 ARBOK:24 STUNKY:24 SHROODLE:24 NIDORINA:28
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 8 wild, 48 trainers, 68 min)
+  - VENUSAUR:34 ARBOK:30 STUNKY:30 VENONAT:28 NIDORINA:33 GRAFAIAI:32
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:32
+- **NORMAN, try 1: won** (+1 above; before: 2 wild, 10 trainers, 20 min)
+  - GRAFAIAI:34 ARBOK:32 STUNKY:32 VENUSAUR:35 NIDORINA:34 VENONAT:30
+  - against DELCATTY:30 LOUDRED:30 KECLEON:32 LINOONE:33 SLAKING:34
 
 ## poison-average-0-p20b
 
@@ -76,3 +117,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 35 wild, 32 trainers, 90 min)
   - SHROODLE:24 ARBOK:25 NIDORINA:25 VENONAT:23 IVYSAUR:27 STUNKY:23
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+1 above; before: 7 wild, 48 trainers, 70 min)
+  - VENUSAUR:33 ARBOK:31 VENONAT:28 STUNKY:29 NIDORINA:31 GRAFAIAI:32
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:32
+- **FLANNERY, try 2: won** (+1 above; before: 12 wild, 0 trainers, 12 min)
+  - ARBOK:33 VENUSAUR:33 VENONAT:30 STUNKY:30 NIDORINA:32 GRAFAIAI:32
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:32
+- **NORMAN, try 1: won** (+1 above; before: 1 wild, 10 trainers, 17 min)
+  - GRAFAIAI:34 VENUSAUR:35 STUNKY:32 ARBOK:34 NIDORINA:34 VENOMOTH:31
+  - against DELCATTY:30 LOUDRED:30 KECLEON:32 LINOONE:33 SLAKING:34
