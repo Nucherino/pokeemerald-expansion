@@ -42,7 +42,7 @@ before and after the change are marked as coming from different saved games.
 | 13:21 | The emulator fix (TLS-335) reached `dev` as landing 18 | The pinned release with a checksum. 12 checks here, the story check in five parts on check machines: all passed. |
 | 13:22 | The player machines took the fix and started their games | About 1 h 40 min of the window was lost. No replacement machine was started. |
 | 15:04 | The last of the twenty games ended | All twenty reached the fifth Badge, 3.75 to 6.4 play hours each, 1.3M to 3.4M tokens a game (limit 3.5M); about $3.60 for the players and $0.86 for the three machines' own sessions, as they count themselves. The machines are archived. |
-| 15:10 | The games' evidence was collected | Tables, levels (`agents/results/levels_p20.csv`), the bosses' table (`agents/results/bosses_p20.md`) and the round's record, on their way to `dev` through the push gate. Three analysts are reading the players' reports for the part "From the players" below. |
+| 15:10 | The games' evidence was collected | Tables, the levels file and the bosses' table (both named `p20` in the results folder) and the round's record, on their way to `dev` through the push gate. Three analysts are reading the players' reports for the part "From the players" below. |
 
 ## 2. Bugs and tool faults fixed (the blanket yes)
 
