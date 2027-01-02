@@ -22,7 +22,7 @@ the state it started from.
   `agents/saved_runs/*-p20` and `*-p20b` from the three branches with `git checkout BRANCH -- FOLDERS`; add the
   branches' rows for those games to `playthrough_runs.csv` (kept sorted by its first field) and
   `gym_attempts.csv` (appended), the older rows untouched; the machines' two digests and album go as NEW files
-  under `agents/results/rounds/play20/mN/` (the stored digests do not change, so the evidence check needs no new
+  in a folder for each machine under the round's folder in `agents/results/rounds/` (the stored digests do not change, so the evidence check needs no new
   line); `agents/players/bosses.py p20,p20b --no-fetch`; `agents/sim/levels_from_games.py p20`; `round.json`
   shaped like `league-above`'s (games by tag, `jobs` empty, the three machines, the commit the games record:
   2ed8622f, the ROM db867522); the caretakers archived and their usage in `caretakers.json`;
@@ -30,7 +30,7 @@ the state it started from.
   `agents/results/rounds.md`; the checks; the push gate. Everything under `agents/results` is held to its bytes
   once on `dev`, so the manifest, the caretakers' rows and the levels are finished first. Then TLS-332 (the jobs,
   the round's entry and the pins removed), the bugs the players hit fixed, ONE paper for the owner, and the League
-  and Gym simulations of all 18 types through the queue with `--levels agents/results/levels_p20.csv` (the
+  and Gym simulations of all 18 types through the queue with `--levels` and the levels file that `levels_from_games.py` wrote (the
   players stopped at the 5th Badge, so Gyms 6 to 8 and the League are read at the built-in levels).
   **Campaign piece 1:** wave 2 (BUG-026, UI-034, TLS-313) is accepted by its reviewers and with QA in
   `/home/user/wt/qa19`; wave 3 is BAL-052 (built, d0fe4339 on `bal-052-build`, with its reviewer; its Bag-full
