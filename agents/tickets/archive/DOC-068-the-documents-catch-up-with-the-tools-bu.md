@@ -3,7 +3,7 @@ id: DOC-068
 team: docs
 owner_team: documentation
 title: The documents catch up with the tools built on Jan 1: the reviews' open notes
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ A doc-keeper reads those Logs and the merged code, and puts right each note abou
 tests/docs_check.py and agents/orchestrator/reference.py --check are clean; a reviewer finds each changed sentence true of the code on the session branch.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -52,3 +53,4 @@ tests/docs_check.py and agents/orchestrator/reference.py --check are clean; a re
 - 2027-01-01, the orchestrator: implementing to testing.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1; on dev with the fifteenth landing (374c69dc)

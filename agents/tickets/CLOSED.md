@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (466)
+## Complete (469)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -115,6 +115,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-059](archive/DOC-059-the-guides-for-engineers-and-students-kn.md) | docs | engineering | The guides for engineers and students know today's tools | normal | 1 | normal |  | doc-keeper | code-reviewer |
 | [DOC-060](archive/DOC-060-the-playing-machine-s-brief-says-what-to.md) | docs | engineering | The playing machine's brief says what to do with a game that is on another ROM than its job's | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-062](archive/DOC-062-each-topic-of-design-and-story-has-one-h.md) | docs | documentation | Each topic of design and story has one home before the campaign is rewritten | normal | 1 | normal |  | doc-keeper-2 | merge.reviewer |
+| [DOC-068](archive/DOC-068-the-documents-catch-up-with-the-tools-bu.md) | docs | documentation | The documents catch up with the tools built on Jan 1: the reviews' open notes | normal | 1 | small |  | docs.keeper-7 | docs.reviewer-9 |
 | [TLS-101](archive/TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | engineering | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-102](archive/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-103](archive/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |
@@ -174,6 +175,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-304](archive/TLS-304-the-players-party-cursor-walks-the-tag-b.md) | tools | engineering | The players' party cursor walks the tag battle's new card screen | normal | 1 | small |  | coder-9 | tools.reviewer |
 | [TLS-309](archive/TLS-309-a-clip-with-sound-of-a-battle-moment-so.md) | tools | engineering | A clip with sound of a battle moment, so the owner can hear a change | normal | 1 | small |  | coder-11 | merge.reviewer-2 |
 | [TLS-310](archive/TLS-310-the-pool-of-check-and-builder-machines-h.md) | tools | engineering | The pool of check and builder machines holds ten at once, on the owner's word | normal | 1 | small | **yes** 2027-01-01 | coder-15 | tools.reviewer-6 |
+| [TLS-312](archive/TLS-312-the-push-gate-s-table-knows-tests-gfx-ch.md) | tools | engineering | The push gate's table knows tests/gfx_check.py and tests/play/clip.py | normal | 1 | small | **yes** 2027-01-01 | coder-40 | tools.reviewer-21 |
 | [TXT-038](archive/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 | merge.reviewer |
 | [TXT-039](archive/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
 | [TXT-042](archive/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | merge.reviewer |
@@ -222,6 +224,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-215](archive/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 | coder-175 | code-reviewer |
 | [TLS-219](archive/TLS-219-the-old-brief-of-the-simulator-s-first-c.md) | tools | engineering | The old brief of the simulator's first cloud pass no longer asks a machine for a message | low | 1 | small | **yes** 2026-12-30 | coder-213 | code-reviewer |
 | [TLS-224](archive/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 | code-reviewer |
+| [TLS-225](archive/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  | coder-41 | tools.reviewer-24 |
 | [TLS-229](archive/TLS-229-unyes-refuses-a-ticket-with-a-damaged-st.md) | tools | engineering | `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes | low | 1 | small |  | coder-28 | tools.reviewer-13 |
 | [TLS-237](archive/TLS-237-a-round-without-games-that-holds-an-inte.md) | tools | engineering | A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word | low | 1 | small |  | coder-205 | code-reviewer |
 | [TLS-244](archive/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  | coder-201 | code-reviewer |

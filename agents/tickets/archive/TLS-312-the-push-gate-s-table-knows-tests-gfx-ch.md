@@ -3,7 +3,7 @@ id: TLS-312
 team: tools
 owner_team: engineering
 title: The push gate's table knows tests/gfx_check.py and tests/play/clip.py
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -33,6 +33,7 @@ In agents/config/test-routing.yaml: each script joins the guard check-scripts, a
 pre_push.py --list for a change of tests/gfx_check.py alone, and of tests/play/clip.py alone, names the guard check-scripts and the checks of the sibling's rule, not all twenty. test_routing passes; its floor test fails if any third file asks for fewer checks. reference.py --check: 0 differ.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -64,3 +65,4 @@ pre_push.py --list for a change of tests/gfx_check.py alone, and of tests/play/c
 - 2027-01-01, tools.reviewer-21: verdict accept for commit db4fd0be457c5285bd6437ed95377c8e5fa81dcf: Review at db4fd0be: accept, no must-fix. Old against new table over all tracked files and lookalike paths: only the two scripts changed; each goes from 20 checks to 6 (the owner's yes) and gains the guard check-scripts; no other path lost a check or guard; an unknown path still asks 20. A third guarded script with no command fails the gate test; a third file losing checks fails the floor test; taking one exception out of the guard fails both. The exceptions are named lists. No clash with TLS-231. Ran: four test modules 254 OK, check_config 0 faults, docs_check clean, reference.py --check 0 differ. Not must-fix: docs/WORKFLOWS.md line 430 names clip.py for tools_check.py but not gfx_check.py.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1; on dev with the fifteenth landing (374c69dc)

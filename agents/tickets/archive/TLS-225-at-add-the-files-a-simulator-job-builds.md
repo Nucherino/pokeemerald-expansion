@@ -3,7 +3,7 @@ id: TLS-225
 team: tools
 owner_team: engineering
 title: At `add`, the files a simulator job builds on are looked at
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -37,6 +37,7 @@ gives; a missing file or another content is a fault at `add`.
 - Old script against new: nothing that was refused is accepted.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -64,3 +65,4 @@ gives; a missing file or another content is a fault at `add`.
 - 2027-01-01, tools.reviewer-24: verdict accept for commit 751cec56cba1b2cf10669e1ba2dce5e1ed405739: Review at 751cec56: accept, no must-fix. The fixture holds only additions and the assertions are unchanged; the mock of commit_of hides nothing under test (a planner writing wrong sha1s still fails it). Probes as required: a missing file, a wrong sha1, an uncommitted file, climbing or odd paths, a mixed batch, no builds_on, another kind. The 4 new tests fail on the old script. The real queue plans the same with old and new script. Not must-fix: a symlink committed under the named .csv is taken by add when the sha1 is that of the link's target text (run_job.py refuses links later). For the landing: TLS-239 does not touch the same lines; a trial merge was clean. Not run: the whole folder of the orchestrator's tests, make, emulator.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1; on dev with the fifteenth landing (374c69dc)
