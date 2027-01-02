@@ -25,6 +25,8 @@ from test_scheduler import job, queue_of, short  # noqa: E402
 
 REAL = conf.load(REPO / "agents/config/resources.yaml")
 NOW, BEFORE = "2027-01-05T10:00:00Z", "2026-12-31T23:00:00Z"
+# the approval without its paid rounds, for BEFORE: on that day the play test's entry, whose yes is later, is a fault of the whole approval
+NO_ROUNDS = {**REAL, "spending": {name: value for name, value in REAL["spending"].items() if name != "rounds"}}
 COMMIT = "1" * 40
 
 
@@ -80,8 +82,8 @@ class OnePool(unittest.TestCase):
         for made, now, why in ((builder("one", owner_yes=None), NOW, "has no dated yes of the owner"),
                                (builder("one", owner_yes={"date": "2026-12-31", "words": "made up"}), BEFORE, "the owner's yes for builders' machines is of 2027-01-01")):
             with self.subTest(why=why):
-                self.assertIn(why, queue_of(REAL, made).plan(now)[0])
-        self.assertEqual(short(queue_of(REAL, job("story", "story-check", owner_yes={"date": "2026-12-31", "words": "made up"})).plan(BEFORE)), ["START 1 story"])
+                self.assertIn(why, queue_of(NO_ROUNDS if now == BEFORE else REAL, made).plan(now)[0])
+        self.assertEqual(short(queue_of(NO_ROUNDS, job("story", "story-check", owner_yes={"date": "2026-12-31", "words": "made up"})).plan(BEFORE)), ["START 1 story"])
         without = copy.deepcopy(REAL)
         del without["spending"]["builders"]
         self.assertIn("it has no entry for builders' machines that names them (spending.builders)", queue_of(without, builder("one")).plan(NOW)[0])

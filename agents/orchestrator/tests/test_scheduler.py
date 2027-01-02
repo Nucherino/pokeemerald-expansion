@@ -191,9 +191,11 @@ class Unapproved(unittest.TestCase):
 
 class AsRecorded(unittest.TestCase):
     """The owner's approval as agents/config/resources.yaml has it: script-only checks, ten machines (five until the
-    owner allowed more on Jan 1, 2027), no end day (the owner, Dec 30, 20:14 UTC), and no paid round. A new approval changes these. FIRST is the approval as it stood on Dec 30
-    before that, in the form with one last moment for everything and the kind sim-share in the list: it reads as it did."""
-    AT, LAST, AFTER = "2026-12-30T12:00:00Z", "2026-12-31T19:00:00Z", "2026-12-31T19:00:01Z"
+    owner allowed more on Jan 1, 2027), no end day (the owner, Dec 30, 20:14 UTC), and one paid round, the play test of Jan 2,
+    2027 (play20, TLS-331). A new approval changes these. FIRST is the approval in the form it had before "no end day", with
+    one last moment for everything and the kind sim-share in the list: it reads as it did. AT, LAST and AFTER are on the day of
+    the round's yes, because an entry with a later yes is a fault of the whole approval; LAST is a made-up last moment."""
+    AT, LAST, AFTER = "2027-01-02T12:00:00Z", "2027-01-02T19:00:00Z", "2027-01-02T19:00:01Z"
     COVERED = CHECKS
     FIRST = {**REAL, "spending": {**REAL["spending"], "covers": {"kinds": [*CHECKS, "sim-share"], "machines": 5, "until": LAST}}}
 
@@ -215,7 +217,8 @@ class AsRecorded(unittest.TestCase):
                 self.assertEqual(queue.event("started", "one", self.LAST), f"started on slot {slot}")
 
     def test_a_check_is_planned_and_started_after_the_old_end_day(self) -> None:
-        self.assertEqual((REAL["spending"]["covers"], REAL["spending"].get("rounds")), ({"kinds": list(CHECKS), "machines": 10, "until": "no end day"}, None))
+        self.assertEqual(REAL["spending"]["covers"], {"kinds": list(CHECKS), "machines": 10, "until": "no end day"})
+        self.assertEqual([entry["round"] for entry in REAL["spending"]["rounds"]], ["play20"])
         for kind in CHECKS:
             for now in (self.AFTER, "2028-03-01T00:00:00Z"):
                 with self.subTest(kind=kind, now=now):
@@ -255,6 +258,17 @@ class AsRecorded(unittest.TestCase):
                 self.assertEqual(queue.busy_slots(), {})
         (held,) = queue_of(REAL, self.job("one", "idle-sim")).plan(self.AT)
         self.assertIn("idle simulator work is not allowed yet (pool.idle_simulator_allowed)", held)  # and as the settings are, this first
+
+    def test_the_play_tests_round_covers_its_players_to_its_last_moment_and_nothing_else(self) -> None:
+        (entry,) = REAL["spending"]["rounds"]
+        until = job_auth.moment_of(entry["until"])
+        self.assertEqual(job_auth.play_fault(REAL, until, "play20"), "")
+        self.assertIn(f"covers the round play20 until {entry['until']}", job_auth.play_fault(REAL, until + datetime.timedelta(seconds=1), "play20"))
+        self.assertIn("this one names no round", job_auth.play_fault(REAL, until))
+        self.assertIn("no entry covers targeted-play jobs of the round play21", job_auth.play_fault(REAL, until, "play21"))
+        self.assertIn("no entry covers sim-share jobs of the round play20", job_auth.spending_fault(REAL, "sim-share", until, "play20"))
+        before = job_auth.moment_of("2027-01-01T23:59:59Z")  # the day before the owner's yes
+        self.assertIn("has no day and no words of the owner", job_auth.play_fault(REAL, before, "play20"))
 
     def test_every_job_still_needs_its_own_dated_yes(self) -> None:
         queue = queue_of(REAL, job("one", "story-check", yes=False))

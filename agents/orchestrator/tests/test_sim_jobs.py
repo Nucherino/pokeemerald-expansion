@@ -32,6 +32,8 @@ NOW = "2027-01-05T10:00:00Z"
 # good on every made-up day used here, from AT to NOW: seven days, the most a yes may run
 YES = {"date": "2026-12-30", "words": "yes, run it", "until": "2027-01-06"}
 AT = "2026-12-30T12:00:00Z"  # inside the real spending approval, which ends before NOW
+# the day of the yes for the play test's round (TLS-331): on a day before it, that entry is a fault of the whole real approval
+ON = "2027-01-02T12:00:00Z"
 # an approval that covers every kind of job at NOW, after the real one's last moment: here only the owner's yes can hold a job
 COVERED = {**REAL, "spending": {"approved": True, "approved_on": "2027-01-05", "owner_words": "yes, up to the first mark", "allowance_checked": "read from the account's page",
                                 "marks": [1000000], "covers": {"kinds": list(REAL["job_kinds"]), "machines": 18, "until": "2027-02-01T00:00:00Z"}}}
@@ -171,7 +173,7 @@ class Stored(Folder):
         code, said = self.run_at(AT, LEVERS[0], more=said_yes(YES))
         self.assertEqual(code, 0, said[-2000:])
         self.assertEqual([job["owner_yes"] for job in self.jobs()], [YES] * len(self.jobs()))
-        # the real approval holds no entry for a paid round (TLS-216): with a dated yes the queue still holds every one of
+        # the real approval holds no entry for a round of the simulator: with a dated yes the queue still holds every one of
         # these jobs on a cloud machine. With a made-up entry for their round none is held up to its last moment and all are
         # held after it; an entry for another round covers none of them. The script is handed the time.
         self.assertEqual({job["where"] for job in self.jobs()}, {"pool"})
@@ -181,7 +183,7 @@ class Stored(Folder):
                      "(spending.covers.kinds); any other job needs an entry for its round, and no entry covers sim-share jobs of the round "
                      "made-up (spending.rounds)")
         for name, of_round, now, why in (
-                ("real", None, AT, uncovered), ("another", "another", AT, uncovered), ("last", "made-up", last, None),
+                ("real", None, ON, uncovered), ("another", "another", AT, uncovered), ("last", "made-up", last, None),
                 ("after", "made-up", "2026-12-31T19:00:01Z",
                  f"the spending approval covers the round made-up until {last}, and it is 2026-12-31T19:00:01Z (spending.rounds)")):
             settings = contextlib.nullcontext()  # the real file, as the script reads it

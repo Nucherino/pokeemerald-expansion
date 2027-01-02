@@ -523,7 +523,8 @@ class Fleet(Folder):
     def test_play_of_a_paid_round(self) -> None:
         """A job that names a round is covered by `dev`'s entry for that round and by nothing else; one that names none
         is covered only by `covers`, which cannot name the players' kinds beside `no end day`."""
-        real = (REPO / "agents/config/resources.yaml").read_text()
+        # without the paid rounds it may hold: this test puts in its own
+        real = re.sub(r"(?ms)^  rounds:\n.*?(?=^machine:\n)", "", (REPO / "agents/config/resources.yaml").read_text())
         entry = ('  rounds:\n    - round: r6\n      kinds: [targeted-play, fleet-share]\n      machines: 2\n'
                  '      until: "2099-01-01T00:00:00Z"\n      approved_on: "2026-12-01"\n      owner_words: "yes, this round"\n')
         self.assertEqual(real.count("\nmachine:\n"), 1)
@@ -643,9 +644,38 @@ class Fleet(Folder):
         done = self.fleet("play", "JOB=r6-fire")
         self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
 
-    def test_the_real_list_authorizes_nothing_yet(self) -> None:
-        jobs = json.loads((REPO / "agents/orchestrator/authorized_jobs.json").read_text())
-        self.assertEqual(jobs["jobs"], [])
+    def test_the_real_list_authorizes_the_play_test_and_nothing_else(self) -> None:
+        """TLS-331: twenty games on Jan 2, 2027, two jobs on each of three machines. When the play test is over the list is
+        empty again. The commit, the ROM and the hour of STOP_AT are the orchestrator's, and are not pinned."""
+        (entry,) = conf.load(REPO / "agents/config/resources.yaml")["spending"]["rounds"]
+        until = job_auth.moment_of(entry["until"]).timestamp()
+        every = {"MODEL": "haiku", "EFFORT": "high", "LEVELS": "average", "STARTERS": "0", "J": "2", "END_BADGE": "5",
+                 "GAME_KTOKENS": "3500", "HOLD_FIVE": "0.85", "HOLD_WEEK": "1.0", "TRAVEL": "explorer", "INTERVIEW": "0"}
+        shares = {"m1": "FIGHTING POISON BUG", "m2": "STEEL FIRE ELECTRIC", "m3": "ICE DRAGON DARK FAIRY"}
+        expected = [(f"play20-{machine}{half}", "play", "authorized", "play20", f"claude/p20-{machine}", len(share.split()), "2027-01-02",
+                     entry["owner_words"], "2027-01-03", {**every, "TYPES": share, "TAG": tag}, True, "")
+                    for machine, share in shares.items() for half, tag in (("a", "p20"), ("b", "p20b"))]
+
+        def told(jobs: list) -> list:
+            out = []
+            for job in jobs:
+                settings = dict(job["settings"])
+                in_time = 0 < int(settings.pop("STOP_AT")) < until  # a moment, and before the round's last one
+                out.append((job["id"], job["kind"], job["state"], job.get("round"), job["branch"], job["games"], job["owner_yes"]["date"],
+                            job["owner_yes"]["words"], job["expires"], settings, in_time, job_auth.digest_fault(job)))
+            return sorted(out, key=lambda row: row[0])
+
+        jobs = json.loads((REPO / "agents/orchestrator/authorized_jobs.json").read_text())["jobs"]
+        self.assertEqual(told(jobs), expected)
+        # and the comparison above sees each of these in a list that `authorize` could have written: each with its own digest
+        changes = ({"MODEL": "sonnet"}, {"STARTERS": "1"}, {"END_BADGE": "8"}, {"GAME_KTOKENS": "20000"}, {"STOP_AT": str(int(until) + 1)})
+        others = [[{**jobs[0], "settings": {**jobs[0]["settings"], **change}}, *jobs[1:]] for change in changes]
+        others.append([*jobs, {**jobs[0], "id": "play20-m4a"}])  # a seventh job
+        for other in others:
+            other = json.loads(json.dumps(other))
+            for job in other:
+                job["owner_yes"]["digest"] = job_auth.digest_of(job)
+            self.assertNotEqual(told(other), expected)
 
 
 class Batch(Folder):

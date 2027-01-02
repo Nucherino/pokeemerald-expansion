@@ -51,6 +51,15 @@ spending:
     until: "no end day"
     approved_on: "2027-01-01"
     owner_words: "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.] You have free rein to as manyVMs as you need [The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side. The orchestrator then told the owner it would raise the pool from five to ten.]"
+  # one paid round: the play test of twenty Haiku games to the 5th Badge, two a changed type (TLS-331). The entry leaves this
+  # file when the play test is over.
+  rounds:
+    - round: play20
+      kinds: [targeted-play, fleet-share]
+      machines: 3
+      until: "2027-01-03T12:00:00Z"
+      approved_on: "2027-01-02"
+      owner_words: "To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]"
 machine:
   cores: 4
   emulators: 4                    # at once on one machine, every checkout and worktree counted together
