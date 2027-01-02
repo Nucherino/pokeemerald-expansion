@@ -3,7 +3,7 @@ id: TLS-311
 team: tools
 owner_team: engineering
 title: The story check's fight driver picks the next Pokemon when the game asks for one
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: tests/play/story_check.py, tests/play/check_harness.py, tests/README.md
 assignee: coder-36
-reviewer: tools.reviewer-26
+reviewer: merge.reviewer-3
 tests: uv run tests/play/check_harness.py; uv run tests/play/story_check.py DRAGON
 tokens: 0
 ---
@@ -33,6 +33,7 @@ In Run.fight(): when the game waits in the party menu for a replacement during a
 The new test fails on the old driver and passes on the new one. uv run tests/play/story_check.py DRAGON passes on the variety batch's ROM in three runs out of three, and the probe that stuck in 3 of 10 fights sticks in none of 10. The story check's other steps and what they judge are unchanged (the diff shows no changed assertion). tests/README.md says in one sentence what the driver does when a Pokemon faints.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -56,3 +57,6 @@ The new test fails on the old driver and passes on the new one. uv run tests/pla
 - 2027-01-01, tools.reviewer-26: verdict accept for commit bcd2275521e860b1d0a86a4ddce1ecd8d45c576d: Review at bcd22755: accept, no must-fix. 'Nothing changed in what a run must show' holds: no assertion, step, expected value or exit path differs; the added A changes only how the driver plays (it answers 'Use next Pokemon?' with yes; without it the test's wild fight ends as ran away). The fight loop stays capped at 4000 steps; a loss still ends as outcome 2. Ran: check_harness ok; the old fight() fails the trainer and the wild case; scratch probes: an Egg is skipped, all fainted loses, a double battle refuses the partner already out and then wins; DRAGON -j 2 clean in 720 s; DRAGON rivals only, 6 runs clean, one with a faint, a replacement and a win; PSYCHIC rivals and bosses clean; tools_check 262 OK. Not must-fix: other screens in the middle of a battle (Revival Blessing, the move-learn summary) now wait out the cap and report 'a battle did not end'; a multi battle's layout differs (not reached by the story check); the test does not cover an Egg.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, merge.reviewer-3: verdict accept for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: Merge review at f8ba2de1: whole; only tests/README.md differs (TLS-161, DOC-068).
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-3' (it was 'tools.reviewer-26').
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)

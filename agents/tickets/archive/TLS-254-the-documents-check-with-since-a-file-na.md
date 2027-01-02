@@ -3,7 +3,7 @@ id: TLS-254
 team: tools
 owner_team: engineering
 title: The documents check with `--since`: a file name without a dot, and a path part too long for the disk
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: read and tried by the orchestrator (Dec 31) after notes of the reviews
 depends_on: -
 paths: tests/docs_check.py, tests/tools_check.py
 assignee: coder-32
-reviewer: tools.reviewer-22
+reviewer: merge.reviewer-3
 tests: python3 tests/tools_check.py DocumentsSince; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -40,6 +40,7 @@ names that are a tracked file's whole name and appear in backticks); the path te
 - A second party's word is recorded for the guard over check scripts at the push.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -56,3 +57,6 @@ names that are a tracked file's whole name and appear in backticks); the path te
 - 2027-01-01, tools.reviewer-22: verdict accept for commit a5d17bd8cf92dc15a16c56f43b32a54216c874d3: Review on the machine at ae41c63b: accept, no fix round. Open, none must-fix: a dotless name beside other words is not followed (asserted by the new test and said in the script's description); agents/teams/docs.md step 4 does not name this limit; the plain check without --since still stops with a traceback on an over-long name, as before; the stderr line does not say which word was too long.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, merge.reviewer-3: verdict accept for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: Merge review at f8ba2de1: whole; the only difference is TLS-161's tests.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-3' (it was 'tools.reviewer-22').
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)

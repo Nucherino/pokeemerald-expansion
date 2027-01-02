@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (469)
+## Complete (478)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -66,6 +66,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-286](archive/TLS-286-three-real-games-run-as-a-trial-and-the.md) | tools | engineering | Three real games run as a trial, and the settings, the job list and their tests say so while it runs | high | 1 | normal | **yes** 2026-12-31 | orchestrator | code-reviewer |
 | [TLS-289](archive/TLS-289-a-change-to-the-trainers-the-species-or.md) | tools | engineering | A change to the trainers, the species or the maps runs the tests that read them | high | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-291](archive/TLS-291-the-interviewer-asks-a-short-game-too.md) | tools | engineering | The interviewer asks a short game too | high | 1 | small |  | coder | code-reviewer |
+| [TLS-315](archive/TLS-315-the-style-kit-a-script-measures-the-game.md) | tools | engineering | The style kit: a script measures the game's own people pictures, scores a new one against them and lays out its sheets | high | 1 | hard |  | senior-coder-6 | merge.reviewer-3 |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [DOC-024](archive/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 | doc-keeper-224 | code-reviewer |
@@ -83,6 +84,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-203](archive/TLS-203-a-top-up-s-earlier-rows-come-with-their.md) | tools | engineering | A top-up's earlier rows come with their settings, and the same rows are one work | normal | 2 | small |  | coder-134 | code-reviewer |
 | [TLS-235](archive/TLS-235-a-round-s-manifest-counts-its-caretakers.md) | tools | engineering | A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session | normal | 2 | normal |  | coder-195 | code-reviewer |
 | [TLS-246](archive/TLS-246-one-part-of-the-play-tools-check-fails-n.md) | tools | engineering | One part of the play tools' check fails now and then: the catch after the learned move | normal | 2 | small |  | coder | code-reviewer |
+| [TLS-253](archive/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 | coder-33 | merge.reviewer-3 |
 | [TXT-035](archive/TXT-035-three-lines-the-player-can-catch-the-gam.md) | text | player-experience | Three lines the player can catch the game out on | normal | 2 | small | **yes** 2026-12-31 | coder-3 | code-reviewer |
 | [ANI-036](archive/ANI-036-a-critical-hit-can-be-seen-and-heard-whe.md) | animation | art | A critical hit can be seen and heard when it lands | normal | 1 | small | **yes** 2026-12-31 | coder-6 | merge.reviewer |
 | [ANI-037](archive/ANI-037-battles-keep-their-pace-in-a-longer-game.md) | animation | art | Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut | normal | 1 | normal | **yes** 2026-12-31 | coder-7 | merge.reviewer |
@@ -145,6 +147,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-154](archive/TLS-154-a-round-s-token-rows-are-collected-from.md) | tools | player-experience | A round's token rows are collected from every machine | normal | 1 | normal |  | coder-96 | code-reviewer |
 | [TLS-157](archive/TLS-157-a-fleet-job-can-end-its-games-at-a-badge.md) | tools | player-experience | A fleet job can end its games at a Badge | normal | 1 | normal | **yes** 2026-12-30 | coder-197 | code-reviewer |
 | [TLS-160](archive/TLS-160-a-picture-that-a-ticket-cites-is-kept-wh.md) | tools | art | A picture that a ticket cites is kept where a clone can see it | normal | 1 | normal | **yes** 2026-12-30 | coder-24 | tools.reviewer-10 |
+| [TLS-161](archive/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  | coder-26 | merge.reviewer-3 |
 | [TLS-166](archive/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  | coder-104 | code-reviewer |
 | [TLS-172](archive/TLS-172-qa-before-a-ticket-closes-asked-for-by-t.md) | tools | engineering | QA before a ticket closes: asked for by the tool, or left to the orchestrator | normal | 1 | small | **yes** 2026-12-30 | coder-156 | code-reviewer |
 | [TLS-184](archive/TLS-184-a-file-named-like-a-standard-module-cann.md) | tools | engineering | A file named like a standard module cannot stand beside the gate's scripts unnoticed | normal | 1 | small |  | coder-154 | code-reviewer |
@@ -161,7 +164,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-222](archive/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 | code-reviewer |
 | [TLS-226](archive/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-230](archive/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  | coder-215 | code-reviewer |
+| [TLS-231](archive/TLS-231-the-tools-check-runs-on-every-push-that.md) | tools | engineering | The `tools` check runs on every push that changes a tracked Python file outside `app/` | normal | 1 | small |  | coder-34 | merge.reviewer-3 |
 | [TLS-233](archive/TLS-233-under-an-authorized-job-a-game-whose-own.md) | tools | engineering | Under an authorized job, a game whose own ROM is not the job's is refused | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
+| [TLS-238](archive/TLS-238-the-simulator-s-planner-can-plan-a-faile.md) | tools | engineering | The simulator's planner can plan a failed or ended share again on the owner's new yes | normal | 1 | normal |  | coder-29 | merge.reviewer-3 |
 | [TLS-240](archive/TLS-240-after-a-mistaken-fresh-start-on-a-replac.md) | tools | engineering | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-243](archive/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** 2026-12-31 | infrastructure-programmer | code-reviewer |
 | [TLS-259](archive/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  | coder | code-reviewer |
@@ -173,9 +178,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-287](archive/TLS-287-three-tests-of-the-locks-carry-the-emula.md) | tools | engineering | Three tests of the locks carry the emulator count they need themselves | normal | 1 | small |  | coder | code-reviewer |
 | [TLS-294](archive/TLS-294-a-round-s-working-papers-ask-only-the-qu.md) | tools | engineering | A round's working papers ask only the quick checks | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-304](archive/TLS-304-the-players-party-cursor-walks-the-tag-b.md) | tools | engineering | The players' party cursor walks the tag battle's new card screen | normal | 1 | small |  | coder-9 | tools.reviewer |
+| [TLS-306](archive/TLS-306-the-unit-test-file-of-the-hack-is-split.md) | tools | engineering | The unit-test file of the hack is split by area, so that tickets stop sharing it | normal | 1 | small | **yes** 2027-01-01 | coder-10 | merge.reviewer-3 |
 | [TLS-309](archive/TLS-309-a-clip-with-sound-of-a-battle-moment-so.md) | tools | engineering | A clip with sound of a battle moment, so the owner can hear a change | normal | 1 | small |  | coder-11 | merge.reviewer-2 |
 | [TLS-310](archive/TLS-310-the-pool-of-check-and-builder-machines-h.md) | tools | engineering | The pool of check and builder machines holds ten at once, on the owner's word | normal | 1 | small | **yes** 2027-01-01 | coder-15 | tools.reviewer-6 |
+| [TLS-311](archive/TLS-311-the-story-check-s-fight-driver-picks-the.md) | tools | engineering | The story check's fight driver picks the next Pokemon when the game asks for one | normal | 1 | normal | **yes** 2027-01-01 | coder-36 | merge.reviewer-3 |
 | [TLS-312](archive/TLS-312-the-push-gate-s-table-knows-tests-gfx-ch.md) | tools | engineering | The push gate's table knows tests/gfx_check.py and tests/play/clip.py | normal | 1 | small | **yes** 2027-01-01 | coder-40 | tools.reviewer-21 |
+| [TLS-314](archive/TLS-314-a-script-raises-all-trainers-of-a-stretc.md) | tools | engineering | A script raises all trainers of a stretch by a number of levels | normal | 1 | normal | **yes** 2027-01-01 | coder-44 | merge.reviewer-3 |
 | [TXT-038](archive/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 | merge.reviewer |
 | [TXT-039](archive/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
 | [TXT-042](archive/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | merge.reviewer |
@@ -230,6 +238,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-244](archive/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  | coder-201 | code-reviewer |
 | [TLS-245](archive/TLS-245-the-play-tools-wait-for-the-saved-game-t.md) | tools | engineering | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed | low | 1 | small |  | coder | code-reviewer |
 | [TLS-248](archive/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  | coder-12 | merge.reviewer |
+| [TLS-254](archive/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 | merge.reviewer-3 |
 | [TLS-288](archive/TLS-288-the-map-table-counts-people-and-things-a.md) | tools | engineering | The map table counts people and things apart | low | 1 | small |  | coder | code-reviewer |
 | [TXT-043](archive/TXT-043-three-more-lines-call-the-type-s-legenda.md) | text | player-experience | Three more lines call the type's legendary a flying or a Dragon-type Pokémon | low | 1 | small | **yes** 2026-12-31 | coder-4 | code-reviewer-5 |
 | [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | engineering | catch stops with no Ball in a third of its calls, and the player must switch or override by hand |  | 126 | normal |  |  |  |

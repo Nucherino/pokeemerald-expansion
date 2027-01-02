@@ -3,7 +3,7 @@ id: TLS-315
 team: tools
 owner_team: engineering
 title: The style kit: a script measures the game's own people pictures, scores a new one against them and lays out its sheets
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/ledger.md, "Jan 1, 2027, 18:30 UTC: the Art team's
 depends_on: -
 paths: agents/orchestrator/style_kit.py, agents/orchestrator/sprite_parts.py, agents/orchestrator/tests/test_style_kit.py, agents/orchestrator/tests/test_sprite_parts.py, agents/orchestrator/README.md, agents/teams/art-measures.csv, agents/teams/art-parts.csv, docs/WORKFLOWS.md, docs/ops/reference/commands.md
 assignee: senior-coder-6
-reviewer: tools.reviewer-25
+reviewer: merge.reviewer-3
 tests: python3 -m unittest agents/orchestrator/tests/test_style_kit.py agents/orchestrator/tests/test_sprite_parts.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -65,6 +65,7 @@ sprite_parts.py:
 - The commands stand in docs/WORKFLOWS.md, "The look", in agents/orchestrator/README.md and on the page reference.py writes, with one sentence on what the measures cannot judge. No file under app/ changes.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -79,3 +80,6 @@ sprite_parts.py:
 - 2027-01-01, tools.reviewer-25: verdict accept for commit c511eeeb1bbcb6050259dcf38e10750c108688b8: Review on the machine at 8677b2db: accept after one fix round (must-fix, fixed: an empty or cut measures table let score pass any picture). Open, none must-fix: a hard link to a game picture gets past the refusal to write under app/; docs/WORKFLOWS.md says a change to the boxes makes measure --check fail, true only for head and eyes boxes; walk prints its success lines before it refuses; three edge cases of reading the table.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, merge.reviewer-3: verdict accept for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: Merge review at f8ba2de1: whole; differences are TLS-314, DOC-068 and documents.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-3' (it was 'tools.reviewer-25').
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)

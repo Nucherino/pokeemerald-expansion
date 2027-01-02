@@ -3,7 +3,7 @@ id: TLS-253
 team: tools
 owner_team: engineering
 title: The push gate looks at the records `dev` holds, not only at those of the checkout
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: two writers and a reviewer of DOC-018 (Dec 31; its Log; guide 10 of th
 depends_on: -
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, docs/ops/how-to/10-run-the-push-gate.md, docs/ops/how-to/12-triage-a-failed-push-gate.md, docs/WORKFLOWS.md
 assignee: coder-33
-reviewer: tools.reviewer-17
+reviewer: merge.reviewer-3
 tests: cd agents/orchestrator/tests && python3 -m unittest test_pre_push test_routing; python3 agents/orchestrator/pre_push.py --list
 tokens: 0
 ---
@@ -45,6 +45,7 @@ the script now does.
 - A second party's word is recorded for the guard `gate` at the push.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -62,3 +63,6 @@ the script now does.
 - 2027-01-01, tools.reviewer-17: verdict accept for commit dac1cea40d03f3d7c7656a2f5ade1038754bfec1: Review on the machine at 4db8ef9e: accept after one fix round. Must-fix, fixed: the advice to copy dev's records into a commit of one's own left a branch git refuses to push to dev (now: commit your own, then rebase). Open, not must-fix: 'commit your own records' is wrong for a record written before a fetch under a name dev holds (a conflict on the rebase, nothing lost); docs/WORKFLOWS.md and guide 10's Rollback lack the exception that dev holds a newer failure or skip of that name; guide 10 step 4's loop looks at untracked files only; where dev has moved on, the next run is for dev's newest commit and the script's line does not say so.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, merge.reviewer-3: verdict accept for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: Merge review at f8ba2de1: whole; differences are TLS-312 and documents.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-3' (it was 'tools.reviewer-17').
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)

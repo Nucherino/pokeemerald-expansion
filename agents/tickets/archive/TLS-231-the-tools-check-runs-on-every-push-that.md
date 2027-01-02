@@ -3,7 +3,7 @@ id: TLS-231
 team: tools
 owner_team: engineering
 title: The `tools` check runs on every push that changes a tracked Python file outside `app/`
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the build and both code reviews of TLS-213 (Dec 30, at `5812461f` and 
 depends_on: TLS-213, TLS-218
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md
 assignee: coder-34
-reviewer: tools.reviewer-19
+reviewer: merge.reviewer-3
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_pre_push test_reference; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/pre_push.py --list
 tokens: 0
 ---
@@ -42,6 +42,7 @@ follows from its script. It adds a check for more paths and takes none away.
 - Over every tracked path, and over made-up ones, no path asks for fewer checks or guards than before.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -58,3 +59,6 @@ follows from its script. It adds a check for more paths and takes none away.
 - 2027-01-01, tools.reviewer-19: verdict accept for commit 045ded5c7d26e89ce9242099344098ef499daab5: Review on the machine at 871f5af0: accept, no fix round. Open, none must-fix: docs/WORKFLOWS.md 'Which checks for which change' has no row for the new rule and its row for agents/work/ says 'and no other' (outside the paths; to a doc-keeper); the three *.py.txt files; the merge needs a second party's word for the guards gate and test-folders, and the push asks for every check; a file name holding a newline is theoretical (git's quoted form matches no rule, so a real push still gets every check). docs/ops/reference/commands.md was out of date at the start commit (TLS-238's --again): remade on the session branch with reference.py at the merge.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, merge.reviewer-3: verdict accept for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: Merge review at f8ba2de1: whole; differences are TLS-161 and TLS-312.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-3' (it was 'tools.reviewer-19').
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)

@@ -3,7 +3,7 @@ id: TLS-306
 team: tools
 owner_team: engineering
 title: The unit-test file of the hack is split by area, so that tickets stop sharing it
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: tests/unit/, tests/README.md, docs/ARCHITECTURE.md, app/README.md, app/Makefile, tests/docs_check.py
 assignee: coder-10
-reviewer: merge.reviewer-2
+reviewer: merge.reviewer-3
 tests: make -j4; make check -j4 with the list of test names before and after compared; python3 tests/docs_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -33,6 +33,7 @@ tests/unit/monotype.c becomes several files by area (one each for teams and boss
 make check -j4 runs exactly the tests it ran before the split: the same count of tests with the same names, passed, known failing, assumptions failed and to do, compared by a list of the names before and after. The guard for the unit tests covers every new file. docs_check, tools_check and check_config are clean. A second party's word for the guard is recorded at the landing.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -59,3 +60,6 @@ make check -j4 runs exactly the tests it ran before the split: the same count of
 - 2027-01-01, merge.reviewer-2: verdict accept for commit 43d8257825d906d256441af4d8f8cdb5a25e0c16: Merge review at 43d82578: accept. Only tests/README.md differs: TLS-309's clip.py lines and the screens.c description its reviewer asked for. tests/unit and its other paths are identical.
 - 2027-01-01, orchestrator: Not closed at the fourteenth landing: QA's ready is for 35f603fc, and tests/README.md has since gained TLS-309's lines. The merge reviewer accepted the landed files; QA's word on them is asked with the next batch.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, merge.reviewer-3: verdict accept for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: Merge review at f8ba2de1: whole; no test removed; differences are accepted tickets and their merges.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-3' (it was 'merge.reviewer-2').
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)

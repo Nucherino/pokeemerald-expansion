@@ -3,7 +3,7 @@ id: TLS-238
 team: tools
 owner_team: engineering
 title: The simulator's planner can plan a failed or ended share again on the owner's new yes
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-131 and TLS-234 (Dec 31, at 3674d175, their Logs): after a s
 depends_on: -
 paths: agents/orchestrator/sim_jobs.py, agents/orchestrator/tests/test_sim_jobs.py, docs/WORKFLOWS.md
 assignee: coder-29
-reviewer: tools.reviewer-16
+reviewer: merge.reviewer-3
 tests: cd agents/orchestrator/tests && python3 -m unittest test_sim_jobs test_scheduler
 tokens: 0
 ---
@@ -43,6 +43,7 @@ script is not changed here (its texts are TLS-216's).
 - A plan for a round with nothing failed: nothing is written.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -58,3 +59,6 @@ script is not changed here (its texts are TLS-216's).
 - 2027-01-01, tools.reviewer-16: verdict accept for commit 844686a13119d9f978f443ef02a70c6a960bcaf6: Review on the machine at dd8c2822: accept after one fix round. Must-fix, fixed: the sentence in docs/WORKFLOWS.md said --again writes the new entry for a job held for its digest or a withdrawn one; it writes neither. Not must-fix, open: following scheduler.py's text for an ended yes (withdraw, then add) leaves the share out of --again for good; 'done' is judged by key, so a failed share planned afresh at another commit or cut and done is still planned; the same yes as the failed job's is accepted as the new one; a queue broken by hand gives a KeyError traceback in again(); a stopped entry whose digest no longer matches is copied with the new yes; a past --yes-until is refused with words about the new id.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, merge.reviewer-3: verdict accept for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: Merge review at f8ba2de1: whole; differences are TLS-225 and documents.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-3' (it was 'tools.reviewer-16').
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)

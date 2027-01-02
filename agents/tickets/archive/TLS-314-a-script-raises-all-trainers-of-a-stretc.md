@@ -3,7 +3,7 @@ id: TLS-314
 team: tools
 owner_team: engineering
 title: A script raises all trainers of a stretch by a number of levels
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/campaign-piece-1.md, CAMP-3; agents/work/ideas-1/s
 depends_on: -
 paths: agents/orchestrator/raise_stretch.py, agents/orchestrator/tests/test_raise_stretch.py, agents/orchestrator/README.md, docs/WORKFLOWS.md, docs/ops/reference/commands.md
 assignee: coder-44
-reviewer: tools.reviewer-27
+reviewer: merge.reviewer-3
 tests: python3 -m unittest agents/orchestrator/tests/test_raise_stretch.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -41,6 +41,7 @@ One command names a stretch of the road (from one Leader to the next) and the le
 - An old save loads and shows no difference to a player: no file under app/ changes in this ticket.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -55,3 +56,6 @@ One command names a stretch of the road (from one Leader to the next) and the le
 - 2027-01-01, tools.reviewer-27: verdict accept for commit e5ca528f6bf6f391e273dfcd2336028c730eaa41: Review on the machine at 908d542e: accept after one fix round (must-fix, fixed: 36 trainers in no stretch were neither raised nor listed). Open, none must-fix: --also takes any trainer of the file without comment; the file is written in place, not atomically; the heading reads '1 levels up'.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, merge.reviewer-3: verdict accept for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: Merge review at f8ba2de1: whole; only WORKFLOWS.md differs (DOC-068).
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-3' (it was 'tools.reviewer-27').
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)

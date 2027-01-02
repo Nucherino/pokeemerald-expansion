@@ -3,7 +3,7 @@ id: TLS-161
 team: tools
 owner_team: art
 title: A check redraws each generated screen and compares it with the file in the game
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/leads.json, art: ART-F3 and ART-O2 (c
 depends_on: -
 paths: tests/gfx_check.py, tests/tools_check.py, agents/config/test-routing.yaml, tests/README.md
 assignee: coder-26
-reviewer: tools.reviewer-20
+reviewer: merge.reviewer-3
 tests: python3 tests/gfx_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -39,6 +39,7 @@ lists such files, and none is "repaired" by the ticket.
 - The first run's result on the repository is in the report, file by file; nothing under `app/` changed.
 
 ## Decided
+2027-01-02: complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
 
 
 ## Log
@@ -56,3 +57,6 @@ lists such files, and none is "repaired" by the ticket.
 - 2027-01-01, the orchestrator: blocked to testing.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
+- 2027-01-02, merge.reviewer-3: verdict accept for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: Merge review at f8ba2de1: whole; differences are other accepted tickets.
+- 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-3' (it was 'tools.reviewer-20').
+- 2027-01-02, orchestrator: review to complete. QA's word ready at f8ba2de1 and a merge reviewer's accept at the same commit; on dev with the fifteenth landing (374c69dc)
