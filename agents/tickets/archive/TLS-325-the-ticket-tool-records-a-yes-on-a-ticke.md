@@ -3,7 +3,7 @@ id: TLS-325
 team: tools
 owner_team: engineering
 title: The ticket tool records a yes on a ticket it then cannot move, change or take the yes from
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ In agents/tickets/ticket.py: 'yes' is refused, with a line that says what to do 
 A test in agents/orchestrator/tests/test_tickets.py plays TLS-323's steps (new, move analyzed, yes) and sees the refusal with its line, then the right order (sections, analyzed, proposed, yes, approved) pass; the test fails on today's tool; the other tests of the file pass; 'ticket.py check' reports 0 faults on the real tickets.
 
 ## Decided
+2027-01-02: complete. Landed on dev with the seventeenth landing (19 checks here and five story parts on check machines, five guards' words from a second party); QA's ready and the reviewer's accept are on the ticket.
 
 
 ## Log
@@ -54,3 +55,4 @@ A test in agents/orchestrator/tests/test_tickets.py plays TLS-323's steps (new, 
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit df8628db233ee151e486784d74ff1dea2384edbe: Ready. On a scratch copy the refusal's own steps led a blocked ticket to its yes and to approved; six new tests fail on the old tool. Note: a ticket that already holds a yes below proposed is told to write sections, which 'section' refuses there; no real ticket is in that state. Orchestrator tests: 326 pass (test_scheduler run by discover: named as a module it fails on an import of test_locks, the same on dev).
+- 2027-01-02, orchestrator: review to complete. Landed on dev with the seventeenth landing (19 checks here and five story parts on check machines, five guards' words from a second party); QA's ready and the reviewer's accept are on the ticket.

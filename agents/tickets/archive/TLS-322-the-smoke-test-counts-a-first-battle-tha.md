@@ -3,7 +3,7 @@ id: TLS-322
 team: tools
 owner_team: engineering
 title: The smoke test counts a first battle that the wild Pokémon flees as a fault
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -33,6 +33,7 @@ In tests/play/smoke.py: battle outcome 6 (the wild Pokémon fled) counts as pass
 A test of the verdict's function (no emulator): won passes; fled at 20% passes and is counted; fled at 21% fails; lost fails. It fails on today's code. uv run tests/play/smoke.py -j 4 gives 55 of 55 and prints the count. python3 tests/evidence_check.py ends with '0 changed or missing'.
 
 ## Decided
+2027-01-02: complete. Landed on dev with the seventeenth landing (19 checks here and five story parts on check machines, five guards' words from a second party); QA's ready and the reviewer's accept are on the ticket.
 
 
 ## Log
@@ -54,3 +55,4 @@ A test of the verdict's function (no emulator): won passes; fled at 20% passes a
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit df8628db233ee151e486784d74ff1dea2384edbe: Ready. check_smoke.py passes; smoke passes and prints the count. In a checkout of its own at df8628db: make ok (ROM sha1 db867522, equal to the main checkout's); Monotype tests 192 of 192; smoke 55 of 55 four times, 0 of 54 fled; check_server, check_play, check_harness, double-KO check pass; docs, evidence, config, reference and ticket checks clean; tools_check 275 with only the expected failure (the six play jobs).
+- 2027-01-02, orchestrator: review to complete. Landed on dev with the seventeenth landing (19 checks here and five story parts on check machines, five guards' words from a second party); QA's ready and the reviewer's accept are on the ticket.

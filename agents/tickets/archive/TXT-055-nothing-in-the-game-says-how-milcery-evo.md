@@ -3,7 +3,7 @@ id: TXT-055
 team: text
 owner_team: player-experience
 title: Nothing in the game says how Milcery evolves: the Sweet held and a spin in place, and not in the morning
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -33,6 +33,7 @@ The Strawberry Sweet's description in app/src/data/items.h says how, in the thre
 The text fits the description box of the Bag and of the shop (the base's test of item descriptions passes, and a picture of each box was looked at by an inspector); what it says is true of the evolution's conditions as the species' data has them; Monotype tests pass; the evidence check ends with '0 changed or missing'.
 
 ## Decided
+2027-01-02: complete. Landed on dev with the seventeenth landing (19 checks here and five story parts on check machines, five guards' words from a second party); QA's ready and the reviewer's accept are on the ticket.
 
 
 ## Log
@@ -56,3 +57,4 @@ The text fits the description box of the Bag and of the shop (the base's test of
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit df8628db233ee151e486784d74ff1dea2384edbe: Ready. The text is true to the species' data; the base's test that item descriptions fit passes (1 of 1). It is silent on 19:00 to 20:00, when only a spin of 10 seconds or more evolves. In a checkout of its own at df8628db: make ok (ROM sha1 db867522, equal to the main checkout's); Monotype tests 192 of 192; smoke 55 of 55 four times, 0 of 54 fled; check_server, check_play, check_harness, double-KO check pass; docs, evidence, config, reference and ticket checks clean; tools_check 275 with only the expected failure (the six play jobs).
+- 2027-01-02, orchestrator: review to complete. Landed on dev with the seventeenth landing (19 checks here and five story parts on check machines, five guards' words from a second party); QA's ready and the reviewer's accept are on the ticket.

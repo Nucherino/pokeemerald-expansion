@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (496)
+## Complete (500)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -192,9 +192,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-311](archive/TLS-311-the-story-check-s-fight-driver-picks-the.md) | tools | engineering | The story check's fight driver picks the next Pokemon when the game asks for one | normal | 1 | normal | **yes** 2027-01-01 | coder-36 | merge.reviewer-3 |
 | [TLS-312](archive/TLS-312-the-push-gate-s-table-knows-tests-gfx-ch.md) | tools | engineering | The push gate's table knows tests/gfx_check.py and tests/play/clip.py | normal | 1 | small | **yes** 2027-01-01 | coder-40 | tools.reviewer-21 |
 | [TLS-314](archive/TLS-314-a-script-raises-all-trainers-of-a-stretc.md) | tools | engineering | A script raises all trainers of a stretch by a number of levels | normal | 1 | normal | **yes** 2027-01-01 | coder-44 | merge.reviewer-3 |
+| [TLS-322](archive/TLS-322-the-smoke-test-counts-a-first-battle-tha.md) | tools | engineering | The smoke test counts a first battle that the wild Pokémon flees as a fault | normal | 1 | small | **yes** 2027-01-02 | coder-65 | tools.reviewer-34 |
 | [TLS-324](archive/TLS-324-the-style-rules-follow-the-base-game-rul.md) | tools | engineering | The style rules follow the base game: rule 3 by its measures, and rules for Pokémon, tiles and maps, screens and animations | normal | 1 | normal | **yes** 2027-01-02 | coder-61 | merge.reviewer-4 |
+| [TLS-325](archive/TLS-325-the-ticket-tool-records-a-yes-on-a-ticke.md) | tools | engineering | The ticket tool records a yes on a ticket it then cannot move, change or take the yes from | normal | 1 | small |  | coder-66 | tools.reviewer-32 |
 | [TLS-326](archive/TLS-326-the-builder-s-brief-says-that-a-refusal.md) | tools | engineering | The builder's brief says that a refusal covers every address of the host's repository, and that a site's robots file is read before any of its pages | normal | 1 | small |  | coder-67 | tools.reviewer-33 |
 | [TLS-327](archive/TLS-327-the-style-page-s-open-points-after-its-f.md) | tools | engineering | The style page's open points after its first review: by-eye judgements marked, the hack's own pictures kept out of comparisons, sheets for Pokémon and base screens made by a script | normal | 1 | normal |  | coder-63 | tools.reviewer-31 |
+| [TLS-328](archive/TLS-328-two-play-runs-started-together-can-take.md) | tools | engineering | Two play runs started together can take the same port: one smoke run of four ended with 'address in use' | normal | 1 | normal |  | coder-69 | tools.reviewer-36 |
 | [TXT-038](archive/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 | merge.reviewer |
 | [TXT-039](archive/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
 | [TXT-042](archive/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | merge.reviewer |
@@ -204,6 +207,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TXT-052](archive/TXT-052-no-leader-s-badge-line-speaks-of-obedien.md) | text | player-experience | No Leader's Badge line speaks of obedience | normal | 1 | small | **yes** 2027-01-02 | coder-56 | merge.reviewer-4 |
 | [TXT-053](archive/TXT-053-juan-s-badge-line-still-speaks-of-obedie.md) | text | player-experience | Juan's Badge line still speaks of obedience, and the boss text script would write Norman's old line back | normal | 1 | small |  | coder-57 | text.reviewer-17 |
 | [TXT-054](archive/TXT-054-winona-says-one-true-sentence-about-her.md) | text | player-experience | Winona says one true sentence about her Badge | normal | 1 | small | **yes** 2027-01-02 | coder-58 | text.reviewer-18 |
+| [TXT-055](archive/TXT-055-nothing-in-the-game-says-how-milcery-evo.md) | text | player-experience | Nothing in the game says how Milcery evolves: the Sweet held and a spin in place, and not in the morning | normal | 1 | small | **yes** 2027-01-02 | coder-70 | text.reviewer-17 |
 | [UI-033](archive/UI-033-the-tag-battle-party-screen-gets-the-hac.md) | ui | art | The tag-battle party screen gets the hack's cards | normal | 1 | normal | **yes** 2026-12-31 | coder-8 | merge.reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-027](archive/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |
