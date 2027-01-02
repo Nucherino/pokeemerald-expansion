@@ -3,7 +3,7 @@ id: TXT-051
 team: text
 owner_team: player-experience
 title: Roxanne's Badge line reads as meaning all Pokémon, not only traded ones
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ In app/data/maps/RustboroCity_Gym/scripts.inc the sentence becomes the reviewer'
 The box was looked at in the game, whole and inside its frame, with the box after it. The width of both lines was measured by the game's own text-width function. make and the Monotype tests pass.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -55,3 +56,5 @@ The box was looked at in the game, whole and inside its frame, with the box afte
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: lines 184 and 176 of 208 px, seen in game. Superseded by TXT-052.
 - 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'text.reviewer-15').
 - 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept, superseded: Roxanne's accepted sentence is gone because TXT-052 replaced it on the owner's 'Option 3'; QA's log says so.
+- 2027-01-02, qa-release: verdict ready for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: QA at landed commit: sentence superseded by TXT-052
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.

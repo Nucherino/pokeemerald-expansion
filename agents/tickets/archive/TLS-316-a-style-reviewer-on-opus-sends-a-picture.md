@@ -3,7 +3,7 @@ id: TLS-316
 team: tools
 owner_team: engineering
 title: A style reviewer on Opus sends a picture back before the owner sees it
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -62,6 +62,7 @@ Not covered yet: tiles and maps, a move's animation and screens. The page says s
 - .claude/agents/ is unchanged by this ticket.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -81,3 +82,5 @@ Not covered yet: tiles and maps, a move's animation and screens. The page says s
 - 2027-01-02, qa-release: verdict ready for commit ad7706f0e1ac990b9b16635c45fca11559f4b43b: QA: accepted-when lines hold; 170 tests OK; tried fault named
 - 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'tools.reviewer-28').
 - 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. The seat, README, tests and reference pages are unchanged; the brief, the ten rules for people, the limit of three rounds and the sentence that an artist never reviews remain; TLS-324 replaced the 'Not covered yet' part and rule 3's share.
+- 2027-01-02, qa-release: verdict ready for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: QA at landed commit: holds
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.

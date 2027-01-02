@@ -3,7 +3,7 @@ id: BUG-025
 team: bugs
 owner_team: engineering
 title: Every count of Badges reads one list, in road order
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -50,6 +50,7 @@ One table says which Badge is which. One function counts them, one finds the fir
 - An old save loads and shows no difference to a player: no flag, variable or place in the save changes its number (the diff of flags.h renames unused flags only), and the smoke test and the whole story check pass unchanged.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -66,3 +67,5 @@ One table says which Badge is which. One function counts them, one finds the fir
 - 2027-01-02, qa-release: verdict ready for commit 714776401b2818053574364479414a91d94dfc1c: QA: suite 0 failed, story 4/4 types, asserts tried, flag numbers unmoved; old save not loaded
 - 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'bugs.reviewer-34').
 - 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept, with the known exception: app/src/monotype/sim.c sets the first eight flags by number again (BUG-032), so the ticket's grep finds three lines here; docs/ARCHITECTURE.md records it until BUG-031.
+- 2027-01-02, qa-release: verdict ready for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: QA at landed commit: grep also finds sim.c's two lines (BUG-032, until BUG-031); old save not loaded
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.

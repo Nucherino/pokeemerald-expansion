@@ -3,7 +3,7 @@ id: TXT-048
 team: text
 owner_team: player-experience
 title: The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ In the advice script (app/dev_scripts/monotype_gym_advice.py): for a Gym, (a) no
 The mentor script's own assertions pass for all 18 types; unit tests in tests/unit/monotype/mentor.c say that no first advice row holds a TM for a move its Pokémon learns by level before Roxanne, and none holds a Pokémon doubly weak to Rock where the type has another pick, and both fail on today's rows; the mentor scene of the story check passes for GROUND and FAIRY; an inspector has looked at both boxes' pictures.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -56,3 +57,5 @@ The mentor script's own assertions pass for all 18 types; unit tests in tests/un
 - 2027-01-02, qa-release: verdict ready for commit f83aa6be918614e57bbba26a770c16c82eb0939a: QA: 14 rows match the script, mentor text matches, GROUND FAIRY story clean
 - 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'text.reviewer-13').
 - 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. Only tests/unit/monotype/mentor.c changed since (BUG-025's flag spelling); both scripts and both generated headers are as accepted. The scripts were not run.
+- 2027-01-02, qa-release: verdict ready for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: QA at landed commit: holds
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.

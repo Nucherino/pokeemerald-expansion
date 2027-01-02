@@ -3,7 +3,7 @@ id: BAL-051
 team: balance
 owner_team: balance
 title: Wild levels: the gap to the team grows 2 levels a Badge
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -33,6 +33,7 @@ A wild Pokémon is never more than 2 levels a Badge under the party's strongest:
 make check -j4 TESTS="Monotype" passes with the new tests, which fail on the old rule; the story check passes for three types; the wild levels met in a story check run at eight Badges are between the party's strongest less 16 and the ceiling. How much slower training gets is read from the ten-player test and the simulations, not from this ticket.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -61,3 +62,5 @@ make check -j4 TESTS="Monotype" passes with the new tests, which fail on the old
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: first battle Lv 2 again, smoke 55/55 four times, suite has no FAILED. Wild levels met at 8 Badges not checked (unit test only).
 - 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'balance.reviewer-40').
 - 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. The gap of 2 levels a Badge and its tests are whole; BUG-025 only changed how Badges are counted; the rule in DESIGN.md stands with BUG-030's sentence added.
+- 2027-01-02, qa-release: verdict ready for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: QA at landed commit: holds; 8-Badge story levels not checked
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.

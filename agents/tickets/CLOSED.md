@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (487)
+## Complete (495)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -67,6 +67,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-289](archive/TLS-289-a-change-to-the-trainers-the-species-or.md) | tools | engineering | A change to the trainers, the species or the maps runs the tests that read them | high | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-291](archive/TLS-291-the-interviewer-asks-a-short-game-too.md) | tools | engineering | The interviewer asks a short game too | high | 1 | small |  | coder | code-reviewer |
 | [TLS-315](archive/TLS-315-the-style-kit-a-script-measures-the-game.md) | tools | engineering | The style kit: a script measures the game's own people pictures, scores a new one against them and lays out its sheets | high | 1 | hard |  | senior-coder-6 | merge.reviewer-3 |
+| [TLS-316](archive/TLS-316-a-style-reviewer-on-opus-sends-a-picture.md) | tools | engineering | A style reviewer on Opus sends a picture back before the owner sees it | high | 1 | normal | **yes** 2027-01-01 | coder-59 | merge.reviewer-4 |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [DOC-024](archive/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 | doc-keeper-224 | code-reviewer |
@@ -89,7 +90,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [ANI-036](archive/ANI-036-a-critical-hit-can-be-seen-and-heard-whe.md) | animation | art | A critical hit can be seen and heard when it lands | normal | 1 | small | **yes** 2026-12-31 | coder-6 | merge.reviewer |
 | [ANI-037](archive/ANI-037-battles-keep-their-pace-in-a-longer-game.md) | animation | art | Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut | normal | 1 | normal | **yes** 2026-12-31 | coder-7 | merge.reviewer |
 | [BAL-037](archive/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 | merge.reviewer |
+| [BAL-051](archive/BAL-051-wild-levels-the-gap-to-the-team-grows-2.md) | balance | balance | Wild levels: the gap to the team grows 2 levels a Badge | normal | 1 | normal | **yes** 2027-01-02 | coder-49 | merge.reviewer-4 |
+| [BUG-025](archive/BUG-025-every-count-of-badges-reads-one-list-in.md) | bugs | engineering | Every count of Badges reads one list, in road order | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-7 | merge.reviewer-4 |
+| [BUG-027](archive/BUG-027-two-rematch-teams-send-one-species-twice.md) | bugs | engineering | Two rematch teams send one species twice: Wattson's and Flannery's | normal | 1 | normal | **yes** 2027-01-01 | coder-48 | merge.reviewer-4 |
 | [BUG-028](archive/BUG-028-the-order-up-test-allows-2-points-of-rou.md) | bugs | engineering | The Order Up test allows 2 points of rounding since Dondozo's retype; make it exact again | normal | 1 | small |  | coder-50 | bugs.reviewer-32 |
+| [BUG-030](archive/BUG-030-the-first-battle-s-wild-pok-mon-stays-at.md) | bugs | engineering | The first battle's wild Pokémon stays at Lv. 2 under the new wild level rule | normal | 1 | small |  | coder-54 | merge.reviewer-4 |
 | [BUG-032](archive/BUG-032-the-badge-counter-changed-the-simulator.md) | bugs | engineering | The Badge counter changed the simulator's watched file, and the evidence check fails | normal | 1 | small |  | coder-62 | bugs.reviewer-35 |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-007](archive/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
@@ -192,6 +197,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TXT-038](archive/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 | merge.reviewer |
 | [TXT-039](archive/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
 | [TXT-042](archive/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | merge.reviewer |
+| [TXT-048](archive/TXT-048-the-first-advice-after-the-retypes-clay.md) | text | player-experience | The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull | normal | 1 | normal |  | coder-51 | merge.reviewer-4 |
+| [TXT-049](archive/TXT-049-four-leaders-promise-that-their-badge-ma.md) | text | player-experience | Four Leaders promise that their Badge makes Pokémon stronger, and it does not | normal | 1 | small |  | coder-53 | merge.reviewer-4 |
+| [TXT-051](archive/TXT-051-roxanne-s-badge-line-reads-as-meaning-al.md) | text | player-experience | Roxanne's Badge line reads as meaning all Pokémon, not only traded ones | normal | 1 | small |  | coder-55 | merge.reviewer-4 |
 | [TXT-052](archive/TXT-052-no-leader-s-badge-line-speaks-of-obedien.md) | text | player-experience | No Leader's Badge line speaks of obedience | normal | 1 | small | **yes** 2027-01-02 | coder-56 | merge.reviewer-4 |
 | [TXT-053](archive/TXT-053-juan-s-badge-line-still-speaks-of-obedie.md) | text | player-experience | Juan's Badge line still speaks of obedience, and the boss text script would write Norman's old line back | normal | 1 | small |  | coder-57 | text.reviewer-17 |
 | [TXT-054](archive/TXT-054-winona-says-one-true-sentence-about-her.md) | text | player-experience | Winona says one true sentence about her Badge | normal | 1 | small | **yes** 2027-01-02 | coder-58 | text.reviewer-18 |

@@ -3,7 +3,7 @@ id: BUG-027
 team: bugs
 owner_team: engineering
 title: Two rematch teams send one species twice: Wattson's and Flannery's
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -33,6 +33,7 @@ Wattson: the first fight's spare swaps stop applying to the rematch (a fault of 
 The test in tests/unit/monotype/bosses.c holds no exception and passes; the boss-team table (agents/sim/boss_teams.py) shows both rematch teams without a double against every type; docs/DESIGN.md says who stands where.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -61,3 +62,5 @@ The test in tests/unit/monotype/bosses.c holds no exception and passes; the boss
 - 2027-01-02, qa-release: verdict ready for commit f83aa6be918614e57bbba26a770c16c82eb0939a: QA: 414 boss rows, no duplicate; unit suite and FIRE ELECTRIC story clean
 - 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'bugs.reviewer-31').
 - 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. The only later code changes are BUG-025's (the Badge list) and BAL-051's (the wild gap); trainers.party and bosses.c are unchanged.
+- 2027-01-02, qa-release: verdict ready for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: QA at landed commit: holds
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.

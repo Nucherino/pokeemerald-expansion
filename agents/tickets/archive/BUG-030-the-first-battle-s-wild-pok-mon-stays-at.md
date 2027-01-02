@@ -3,7 +3,7 @@ id: BUG-030
 team: bugs
 owner_team: engineering
 title: The first battle's wild Pokémon stays at Lv. 2 under the new wild level rule
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ Keep the first battle out of the team's wild level rule (where the hack's code c
 A unit test in tests/unit/monotype/wild.c creates the first battle's Pokémon with a Lv. 5 starter and finds Lv. 2; it fails at the ticket's start. The smoke test passes 55 of 55 in two full runs (uv run tests/play/smoke.py -j 4). The Monotype tests pass.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -57,3 +58,5 @@ A unit test in tests/unit/monotype/wild.c creates the first battle's Pokémon wi
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: Lv 2 read for 4 types, smoke 55/55 four times, test fails on the old code.
 - 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'bugs.reviewer-33').
 - 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. Its code, test and sentence in DESIGN.md are unchanged.
+- 2027-01-02, qa-release: verdict ready for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: QA at landed commit: holds
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.

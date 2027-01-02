@@ -3,7 +3,7 @@ id: TXT-049
 team: text
 owner_team: player-experience
 title: Four Leaders promise that their Badge makes Pokémon stronger, and it does not
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ Each of the four says only what the Badge really does: the field move it allows 
 None of the four texts speaks of a stat; every changed line fits the box (34 characters, 208 pixels; the repository's text check passes); a picture of each changed box was looked at by an inspector; the old and the new lines stand side by side in the report for the owner.
 
 ## Decided
+2027-01-02: complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.
 
 
 ## Log
@@ -55,3 +56,5 @@ None of the four texts speaks of a stat; every changed line fits the box (34 cha
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: no stat promised, levels match the code, boxes fit. Inspector still to look. Superseded by TXT-052.
 - 2027-01-02, the orchestrator: reviewer set to 'merge.reviewer-4' (it was 'text.reviewer-14').
 - 2027-01-02, merge.reviewer-4: verdict accept for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: Merge review at the landed commit: accept. TXT-052 removed only the obedience sentences; no stat is promised; Mauville is unchanged.
+- 2027-01-02, qa-release: verdict ready for commit baabfe6f92100f15f69e4e77338a47c2fbd97d4d: QA at landed commit: holds, with TXT-052's wording
+- 2027-01-02, orchestrator: review to complete. On dev with the sixteenth landing (baabfe6f); QA's ready and the merge reviewer's accept at the landed commit.
