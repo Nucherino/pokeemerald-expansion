@@ -3,6 +3,27 @@
 One paper, as asked on Jan 2, 2027 (the ledger holds the words). It grows while the work runs; the part about the
 players is written when their games have ended. Nothing in "Suggestions" is built: each waits for the owner's pick.
 
+## 0. One decision that waits for you
+
+**The tools' five saved games after the trainer limit is raised.** BAL-055 (Brandon and the nineteen trainers) raises
+the trainer limit from 864 to 1000, as you approved ("a save from before does not load rightly after it"). The play
+tools' checks and the simulator start from five stored saved games (`agents/mcp/saves`), which the new game then
+misreads. The evidence check guards those five files byte for byte, and each exception in its table so far carries
+your yes. So: the converter is being built and proved without touching them (TLS-340, a tool repair); putting the
+five converted files in place, each with a dated line in the evidence check's table, is TLS-341 and waits for you.
+Until then BAL-055 and what builds on it (the Underpass, the tower, the Gym, the Dig) stay on the session's branch
+and do not reach `dev`; everything else lands as usual.
+
+- **Yes, replace the five with the converter's output, each with its dated line and its new id** (heavily
+  recommended: the usual practice and the best fit; the check goes on watching the new files, and the converter
+  proves value by value that they are the same games).
+- Play the five saved games again by hand on the new game instead of converting: the cleanest evidence, and hours of
+  emulator work for the same result.
+- Keep the limit at 864 for now: BAL-055 cannot land, and part 1's trainers wait with it.
+
+One thing that follows either way: `route101-bag.sav` is part of the simulator's hash, so simulator results from
+before and after the change are marked as coming from different saved games.
+
 ## 1. What happened (newest last)
 
 | When (UTC, Jan 2) | What | Result |
@@ -22,6 +43,8 @@ Each went through a builder, a reviewer and QA, three different agents.
 | TLS-335 | The emulator's download link was dead | On `dev` |
 | TLS-337 | Nothing warns before the disk fills | Being built |
 | TLS-336 | A half-unpacked or older emulator is taken for ready | Being built |
+| BUG-033, BUG-034 | Before a ninth Gym: three places read a Leader's number as a Badge count; the level caps list eight Badge flags | Approved; wait for free files |
+| TLS-340 | A converter for the tools' saved games after the trainer limit is raised | Approved; next free builder |
 
 ## 3. Story changes already decided, built
 
@@ -31,7 +54,7 @@ Each went through a builder, a reviewer and QA, three different agents.
 | UI-034 | The Trainer Card for nine to fourteen Badges, as drawn (B3, with the seals' text) | Reviewed; with QA |
 | TLS-313 | The tools read the Badges from the built game | Reviewed; with QA |
 | BAL-052 | The mentor's Mega Stone after the eighth Badge (the approved table) | Built; with its reviewer |
-| BAL-055 | Brandon and the nineteen new trainers (room for them; they stand nowhere yet) | Being built |
+| BAL-055 | Brandon and the nineteen new trainers (room for them; they stand nowhere yet) | Built; with its reviewer; waits for section 0 |
 
 With today's eight Gyms a player sees only BAL-052's gift; the rest prepares the ninth Gym.
 
