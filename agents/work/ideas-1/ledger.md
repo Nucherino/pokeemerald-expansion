@@ -567,3 +567,18 @@ trimmed by 5 pixels.
 The owner's words, whole: "Yes, as drawn (recommended)."
 
 - UI-034 is approved: drawing B3 with SEALS over the marks (`b3a-*`), nine places in part 1, fourteen with part 2.
+
+## Jan 2, 2027, 03:02 UTC: no Leader speaks of obedience
+
+Asked: "Which wording for Roxanne's Badge line? 1. Keep the merged one (what was built): 'With the STONE BADGE,
+POKéMON obey you up to LV 20, even traded ones.' It can mislead about your own catches. 2. Name only traded Pokémon,
+and fix the next box's 'them' instead (recommended). 3. Drop obedience from her line and say only what CUT does, as
+she does next; or words you name."
+
+The owner's words, whole: "Option 3, do the same for all gyms as well."
+
+- Roxanne's line about obedience goes; she says only what the Badge does for CUT.
+- The same for every Gym: no Leader's Badge line speaks of obedience (today Roxanne, Brawly, Flannery, Norman,
+  Winona, Tate); each says only what the Badge does for its field move. Ticket TXT-052.
+- It holds for the Leaders to come: Brandon's words (version B) do not speak of obedience; the new Gyms' lines
+  must not either.
