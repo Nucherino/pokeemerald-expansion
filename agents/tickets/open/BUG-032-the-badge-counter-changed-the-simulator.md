@@ -55,3 +55,4 @@ app/src/monotype/sim.c is restored to dev's bytes and nothing else in it changes
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, bugs.reviewer-35: verdict accept for commit 1330e42f00c25169ef1effcf8b7911c1874693a5: Second read: accept at 1330e42f; sim.c unchanged since 8cddc98f, only the corrected sentence in docs/ARCHITECTURE.md; BUG-029 now waits for BUG-031.
+- 2027-01-02, qa-release: verdict ready for commit 33c4d37263b81c7161f9f1099038cb72e8c4e291: QA: sim.c is dev's bytes, evidence 0 changed, Monotype 192/192, smoke 55/55 twice

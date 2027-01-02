@@ -66,3 +66,4 @@ The Art briefs (sprites.md, maps.md, animation.md, ui.md) point to the rule set 
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict not-ready for commit ad7706f0e1ac990b9b16635c45fca11559f4b43b: QA: Animation 6's named moves show no lunge or slide; no record of line 4's picture check; uncovered kinds get no pictures
 - 2027-01-02, orchestrator: The orchestrator: the page is in the sixteenth landing's candidate, which was built and planned before this word; it changes nothing of the game and no style reviewer is started before the faults are put right. QA's two must-fix points and its should-fix go into TLS-327, which is built straight after the landing; this ticket closes on QA's word for the page as TLS-327 leaves it.
+- 2027-01-02, qa-release: verdict ready for commit 33c4d37263b81c7161f9f1099038cb72e8c4e291: QA: earlier faults answered by TLS-327, paths exist, rule 3 matches the csv
