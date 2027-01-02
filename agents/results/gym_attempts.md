@@ -10,7 +10,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 6 | 5 | 1.2 | 2.0 | 10.5 |
 | BRAWLY | 6 | 6 | 1.0 | 1.5 | 8.2 |
 | WATTSON | 6 | 5 | 1.2 | 0.7 | 11.5 |
-| FLANNERY | 4 | 2 | 1.8 | 1.0 | 27.0 |
+| FLANNERY | 6 | 2 | 2.4 | 1.8 | 35.2 |
 | NORMAN | 4 | 3 | 1.2 | 1.0 | 10.8 |
 
 ## electric-average-0-p20
@@ -24,6 +24,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (-2 above; before: 11 wild, 26 trainers, 67 min)
   - MORPEKO_FULL_BELLY:19 PAWMO:19 PIKACHU:21 ELECTRIKE:20 ELECTRIKE:19 JOLTIK:23
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 19 wild, 44 trainers, 101 min)
+  - PAWMOT:31 MANECTRIC:27 PIKACHU:29 JOLTIK:30 BLITZLE:21 MANECTRIC:26
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: lost** (-1 above; before: 8 wild, 4 trainers, 12 min)
+  - MANECTRIC:28 MANECTRIC:28 PIKACHU:30 JOLTIK:31 BLITZLE:24 PAWMOT:32
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 3: lost** (+2 above; before: 29 wild, 0 trainers, 24 min)
+  - PAWMOT:35 MANECTRIC:31 PIKACHU:32 JOLTIK:33 ZEBSTRIKA:28 MANECTRIC:30
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 4: lost** (+3 above; before: 2 wild, 12 trainers, 18 min)
+  - PAWMOT:36 MANECTRIC:31 PIKACHU:33 JOLTIK:34 MANECTRIC:31 ZEBSTRIKA:29
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 5: won** (+5 above; before: 10 wild, 0 trainers, 12 min)
+  - PAWMOT:38 MANECTRIC:33 PIKACHU:34 JOLTIK:35 MANECTRIC:32 ZEBSTRIKA:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
 
 ## electric-average-0-p20b
 
@@ -39,6 +54,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+2 above; before: 7 wild, 0 trainers, 12 min)
   - JOLTIK:24 KLINK:27 DEDENNE:22 PIKACHU:24 ELECTRIKE:21 TADBULB:22
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+0 above; before: 11 wild, 39 trainers, 67 min)
+  - KLANG:33 TADBULB:28 DEDENNE:29 JOLTIK:30 PIKACHU:29 MANECTRIC:28
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: lost** (+3 above; before: 32 wild, 0 trainers, 45 min)
+  - KLANG:36 PIKACHU:32 DEDENNE:32 JOLTIK:33 TADBULB:31 MANECTRIC:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 3: lost** (+3 above; before: 0 wild, 4 trainers, 8 min)
+  - MANECTRIC:31 PIKACHU:32 DEDENNE:32 JOLTIK:33 TADBULB:31 KLANG:36
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
 
 ## fire-average-0-p20
 
