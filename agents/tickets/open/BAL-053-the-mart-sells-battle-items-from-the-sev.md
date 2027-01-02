@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/late-game-gifts-table.md
 depends_on: BAL-052
 paths: app/src/shop_criteria.c, app/include/shop_criteria.h, app/src/shop.c, app/src/data/items.h, app/data/scripts/tm_shop.inc, app/src/monotype/mentor.c, tests/unit/monotype/shops.c, tests/unit/monotype/mentor.c, docs/DESIGN.md, docs/STORY.md
 assignee: coder-78
-reviewer: -
+reviewer: balance.reviewer-44
 tests: make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -49,3 +49,5 @@ Tests in tests/unit/monotype/shops.c fail without the change: each item's Badge 
 - 2027-01-02, the orchestrator: proposed to approved.
 - 2027-01-02, the orchestrator: assignee set to 'coder-78' (it was '-').
 - 2027-01-02, orchestrator: Being built by coder-78 on the session branch at d7e223ff, which holds BAL-052 as accepted by its reviewer; the tool keeps the state at approved until BAL-052 is complete (landing 19). The orchestrator's choice, to use the hours the owner is away.
+- 2027-01-02, coder-78: Built in a worktree (2a27c0c6 on bal-053-build, from 33c8b2b2, which holds BAL-052). Tests: each item's Badge count; at 6 none, at 7 and 8 the Focus Sash alone; owned anywhere cannot be bought again; the mentor's box at 7 and not at 6, and it fits: shops.c 10 of 10, mentor.c 17 of 17, Monotype 212 of 212. Broken on purpose: 'shops.c:69: EXPECT_EQ(8, 9) failed'; 'shops.c:145: EXPECT failed' (boxes; the first test missed this and was fixed); 'mentor.c:581: EXPECT_EQ(0, 1) failed'. make exit 0; smoke 55 of 55; docs check clean; tools_check 275. The story check has no TM-clerk step; --scenes p for FIRE and WATER (Juan's advice) 2 of 2 clean. In the game: one YES/NO, 50000 paid; OWNED when in the Bag or held; not listed at 6 Badges. Choices where the ticket was silent: the Day Care and the fusion storage count as owned; the game's own 'OWNED' and 'You already have one of these!'; at 14 the mentor names both Choice items; the clerk's welcome 'Welcome! TMs, evolution items and / battle items arrive with BADGES.'; the mentor after 'Good luck!': 'Oh, and one more thing: the POKé MART sells the FOCUS SASH now.' Outside the paths: agents/mcp/play/services.py's buy refusal says 'in the bag or the PC', not held. Pictures in the scratch folder bal053 (focus-sash-card, focus-sash-sold-out, mentor-advice-boxes); the message box half-covers the cursor row (the shop's own code). Not run: the whole make check, the whole story check.
+- 2027-01-02, the orchestrator: reviewer set to 'balance.reviewer-44' (it was '-').
