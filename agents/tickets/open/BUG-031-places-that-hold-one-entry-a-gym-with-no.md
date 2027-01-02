@@ -54,3 +54,4 @@ A ninth Badge can be added without a table, a bit field or a variable silently r
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Give that ticket my approval to touch the evidence tables check"
 - 2027-01-02, orchestrator: proposed to approved. a bug fix that changes no rule of the game; its one part that touches the evidence check's table has the owner's words of Jan 2, 2027
 - 2027-01-02, orchestrator: From QA of BUG-025 at the landed commit: BUG-025's line 'a grep for FLAG_BADGE01_GET + finds one line' finds three while sim.c counts by number; when this ticket is built, that grep is run again and must find one line (flags_frlg.h's), and that result goes into this ticket's checks.
+- 2027-01-02, orchestrator: Before briefing a builder: refresh the ticket. BUG-026 (87466b42) already fixes the advice-bit collision and the ninth revenge variable's overwrite (its reviewer's finding 5).

@@ -126,14 +126,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (12)
+## Discovered (15)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TXT-045](open/TXT-045-four-more-places-call-the-type-s-legenda.md) | text | player-experience | Four more places call the type's legendary flying or of the sky (Fortree, a rival's call, Mt. Pyre's summit, the Sky Pillar) | normal | 2 | small | **yes** |  |  |
 | [BAL-048](open/BAL-048-the-gym-advice-table-no-longer-matches-i.md) | balance | balance | The Gym advice table no longer matches its script: about 35 rows at the start of the variety batch, 14 more after it | normal | 1 | small |  |  |  |
 | [BAL-049](open/BAL-049-a-rival-s-lead-does-not-always-come-out.md) | balance | balance | A rival's lead does not always come out last, though the rivals' table says it does | normal | 1 | small |  |  |  |
+| [BUG-033](open/BUG-033-before-a-ninth-gym-three-places-outside.md) | bugs | engineering | Before a ninth Gym: three places outside BUG-029's paths still read a Badge count for a Leader (the scene digits' readers, the way back after a loss, the exchange's counts) | normal | 1 | normal |  |  |  |
 | [DOC-066](open/DOC-066-three-pages-say-a-holder-that-is-only-ou.md) | docs | documentation | Three pages say a holder that is only outlived is stopped or reported in a way the lock script no longer does | normal | 1 | small |  |  |  |
+| [DOC-069](open/DOC-069-two-lines-are-untrue-after-bug-026-app-r.md) | docs | documentation | Two lines are untrue after BUG-026: app/README.md's count of unused variables, and the architecture's words on Badges do not name the road | normal | 1 | small |  |  |  |
 | [TLS-308](open/TLS-308-a-check-machine-gave-its-job-a-ten-minut.md) | tools | engineering | A check machine gave its job a ten-minute limit and the part was lost; the briefs give the limit as a number | normal | 1 | small |  |  |  |
 | [TLS-318](open/TLS-318-a-lock-test-counts-a-shell-s-child-befor.md) | tools | engineering | A lock test counts a shell's child before it has become sleep | normal | 1 | small | **yes** |  |  |
 | [TLS-332](open/TLS-332-after-the-play-test-play20-take-out-its.md) | tools | engineering | After the play test play20: take out its entry under spending.rounds, its six jobs and the pins on them | normal | 1 | small |  |  |  |
@@ -141,6 +143,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-334](open/TLS-334-mgba-qt-sometimes-crashes-when-it-is-sto.md) | tools | engineering | mgba-qt sometimes crashes when it is stopped (its painter thread): does the saved game survive? | normal | 1 | small |  |  |  |
 | [TLS-336](open/TLS-336-setup-sh-a-half-unpacked-emulator-is-tak.md) | tools | engineering | setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word | normal | 1 | small |  |  |  |
 | [TLS-337](open/TLS-337-finished-worktrees-and-scratch-checkouts.md) | tools | engineering | Finished worktrees and scratch checkouts pile up until the disk is full, and nothing warns before a build or a landing | normal | 1 | small |  |  |  |
+| [TLS-338](open/TLS-338-the-new-road-tests-clear-the-made-up-roa.md) | tools | engineering | The new road tests clear the made-up road only when they pass, and one leaves a flag set: a failure spills into later tests | normal | 1 | small |  |  |  |
 | [UI-035](open/UI-035-the-card-s-two-helpers-are-declared-twic.md) | ui | art | The card's two helpers are declared twice: GetMonotypeCardPlace and BufferMonotypeBadgeCount belong in monotype.h | normal | 1 | small |  |  |  |
 
 ## Closed
