@@ -663,3 +663,32 @@ The owner's words, whole: "Give that ticket my approval to touch the evidence ta
   change and goes on watching the file. The owner was told this reading and asked to say if another ticket was
   meant.
 - The landing under way keeps the simple fix (BUG-032: the file as `dev` holds it).
+
+## Jan 2, 2027, about 06:25 UTC: the smoke test and a first battle the wild Pokémon flees (TLS-322)
+
+Shown: in the first battle the base game makes the wild Pokémon flee when the starter is at 20% HP or less; the
+smoke test counts anything but a win as a fault, so about one run in several hundred fails on bad luck. Asked:
+"Which of the three should the smoke test do with a first battle that the wild Pokémon flees? 1. Count it as passed
+when the wild Pokémon fled and the starter was at 20% HP or less, and print how often it happened (heavily
+recommended: the usual practice and the best fit). 2. Run that case once more and pass it only if the second run
+wins. 3. Leave it as it is."
+
+The owner's words, whole: "Count it as passed when the wild Pokémon fled and the starter was at 20% HP or less, and
+print how often it happened (heavily recommended: the usual practice and the best fit)"
+
+- Recorded as the yes on TLS-322. Every other outcome but a win stays a fault.
+
+## Jan 2, 2027, about 07:15 UTC: play testers before the balance simulations
+
+The owner's words, whole: "Are you going to run the balance sim first or the play tester flight first? If we are in
+a spot for the play testers I would do that first so you can get accurate levels reached for each boss battle
+correct? Otherwise we are guessing the level the player reaches them or are you able to figure it out
+mathematically"
+
+- Answered: the simulator fights each boss at several level steps and does not guess one; the level curve script
+  leaves out wild battles; the levels real players reach come from players, and the last are round 5's, from before
+  the wild level rule and the variety work. The simulator's mode that fights at the levels players arrived with
+  needs them first.
+- Order, on the owner's word: the play test the owner approved for after the sixteenth landing (ten Haiku players,
+  one per changed type) runs first; the League and Gym simulations follow and are read at the levels the players
+  reached.

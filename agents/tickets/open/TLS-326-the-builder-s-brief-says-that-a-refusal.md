@@ -3,7 +3,7 @@ id: TLS-326
 team: tools
 owner_team: engineering
 title: The builder's brief says that a refusal covers every address of the host's repository, and that a site's robots file is read before any of its pages
-status: discovered
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -13,26 +13,36 @@ seen: 1
 found_by: orchestrator
 evidence: agents/results/builds/TLS-317.from-12433f12.json on claude/build-slot-2: a release file of another GitHub repository was downloaded by its direct address after that repository's release page had answered 403 in the session; three pages of a maker's site were fetched before its robots file was read
 depends_on: -
-paths: -
+paths: agents/orchestrator/BUILDER.md, agents/teams/README.md
 assignee: -
 reviewer: -
-tests: -
+tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 -m unittest agents.orchestrator.tests.test_build_parts
 tokens: 0
 ---
 
 ## What
-
+TLS-317's builder downloaded a release file of another GitHub repository by its direct address after that repository's page had answered 403 in the session, and fetched three pages of a maker's site before reading the site's robots file. The brief's rule on refusals did not say either case in so many words.
 
 ## Expected outcome
-
+A builder reads the rule the way the owner means it: a refusal is not passed by another address, and a site's robots file comes first.
 
 ## Proposed change
-
+In agents/orchestrator/BUILDER.md, in the rules on reading the web: (1) a refusal (403, a login wall, a robots file's Disallow, a denied host) covers every address of that repository or site, also a direct address of a file, a mirror and a cache; the builder stops, writes in its report what it could not read, and goes on without it; (2) before the first page of a site that is not GitHub, its robots file is read, and a page it disallows is not fetched; (3) nothing is installed or downloaded that the ticket does not name. The same three sentences in the artist's and the analyst's research rules if they have that paragraph (agents/teams/README.md names where the rule lives; one home, the others point to it).
 
 ## Accepted when
-
+The three sentences are in the brief; the docs check and the config check pass; a reviewer reads TLS-317's two cases against the new text and finds each clearly forbidden.
 
 ## Decided
 
 
 ## Log
+- 2027-01-02, the orchestrator: section 'What' written.
+- 2027-01-02, the orchestrator: section 'Expected outcome' written.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: section 'Accepted when' written.
+- 2027-01-02, the orchestrator: paths set to 'agents/orchestrator/BUILDER.md, agents/teams/README.md' (it was '-').
+- 2027-01-02, the orchestrator: tests set to 'python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 -m unittest agents.orchestrator.tests.test_build_parts' (it was '-').
+- 2027-01-02, the orchestrator: size set to 'small' (it was 'small').
+- 2027-01-02, orchestrator: discovered to analyzed.
+- 2027-01-02, orchestrator: analyzed to proposed.
+- 2027-01-02, orchestrator: proposed to approved. A tool ticket that makes a rule's wording stricter (the owner's words, Jan 2, 2027: keep the result with the note; the brief is made stricter); nothing passes that fails today.

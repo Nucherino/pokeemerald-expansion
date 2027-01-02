@@ -3,36 +3,46 @@ id: TLS-322
 team: tools
 owner_team: engineering
 title: The smoke test counts a first battle that the wild Pokémon flees as a fault
-status: discovered
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-02: Count it as passed when the wild Pokémon fled and the starter was at 20% HP or less, and print how often it happened (heavily recommended: the usual practice and the best fit)
 size: small
 seen: 1
 found_by: bugs.reviewer-34
 evidence: agents/results/builds/BUG-025.from-dbb1d40e.json, the review's findings: AI_FirstBattle (app/src/battle_ai_main.c) makes the wild Pokémon flee when the starter has 20% HP or less; smoke.py reports battle outcome 6 as a failure
 depends_on: -
-paths: -
+paths: tests/play/smoke.py, tests/README.md, tests/play/check_smoke.py
 assignee: -
 reviewer: -
-tests: -
+tests: uv run tests/play/smoke.py -j 4; python3 tests/docs_check.py; python3 tests/evidence_check.py
 tokens: 0
 ---
 
 ## What
-
+In the first battle the base game makes the wild Pokémon flee when the starter has 20% of its HP or less (AI_FirstBattle in app/src/battle_ai_main.c), so a new player cannot lose. tests/play/smoke.py counts every outcome but 1 (won) as a fault, so a run fails on bad luck now and then (one case in 12 runs of 55 on BUG-025's machine).
 
 ## Expected outcome
-
+The smoke test passes a first battle that ended the way the game is built to end it, and shows how often that happened.
 
 ## Proposed change
-
+In tests/play/smoke.py: battle outcome 6 (the wild Pokémon fled) counts as passed when the starter's HP at the end is 20% of its maximum or less; the case's line says 'fled' and the run's last lines print how many cases ended so. Outcome 6 with more HP than that, and every other outcome but a win, stays a fault as today. tests/README.md says it in one sentence.
 
 ## Accepted when
-
+A test of the verdict's function (no emulator): won passes; fled at 20% passes and is counted; fled at 21% fails; lost fails. It fails on today's code. uv run tests/play/smoke.py -j 4 gives 55 of 55 and prints the count. python3 tests/evidence_check.py ends with '0 changed or missing'.
 
 ## Decided
 
 
 ## Log
+- 2027-01-02, the orchestrator: section 'What' written.
+- 2027-01-02, the orchestrator: section 'Expected outcome' written.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: section 'Accepted when' written.
+- 2027-01-02, the orchestrator: paths set to 'tests/play/smoke.py, tests/README.md, tests/play/check_smoke.py' (it was '-').
+- 2027-01-02, the orchestrator: tests set to 'uv run tests/play/smoke.py -j 4; python3 tests/docs_check.py; python3 tests/evidence_check.py' (it was '-').
+- 2027-01-02, orchestrator: discovered to analyzed.
+- 2027-01-02, orchestrator: analyzed to proposed.
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Count it as passed when the wild Pokémon fled and the starter was at 20% HP or less, and print how often it happened (heavily recommended: the usual practice and the best fit)"
+- 2027-01-02, orchestrator: proposed to approved. The owner's yes of Jan 2, 2027, on the question with its three options.
