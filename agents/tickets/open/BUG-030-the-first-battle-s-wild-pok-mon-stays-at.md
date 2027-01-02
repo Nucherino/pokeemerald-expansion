@@ -3,7 +3,7 @@ id: BUG-030
 team: bugs
 owner_team: engineering
 title: The first battle's wild Pokémon stays at Lv. 2 under the new wild level rule
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of the sixteenth batch at f83aa6be: the first battle's foe is Lv. 3
 depends_on: -
 paths: app/src/wild_encounter.c, app/src/battle_controllers.c, tests/unit/monotype/first_battle.c, docs/DESIGN.md
 assignee: coder-54
-reviewer: -
+reviewer: bugs.reviewer-33
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
 ---
@@ -49,3 +49,8 @@ A unit test in tests/unit/monotype/wild.c creates the first battle's Pokémon wi
 - 2027-01-02, the orchestrator: paths set to 'app/src/wild_encounter.c, app/src/battle_controllers.c, tests/unit/monotype/first_battle.c, docs/DESIGN.md' (it was 'app/src/monotype/monotype.c, app/src/battle_controllers.c, app/src/wild_encounter.c, app/include/monotype.h, tests/unit/monotype/wild.c, docs/DESIGN.md').
 - 2027-01-02, orchestrator: Paths narrowed so that it can be built beside BUG-025, which holds monotype.c, monotype.h and tests/unit/monotype/wild.c: the fix goes where the first battle's Pokémon is created (CreateWildMon in app/src/wild_encounter.c or its call in app/src/battle_controllers.c; a small change to the base's file with its why in a comment), and the test goes in a new file, tests/unit/monotype/first_battle.c, where 'Accepted when' says wild.c.
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: reviewer set to 'bugs.reviewer-33' (it was '-').
+- 2027-01-02, coder-54: Built on a builder machine (slot 5) in 17 minutes: app/src/battle_controllers.c creates the first battle's Pokémon with CreateScriptedWildMon, which the wild level rule does not raise; the rule itself is unchanged. New test tests/unit/monotype/first_battle.c (every type: Lv. 2; the next ordinary wild one is still raised to 3) fails before the change (EXPECT_EQ(3, 2)). Monotype tests 187 of 187; smoke 55 of 55 twice. No other scripted or story encounter goes through the rule and changed at no Badge (read from the callers, not played). Not run: the whole unit suite, the story check. Report: agents/results/builds/BUG-030.from-c1d4ea03.json.
+- 2027-01-02, bugs.reviewer-33: verdict accept for commit 9862a0ce7355cd820cfa4d4425e6ec99a41cd7f8: Accept, no fix round. Open notes: CreateScriptedWildMon differs from CreateWildMon beyond the level (no Pokéblock feeder nature check, the static-encounter origin for Synchronize and Cute Charm; with today's settings nature and gender are spread the same); the test stands in first_battle.c, as the Log says.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
