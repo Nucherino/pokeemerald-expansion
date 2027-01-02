@@ -1,0 +1,43 @@
+{
+ "check": "server",
+ "commit": "722eb46468641ff68d30fe0f2adca3d70d2e2955",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/check_server.py"
+ ],
+ "kind": "play-checks",
+ "exit_code": 0,
+ "started": "2027-01-02T10:30:30Z",
+ "ended": "2027-01-02T10:31:24Z",
+ "seconds": 54.1,
+ "tree_clean": true,
+ "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3",
+ "judged_on": [
+  "all checks passed"
+ ],
+ "last_lines": [
+  "screenshot: 2856 base64 characters of PNG",
+  "Tool 'press' failed: 'Error executing tool press: check-a: err unknown button Z'",
+  "bad button: Error executing tool press: check-a: err unknown button Z",
+  "save and load state: ok",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 27709 is still playing in /home/user/pokeemerald-expansion/agents/runs/check-a, so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name. If no job owns it an",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 27709 is still playing in /home/user/pokeemerald-expansion/agents/runs/check-a, so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name. If no job owns it an",
+  "a second start of a run in use: Error executing tool start: The run 'check-a' is in use: process 27709 is still playing in /home/user/pokeemerald-expansion/agents/runs/check-a, so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name. If no job ",
+  "The run 'check-a' is in use: process 27709 is still playing in /home/user/pokeemerald-expansion/agents/runs/check-a, so nothing there was changed. Given up after 3 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that holds it, or use another name where th",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 27709 is still playing in /home/user/pokeemerald-expansion/agents/runs/check-a, so nothing there was changed. Given up after 3 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End t",
+  "The run 'check-a' is in use: process 27709 is still playing in /home/user/pokeemerald-expansion/agents/runs/check-a, so nothing there was changed. Given up after 4 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that holds it, or use another name where th",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 27709 is still playing in /home/user/pokeemerald-expansion/agents/runs/check-a, so nothing there was changed. Given up after 4 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End t",
+  "the third refusal gives the name up, once, and the server goes on: ok",
+  "the same name starts once the first game is closed: ok",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: another job has /home/user/pokeemerald-expansion/agents/runs/check-a open (process 27697, since 2027-01-02T10:31:07Z), so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use ano",
+  "a run that is being restarted is refused too: ok",
+  "a port another process listens on: a new one is taken: ok",
+  "two starts handed the same port come up on different ports: ok",
+  "a start through a wrapper that does not exec comes up: ok",
+  "where /proc cannot tell who listens, a start connects as before: ok",
+  "all checks passed"
+ ]
+}

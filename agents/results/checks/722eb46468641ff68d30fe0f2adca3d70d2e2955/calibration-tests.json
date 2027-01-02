@@ -1,0 +1,30 @@
+{
+ "check": "calibration-tests",
+ "commit": "722eb46468641ff68d30fe0f2adca3d70d2e2955",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/sim/calibration/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-02T10:17:36Z",
+ "ended": "2027-01-02T10:17:38Z",
+ "seconds": 2.2,
+ "tree_clean": true,
+ "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "..........................................",
+  "----------------------------------------------------------------------",
+  "Ran 42 tests in 2.043s",
+  "OK"
+ ]
+}
