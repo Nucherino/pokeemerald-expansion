@@ -27,12 +27,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 | [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** 2027-01-02 | senior-coder-9 | ui.reviewer-1 |
 
-## Implementing (2)
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-052](open/BAL-052-the-mentor-gives-a-battle-item-or-a-mega.md) | balance | balance | The mentor gives a Mega Stone after the eighth and the fourteenth Badge | normal | 1 | normal | **yes** 2027-01-02 | coder-74 |  |
-| [TLS-335](open/TLS-335-the-emulator-s-download-link-in-agents-m.md) | tools | engineering | The emulator's download link in agents/mcp/setup.sh is dead: the mGBA project moved its builds | normal | 1 | small |  | coder-73 | tools.reviewer-37 |
 
 ## Approved (35)
 
@@ -149,5 +148,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 502, in [CLOSED.md](CLOSED.md)
+- Complete: 503, in [CLOSED.md](CLOSED.md)
 - Rejected: 24, in [CLOSED.md](CLOSED.md)

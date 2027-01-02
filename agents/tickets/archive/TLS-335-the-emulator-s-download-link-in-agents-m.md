@@ -3,7 +3,7 @@ id: TLS-335
 team: tools
 owner_team: engineering
 title: The emulator's download link in agents/mcp/setup.sh is dead: the mGBA project moved its builds
-status: implementing
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ setup.sh takes the link the project's downloads page names today. Prefer a pinne
 On a machine without agents/mcp/mgba, setup.sh ends with 0 and the harness check, the server check and the smoke test pass; a wrong sha256 or a failed download ends with a message that names the link; tests/README.md or agents/mcp's guide names the build.
 
 ## Decided
+2027-01-02: complete. Landed on dev with the eighteenth landing (12 local checks on the new emulator, five story parts on check machines); the reviewer's accept and QA's ready are on the ticket; what is left is TLS-336.
 
 
 ## Log
@@ -52,3 +53,6 @@ On a machine without agents/mcp/mgba, setup.sh ends with 0 and the harness check
 - 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-37' (it was '-').
 - 2027-01-02, tools.reviewer-37: verdict accept for commit 236032b31b89546539a048bd661731b589439eaf: Accept at 236032b3, no must-fix. Held: the project's downloads page links that release; the reviewer's own download matches the pinned sha256; a fresh run, a second run and a run from another directory end with 0; a failed download or a wrong sum ends with 1, names the link and leaves nothing; a stale partial file is overwritten; without sha256sum nothing is unpacked; nothing from the download runs; the offset code is unchanged; no document names the old link; the cloud setup is no worse. Should fix, for a follow-up: the comment says every machine plays on the same emulator, but the guard keeps any older build (true for new installs only); a failing unsquashfs leaves a half-unpacked mgba/ that the next run takes for ready (old behaviour): unpack beside it and move; record the installed build and reinstall on a mismatch. Notes: the tests' guide does not name the build (left to TLS-313's file on purpose); mgba.appimage from a killed run is not git-ignored.
 - 2027-01-02, qa-release: verdict ready for commit 236032b31b89546539a048bd661731b589439eaf: Ready at 236032b3: Accepted when holds on 0.11.0. Rerun after the full disk (12:22 to 12:33 UTC): setup on a scratch copy ends with 0 (26.1M) and a second run ends with 0 without calling curl; a wrong sum ends with 1, names the link and both sums and leaves nothing; a wrong link ends with 1 and names it; with the fresh 0.11.0: harness check 52 s, server check 59 s, double KO 59 s, all exit 0; smoke 55 of 55 in 246 s; docs 0 faults; evidence 0 at the newer commit; config 0; tools_check 275 (4 skipped); after the restart the orchestrator's tests 1119 pass. Should fix, for TLS-336: setup.sh keeps any emulator already there (the main checkout has 0.12-9254), so 'the same emulator everywhere' is not yet true: look at each machine's build; with MGBA_QT set the server check's server still started the checkout's own emulator (QA reran it in a worktree with only 0.11.0: passed). Not run by QA: check_play (the landing's local gate runs it on 0.11.0), a story part, make. Noted: the harness check and the double KO check first failed in a bare worktree on missing generated headers; a checkout under /tmp hangs on an mGBA dialog with both builds.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, orchestrator: review to complete. Landed on dev with the eighteenth landing (12 local checks on the new emulator, five story parts on check machines); the reviewer's accept and QA's ready are on the ticket; what is left is TLS-336.
