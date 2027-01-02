@@ -38,7 +38,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-031](open/BUG-031-places-that-hold-one-entry-a-gym-with-no.md) | bugs | engineering | Places that hold one entry a Gym with no guard, to be closed before a ninth Badge: the mentor's advice bits, the boss rows, the simulator's count, the loss and revenge variables | normal | 1 | hard |  | senior-coder-11 |  |
 | [TLS-345](open/TLS-345-the-players-travel-tool-loops-at-story-s.md) | tools | engineering | The players' travel tool loops at story-shut roads, takes WALLY for his house and finds no way to NORMAN | normal | 1 | normal |  | coder-80 |  |
 
-## Approved (39)
+## Approved (40)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -72,6 +72,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-341](open/TLS-341-after-the-trainer-limit-is-raised-the-fi.md) | tools | engineering | After the trainer limit is raised: the five converted saved games in place, with their lines in the evidence check | normal | 1 | small | **yes** 2027-01-02 |  |  |
 | [TLS-344](open/TLS-344-the-showcase-s-data-lists-the-mart-s-bat.md) | tools | engineering | The showcase's data lists the Mart's battle items as evolution items at 0 Badges | normal | 1 | small |  | coder-81 |  |
 | [TLS-346](open/TLS-346-the-players-auto-battle-learns-and-drops.md) | tools | engineering | The players' auto battle learns and drops moves unasked; four small faults in the tools' lists | normal | 1 | normal |  |  |  |
+| [TLS-347](open/TLS-347-a-test-of-the-aggregator-takes-every-sto.md) | tools | engineering | A test of the aggregator takes every stored game for a game of round four | normal | 1 | small |  |  |  |
 | [TXT-050](open/TXT-050-the-mentor-at-gym-5.md) | text | player-experience | The mentor at Gym 5 | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
