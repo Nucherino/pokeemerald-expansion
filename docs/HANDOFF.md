@@ -8,6 +8,19 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 2, 2027, 07:22 UTC. **The sixteenth landing is on `dev`** (second candidate, merge commit b805498b: 13 of 13
+  checks here, five story parts on check machines, three guards' words from a second party). On `dev` now: BUG-027,
+  BUG-028, TXT-048, BAL-051, BUG-030, MAP-001, TXT-049, TXT-051 to TXT-054, BUG-025, BUG-032, TLS-316, TLS-324,
+  TLS-327, TLS-317's paper. **Not yet done after it:** the queue's events for its five story jobs are committed on
+  the session branch and still need their gate, the second party's word for `approvals` and the push; closing the
+  landed tickets (each has QA's ready; where files changed since, a merge reviewer's accept at the landed commit);
+  the showcase's data. **Next, on the owner's word of today (ledger): the play test first** (ten Haiku players, one
+  per changed type, as approved for after this landing; `docs/WORKFLOWS.md`, "Players"), **then** the League and
+  Gym simulations of all 18 types through the queue (standing yes until Jan 7), read at the levels the players
+  reached. **Tool tickets approved and unbuilt:** TLS-322 (the owner's yes: a fled first battle at 20% HP or less
+  passes and is counted), TLS-325, TLS-326, TLS-328 (side by side: their paths do not overlap), then TLS-329, then
+  TLS-330. **Lesson:** a kept check machine may refuse a job that comes by message (two of five did): every
+  candidate gets fresh check sessions.
 - Jan 2, 2027, 05:47 UTC. **The sixteenth landing's first candidate was given up: the gate's check `evidence`
   failed** (BUG-025 had changed two lines of `app/src/monotype/sim.c`, a file that check watches). Its five story
   parts passed on the check machines and are recorded (the round `landing-16-first` under the rounds folder of the results, in the `dev`
