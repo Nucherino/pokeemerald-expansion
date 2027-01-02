@@ -8,6 +8,37 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 2, 2027, 00:45 UTC. **The fifteenth landing is on `dev` (374c69dc): the variety whole** (BAL-038 to BAL-046,
+  BAL-050's TMs and held items for retyped Pokémon, TXT-046's first round) **and the tools** (TLS-161, TLS-181,
+  TLS-225, TLS-231, TLS-238, TLS-253, TLS-254, TLS-306, TLS-311, TLS-312, TLS-314, TLS-315, TLS-319, DOC-068). QA's
+  words: `agents/work/ideas-1/reviews/qa-tools15.md` and `qa-variety15.md`; all in `review`, none closed: the
+  variety tickets' simulator lines are not met yet. `dev` is at 0ad2c06d (queue pushes since). **Merged on the
+  session branch, not yet on `dev`:** BUG-027 (Wattson's rematch in code, Coalossal for Flannery's second
+  Magcargo; machine review accept). **On builder machines now** (wave 17, slots 1 to 3, from 10a39702): BAL-051
+  (the owner's new wild level rule: the gap under the party's strongest is 2 a Badge, in place of 4), TXT-048
+  (Clay's box says what helps, Valerie's drops Snubbull; it took TXT-047's place and is TXT-046's second round),
+  BUG-028 (the Order Up test exact again; the landing's second party named its widened tolerance). **Next, in
+  order:** merge the three; QA of BUG-027, BAL-051, TXT-048, BUG-028 in a checkout of its own; the sixteenth
+  landing with check machines (plan with `--first-slot 6` while slot 4 is parked; give the guards' second party
+  `--base origin/dev`, not the planning base: the gate compares with `dev`'s tip); then the showcase's data
+  (standing yes; its page still says "30–60 families", "47 Pokémon with new types" and Aggron Steel/Rock: new
+  wording is proposed to the owner), the League and Gym simulations of all 18 types through the queue (standing
+  yes until Jan 7), the rematches of Wattson and Flannery among them, and the play test: ten Haiku players, one
+  per changed type. They wait for the sixteenth landing so that they run with the new wild rule. **The story:**
+  the owner chose the order "build part 1, play-test it, then decide the rest", decided B (only the Mirage Tower
+  is lost for good) and E (exchanges set with the variety work), and answered part 1's nine questions ("Yes to
+  all nine"); all in the ledger and in `agents/work/ideas-1/story-for-the-owner.md`. Part 1's tickets can be
+  written and approved now, but for four that need a picture or words first: the Trainer Card (three pictures),
+  the Ember Dig's map (three plans), the fifth Badge's picture, Brandon's words. Decisions A (Maxie and Archie)
+  and C (which side piece first) wait for part 1's play test. Points for later parts:
+  `agents/work/ideas-1/story-points-for-later.md`. **Asked, not answered:** which late-game power-ups
+  (`agents/work/ideas-1/late-game-power-ups.md`: more Mega Stones with battle items, heavily recommended; a
+  Z-Crystal; a fourth stage later). **Rules changed by the owner:** a tool ticket that makes a check stricter or
+  repairs it needs no yes (`CLAUDE.md`, "Who decides"). **Still parked:** TLS-239 on `claude/build-slot-4` (the
+  queue's plan prints STOP and LOOK lines for it; it lands alone when the queue has no waiting or assigned
+  entry). **Lessons:** a landing's candidate stays as it is from its build to the push, so the owner's answers
+  of that hour are kept in a note and written down after; a ticket's sections cannot be rewritten once approved
+  (file a new one); look at a check run's records before stopping it (a finished run was stopped and run again).
 - Jan 1, 2027, 19:38 UTC. **The owner is back and has answered everything asked; the variety is built whole and
   waits for its landing.** Every answer is in `agents/work/ideas-1/ledger.md` (sections of Jan 1, 18:00 UTC on),
   word for word. `dev` is at 7c45bcf6 (queue pushes only since the fourteenth landing; one more queue push, commit
