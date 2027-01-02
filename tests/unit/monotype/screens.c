@@ -183,7 +183,7 @@ TEST("Monotype: a field move is greyed where it can't be used")
     u32 i;
 
     for (i = 0; i < NUM_BADGES; i++)
-        FlagSet(FLAG_BADGE01_GET + i);
+        FlagSet(gBadgeFlags[i]);
     FlagClear(FLAG_SYS_USE_FLASH);
     gPostMenuFieldCallback = NULL;
     gFieldCallback2 = NULL;
@@ -221,7 +221,7 @@ TEST("Monotype: a field move is greyed where it can't be used")
 
     FlagClear(FLAG_SYS_USE_FLASH);
     for (i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     gMapHeader = header;
 }
 

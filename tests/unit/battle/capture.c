@@ -111,9 +111,9 @@ WILD_BATTLE_TEST("Capture: Missing badge malus apply correcly in gen 8")
         for (u32 j = 0; j < 8; j++)
         {
             if (j < numBadges)
-                FlagSet(FLAG_BADGE01_GET + j);
+                FlagSet(gBadgeFlags[j]);
             else
-                FlagClear(FLAG_BADGE01_GET + j);
+                FlagClear(gBadgeFlags[j]);
         }
         WITH_CONFIG(B_MISSING_BADGE_CATCH_MALUS, GEN_8);
         PLAYER(SPECIES_WOBBUFFET) {Level(playerLevel);}
@@ -148,9 +148,9 @@ WILD_BATTLE_TEST("Capture: Missing badge malus apply correcly in gen 9")
         for (u32 j = 0; j < 8; j++)
         {
             if (j < numBadges)
-                FlagSet(FLAG_BADGE01_GET + j);
+                FlagSet(gBadgeFlags[j]);
             else
-                FlagClear(FLAG_BADGE01_GET + j);
+                FlagClear(gBadgeFlags[j]);
         }
         WITH_CONFIG(B_MISSING_BADGE_CATCH_MALUS, GEN_9);
         PLAYER(SPECIES_WOBBUFFET);

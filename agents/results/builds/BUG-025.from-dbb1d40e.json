@@ -1,0 +1,78 @@
+{
+ "ticket": "BUG-025",
+ "slot": 1,
+ "from": "dbb1d40e43bfe0a8680d21018b5b039c49a2831d",
+ "commit": "8b7c18a42e9d936516901ad86f49cd9409064a74",
+ "summary": "Every count of Badges inside the ticket's paths reads one list, gBadgeFlags, in road order; nothing a player can see changes.\nFor BAL-052 and BAL-053: the counter is CountBadges() (and GetFirstMissingBadge() for the next Gym), header event_data.h.\nBAL-051's wild level rule is the same and counts through CountBadges(). In wild.c only the way the tests set a Badge was rewritten (8 lines, no expectation); before that edit the original file also passed, 13 of 13, on the uncommitted work.\nTables with a row per Badge or per Gym stop the build when a row is missing: nine tables and gBadgeFlags, and also two lists inside functions of mentor.c, which the ticket does not name. Each was made one row short and the build stopped, for example: src/monotype/monotype.c:313:14: error: size of array 'EveryBadgeCountHasANextAce' is negative. All undone.\nTrial: with the eighth Badge moved to FLAG_BADGE09_GET the counters follow, and only the field move test, which names the flags, fails. Undone.\nUnused flags 0x881 to 0x886 are now named FLAG_BADGE09_GET to FLAG_BADGE14_GET; no number moved.\nThe ticket's grep finds one line, app/include/constants/flags_frlg.h:1337 (FireRed). The base has 56 such lines, not the ticket's 53.\nThe smoke test is not steady: see its check and the findings.\nNo unit test outside the ticket's paths fails.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built, no new warnings"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/rules.c\"",
+   "exit_code": 0,
+   "result": "PASSED 24 of TOTAL 24, on the last commit"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/wild.c\"",
+   "exit_code": 0,
+   "result": "PASSED 13 of TOTAL 13, on the last commit"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/capture.c\"",
+   "exit_code": 0,
+   "result": "PASSED 9 of TOTAL 9, on the last commit"
+  },
+  {
+   "command": "make check -j4",
+   "exit_code": 0,
+   "result": "PASSED 5869 of TOTAL 6307, 0 failed (18 known failing, 18 assumptions failed, 393 to do, 9 expected to fail); on d2f75496, the last commit changes only a document and a test's comment after it"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4",
+   "exit_code": 0,
+   "result": "18/18 types clean in 4540s; on the ROM of d2f75496"
+  },
+  {
+   "command": "uv run tests/play/smoke.py -j 4",
+   "exit_code": 1,
+   "result": "54/55: the last of 12 runs on the last commit; the other 11 gave 55/55 with exit code 0. FLYING GLIGAR, battle outcome 6 after 10 turns, HP 3/22"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "8b7c18a42e9d936516901ad86f49cd9409064a74",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "docs/ARCHITECTURE.md said more than the asserts cover",
+    "must_fix": false,
+    "fixed": true
+   },
+   {
+    "finding": "the comment of a test in tests/unit/monotype/rules.c said more than the test can tell",
+    "must_fix": false,
+    "fixed": true
+   },
+   {
+    "finding": "The play tools (tests/play/check_play.py:785, agents/mcp/play) still count badge_flag + i, right for eight Badges; that is TLS-313. app/src/caps.c has its own lists per Badge with no guard; those caps are switched off",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Outside the ticket: the smoke test fails now and then with battle outcome 6. AI_FirstBattle (app/src/battle_ai_main.c:7048) makes the wild Pokemon flee when the starter has 20% HP or less, and smoke.py counts that as a fault. Reviewer: 5 of 9 runs on this work, 1 of 3 on the base; builder: 1 of 12 on this work. This change does not touch that code. May deserve a ticket",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Outside the ticket: app/dev_scripts/monotype_gym_advice.py rewrites 21 lines of app/src/monotype/data/gym_advice.h, on the base too. May deserve a ticket",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "An old save file was not loaded as a test of its own. The Badge counts of the main menu, trainer card, TV and white-out money have no unit test. The builder's 12 smoke runs on the base did not start (no emulator in the second checkout), so the base's failure rate rests on the reviewer's 3 runs. match_call.c, battle_setup.c and debug.c, outside the paths, already loop over gBadgeFlags and were left.",
+ "minutes": 145
+}

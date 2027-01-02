@@ -44,6 +44,23 @@ extern u16 gSpecialVar_MonBoxId;
 extern u16 gSpecialVar_MonBoxPos;
 extern u16 gSpecialVar_Unused_0x8014;
 
+// A Badge's place on the road, from 0: its row in gBadgeFlags and in every table with a row for each Badge.
+enum BadgePlace
+{
+    BADGE_STONE,
+    BADGE_KNUCKLE,
+    BADGE_DYNAMO,
+    BADGE_HEAT,
+    BADGE_BALANCE,
+    BADGE_FEATHER,
+    BADGE_MIND,
+    BADGE_RAIN,
+    BADGE_PLACES,
+};
+
 extern const u16 gBadgeFlags[NUM_BADGES];
+
+u32 CountBadges(void);
+u32 GetFirstMissingBadge(void);
 
 #endif // GUARD_EVENT_DATA_H

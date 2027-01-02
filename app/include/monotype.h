@@ -326,7 +326,7 @@ extern const u8 EventScript_MonotypeQuestAdded[];
 extern const u8 EventScript_MonotypeSay[];
 const u8 *GetMonotypeMentorName(u32 type);
 const u8 *GetMonotypeMentorMegaLine(u32 type, bool32 after);
-extern const u8 gMonotypeGymTypes[NUM_BADGES];
+extern const u8 gMonotypeGymTypes[]; // one a Badge; sized in mentor.c, where a missing row stops the build
 bool32 BufferMonotypeStoryLine(u32 id);
 bool8 CheckMonotypeTypeQuest(void);
 bool8 BufferMonotypeDexReward(void);

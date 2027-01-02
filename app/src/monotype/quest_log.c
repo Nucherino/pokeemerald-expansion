@@ -327,11 +327,8 @@ static void DrawText(void)
 static void DrawHeader(void)
 {
     u8 text[32], *at = StringCopy(text, COMPOUND_STRING("Badges "));
-    u32 badges = 0;
 
-    for (u32 i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
-    at = ConvertIntToDecimalStringN(at, badges, STR_CONV_MODE_LEFT_ALIGN, 1);
+    at = ConvertIntToDecimalStringN(at, CountBadges(), STR_CONV_MODE_LEFT_ALIGN, 1);
     *at++ = CHAR_SLASH;
     ConvertIntToDecimalStringN(at, NUM_BADGES, STR_CONV_MODE_LEFT_ALIGN, 1);
     FillWindowPixelRect(0, PIXEL_FILL(INK_ACCENT), 0, 0, 240, 15);

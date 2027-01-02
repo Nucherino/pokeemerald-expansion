@@ -1364,7 +1364,9 @@
 #define FLAG_BADGE06_GET                      (SYSTEM_FLAGS + 0xC)
 #define FLAG_BADGE07_GET                      (SYSTEM_FLAGS + 0xD)
 #define FLAG_BADGE08_GET                      (SYSTEM_FLAGS + 0xE)
-#define NUM_BADGES                            (1 + FLAG_BADGE08_GET - FLAG_BADGE01_GET)
+// Badges 9 to 14 have their flags further down. Never count from the first flag: gBadgeFlags (event_data.c) says which
+// Badge is which, in road order. NUM_BADGES is how many rows it has.
+#define NUM_BADGES                            8
 
 // Towns and Cities
 #define FLAG_VISITED_LITTLEROOT_TOWN                (SYSTEM_FLAGS + 0xF)
@@ -1387,12 +1389,14 @@
 #define FLAG_IS_CHAMPION                            (SYSTEM_FLAGS + 0x1F) // Seems to be related to linking.
 #define FLAG_NURSE_UNION_ROOM_REMINDER              (SYSTEM_FLAGS + 0x20)
 
-#define FLAG_UNUSED_0x881                           (SYSTEM_FLAGS + 0x21) // Unused Flag
-#define FLAG_UNUSED_0x882                           (SYSTEM_FLAGS + 0x22) // Unused Flag
-#define FLAG_UNUSED_0x883                           (SYSTEM_FLAGS + 0x23) // Unused Flag
-#define FLAG_UNUSED_0x884                           (SYSTEM_FLAGS + 0x24) // Unused Flag
-#define FLAG_UNUSED_0x885                           (SYSTEM_FLAGS + 0x25) // Unused Flag
-#define FLAG_UNUSED_0x886                           (SYSTEM_FLAGS + 0x26) // Unused Flag
+// Monotype: for Gyms to come. No Gym gives them yet and nothing sets them.
+#define FLAG_BADGE09_GET                            (SYSTEM_FLAGS + 0x21)
+#define FLAG_BADGE10_GET                            (SYSTEM_FLAGS + 0x22)
+#define FLAG_BADGE11_GET                            (SYSTEM_FLAGS + 0x23)
+#define FLAG_BADGE12_GET                            (SYSTEM_FLAGS + 0x24)
+#define FLAG_BADGE13_GET                            (SYSTEM_FLAGS + 0x25)
+#define FLAG_BADGE14_GET                            (SYSTEM_FLAGS + 0x26)
+
 #define FLAG_UNUSED_0x887                           (SYSTEM_FLAGS + 0x27) // Unused Flag
 
 #define FLAG_SYS_USE_FLASH                          (SYSTEM_FLAGS + 0x28)

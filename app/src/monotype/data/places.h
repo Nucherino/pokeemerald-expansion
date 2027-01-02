@@ -14,7 +14,8 @@ struct MonotypePlace
     u8 water;
 };
 
-static const u8 sStretchPlaces[NUM_BADGES + 1][2] = {{1, 1}, {4, 1}, {2, 2}, {5, 2}, {1, 1}, {2, 2}, {5, 4}, {3, 3}, {3, 1}};
+static const u8 sStretchPlaces[][2] = {{1, 1}, {4, 1}, {2, 2}, {5, 2}, {1, 1}, {2, 2}, {5, 4}, {3, 3}, {3, 1}};
+STATIC_ASSERT(ARRAY_COUNT(sStretchPlaces) == NUM_BADGES + 1, EveryBadgeCountHasAStretch);
 
 static const struct MonotypePlace sPlaces[] =
 {

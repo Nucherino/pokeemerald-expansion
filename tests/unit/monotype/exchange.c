@@ -70,7 +70,7 @@ TEST("Monotype: the exchange takes three off-type Pokémon from the PC for the o
     VarSet(VAR_STARTER_MON, 0);
     VarSet(VAR_MONOTYPE_EXCHANGES, 0);
     for (i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     ZeroPlayerPartyMons();
     ResetPokemonStorageSystem();
     ClearBag();
@@ -127,7 +127,7 @@ static void SetUpGiftTest(u32 type)
     VarSet(VAR_MONOTYPE_EXCHANGES, 0);
     FlagClear(FLAG_RECEIVED_PETALBURG_GIFT);
     for (u32 i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     ZeroPlayerPartyMons();
     ResetPokemonStorageSystem();
     CreateMon(&gParties[B_TRAINER_PLAYER][0], gMonotypeStarters[type][0], 5, 0, OTID_STRUCT_PLAYER_ID);

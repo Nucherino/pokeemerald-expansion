@@ -1671,7 +1671,6 @@ void TryPutTodaysRivalTrainerOnAir(void)
 {
     TVShow *show;
     u32 i;
-    u8 nBadges;
 
     IsRecordMixShowAlreadySpawned(TVSHOW_TODAYS_RIVAL_TRAINER, TRUE); // Delete old version of show
     sCurTVShowSlot = FindFirstEmptyRecordMixTVShowSlot(gSaveBlock1Ptr->tvShows);
@@ -1680,12 +1679,7 @@ void TryPutTodaysRivalTrainerOnAir(void)
         show = &gSaveBlock1Ptr->tvShows[sCurTVShowSlot];
         show->rivalTrainer.kind = TVSHOW_TODAYS_RIVAL_TRAINER;
         show->rivalTrainer.active = FALSE; // NOTE: Show is not active until passed via Record Mix.
-        for (i = FLAG_BADGE01_GET, nBadges = 0; i < FLAG_BADGE01_GET + NUM_BADGES; i++)
-        {
-            if (FlagGet(i))
-                nBadges++;
-        }
-        show->rivalTrainer.badgeCount = nBadges;
+        show->rivalTrainer.badgeCount = CountBadges();
         if (IsNationalPokedexEnabled())
             show->rivalTrainer.dexCount = GetNationalPokedexCount(FLAG_GET_CAUGHT);
         else

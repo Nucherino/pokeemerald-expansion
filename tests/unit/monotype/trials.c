@@ -53,7 +53,7 @@ TEST("Monotype: every trial guardian knows an attack of the player's type, at an
         PARAMETRIZE { stage = s; first = 14; }
     }
     for (u32 i = 0; i < NUM_BADGES; i++)
-        FlagSet(FLAG_BADGE01_GET + i);
+        FlagSet(gBadgeFlags[i]);
     VarSet(VAR_MONOTYPE_TRIALS, stage);
     ZeroPlayerPartyMons(); // an earlier test's Pokémon would change the average level
     for (u32 type = first; type < first + 7 && type < NUMBER_OF_MON_TYPES; type++)
@@ -82,7 +82,7 @@ TEST("Monotype: every trial guardian knows an attack of the player's type, at an
     ZeroPlayerPartyMons();
     ZeroEnemyPartyMons();
     for (u32 i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     VarSet(VAR_MONOTYPE_TRIALS, 0);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }

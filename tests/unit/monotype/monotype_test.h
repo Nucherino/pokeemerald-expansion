@@ -172,9 +172,9 @@ static inline void SetBadges(u32 count)
     for (u32 i = 0; i < NUM_BADGES; i++)
     {
         if (i < count)
-            FlagSet(FLAG_BADGE01_GET + i);
+            FlagSet(gBadgeFlags[i]);
         else
-            FlagClear(FLAG_BADGE01_GET + i);
+            FlagClear(gBadgeFlags[i]);
     }
 }
 

@@ -36,17 +36,41 @@ EWRAM_DATA static u16 sTestVars[TEST_VARS_SIZE] = {0};
 
 extern u16 *const gSpecialVars[];
 
-const u16 gBadgeFlags[NUM_BADGES] =
+// Monotype: the one list of Badges, in road order (enum BadgePlace). A new Gym is a new row here; its flag can be any.
+// A macro, so that the row count is checked: the array's own size is declared in the header and would hide a missing row.
+#define BADGE_FLAGS \
+    FLAG_BADGE01_GET, \
+    FLAG_BADGE02_GET, \
+    FLAG_BADGE03_GET, \
+    FLAG_BADGE04_GET, \
+    FLAG_BADGE05_GET, \
+    FLAG_BADGE06_GET, \
+    FLAG_BADGE07_GET, \
+    FLAG_BADGE08_GET
+
+const u16 gBadgeFlags[NUM_BADGES] = {BADGE_FLAGS};
+STATIC_ASSERT(sizeof((const u16[]){BADGE_FLAGS}) == NUM_BADGES * sizeof(u16), EveryBadgeHasAFlag);
+STATIC_ASSERT(BADGE_PLACES == NUM_BADGES, EveryBadgeHasAPlace);
+
+// How many Badges the player has, whichever they are: they can be won out of order.
+u32 CountBadges(void)
 {
-    FLAG_BADGE01_GET,
-    FLAG_BADGE02_GET,
-    FLAG_BADGE03_GET,
-    FLAG_BADGE04_GET,
-    FLAG_BADGE05_GET,
-    FLAG_BADGE06_GET,
-    FLAG_BADGE07_GET,
-    FLAG_BADGE08_GET,
-};
+    u32 count = 0;
+
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        count += FlagGet(gBadgeFlags[i]);
+    return count;
+}
+
+// The place of the first Badge the player lacks, NUM_BADGES with all of them. Not the count: see above.
+u32 GetFirstMissingBadge(void)
+{
+    u32 place = 0;
+
+    while (place < NUM_BADGES && FlagGet(gBadgeFlags[place]))
+        place++;
+    return place;
+}
 
 void InitEventData(void)
 {

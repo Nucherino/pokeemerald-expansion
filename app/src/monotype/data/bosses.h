@@ -92,7 +92,7 @@ static const struct
 // The aim is first tries won by real players, for a good / even / countered type: Gyms 1 to 3 as they
 // were, Gyms 4 to 6 75 / 65 / 50%, Gyms 7 and 8 70 / 55 / 40% (docs/DESIGN.md, "Win targets"). Rows follow
 // sMonotypeBosses, Roxanne to Juan; the first fight only. Written by agents/sim/floor.py.
-static const s8 sGymLevelShifts[NUM_BADGES][NUMBER_OF_MON_TYPES] =
+static const s8 sGymLevelShifts[][NUMBER_OF_MON_TYPES] =
 {
     // GYM SHIFTS BEGIN
     {[TYPE_DRAGON] = -1, [TYPE_FIRE] = 1, [TYPE_FLYING] = 1, [TYPE_BUG] = 1},
@@ -105,6 +105,7 @@ static const s8 sGymLevelShifts[NUM_BADGES][NUMBER_OF_MON_TYPES] =
     {[TYPE_FLYING] = -3, [TYPE_DARK] = -2, [TYPE_FIGHTING] = -1, [TYPE_GROUND] = -1, [TYPE_ROCK] = -4, [TYPE_FIRE] = -2, [TYPE_STEEL] = -4, [TYPE_BUG] = -1, [TYPE_PSYCHIC] = 1, [TYPE_ICE] = -1, [TYPE_DRAGON] = -2},
     // GYM SHIFTS END
 };
+STATIC_ASSERT(ARRAY_COUNT(sGymLevelShifts) == NUM_BADGES, EveryGymHasLevelShifts);
 
 // The League's levels against each type of player: the rival's rule (sRivalLevelShifts in data/rivals.h), for
 // the five fights that pairs alone cannot even out, because a Mega ace decides them. Each cell is placed by that
