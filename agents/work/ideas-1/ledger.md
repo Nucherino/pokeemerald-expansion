@@ -710,3 +710,27 @@ The owner's words, whole: "To the 5th Badge (Norman) now; the late game is measu
 - The players of this play test end at the 5th Badge. A second play test of the late game comes after part 1 is
   built, on its own yes.
 - Not yet answered, and nothing starts before it is: the number of games and the rest of the settings.
+
+## Jan 2, 2027, about 07:45 UTC: the play test's size and settings
+
+Shown (twice, whole): "Question 2: how many games? 1. Two a type, twenty games (best fit): each type gets its own
+level at each boss. 2. Three a type, thirty games (the usual practice in earlier rounds): steadier numbers, half as
+much again. 3. One a type, ten games, as approved: one shared level for all types." with the table of costs (to the
+5th Badge: ten games about 15M tokens, $1.50; twenty about 30M, $3), and "Question 3: the rest, as I would start it.
+Is this right? Players: Haiku at high effort, first starter, no interviewer. Types: Fighting, Poison, Bug, Steel,
+Fire, Electric, Ice, Dragon, Dark, Fairy (the ten that gained families; say if you meant others). Machines: three
+cloud machines, each with a Haiku caretaker. Bound per game: 2.5M tokens to the 2nd Badge, 3.5M to the 5th, 11M to
+the Hall of Fame. A game that reaches it stops. Ends: within 24 hours of the start; no replacement machine without
+a new yes. The Dec 31 trial counts as the measured run that the rules ask for before players run on cloud
+machines." Also told: the smoke test's fix (TLS-322) and the Strawberry Sweet (BAL-047) are built and landed
+first, and while players play nothing is built and no simulation runs.
+
+The owner's words, whole, in two paragraphs: "Two a type, twenty games" and "The rest is right"
+
+- The play test: twenty games, two of each of Fighting, Poison, Bug, Steel, Fire, Electric, Ice, Dragon, Dark and
+  Fairy; Haiku at high effort; first starter; to the 5th Badge (the answer before this one); no interviewer; a
+  bound of 3.5M tokens a game; three cloud machines, each with a Haiku caretaker; it ends within 24 hours of its
+  start; no replacement machine without a new yes.
+- The Dec 31 trial counts as the measured run of players on a cloud machine.
+- Open, the orchestrator's to settle inside these words and to tell the owner: what makes a type's two games
+  differ when both take the first starter (the kind of player or the temper).
