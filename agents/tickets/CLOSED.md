@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (478)
+## Complete (479)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -240,6 +240,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-248](archive/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  | coder-12 | merge.reviewer |
 | [TLS-254](archive/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 | merge.reviewer-3 |
 | [TLS-288](archive/TLS-288-the-map-table-counts-people-and-things-a.md) | tools | engineering | The map table counts people and things apart | low | 1 | small |  | coder | code-reviewer |
+| [TLS-317](archive/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  | coder-60 | tools.reviewer-30 |
 | [TXT-043](archive/TXT-043-three-more-lines-call-the-type-s-legenda.md) | text | player-experience | Three more lines call the type's legendary a flying or a Dragon-type Pokémon | low | 1 | small | **yes** 2026-12-31 | coder-4 | code-reviewer-5 |
 | [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | engineering | catch stops with no Ball in a third of its calls, and the player must switch or override by hand |  | 126 | normal |  |  |  |
 | [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | engineering | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' |  | 121 | small |  |  |  |

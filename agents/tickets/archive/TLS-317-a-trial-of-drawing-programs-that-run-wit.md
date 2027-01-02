@@ -3,7 +3,7 @@ id: TLS-317
 team: tools
 owner_team: engineering
 title: A trial of drawing programs that run without a window, with a paper that recommends or rejects each
-status: implementing
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the owner's question of Jan 1, 2027, in agents/work/ideas-1/ledger.md,
 depends_on: TLS-315
 paths: agents/work/ideas-1/art-software-trial.md
 assignee: coder-60
-reviewer: -
+reviewer: tools.reviewer-30
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -49,6 +49,7 @@ For each program, in a scratch folder of its own on the cloud machine: read its 
 - `git status` shows the paper and nothing else; agents/mcp/cloud_setup.sh is unchanged.
 
 ## Decided
+2027-01-02: complete. one paper; the reviewer's accept
 
 
 ## Log
@@ -59,3 +60,8 @@ For each program, in a scratch folder of its own on the cloud machine: read its 
 - 2027-01-02, orchestrator: approved to implementing.
 - 2027-01-02, orchestrator: The owner decided on Jan 2, 2027: the Porytiles result stays in the paper with the note on how its file was got (ledger).
 - 2027-01-02, coder-60: Built on a builder machine (slot 2): one paper. It recommends Porytiles, only once new map tiles are drawn; rejects LibreSprite and ImageMagick; Aseprite not tried. First review: 'fix' with no must-fix; published as 6f264596. The orchestrator asked for a fix round; the machine made it (its reviewer accepted at 990abbd8, a commit that never left the machine: the publish script publishes once, TLS-330), and the accepted text was taken from the machine's reply and committed here with the owner's decision on the Porytiles result in place of the 'held' note. Two refusals were passed by on the machine (a release file by its direct address; three pages before a robots file was read): the owner was told, TLS-326. Report: agents/results/builds/TLS-317.from-12433f12.json (the first round only).
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-30' (it was '-').
+- 2027-01-02, tools.reviewer-30: verdict accept for commit adac6d2bc18b5a91dec097e734c2660a40bf3948: First read at 6e560731: fix, no must-fix (the note named TLS-326 as built; nothing said not to run the setup lines again). Second read: accept; only the orchestrator's four changes since, each reads right; docs check clean. The trial itself rests on the builder's word.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, orchestrator: review to complete. one paper; the reviewer's accept
