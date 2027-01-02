@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "mcp"))
 from play.common import ITEM_NAMES, MOVE_NAMES  # what sim.py and boss_teams.py print a number's name with
 
-DEFAULT = ["ROXANNE_1", "BRAWLY_1", "WATTSON_1", "FLANNERY_1", "NORMAN_1", "WINONA_1", "TATE_AND_LIZA_1", "JUAN_1",
+DEFAULT = ["ROXANNE_1", "BRAWLY_1", "WATTSON_1", "FLANNERY_1", "NORMAN_1", "WINONA_1", "TATE_AND_LIZA_1", "JUAN_1", "BRANDON_1",
            "SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"]
 TEACHABLE = "app/src/data/pokemon/teachable_learnsets.h"  # the build writes it; git does not hold it
 

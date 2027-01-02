@@ -97,14 +97,14 @@ under `app/` unless they start with `tests/`, `agents/` or `docs/`.
 
 ### Limits
 
-Counted on Dec 31, 2026; the ROM in the build of Dec 30.
+Counted on Dec 31, 2026 (trainer ids and save block 1 on Jan 2, 2027); the ROM in the build of Dec 30.
 
 | Limit | Now | From |
 |---|---|---|
-| Trainer ids | 864 of 864; 6 are named only there and in the team file (2 of them placeholders). Raising it moves later flags, the Badges among them, and breaks saves | `include/constants/opponents.h`, `flags.h` |
+| Trainer ids | 884 of 1,000 (raised once from 864 for the whole new campaign, BAL-055); 6 of the first 864 are named only there and in the team file (2 of them placeholders). Raising it again moves later flags, the Badges among them, and breaks saves; `agents/mcp/convert_saves.py` carries the tools' saved games over | `include/constants/opponents.h`, `flags.h` |
 | Lasting flags named UNUSED and nowhere else | 278 (daily ones not counted) | `include/constants/flags.h` |
 | Lasting variables with a name and no use | 35, of them 33 town and route states (a use by number would not show) | `include/constants/vars.h` |
-| Save block 1 | 15,744 of 15,872 bytes | `tests/unit/save.c`, `include/save.h` |
+| Save block 1 | 15,764 of 15,872 bytes | `tests/unit/save.c`, `include/save.h` |
 | Save blocks 2 and 3 | 3,884 of 3,968; 4 of 1,624 bytes | the same |
 | Maps in a group | the largest, dungeons, has 109; a map's number is a signed byte (at most 128) | `data/maps/map_groups.json`, `include/global.h` |
 | Map size | (width + 15) × (height + 14) at most 10,240 squares | `include/fieldmap.h`, `src/fieldmap.c` |

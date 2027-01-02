@@ -8,6 +8,25 @@
 | `harness.lua` | the script inside mGBA: takes text commands on a socket, reads memory, presses buttons |
 | `setup.sh` | downloads mGBA into `mgba/` (once per machine): the release 0.11.0 from the project's GitHub, pinned by its sha256, both written in the script. `cat agents/mcp/mgba/.build` shows which build is installed: the script's `MGBA_SHA256` line is the pinned one. Without that file, or with another sum, the next run replaces the folder; `cloud_setup.sh` is a copy of the cloud environment's setup script |
 | `saves/` | the save every new game starts from (Route 101, before the type is picked), and four more for `check_play.py`: Mt. Chimney's cable car station (`cable-car`), Mauville at 2 Badges with the roads the story shuts (`wally`), Victory Road's boulders (`victory-road`) and the League's door (`league`) |
+| `convert_saves.py` | turns a saved game of an older build into the same game for a newer one, after the trainer limit was raised ("Renewing the saved games") |
+
+## Renewing the saved games
+
+Raising the trainer limit (`MAX_TRAINERS_COUNT`) moves every flag after the trainers', the Badges among them, and
+everything the game saves after the flags. The new game then misreads the files in `saves/` and says nothing:
+`check_play.py` fails, and the simulator would measure a game that is not the game. So:
+
+1. Before the change is built, keep the old build's layout: `python3 agents/mcp/convert_saves.py --layout app/pokeemerald.elf > old.json`.
+2. Build, then convert into a folder of its own:
+   `python3 agents/mcp/convert_saves.py old.json app/pokeemerald.elf OUT agents/mcp/saves/*.sav`. It writes over nothing, and a
+   file is written only when every value in it is where the new game reads it; `--check OLD.sav NEW.sav` in the place
+   of `OUT ...` compares two files again.
+3. Run `check_play.py` in a copy of the checkout that holds the converted files.
+4. The files in `saves/` are guarded (`tests/evidence_check.py`): they are replaced only on the owner's yes. The
+   simulator counts `route101-bag.sav` into its `config`, so fights from before and after are never added up.
+
+Any other change of the saved blocks (a member gone, new or longer, a flag or variable with a new number) is refused
+by name: the script then needs to be taught what the change means. Its check is `tests/play/check_convert_saves.py`.
 
 ## play/: the player tools by job
 
@@ -87,4 +106,4 @@ at most, 10 s of game time). So even `state` can run the game a few frames befor
 out, the tool answers with an error that the saved game can't be read now. `read_memory` reads memory as it is,
 without the wait.
 
-The checks for these files are in `tests/play` (`check_harness.py`, `check_play.py`, `check_server.py`).
+The checks for these files are in `tests/play` (`check_harness.py`, `check_play.py`, `check_server.py`, `check_convert_saves.py`).

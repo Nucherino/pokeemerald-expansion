@@ -4,7 +4,9 @@
 
 // If you would like to ensure save compatibility, update the values below with those for your hack. You can find these through the debug menu.
 // Please note that this simple check is not 100% foolproof, but should be able to catch most unintended shifts.
-#define T_SAVEBLOCK1_SIZE 15744 // Monotype P3: TM pocket 64 -> 108 slots
+// Monotype: 15744 with the TM pocket's 108 slots (P3); 20 more since the trainer limit went from 864 to 1000 (BAL-055). A
+// save from before does not load rightly, as the owner chose: the next version starts as a new game (docs/DESIGN.md).
+#define T_SAVEBLOCK1_SIZE 15764
 #define T_SAVEBLOCK2_SIZE 3884
 #define T_SAVEBLOCK3_SIZE 4
 #define T_POKEMONSTORAGE_SIZE 34144
