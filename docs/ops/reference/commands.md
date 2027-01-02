@@ -242,6 +242,16 @@ Sorts what a round's players left by team: python3 agents/orchestrator/team_dige
 
 Options: `--team`, `--out`.
 
+## `agents/orchestrator/worktrees.py`
+
+```text
+python3 agents/orchestrator/worktrees.py [ROOT] [--no-size] [--limit-gb N]     every worktree and the free room
+python3 agents/orchestrator/worktrees.py [ROOT] --dry-run                      what --remove-landed would do
+python3 agents/orchestrator/worktrees.py [ROOT] --remove-landed                removes the worktrees that can go
+```
+
+Options: `--remove-landed`, `--dry-run`, `--no-size`, `--limit-gb`.
+
 ## `agents/tickets/ticket.py`
 
 ```text

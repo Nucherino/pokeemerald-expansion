@@ -74,8 +74,9 @@ same here and in `agents/orchestrator/CHECKER.md`:
 | BRANCH | the machine's own branch, `claude/check-slot-SLOT` |
 | K/N | part K of N parts |
 
-1. The candidate commit is on its own branch and built here: `python3 agents/orchestrator/pre_push.py --base BASE
-   --only build`, and its record is committed.
+1. Before the build, look at the disk's room: `python3 agents/orchestrator/worktrees.py`; a landing does not start
+   while it prints WARNING. The candidate commit is on its own branch and built here: `python3
+   agents/orchestrator/pre_push.py --base BASE --only build`, and its record is committed.
 2. In a second checkout, of `dev`: `python3 agents/orchestrator/gate_parts.py plan story N --commit CANDIDATE
    --base BASE --built FOLDER --yes-date DAY --yes-words "..."` writes a plan of N jobs of the kind `gate-part`
    (FOLDER: the checkout the candidate was built in; the yes is the owner's, copied). It refuses a ROM that is
@@ -124,6 +125,10 @@ same here and in `agents/orchestrator/CHECKER.md`:
    party give the word for `approvals`, and push it to `dev`; before the push of step 6 that commit would make
    the records count for nothing. Bring the `dev` checkout up to date (`git pull --ff-only origin dev`) before
    the next plan.
+
+After a landing is closed, `python3 agents/orchestrator/worktrees.py --remove-landed` removes the worktrees whose
+work has landed (`--dry-run` shows which first) and names each one it keeps with the reason; one that is still in use
+with nothing of its own yet is locked (`git worktree lock`), or it looks finished.
 
 From step 1 on, a file under `agents/results/` that the candidate holds is not edited, neither on the candidate's
 branch nor on the branch it was made from, unless the evidence check lets it differ (`ALLOWED` in
