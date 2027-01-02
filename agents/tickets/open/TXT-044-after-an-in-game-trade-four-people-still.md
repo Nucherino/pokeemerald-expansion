@@ -3,7 +3,7 @@ id: TXT-044
 team: text
 owner_team: player-experience
 title: After an in-game trade four people still name Emerald's species, not the one the type received
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: -
 depends_on: -
 paths: app/data/maps/FortreeCity_House1/scripts.inc, app/data/maps/PacifidlogTown_House3/scripts.inc, app/data/maps/BattleFrontier_Lounge6/scripts.inc, tests/unit/monotype/exchange.c
-assignee: -
+assignee: coder-84
 reviewer: -
 tests: make check -j4, uv run tests/play/smoke.py, uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -70,3 +70,5 @@ In tests/unit/monotype/exchange.c: the three after-trade texts are added to `lin
 - 2027-01-01, the orchestrator: discovered to analyzed.
 - 2027-01-01, the orchestrator: analyzed to proposed.
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-02, the orchestrator: assignee set to 'coder-84' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

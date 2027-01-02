@@ -3,7 +3,7 @@ id: TLS-252
 team: tools
 owner_team: engineering
 title: The gate asks the settings check when a file appears beside a script the build runs
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the r
 evidence: the build and the review of TLS-230 (Dec 31; its Log): since TLS-230 `agents/orchestrator/check_config.py` faults a file with the name of a module of Python's standard library in six folders of `app/` where the build runs a script, but the gate's table does not ask the check `config` for such a path (the reviewer: `needs('app/json.py')` has no `config`; `needs('app/tools/misc/Makefile')` is build, docs, evidence, smoke, story, tickets, unit-tests), so a push that adds such a file is not asked for the check that would name it; a build script started from a new folder through a tool's make file is caught by the list test only at its next run
 depends_on: TLS-230
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md, docs/WORKFLOWS.md
-assignee: -
+assignee: coder-89
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_check_config test_reference; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -50,3 +50,5 @@ generated page follows; one row of the commands document's table "Which checks f
 - 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). They found that this one changes a check, the push gate or a refusal, or could not rule it out. It is approved only on the owner's recorded yes.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
+- 2027-01-02, the orchestrator: assignee set to 'coder-89' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

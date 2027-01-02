@@ -3,7 +3,7 @@ id: TLS-329
 team: tools
 owner_team: engineering
 title: A ticket whose paths name a file the evidence check watches is flagged when it is written, and the builder's brief runs the evidence check
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: BUG-025 named app/src/monotype/sim.c in its paths; the fault was found only by the push gate, after the candidate was built, planned and on five check machines (agents/results/rounds/landing-16-first)
 depends_on: TLS-325, TLS-326
 paths: agents/tickets/ticket.py, agents/tickets/README.md, agents/orchestrator/BUILDER.md, agents/orchestrator/tests/test_tickets.py
-assignee: coder-71
+assignee: coder-86
 reviewer: -
 tests: python3 -m unittest agents.orchestrator.tests.test_tickets agents.orchestrator.tests.test_build_parts; python3 agents/tickets/ticket.py check; python3 tests/docs_check.py
 tokens: 0
@@ -48,3 +48,5 @@ Tests in agents/orchestrator/tests/test_tickets.py: a ticket with app/src/monoty
 - 2027-01-02, orchestrator: proposed to approved. A tool ticket that makes a check stricter (the owner's standing yes, Jan 1, 2027): one more refusal in the ticket tool and one more check for a builder.
 - 2027-01-02, the orchestrator: depends_on set to 'TLS-325, TLS-326' (it was '-').
 - 2027-01-02, the orchestrator: assignee set to 'coder-71' (it was '-').
+- 2027-01-02, the orchestrator: assignee set to 'coder-86' (it was 'coder-71').
+- 2027-01-02, orchestrator: approved to implementing.

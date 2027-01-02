@@ -3,7 +3,7 @@ id: BUG-024
 team: bugs
 owner_team: engineering
 title: A tag partner's Pokemon can change gender from one build to the next
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: coder-8
 evidence: -
 depends_on: -
 paths: app/src/trainer_util.c, tests/unit/monotype/bosses.c
-assignee: -
+assignee: coder-87
 reviewer: -
 tests: make check -j4, uv run tests/play/smoke.py, uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -52,3 +52,5 @@ A new test in tests/unit/monotype/bosses.c, beside the BUG-018 one, fails withou
 - 2027-01-01, the orchestrator: discovered to analyzed.
 - 2027-01-01, the orchestrator: analyzed to proposed.
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-02, the orchestrator: assignee set to 'coder-87' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

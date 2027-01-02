@@ -3,7 +3,7 @@ id: BAL-036
 team: balance
 owner_team: balance
 title: The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The balance lead, round ideas-1
 evidence: agents/results/ideas-1/checks.md, lines 37 to 38 and 217 to 221; agents/results/ideas-1/audit/balance-1-rosters-and-growth.md, lines 53 to 74 and findings rows 4 to 6; agents/results/ideas-1/research/balance-level-and-league.md, part 5; agents/results/bosses_r5b.csv; agents/results/ideas-1/review-balance.md; agents/results/ideas-1/review-balance-another-team.md; agents/results/ideas-1/qa-balance-and-engineering.md
 depends_on: -
 paths: app/dev_scripts/monotype_gym_advice.py, app/src/monotype/data/gym_advice.h
-assignee: -
+assignee: coder-83
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -57,3 +57,5 @@ The owner has chosen. For 2 or 3: in the what-if's table the types with three or
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, orchestrator: The owner's yes named no choice of the three. Read as the lead's pick, choice 1: the advice stays as it is, nothing is built and nothing is measured. Told to the owner on Dec 31, 2026 with the offer to name another.
+- 2027-01-02, the orchestrator: assignee set to 'coder-83' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

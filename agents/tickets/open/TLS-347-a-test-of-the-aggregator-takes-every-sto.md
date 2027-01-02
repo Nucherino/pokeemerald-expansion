@@ -15,7 +15,7 @@ evidence: The push gate for the play test's evidence (commit 9988cb4b, Jan 2): o
 depends_on: -
 paths: agents/orchestrator/tests/test_aggregate.py
 assignee: coder-82
-reviewer: -
+reviewer: tools.reviewer-43
 tests: -
 tokens: 0
 ---
@@ -46,3 +46,6 @@ On the play test's evidence tree (branch evidence-play20) test_aggregate passes 
 - 2027-01-02, orchestrator: proposed to approved. A repair of a test whose assumption the new evidence made false; it keeps the test as strict for round four and lets nothing pass that should fail. The orchestrator's to approve (CLAUDE.md, 'Who decides': tool tickets that repair a check; the owner's blanket yes of Jan 2 for tool faults).
 - 2027-01-02, the orchestrator: assignee set to 'coder-82' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-43' (it was '-').
+- 2027-01-02, coder-82: Built in a worktree (0ef066fc on tls-347-build, over the evidence branch's 1003c645): the one comparison takes the stored folders of round four's own tags from the round's record. Before: the one failure ('Second list contains 20 additional elements'); after: the file's 73 tests OK; on origin/dev's tree 73 OK; a hidden round-four folder and a made-up zzz-average-0-r4e both still fail (at line 49, before the changed line).
+- 2027-01-02, tools.reviewer-43: verdict fix for commit 0ef066fc6cab365318f3510ba7cd54da61015d30: Fix at 0ef066fc (one should-fix, taken as must by the orchestrator: a test does not become looser). The diff is only the one file (+2/-1) and the 73 tests pass; but strays the old line caught now pass: 'tmp', 'fire-average-0', 'zzz-average-0-zz', 'bug-average-0-r4e-copy', 'bug-average-0-r4E', a file 'notes.txt'; no other check catches them (the evidence check does not watch new files; the digest test globs only *-r4?). The smallest addition: every entry under agents/saved_runs carries the tag of a round that has a round.json (holds on the evidence tree: p20, p20b, r4e, r4f, r4s). A stray with a known tag of another round (x-p20) would still pass.

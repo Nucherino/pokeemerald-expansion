@@ -31,26 +31,30 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 | [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** 2027-01-02 | senior-coder-9 | ui.reviewer-1 |
 
-## Implementing (3)
+## Implementing (10)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TXT-044](open/TXT-044-after-an-in-game-trade-four-people-still.md) | text | player-experience | After an in-game trade four people still name Emerald's species, not the one the type received | normal | 2 | small |  | coder-84 |  |
+| [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 | coder-83 |  |
+| [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  | coder-87 |  |
 | [BUG-031](open/BUG-031-places-that-hold-one-entry-a-gym-with-no.md) | bugs | engineering | Places that hold one entry a Gym with no guard, to be closed before a ninth Badge: the mentor's advice bits, the boss rows, the simulator's count, the loss and revenge variables | normal | 1 | hard |  | senior-coder-11 |  |
+| [TLS-207](open/TLS-207-the-gate-s-own-scripts-cannot-be-made-to.md) | tools | engineering | The gate's own scripts cannot be made to load a file beside them in a standard module's place | normal | 1 | normal |  | coder-85 |  |
+| [TLS-329](open/TLS-329-a-ticket-whose-paths-name-a-file-the-evi.md) | tools | engineering | A ticket whose paths name a file the evidence check watches is flagged when it is written, and the builder's brief runs the evidence check | normal | 1 | normal |  | coder-86 |  |
 | [TLS-345](open/TLS-345-the-players-travel-tool-loops-at-story-s.md) | tools | engineering | The players' travel tool loops at story-shut roads, takes WALLY for his house and finds no way to NORMAN | normal | 1 | normal |  | coder-80 |  |
-| [TLS-347](open/TLS-347-a-test-of-the-aggregator-takes-every-sto.md) | tools | engineering | A test of the aggregator takes every stored game for a game of round four | normal | 1 | small |  | coder-82 |  |
+| [TLS-347](open/TLS-347-a-test-of-the-aggregator-takes-every-sto.md) | tools | engineering | A test of the aggregator takes every stored game for a game of round four | normal | 1 | small |  | coder-82 | tools.reviewer-43 |
+| [TLS-241](open/TLS-241-the-check-that-no-script-imports-the-sim.md) | tools | engineering | The check that no script imports the simulator's file names two ways it cannot see | low | 1 | small |  | coder-88 |  |
+| [TLS-252](open/TLS-252-the-gate-asks-the-settings-check-when-a.md) | tools | engineering | The gate asks the settings check when a file appears beside a script the build runs | low | 1 | small | **yes** 2026-12-31 | coder-89 |  |
 
-## Approved (39)
+## Approved (32)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-035](open/BAL-035-what-play-is-worth-four-levels-above-the.md) | balance | balance | What play is worth four levels above the League's aces: the one number the pick lacks that needs no build | high | 1 | small | **yes** 2026-12-31 | orchestrator |  |
-| [TXT-044](open/TXT-044-after-an-in-game-trade-four-people-still.md) | text | player-experience | After an in-game trade four people still name Emerald's species, not the one the type received | normal | 2 | small |  |  |  |
-| [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [BAL-053](open/BAL-053-the-mart-sells-battle-items-from-the-sev.md) | balance | balance | The Mart sells battle items from the seventh Badge on, one of each | normal | 1 | normal | **yes** 2027-01-02 | coder-78 | balance.reviewer-44 |
 | [BAL-054](open/BAL-054-everyone-after-gym-5-is-raised.md) | balance | balance | Everyone after Gym 5 is raised | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [BAL-055](open/BAL-055-room-for-the-new-trainers-and-their-team.md) | balance | balance | Room for the new trainers, and their teams | normal | 1 | normal | **yes** 2027-01-02 | coder-75 | balance.reviewer-43 |
 | [BAL-056](open/BAL-056-the-seafloor-cavern-s-tm-is-stone-edge.md) | balance | balance | The Seafloor Cavern's TM is Stone Edge | normal | 1 | small | **yes** 2027-01-02 |  |  |
-| [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
 | [BUG-029](open/BUG-029-the-fifth-badge-counts.md) | bugs | engineering | The fifth Badge counts | normal | 1 | hard | **yes** 2027-01-02 |  |  |
 | [BUG-033](open/BUG-033-before-a-ninth-gym-three-places-outside.md) | bugs | engineering | Before a ninth Gym: three places outside BUG-029's paths still read a Badge count for a Leader (the scene digits' readers, the way back after a loss, the exchange's counts) | normal | 1 | normal |  |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
@@ -62,12 +66,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [SPR-015](open/SPR-015-with-the-kit-and-the-reviewer-the-three.md) | sprites | art | With the kit and the reviewer: the three new Leaders are proposed again, and small adjustments to the old Leaders | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [STY-001](open/STY-001-the-first-seal-mark-opens-the-desert-rui.md) | story | player-experience | The first seal mark opens the Desert Ruins | normal | 1 | hard | **yes** 2027-01-01 |  |  |
 | [TLS-163](open/TLS-163-the-move-animations-the-hack-changed-are.md) | tools | art | The move animations the hack changed are played by a standing check | normal | 1 | normal |  |  |  |
-| [TLS-207](open/TLS-207-the-gate-s-own-scripts-cannot-be-made-to.md) | tools | engineering | The gate's own scripts cannot be made to load a file beside them in a standard module's place | normal | 1 | normal |  |  |  |
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
 | [TLS-305](open/TLS-305-the-reach-test-counts-a-sold-held-item-o.md) | tools | engineering | The reach test counts a sold held item on a trade evolution as a way | normal | 1 | small |  |  |  |
 | [TLS-320](open/TLS-320-the-simulator-s-player-can-hold-the-ment.md) | tools | engineering | The simulator's player can hold the mentor's late gifts | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [TLS-321](open/TLS-321-the-simulator-knows-nine-badges-brandon.md) | tools | engineering | The simulator knows nine Badges, Brandon, Tabitha and the first sleeper | normal | 1 | normal | **yes** 2027-01-01 |  |  |
-| [TLS-329](open/TLS-329-a-ticket-whose-paths-name-a-file-the-evi.md) | tools | engineering | A ticket whose paths name a file the evidence check watches is flagged when it is written, and the builder's brief runs the evidence check | normal | 1 | normal |  | coder-71 |  |
 | [TLS-330](open/TLS-330-a-builder-machine-cannot-hand-in-a-fix-r.md) | tools | engineering | A builder machine cannot hand in a fix round after its first publication | normal | 1 | small |  |  |  |
 | [TLS-340](open/TLS-340-after-the-trainer-limit-is-raised-a-conv.md) | tools | engineering | After the trainer limit is raised: a converter for the tools' saved games, the save-size test and the numbers in the documents | normal | 1 | hard |  | senior-coder-10 | tools.reviewer-41 |
 | [TLS-341](open/TLS-341-after-the-trainer-limit-is-raised-the-fi.md) | tools | engineering | After the trainer limit is raised: the five converted saved games in place, with their lines in the evidence check | normal | 1 | small | **yes** 2027-01-02 |  |  |
@@ -77,9 +79,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-221](open/TLS-221-the-settings-check-a-binary-tag-written.md) | tools | engineering | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph | low | 1 | small |  |  |  |
-| [TLS-241](open/TLS-241-the-check-that-no-script-imports-the-sim.md) | tools | engineering | The check that no script imports the simulator's file names two ways it cannot see | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
-| [TLS-252](open/TLS-252-the-gate-asks-the-settings-check-when-a.md) | tools | engineering | The gate asks the settings check when a file appears beside a script the build runs | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 

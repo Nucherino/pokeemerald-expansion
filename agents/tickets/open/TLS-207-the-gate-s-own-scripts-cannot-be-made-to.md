@@ -3,7 +3,7 @@ id: TLS-207
 team: tools
 owner_team: engineering
 title: The gate's own scripts cannot be made to load a file beside them in a standard module's place
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from the review of TLS-184
 evidence: the builder's report and the review of TLS-184 at `aa0d50db` (both in that ticket's Log, Dec 30); `agents/orchestrator/pre_push.py`, `gate_parts.py`, `run_job.py`, `scheduler.py`, `locks.py` and `job_auth.py` each put their own folder first on the import path (`sys.path.insert(0, ...)`) and then import modules of the standard library; `tests/play/story_check.py` puts `app/dev_scripts` first on its path; `agents/orchestrator/check_config.py`, the rule `module_names`, leaves `app/` out
 depends_on: -
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/gate_parts.py, agents/orchestrator/run_job.py, agents/orchestrator/scheduler.py, agents/orchestrator/locks.py, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/reference.py, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/tests/test_check_config.py
-assignee: -
+assignee: coder-85
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_pre_push test_check_config test_gate_parts test_run_job test_scheduler test_locks test_reference; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -69,3 +69,5 @@ module's name. Nothing these scripts decide changes.
 - 2026-12-30, orchestrator: Added at the review of TLS-199 (Dec 30): the opening text of agents/orchestrator/pre_push.py (its lines about the guard `gate-inputs`) names the guard's files as "(GNUmakefile, makefile, Makefile, app/GNUmakefile, app/makefile, app/Makefile and agents/config/resources.yaml)" and gives "(the .mk files the Makefiles include, a module put beside a script)" as an example of what is not guarded. Since TLS-199 the table also names `app/*.mk` and the make files in and below app/libagbsyscall/ and app/tools/. This ticket's builder, who changes the first lines of that file anyway, puts the two sentences right in the same change (TLS-199's builder proposed: "…, agents/config/resources.yaml, app/*.mk and the make files in and below app/libagbsyscall/ and app/tools/)" and "(a script or a data file that a rule of the build runs or reads, a module put beside a script)"), and its reviewer reads them against agents/config/test-routing.yaml.
 - 2026-12-30, orchestrator: From QA of TLS-184 (Dec 30, 19:13 UTC), for this ticket's builder to try and report, and to close only if it lies inside the ticket's text: a folder `agents/orchestrator/conf/` with an `__init__.py` is loaded in place of conf.py by check_config.py (its line `import conf`), with no fault from the rule `module_names` (conf is no standard module) and no second party's word asked by the gate; pre_push.py imports conf too. QA tried it in a made-up folder with the settings check only.
 - 2026-12-30, orchestrator: For this ticket's builder, from the build and review of TLS-215 (Dec 30): the opening text of agents/orchestrator/pre_push.py says that `gate-inputs` is the Makefiles and resources.yaml and names a module put beside a script as not guarded. Since TLS-199 and TLS-215 the guard also names the other make files of the build and the scripts they run; not guarded are the data the build reads (as app/sound/songs/midi/midi.cfg) and the sources of the tools it compiles. The text is put right with this ticket.
+- 2027-01-02, the orchestrator: assignee set to 'coder-85' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
