@@ -211,6 +211,55 @@ def free_port() -> int:
         return probe.getsockname()[1]
 
 
+# The probe above is closed again before mGBA binds its number, so two starts at the same moment can be given one port,
+# and the loser connects to the winner's harness (TLS-328). Within this process a number is handed out once until its
+# start is over; another process's emulator is found out by connect_to_harness, and the start then takes a new port.
+PORT_TRIES = 3
+port_lock = threading.Lock()
+starting_ports: set[int] = set()
+
+
+def take_port() -> int:
+    with port_lock:
+        while (port := free_port()) in starting_ports:
+            pass
+        starting_ports.add(port)
+        return port
+
+
+def listens(pid: int, port: int) -> bool:
+    """Whether process `pid` is the one listening on this port (Linux's /proc). Without /proc: yes, unchecked."""
+    try:
+        rows = [row.split() for row in Path("/proc/net/tcp").read_text().splitlines()[1:]]
+    except OSError:
+        return True
+    sockets = {f"socket:[{row[9]}]" for row in rows if row[1].endswith(f":{port:04X}") and row[3] == "0A"}  # 0A: LISTEN
+    try:
+        return any(os.readlink(fd) in sockets for fd in Path(f"/proc/{pid}/fd").iterdir()) if sockets else False
+    except OSError:
+        return False  # a file closed, or the process ended, while we were looking
+
+
+def connect_to_harness(process: subprocess.Popen, port: int, log: Path) -> socket.socket | None:
+    """Connect to the harness.lua of this mGBA, never to another's. None: the port is another's, start again."""
+    # harness.lua opens its port a moment after mGBA starts, so retry until it answers.
+    deadline = time.monotonic() + 30
+    while True:
+        ended = process.poll() is not None  # before the log is read: its last line is then in it
+        if "address in use" in log.read_text(errors="replace"):
+            return None
+        if ended:
+            raise ToolError(f"mGBA exited while starting; see {log}")
+        if listens(process.pid, port):
+            try:
+                return socket.create_connection(("127.0.0.1", port), timeout=1)
+            except OSError:
+                pass
+        if time.monotonic() > deadline:
+            raise ToolError(f"harness.lua never answered; see {log}")
+        time.sleep(0.2)
+
+
 display_lock = threading.Lock()  # smoke.py and sim.py launch several emulators at once
 hidden_display: subprocess.Popen | None = None
 
@@ -446,49 +495,49 @@ def open_emulator(name: str, save: str | None, keep: bool, unseen: bool) -> Emul
     if save:
         shutil.copy(save, folder / "game.sav")  # mGBA loads game.sav because it sits next to game.gba
 
-    port = free_port()
     # Environment variables for mGBA: harness.lua reads HARNESS_PORT, and a
     # config folder per emulator keeps their settings files from colliding.
     # Every emulator opens a window (WSLg shows it on the PC). The AppImage's Qt has no
     # "offscreen" mode, so where there is no screen, ensure_display gives it a hidden one.
     ensure_display()
-    env = dict(os.environ, HARNESS_PORT=str(port), XDG_CONFIG_HOME=str(folder / "config"))
     if unseen:  # the plain way of painting the window: the usual one (OpenGL, without a graphics card) took more of the processor than the game
         (folder / "config" / "mgba").mkdir(parents=True, exist_ok=True)
         (folder / "config" / "mgba" / "qt.ini").write_text("[General]\ndisplayDriver=0\n")
-    with open(folder / "mgba.log", "w") as log:
-        process = subprocess.Popen(
-            [str(MGBA), "--script", str(HARNESS),
-             "-C", "mute=1",                             # no sound
-             "-C", "audioSync=0", "-C", "videoSync=0",   # don't hold the game to 60 fps: waits finish sooner
-             *(("-C", "frameskip=100000") if unseen else ()),
-             str(folder / "game.gba")],
-            env=env, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT)
-
-    try:
-        # harness.lua opens its port a moment after mGBA starts, so retry until it answers.
-        deadline = time.monotonic() + 30
-        while True:
-            if process.poll() is not None:
-                raise ToolError(f"mGBA exited while starting; see {folder / 'mgba.log'}")
+    tried: list[int] = []
+    while len(tried) < PORT_TRIES:
+        port = take_port()
+        tried.append(port)
+        try:
+            env = dict(os.environ, HARNESS_PORT=str(port), XDG_CONFIG_HOME=str(folder / "config"))
+            with open(folder / "mgba.log", "w") as log:
+                process = subprocess.Popen(
+                    [str(MGBA), "--script", str(HARNESS),
+                     "-C", "mute=1",                             # no sound
+                     "-C", "audioSync=0", "-C", "videoSync=0",   # don't hold the game to 60 fps: waits finish sooner
+                     *(("-C", "frameskip=100000") if unseen else ()),
+                     str(folder / "game.gba")],
+                    env=env, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT)
             try:
-                connection = socket.create_connection(("127.0.0.1", port), timeout=1)
-                break
-            except OSError:
-                if time.monotonic() > deadline:
-                    raise ToolError(f"harness.lua never answered; see {folder / 'mgba.log'}")
-                time.sleep(0.2)
-        connection.settimeout(600)  # a long wait can take a while, but a hang shouldn't block forever
-        emulator = Emulator(name, folder, process, connection)
-        emulator.command("ping")
-        emulator.check_layout()
-        if unseen:
-            hide_windows()
-        return emulator
-    except BaseException:  # no start, no emulator: one left running would keep the folder in use
-        process.kill()
-        process.wait()  # gone before launch() gives the folder up
-        raise
+                connection = connect_to_harness(process, port, folder / "mgba.log")
+                if connection is None:
+                    process.kill()
+                    process.wait()
+                    continue
+                connection.settimeout(600)  # a long wait can take a while, but a hang shouldn't block forever
+                emulator = Emulator(name, folder, process, connection)
+                emulator.command("ping")
+                emulator.check_layout()
+                if unseen:
+                    hide_windows()
+                return emulator
+            except BaseException:  # no start, no emulator: one left running would keep the folder in use
+                process.kill()
+                process.wait()  # gone before launch() gives the folder up
+                raise
+        finally:
+            with port_lock:
+                starting_ports.discard(port)
+    raise ToolError(f"mGBA exited while starting; see {folder / 'mgba.log'} (ports tried, each in use: {', '.join(map(str, tried))})")
 
 
 # ---------------------------------------------------------------------------

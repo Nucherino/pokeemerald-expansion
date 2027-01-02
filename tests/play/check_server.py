@@ -15,7 +15,10 @@ tools/list, tools/call), through the official SDK's ClientSession.
 import asyncio
 import json
 import os
+import signal
+import socket
 import sys
+import threading
 import time
 from pathlib import Path
 
@@ -44,6 +47,52 @@ async def call(session: ClientSession, tool: str, **arguments):
 
 def text(content) -> str:
     return content[0].text
+
+
+async def two_starts_on_one_port() -> None:
+    """Two starts given one port number both come up, on ports of their own (TLS-328)."""
+    free_port = gba.free_port
+
+    def hand_out(*first: int) -> None:  # free_port() gives these numbers first, then the system's
+        numbers = list(first)
+        gba.free_port = lambda: numbers.pop() if numbers else free_port()
+
+    # Another process's emulator has the port: a listener stands in for it, and hangs up on whoever connects.
+    callers = []
+    with socket.create_server(("127.0.0.1", 0)) as other:
+        def hang_up() -> None:
+            try:
+                while True:
+                    connection = other.accept()[0]
+                    callers.append(connection.getpeername())
+                    connection.close()
+            except OSError:
+                pass  # the listener is closed
+        threading.Thread(target=hang_up, daemon=True).start()
+        taken = other.getsockname()[1]
+        hand_out(taken)
+        emulator = await asyncio.to_thread(gba.launch, "check-c", None)
+        assert emulator.connection.getpeername()[1] != taken and not callers, f"connected to another's port {taken}"
+        emulator.close()
+        other.shutdown(socket.SHUT_RDWR)
+    print("a port another process listens on: a new one is taken: ok")
+
+    # Two starts of this process at the same moment.
+    taken = free_port()
+    hand_out(taken, taken)
+    starts = [asyncio.create_task(asyncio.to_thread(gba.launch, name, None)) for name in ("check-c", "check-d")]
+    if (await asyncio.wait(starts, timeout=60))[1]:  # one talks to the other's emulator: end both, so it stops waiting
+        for name in ("check-c", "check-d"):
+            for pid in gba.emulators_on(gba.RUNS / name / "game.gba"):
+                os.kill(pid, signal.SIGKILL)
+    pair = await asyncio.gather(*starts)
+    gba.free_port = free_port
+    ports = [emulator.connection.getpeername()[1] for emulator in pair]
+    assert len(set(ports)) == 2, f"two starts on one port: {ports}"
+    for emulator in pair:
+        emulator.command("ping")
+        emulator.close()
+    print("two starts handed the same port come up on different ports: ok")
 
 
 async def main() -> None:
@@ -142,6 +191,8 @@ async def main() -> None:
             await call(second, "start", name="check-a")  # close() gave the folder up
             await call(second, "stop", name="check-a")
             print("a run that is being restarted is refused too: ok")
+
+        await two_starts_on_one_port()
 
         await call(session, "stop", name="check-b")
         print("all checks passed")
