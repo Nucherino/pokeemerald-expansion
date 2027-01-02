@@ -48,9 +48,15 @@ S.S. Tidal at Lilycove's pier. Beaten there after Badge 14, they bring the orbs 
 - Ground and Water players get their giant (Groudon, Kyogre) last, in the Cave of Origin.
 - One loose sleeper's storm at a time.
 - The League's aces at 98, 98, 99, 99, 100. Its door asks fourteen Badges and both orbs; rematches stay optional.
+- **Only the Mirage Tower is lost for good** (decision B, Jan 1): nothing the player carries is ever lost.
+- **Exchanges are set together with the variety work** (decision E, Jan 1); 9 to 10 is a placeholder only if part 1
+  needs a number first.
+- **Part 1's nine questions are answered** (Jan 1, "Yes to all nine"): see "What part 1 still needs from you".
 - The order: **build part 1, play-test it, then decide the rest** (your word of Jan 1, 22:20 UTC).
 
 ## The five open decisions
+
+*B and E were decided on Jan 1 (above). A, C and D are open; D waits for three pictures.*
 
 Each says what it changes in the story, and how the story reads with each option.
 
@@ -107,20 +113,34 @@ type once at the start and once per Badge: nine in all.*
 ## What part 1 still needs from you
 
 Part 1 is a whole game from start to credits with **nine** Badges: today's eight and Brandon's. Of its 16 tickets,
-four are approved (a player cannot see them). The other 12 wait for decisions B, D and E above, and for these:
+four are approved (a player cannot see them). The nine questions below were answered on Jan 1, as the recommended
+answer or as noted; what is left is the four things with a picture or words, at the end of this part.
 
 1. Are all later levels raised now, for nine Badges? Recommended: yes (Norman from 34 to 46).
 2. Must Brandon be beaten before Norman? Recommended: yes.
-3. Is a legendary at Lv. 40, before Norman, right? (The first sleeper wakes with seal mark 1.)
+3. Is a legendary at Lv. 40, before Norman, right? (The first sleeper wakes with seal mark 1.) **Answered: it
+   stays, and is measured.**
 4. The Ember Dig (a new map under the fallen tower, with Tabitha at Lv. 42): in part 1, later, or not at all?
-5. When exactly does the tower fall?
-6. Where does the mentor wait for Gym 5?
+   **Answered: in part 1, small, one or two rooms.**
+5. When exactly does the tower fall? **Answered: when the player leaves it after beating Brandon, with a warning
+   line first.**
+6. Where does the mentor wait for Gym 5? **Answered: at Route 111's desert entrance, then by the Dig once the
+   tower has fallen.**
 7. Does the tower always stand, and can it be climbed without the bike? Recommended: yes.
 8. Which wild Pokémon live in the Underpass? Best fit: the lists of Norman's stretch for now.
 9. Does the aura grow after Wattson and Winona, as today? Recommended: yes.
 
-Also yours, each on its own yes: the fifth Badge's picture, the map of the Ember Dig (three plans as pictures), and
-Brandon's words.
+Still yours, each on its own yes: the Trainer Card (three pictures), the fifth Badge's picture, the map of the
+Ember Dig (three plans as pictures), and Brandon's words.
+
+## Three things the tables above take for granted
+
+- **The League** is today's: Sidney (Dark), Phoebe (Ghost), Glacia (Ice), Drake (Dragon) and Wallace (Water).
+- **A trial** is a meeting with a guardian Pokémon of the player's type, after Badges 3, 6 and 11 in this plan
+  (today 3, 5 and 7). Beaten or caught, it joins. The three trials also give the type's Plate, the guardian's Mega
+  Stone with the Mega Ring, and the Poké Flute.
+- **The aura** is the glow around the player's Pokémon in battle. It has three stages by Badge count (Rookie,
+  Expert, Master) and its name stands on the Trainer Card. It changes looks only.
 
 ## The order you chose
 

@@ -364,3 +364,38 @@ summary would look given different options. Option 1 makes the most sense." Opti
 play-test it, then decide." The paper is `agents/work/ideas-1/story-for-the-owner.md`. Corrected in it and told to
 the owner: three of the five open decisions (the card, exchanges, a harder loss) are needed **before** part 1 can
 be built, not after its play test, as the orchestrator's message had said; only decisions 6 and 7 can wait.
+
+## Jan 1, 2027, 23:42 UTC to Jan 2, 00:25 UTC: the story's decisions for part 1, and the wild level rule
+
+Written down at 00:28 UTC on Jan 2, after the fifteenth landing's push, because the landing's commit had to stay as
+it was. The owner's words are given whole where they decide something.
+
+- **23:42 UTC, decisions B and E.** "B (Decision 4): Only the Mirage Tower falls permanently (nothing the player
+  carries is ever lost). E (Decision 3): Tie the exchange count to the variety work (using 9–10 as the working
+  placeholder only if Part 1 needs a hard cap before the variety playtest wraps up)." With it came a pasted paper of
+  advice; it was read as advice, not as decisions.
+- **23:45 UTC, part 1's nine questions.** "Yes to all nine". The option as asked: the pasted paper's nine answers
+  are the owner's. (1) All later levels are raised now for nine Badges. (2) Brandon must be beaten before Norman.
+  (3) A legendary at Lv. 40 before Norman stays, and is measured. (4) The Ember Dig is in part 1, small: one or two
+  rooms. (5) The tower falls when the player leaves it after beating Brandon, with a warning line first. (6) The
+  mentor waits at Route 111's desert entrance, then by the Dig once the tower has fallen. (7) The tower always
+  stands and needs no bike. (8) The Underpass uses the wild lists of Norman's stretch for now. (9) The aura grows
+  after Wattson and Winona, as today. Still needing a picture or words first, each on its own yes: the Trainer
+  Card, the Ember Dig's map, the fifth Badge's picture, Brandon's words.
+- **00:15 UTC, points for later.** "Here are some additional story points to think about, you don't need to
+  implement them all right now but it's important to know these decisions may face us down the line". Kept in
+  `story-points-for-later.md`; nothing of it is decided.
+- **00:20 UTC, power-ups.** "For the gimmicks we can look into other options as well if we think it'll give the
+  player more power ups later in the game since 50-100 grind with no evolutions may be boring. We can even look
+  into adding an additional evolution to families, researching other Pokemon ROM hacks, but I'd only want to do this
+  method if you vastly improve your sprite creation ability. I believe the newer evolution may end up being more fun
+  though, can even have pokemon with 3 types for the 4th evolution or something crazy. Just ideas, implement and
+  what you think would be the most enjoyable for players." Read as: a study is wanted, with three picks brought to
+  the owner; a fourth stage only once sprite-making is much better. A study by one analyst was started.
+- **00:25 UTC, the wild level rule.** "Your rule as written: the gap grows 2 levels per Badge. It is simple to
+  explain, but late training gets slower. End game meeting only level 96 wild Pokémon would be insane, make up the
+  exp difference in the story/trajner fights or by modifying exp gain itself later on if needed." The rule as told
+  to the owner and built as BAL-051: a wild Pokémon is never more than 2 levels a Badge under the party's strongest
+  (2 under before the first Badge and with one, 16 with eight, 28 with fourteen), in place of 4 under at every
+  point; the ceiling under the next Gym's ace stays; it only raises, and not past the level before the wild one's
+  own evolution. A change of experience gain is asked again if the play test calls for it.

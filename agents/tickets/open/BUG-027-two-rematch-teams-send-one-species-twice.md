@@ -3,7 +3,7 @@ id: BUG-027
 team: bugs
 owner_team: engineering
 title: Two rematch teams send one species twice: Wattson's and Flannery's
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/builds/BAL-038.from-f97951e2.json
 depends_on: -
 paths: app/src/monotype/monotype.c, app/src/monotype/data/bosses.h, app/src/data/trainers.party, tests/unit/monotype/bosses.c, docs/DESIGN.md
 assignee: coder-48
-reviewer: -
+reviewer: bugs.reviewer-31
 tests: make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py FIRE ELECTRIC
 tokens: 0
 ---
@@ -53,3 +53,8 @@ The test in tests/unit/monotype/bosses.c holds no exception and passes; the boss
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-48' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-02, coder-48: Built on a machine (slot 1, from 48b15ac5, 93 minutes) and merged into the session branch after the fifteenth landing. Wattson: the first fight's spare swaps no longer apply to his rematch (PickMonotypeBossParty skips them; CountMonotypeBossPairs takes no spares off a rematch's list); against Ground, Grass and Dragon he sends Lanturn, Emolga, Ampharos, Raichu, Electivire, Manectric. Flannery: Coalossal (Sitrus Berry, Lv. 60, Flash Fire) stands for the second Magcargo of the pair against Steel, Ice, Bug and Grass; the game gives it Overheat, Stone Edge, Earthquake, Body Slam. The two exceptions left the test. Of 414 boss-team rows (23 fights, 18 types) only those 7 differ; a species twice: 7 rows before, none after. make check Monotype 184 of 184; story check FIRE ELECTRIC 2 of 2 clean. The new test fails on the old teams (Emolga twice, Magcargo twice). Not run: a rematch fight, a simulation, the whole unit suite.
+- 2027-01-02, the orchestrator: implementing to testing.
+- 2027-01-02, the orchestrator: reviewer set to 'bugs.reviewer-31' (it was '-').
+- 2027-01-02, bugs.reviewer-31: verdict accept for commit 366b4efbde3acd5badce291c5c4ae1f62d74a583: Review on the machine at ca13deda: accept, no fix round. Open, none must-fix: the change to CountMonotypeBossPairs has no test (only the simulator's boss_pair switch reads it; the test build's copy of the teams is not recognised as a rematch); showcase/data.js holds Flannery's old rematch team until the data is made again; a tool fault outside the ticket: mGBA does not start the harness for a worktree under /tmp.
+- 2027-01-02, the orchestrator: testing to review.
