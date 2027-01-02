@@ -3,7 +3,7 @@ id: TLS-327
 team: tools
 owner_team: engineering
 title: The style page's open points after its first review: by-eye judgements marked, the hack's own pictures kept out of comparisons, sheets for Pokémon and base screens made by a script
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: tools.reviewer-29
 evidence: agents/results/builds/TLS-324.from-46871c0c.json, the review's open findings
 depends_on: -
 paths: agents/teams/art-style.md, agents/work/ideas-1/style-rules/
-assignee: -
+assignee: coder-63
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -57,3 +57,5 @@ Not in this ticket: a script that makes the Pokémon sheets or draws the base sc
 - 2027-01-02, orchestrator: discovered to analyzed.
 - 2027-01-02, orchestrator: analyzed to proposed.
 - 2027-01-02, orchestrator: proposed to approved. a repair of a tool's page found by its reviewer and QA; it changes no rule of the game and lets nothing pass that fails today (the owner's standing yes of Jan 1, 2027 for such tool tickets); the decision on screens it writes down is the owner's of Jan 2, 2027
+- 2027-01-02, the orchestrator: assignee set to 'coder-63' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
