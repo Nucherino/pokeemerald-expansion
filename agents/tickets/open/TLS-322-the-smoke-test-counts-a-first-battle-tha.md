@@ -3,7 +3,7 @@ id: TLS-322
 team: tools
 owner_team: engineering
 title: The smoke test counts a first battle that the wild Pokémon flees as a fault
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/builds/BUG-025.from-dbb1d40e.json, the review's finding
 depends_on: -
 paths: tests/play/smoke.py, tests/README.md, tests/play/check_smoke.py
 assignee: coder-65
-reviewer: -
+reviewer: tools.reviewer-34
 tests: uv run tests/play/smoke.py -j 4; python3 tests/docs_check.py; python3 tests/evidence_check.py
 tokens: 0
 ---
@@ -49,3 +49,7 @@ A test of the verdict's function (no emulator): won passes; fled at 20% passes a
 - 2027-01-02, the orchestrator: assignee set to 'coder-65' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
 - 2027-01-02, coder-65: Built in a worktree of its own (8b8b2040, cherry-picked). verdict() passes outcome 1, or outcome 6 when 100 * hp // max_hp <= 20, rounded down like the game's GetHealthPercentage; the starter's HP is read at the battle's end, before Route 101 heals. tests/play/check_smoke.py passes and fails with the old verdict ('fled with 20% HP passes as fled'). smoke 55 of 55 twice with '0 of 54 ... fled'; a forced low-HP case in the real game gave 'ok fled: CHARMANDER Lv5 HP 2/19'. docs check and evidence check clean; test_pre_push 80, test_routing 32, tools_check 275 pass. Not done: the gate's table is untouched (no rule names check_smoke.py; it would go into agents/config/test-routing.yaml beside smoke.py's, which is the owner's).
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-34' (it was '-').
+- 2027-01-02, tools.reviewer-34: verdict accept for commit fcad730b6c3be388c0bb2ea47db460cf4317e49e: Accept, no must-fix. The test's rule is the game's (AI_FirstBattle flees when the starter's 100*hp/maxHP, rounded down, is 20 or less); the flight is decided first in the turn, so the HP cannot change before the end; outcome 6 comes only from the wild side running, and any flight above 20% still fails; smoke.py reads the first party place before anything heals; other outcomes fail and are named; a fled case gets the same later checks as a win; the gate's patterns, last line and exit code are unaffected; check_smoke.py fails on five wrong variants. Not must-fix: the count's total includes cases that failed before their battle ended; check_smoke.py does not cover the HP read; no rule of the gate's table runs check_smoke.py (the owner's table).
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
