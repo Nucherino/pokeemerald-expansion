@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "4c0e5fb92a2cecf1dd36baf8fae66d06550ff7cb",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I compared the queue with origin/dev: only five story jobs and one builder marked done and three ticket-build pool jobs added, each with the owner's words and date as in earlier builder jobs, and 4 of 10 slots in use.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T00:45:16Z"
+}
