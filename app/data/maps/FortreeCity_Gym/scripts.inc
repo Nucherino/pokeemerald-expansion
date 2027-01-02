@@ -255,6 +255,8 @@ FortreeCity_Gym_Text_ReceivedFeatherBadge:
 	.string "from WINONA.$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
+	.string "This BADGE is proof that you soared\n"
+	.string "higher than my bird POKéMON.\p"
 	.string "And this…\n"
 	.string "This is a gift from me.$"
 
