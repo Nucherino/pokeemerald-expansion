@@ -1,0 +1,73 @@
+{
+ "ticket": "TXT-051",
+ "slot": 2,
+ "from": "f1a61fc74a665475eeaf6c6bcc737e5877fbe402",
+ "commit": "bbe09a7e023716829bab35f2ba64f46ea732ce5d",
+ "summary": "One sentence in app/data/maps/RustboroCity_Gym/scripts.inc, in the ticket's own wording; nothing else changed.\nold: With the STONE BADGE, even traded / POK\u00e9MON will obey you up to LV 20.\nnew: With the STONE BADGE, POK\u00e9MON obey / you up to LV 20, even traded ones.\n(next box, unchanged: It also enables them to use the HM move / CUT outside of battle.)\nBoth new lines fit: 184 and 176 of 208 pixels. In the game (WATER) the box is whole and inside its frame, and the next box follows it.\ndocs/HANDOFF.md quotes the same words; docs/STORY.md does not quote the sentence.",
+ "checks": [
+  {
+   "command": "make -j4 (on the start commit, before the change)",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 187, TOTAL: 187"
+  },
+  {
+   "command": "uv run tests/play/smoke.py -j 4 (first run)",
+   "exit_code": 1,
+   "result": "54/55 passed; GROUND 2 SANDILE FAIL battle outcome 6 (1 = won) after 9 turns (the known chance fault, BUG-030)"
+  },
+  {
+   "command": "uv run tests/play/smoke.py -j 4 (second run)",
+   "exit_code": 0,
+   "result": "55/55 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype TMPWIDTH\" (a temporary test, not committed: GetStringWidth on both lines, TextFits on the whole text)",
+   "exit_code": 0,
+   "result": "W1=184 W2=176; Tests PASSED: 1, TOTAL: 1"
+  },
+  {
+   "command": "uv run SCRATCH/shoot.py WATER (a scratch script on story_check.py: beat Roxanne, a picture of every box after the win; the boxes were looked at)",
+   "exit_code": 0,
+   "result": "problems: [] ; the new box whole and inside its frame, then the CUT box"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "bbe09a7e023716829bab35f2ba64f46ea732ce5d",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "Smoke test in the reviewer's own build of this commit did not pass cleanly: first run 53/55 (WATER 1 TOTODILE and FAIRY 0 TOGEPI, battle outcome 6), second run 54/55 (FAIRY 0 TOGEPI, outcome 6). All are a starter losing the first battle, which matches BUG-030.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Wording, for the owner: 'POK\u00e9MON obey you up to LV 20, even traded ones' can be read as saying your own catches above Lv. 20 will not obey; in this build they always obey (B_OBEDIENCE_MECHANICS GEN_7). The sentence before suggested that less strongly. The original game words Flannery's and Winona's Badges the same way, and the ticket asks for this wording.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "No test reads this string, so the ticket's tests would also pass on the old text; the picture is the proof.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's Log holds no builder line and there was no report yet, so the reviewer compared no claim of the builder's.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The full make check and the story check were not run (the ticket's tests line names neither), nor a Rustboro rematch. No test was committed: the ticket's paths hold only the map's script. The pictures are not committed. The boxes were looked at as one type by the builder (WATER) and one by the reviewer (FIRE).",
+ "minutes": 18
+}
