@@ -48,7 +48,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [MAP-001](open/MAP-001-the-mirage-tower-always-stands-and-can-b.md) | maps | art | The Mirage Tower always stands, and can be climbed on foot | normal | 1 | normal | **yes** 2027-01-01 | coder-52 |  |
 | [TXT-049](open/TXT-049-four-leaders-promise-that-their-badge-ma.md) | text | player-experience | Four Leaders promise that their Badge makes Pokémon stronger, and it does not | normal | 1 | small |  | coder-53 |  |
 
-## Approved (38)
+## Approved (39)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -65,6 +65,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
 | [BUG-026](open/BUG-026-what-follows-a-leader-today-keeps-follow.md) | bugs | engineering | What follows a Leader today keeps following that Leader when a Gym is added | normal | 1 | hard | **yes** 2027-01-01 |  |  |
 | [BUG-029](open/BUG-029-the-fifth-badge-counts.md) | bugs | engineering | The fifth Badge counts | normal | 1 | hard | **yes** 2027-01-02 |  |  |
+| [BUG-030](open/BUG-030-the-first-battle-s-wild-pok-mon-stays-at.md) | bugs | engineering | The first battle's wild Pokémon stays at Lv. 2 under the new wild level rule | normal | 1 | small |  |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [DOC-065](open/DOC-065-the-design-page-says-two-things-the-code.md) | docs | documentation | The design page says two things the code does not do: two TMs against the rival's type for Ground, and the one that beat you for Maxie's and Archie's cave fights | normal | 1 | small |  |  |  |
 | [DOC-067](open/DOC-067-the-art-briefs-name-the-order-of-sources.md) | docs | documentation | The Art briefs name the order of sources: a person's piece with verified rights, then an edit of the game's own, then a drawing from nothing | normal | 1 | small | **yes** 2027-01-01 |  |  |

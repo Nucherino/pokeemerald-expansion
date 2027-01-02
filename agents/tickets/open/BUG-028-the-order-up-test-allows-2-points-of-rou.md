@@ -51,3 +51,4 @@ The test passes with the base's tolerance or an exact figure, and fails if Sheer
 - 2027-01-02, the orchestrator: reviewer set to 'bugs.reviewer-32' (it was '-').
 - 2027-01-02, bugs.reviewer-32: verdict accept for commit e073c9012ccf5c7730de0136dfd0ac0f66395d7a: Review on the machine at fe528686: accept, no fix round. Open, not must-fix: the boosted damage is 127 against an expected 126, so the test passes at the edge of the base test's own 1-point tolerance.
 - 2027-01-02, the orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit f83aa6be918614e57bbba26a770c16c82eb0939a: QA: Order Up 4 of 4 and 1 of 1, base tolerance

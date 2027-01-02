@@ -58,3 +58,4 @@ The test in tests/unit/monotype/bosses.c holds no exception and passes; the boss
 - 2027-01-02, the orchestrator: reviewer set to 'bugs.reviewer-31' (it was '-').
 - 2027-01-02, bugs.reviewer-31: verdict accept for commit 366b4efbde3acd5badce291c5c4ae1f62d74a583: Review on the machine at ca13deda: accept, no fix round. Open, none must-fix: the change to CountMonotypeBossPairs has no test (only the simulator's boss_pair switch reads it; the test build's copy of the teams is not recognised as a rematch); showcase/data.js holds Flannery's old rematch team until the data is made again; a tool fault outside the ticket: mGBA does not start the harness for a worktree under /tmp.
 - 2027-01-02, the orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit f83aa6be918614e57bbba26a770c16c82eb0939a: QA: 414 boss rows, no duplicate; unit suite and FIRE ELECTRIC story clean

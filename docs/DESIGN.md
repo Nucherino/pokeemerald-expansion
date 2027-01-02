@@ -154,7 +154,8 @@ the game still waits for the owner's yes.
   is said is in `STORY.md`: [scene 1](STORY.md#before-badge-1), [2 and 3](STORY.md#badges-1-to-4),
   [4 and 5](STORY.md#badges-5-to-7), [6](STORY.md#after-badge-8-the-road-to-the-league).
 - **The advice before a Gym** (owner, Dec 28; it was a free TM, and now the mentor hands over nothing): the Leader's
-  type, then two or three Pokémon of the type the player can catch by then, with the place where the grass has them, and
+  type, then up to three Pokémon of the type the player can catch by then (one where no other fits: Ground
+  before Roxanne), with the place where the grass has them, and
   for each a TM the Mart sells at that Badge count, for the player to buy (1000 to 5000 a TM; Dewford has no Mart, so
   Petalburg's is named, the nearest to Mr. Briney's cottage). Where a TM is not super effective the mentor says so. Once
   a Gym. One rule for all types in
@@ -276,7 +277,8 @@ the game still waits for the owner's yes.
   `app/dev_scripts/monotype_gym_advice.py`, made again the 17 rows that it changes, and for BAL-038 ten more (eight types
   before Winona, Water and Ice before Juan). For TXT-048 (Jan 2, 2027) it made again 14 more, each for a
   Pokémon that the Gym's type hits doubly or a TM for a move learnt by level: Ground and Fairy before Roxanne, whose
-  hand-written boxes in Oldale changed with them, and 12 before Gyms 2 to 8 (the list is in the ticket's log). The rows that had drifted from the script before
+  hand-written boxes in Oldale changed with them, and 12 before Gyms 2 to 8 (the list is in the build's report,
+  `agents/results/builds/TXT-048.from-10a39702.json`). The rows that had drifted from the script before
   that wait for BAL-048.
 - **Win targets (the owner, Dec 28): a band for each of 27 cells**, in `agents/sim/calibration/targets.json`: the
   matchup (strong, neutral, weak: a type 10 points or more above, within 9 of, or 10 or more below that boss's rate
