@@ -3,7 +3,7 @@ id: UI-034
 team: ui
 owner_team: art
 title: The Trainer Card and the counters for fourteen Badges
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The engineering lead, campaign piece 1, final
 evidence: agents/work/ideas-1/campaign-piece-1.md, CAMP-6; agents/work/ideas-1/trainer-card/
 depends_on: BUG-025
 paths: app/src/trainer_card.c, app/src/monotype/trainer_card.c, app/src/monotype/quest_log.c, app/src/menu.c, app/src/main_menu.c, app/graphics/trainer_card, app/dev_scripts/monotype_card_gfx.py, tests/unit/monotype/screens.c, docs/DESIGN.md
-assignee: -
+assignee: senior-coder-9
 reviewer: -
 tests: uv run --with pillow app/dev_scripts/monotype_card_gfx.py; make check -j4 TESTS="test/monotype/screens.c"; make -j4; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -47,3 +47,5 @@ A test in tests/unit/monotype/screens.c finds a place on the card for 8, 9 and 1
 - 2027-01-02, the orchestrator: section 'Accepted when' written.
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Option B3 for the badges, but add text for the seals / Go with recommended options for all those questions / Yes, as drawn (recommended)."
 - 2027-01-02, orchestrator: proposed to approved. The owner, Jan 2, 2027: the drawing (b3a), nine places in part 1, and 'Yes, as drawn (recommended).' to the pictures with the word SEALS.
+- 2027-01-02, the orchestrator: assignee set to 'senior-coder-9' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

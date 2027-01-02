@@ -3,7 +3,7 @@ id: TLS-313
 team: tools
 owner_team: engineering
 title: The players' tools and the play checks read the Badges from the built game
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The engineering lead, campaign piece 1
 evidence: agents/work/ideas-1/campaign-piece-1.md, CAMP-5; agents/mcp/play/game.py, line 226
 depends_on: BUG-025
 paths: agents/mcp/play/common.py, agents/mcp/play/game.py, agents/mcp/play/books.py, agents/mcp/play/looking.py, agents/mcp/play/maps.py, agents/mcp/play/services.py, agents/mcp/play/story.py, agents/mcp/play/travel.py, tests/play/check_play.py, tests/play/story_check.py, tests/play/smoke.py, tests/play/screens.py, tests/README.md
-assignee: -
+assignee: coder-72
 reviewer: -
 tests: python3 tests/tools_check.py; uv run tests/play/smoke.py; uv run tests/play/check_server.py; uv run tests/play/check_play.py; uv run tests/play/check_harness.py; uv run tests/play/check_double_ko.py; python3 agents/sim/check_sets.py; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -48,3 +48,5 @@ The tools and the play checks take the Badges, their order and the flags' places
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes build those tickets of campaign piece 1 that a player cannot see and that need no choice, art, map or words from you [the owner's own words, Jan 1, 2027, about 18:00 UTC; which tickets those are was taken from the corrected table of agents/work/ideas-1/campaign-piece-1.md]"
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: depends_on set to 'BUG-025' (it was '-').
+- 2027-01-02, the orchestrator: assignee set to 'coder-72' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

@@ -3,7 +3,7 @@ id: BUG-026
 team: bugs
 owner_team: engineering
 title: What follows a Leader today keeps following that Leader when a Gym is added
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The engineering lead, campaign piece 1
 evidence: agents/work/ideas-1/campaign-piece-1.md, part 2 and CAMP-4; agents/work/ideas-1/reviews/story-1-v4-second-reading.md, "Wrong", 2
 depends_on: BUG-025
 paths: app/include/constants/vars.h, app/include/monotype.h, app/src/monotype/trials.c, app/src/monotype/mentor.c, app/src/monotype/loss.c, app/src/monotype/revenge.c, app/src/monotype/monotype.c, app/src/monotype/data/quests.h, app/src/monotype/data/places.h, tests/unit/monotype/trials.c, tests/unit/monotype/mentor.c, tests/unit/monotype/quests.c, tests/unit/monotype/boss_talk.c, tests/unit/monotype/wild.c
-assignee: -
+assignee: senior-coder-8
 reviewer: -
 tests: make check -j4 TESTS="test/monotype/trials.c"; make check -j4 TESTS="test/monotype/mentor.c"; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -51,3 +51,5 @@ The trials stay after Wattson, Norman and Tate and Liza, the mentor's visits aft
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes build those tickets of campaign piece 1 that a player cannot see and that need no choice, art, map or words from you [the owner's own words, Jan 1, 2027, about 18:00 UTC; which tickets those are was taken from the corrected table of agents/work/ideas-1/campaign-piece-1.md]"
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: depends_on set to 'BUG-025' (it was '-').
+- 2027-01-02, the orchestrator: assignee set to 'senior-coder-8' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.
