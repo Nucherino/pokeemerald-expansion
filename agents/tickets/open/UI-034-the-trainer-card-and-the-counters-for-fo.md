@@ -37,3 +37,4 @@ A test in tests/unit/monotype/screens.c finds a place on the card for 8, 9 and 1
 
 ## Log
 - 2027-01-02, the orchestrator: filed as proposed from ideas-1-campaign-part-1.md.
+- 2027-01-02, art.art-director: Three options drawn as pictures in agents/work/ideas-1/trainer-card/ (A two rows of seven; B eight and six with the seal marks beside the second row; C two pages) and the side question (nine places or fourteen in part 1). An inspector looked twice: all fit to show after one fix round; B the best card. The draft was wrong on one point: the card has no best-times side with inks; the colours are the front's type chips, and the fullest row needs 11 of 15 colours, so nothing is shared. Not checked: the real screen, the taller card's turn, palette 6, the link card.

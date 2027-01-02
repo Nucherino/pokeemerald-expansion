@@ -30,7 +30,7 @@ Where the tower stood there is a pit. Below, in the two sandstone rooms of plan 
 Build plan B as two new maps at the end of their group, with the grunts standing as in the plan's second drawing: each on the only way on, or with a sight line the way must cross (checked by a walk, not by reading). The pit shows in the fallen layout and in the fall's last picture; its tile is new art and has the owner's yes of its own before it is drawn into the game. Tabitha's words fit a player with and without the sleeper, and have the owner's yes before they are built.
 
 ## Accepted when
-A story-check stop cannot enter before the fall, enters after it, meets the mentor, is stopped by each of the five grunts on the way to Tabitha (it tries to walk past each and cannot), beats Tabitha and finds the cave empty. Pictures of both rooms and the pit were looked at by an inspector. The owner said yes to the pit's tile and to Tabitha's words.
+A story-check stop cannot enter before the fall, enters after it, meets the mentor, is stopped by each of the five grunts on the way to Tabitha (it tries to walk past each and cannot), beats Tabitha and finds the cave empty. The words are those of agents/work/ideas-1/ember-dig-words.md as the owner picked them on Jan 2, 2027, line for line: Tabitha's version B with his type lines, the five grunts, the mentor by the pit in 18 voices (the mentor still stands there when the player climbs out, for the line after). Pictures of both rooms, the pit and the boxes were looked at by an inspector. The owner said yes to the pit's tile.
 
 ## Decided
 
@@ -40,4 +40,6 @@ A story-check stop cannot enter before the fall, enters after it, meets the ment
 - 2027-01-02, the orchestrator: depends_on set to 'BAL-055, MAP-003, STY-001, MAP-004' (it was '-').
 - 2027-01-02, the orchestrator: section 'Expected outcome' written.
 - 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: section 'Accepted when' written.
+- 2027-01-02, orchestrator: The owner, Jan 2, 2027: 'Option 1 for the words': Tabitha's version B of agents/work/ideas-1/ember-dig-words.md with its new facts, the five grunts as written, the mentor by the pit in 18 voices, Brandon's ten fight lines. Still owed before it is built: the pit's tile.
 - 2027-01-02, the orchestrator: section 'Accepted when' written.

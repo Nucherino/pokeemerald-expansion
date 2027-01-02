@@ -485,3 +485,19 @@ Read as: the card is **B's arrangement** (Hoenn's eight in their row, a second r
 them), but not as drawn: three new drawings of B with more room are owed. "Art choices" and "cramped" speak of the
 card, so this is not taken as an answer on the Ember Dig's words, and the number of places in part 1 is not taken
 as answered either: both are asked again with the new pictures.
+
+## Jan 2, 2027, 02:03 UTC: the Ember Dig's words
+
+Asked, as the last of four open questions: "Which words for the Ember Dig (the file is
+`agents/work/ideas-1/ember-dig-words.md`)? 1. Tabitha B with its new facts (Magma's digging made the tower fall;
+Maxie knows the watch had lapsed; Tabitha guesses you are the keeper), the five grunts as written, the mentor in 18
+voices, and Brandon's ten fight lines (recommended). 2. Tabitha A (the plain admin), with the rest as written. 3.
+Tabitha C, or changes you name."
+
+The owner's words, whole: "Option 1 for the words".
+
+- Tabitha speaks version B of `ember-dig-words.md`, with its new facts; the five grunts' lines are as written;
+  the mentor by the pit speaks in 18 voices; Brandon's ten fight lines are as written.
+- Not answered by this, and still open: Brandon's team, his TM, and the levels after Gym 5 with the League's form
+  (`part-1-balance-tables.md`); the Trainer Card's three roomier drawings; the Mirage Badge's picture; the pit's
+  tile.

@@ -45,3 +45,4 @@ Story-check stops: no way to the fossils before the fight; a no at the door keep
 - 2027-01-02, the orchestrator: depends_on set to 'MAP-001, BAL-055, MAP-002' (it was '-').
 - 2027-01-02, the orchestrator: section 'Proposed change' written.
 - 2027-01-02, orchestrator: The owner, Jan 2, 2027: 'Brandon's words option 1 (B)': version B of agents/work/ideas-1/brandon-words.md with its four new facts, and MIRAGE BADGE.
+- 2027-01-02, orchestrator: The owner, Jan 2, 2027: 'Option 1 for the words': Tabitha's version B of agents/work/ideas-1/ember-dig-words.md with its new facts, the five grunts as written, the mentor by the pit in 18 voices, Brandon's ten fight lines. His words in the tower were picked earlier the same day (version B of brandon-words.md).
