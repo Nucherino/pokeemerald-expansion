@@ -1,0 +1,129 @@
+# The Trainer Card for fourteen Badges: three pictures to pick from
+
+*For the owner. Decision D of the campaign (draft ticket CAMP-6). Pictures only: nothing in the game has changed.
+`needs_owner: yes`. Made on Jan 2, 2027.*
+
+Today the card has one row of eight Badges. The story needs room for fourteen, and for six seal marks. Each option is
+shown in three states: part 1 (nine Gyms, all beaten), a game in the middle (fourteen Gyms, six beaten) and the end.
+An empty place shows its Gym's type, as you picked in UI-022.
+
+Today's card, to compare with:
+
+![today](today-3x.png)
+
+## A. Two rows of seven (the usual practice)
+
+The Badges stand in the order of the road, 1 to 14. The seal marks have a block of their own at the right.
+
+![A, part 1](a-9-3x.png)
+![A, in the middle](a-partly-3x.png)
+![A, the end](a-14-3x.png)
+
+- **What it costs:** the card grows 8 pixels downward and the empty row under the header goes. Name, money, Pokédex,
+  time and the picture all move up 8 pixels together. The thin line under the name goes; "Fire Master" stands there.
+- **For the player:** one block that reads as the road. But Hoenn's eight are no longer a row, part 1 looks uneven
+  (seven and two), and a Badge changes its place when a later part adds a Gym before it (Winona's is 7th in part 1
+  and 8th at the end).
+
+## B. Hoenn's eight, then the six reopened Gyms (the draft's best fit)
+
+Hoenn's eight keep their row and their order. The reopened Gyms fill a second row, from under Hoenn's third Badge
+to the right. The seal marks stand at the left of that row, under the word BADGES.
+
+![B, part 1](b-9-3x.png)
+![B, in the middle](b-partly-3x.png)
+![B, the end](b-14-3x.png)
+
+- **What it costs:** the same as A. The same rows move, the same small pieces are redrawn.
+- **For the player:** the old League and the reopened Gyms are told apart at a glance, and no Badge ever moves: each
+  new Gym adds one place. The card does not show the order of the road; the quest log does that.
+- The draft said "the marks between the rows". Between the rows there are only 8 pixels, and the word BADGES with
+  the count stands there. So the marks are beside the second row, at its left.
+
+## C. Two pages (one other)
+
+The front stays as it is today, with Hoenn's eight. A new page between the front and the back holds the six
+reopened Gyms, their Leaders' names and the seal marks. In each picture the front is above and the new page below.
+
+![C, part 1](c-9-3x.png)
+![C, in the middle](c-partly-3x.png)
+![C, the end](c-14-3x.png)
+
+- **What it costs:** no tile of the card is redrawn and nothing on the front moves. The new page uses the back's own
+  frame. The work is in the code: a third side to turn to, and the page's words. (Six more type chips and a
+  figure 9 are needed here too.)
+- **For the player:** everything stays where it was, and the page has room for names. But the fourteen Badges are
+  never seen together, the front says "9/9" over eight Badges, and in part 1 the page holds one Badge and one mark.
+
+I kept "two pages" as the third option because your paper names it. I found no third idea that beats A and B.
+
+## The side question: nine places in part 1, or fourteen with five empty?
+
+The two are named on the picture. The seal marks differ too: one place above, six below (five of them empty).
+
+![nine places, or fourteen with five empty](side-question-3x.png)
+
+**Nine.** Five coloured chips (Poison, Grass, Fairy, Bug, Steel) promise Gyms a player of part 1 cannot find, and
+"9/14" says the game is unfinished. In B nothing moves when the later Gyms arrive, so nothing is lost by waiting.
+(In A this is the one reason for fourteen places: only then do the Badges keep their places.)
+
+## My recommendation
+
+**B, with nine places in part 1.** It costs the same as A, and it is the only one where the card grows without
+anything moving. It is full at fourteen. In part 1 the second row holds the seal mark and one Badge at the left and
+is empty to the right: it reads as a row that has begun. The words BADGES and SEALS stand close, one above the
+other, at the left. C is the cheapest in art but hides the new Badges on a second page.
+
+## The colours of the empty places at fourteen
+
+The draft ticket says the "best-times side" has one ink a Gym and that fourteen Gyms must share inks. That is not
+what the code holds. The card has no best-times side. The inks are the front's type chips
+(`app/src/monotype/trainer_card.c`): one window of 15 colours, today white, eight Gyms and the label's.
+
+- **A and B:** each row gets a window and 15 colours of its own. The fullest row needs 11. No Gym shares a colour.
+- **C:** the front keeps its eight Gyms and the page has six. Nothing changes.
+- Fourteen Gyms in one window would need 16 of the 15, so one window alone does not work.
+
+## What A and B change, piece by piece
+
+- The card's layout (`front.bin`): the empty row under the header goes, the Badge band grows from 3 rows to 5, and
+  the card ends one row lower. It then stands 6 pixels from the screen's lower edge, as it does from the upper one.
+  The back and the card shown over a link need the same taller frame.
+- Redrawn by the script (`app/dev_scripts/monotype_card_gfx.py`): the word BADGES one pixel higher in its six tiles;
+  the type chips 14 pixels high, not 16, and six more of them; a figure 9 for the count.
+- Not redrawn: the header, the frame, the circle behind the trainer, the slot frames.
+- In all three options the faint numbers 1 to 8 under the Badges go. With new Gyms on the road they would be wrong.
+  The frame's own corner is used turned over, so no tile is drawn for it.
+
+## What is a stand-in
+
+- **The grey discs with a number**: the six new Badges have no art yet. The number is the Gym's place on the road.
+- **The seal marks**: a small round seal with two ribbon ends, filled when held, an outline when not. Their real
+  look is still to be drawn.
+- **The figure 9** of the count, and the words **REOPENED GYMS**, **SEALS** and **SEAL MARKS**.
+- The player's name, money, Pokédex and time are examples. The card is drawn for a Fire player; its colours follow
+  the player's type, as today.
+
+## What I checked, and what I could not
+
+Checked by the script on every picture: every colour is one of the card's loaded palettes; every Badge and frame
+stands on the 8-pixel grid; nothing is drawn over a Badge, a chip or a word; no window needs more than 15 colours.
+I looked at every picture at 3x. I also tried the widest case (the name WWWWWWW, "Electric Master", four stars, an
+Electric card): nothing touches.
+
+Not checked:
+
+- **That the real screen draws it so.** No build and no emulator: a QA run had the machine. The pictures are put
+  together from the game's files the way the code reads them. "Today" above is made the same way and was not
+  compared with a screenshot.
+- The turning of the card with a taller card. By the code it squeezes the whole screen, so it should hold.
+- That palette 6 is free for the second row while the game runs. By the code it is as free as palette 5.
+- The card shown over a link, the card opened from the Frontier Pass, the star colours (bronze to gold) and May's card.
+
+## The files
+
+`a-9`, `a-partly`, `a-14`, and the same for `b-` and `c-`: each as `.png` (240 by 160, the game's size) and
+`-3x.png`. For C the picture is both pages, 240 by 320; `c-*-front` and `c-*-page` are the single pages.
+`side-question` (two cards with their labels, 240 by 352), `today`. Made by `make_cards.py` with `cardlib.py`:
+
+    uv run --with pillow python3 -B agents/work/ideas-1/trainer-card/make_cards.py
