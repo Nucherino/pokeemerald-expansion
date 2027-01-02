@@ -123,7 +123,100 @@ With today's eight Gyms a player sees only BAL-052's gift; the rest prepares the
 
 ### From the players
 
-(Written when the games have ended.)
+Twenty games to the fifth Badge (two of each of Fighting, Poison, Bug, Steel, Fire, Electric, Ice, Dragon, Dark,
+Fairy), all finished. Three analysts read all 208 reports, the 17 hints asked, the 123 places a walk stopped, and
+the fights. The players are a small model: they fight bosses on "auto" (no items, few switches), so their losses
+overstate how hard a fight is for a person; what they could not find is the more reliable signal.
+
+**In one look**
+
+- No real bug of the game in twenty games: no crash, freeze, stuck story or lost save. Every report filed as a bug
+  was the base game's own behaviour, the hack's design, or the players' tools.
+- The tools' own faults are being fixed (TLS-345: walks that loop at story-shut roads, the wrong Wally, no way to
+  Norman; TLS-346: moves learned over old ones unasked in auto battles, four small list faults).
+- Scores: 97 reviews, mean 7.26 of 10 (nearly all 6 or 8). Praised most: the one-type identity (20 games), Gym
+  fights (19), story scenes (19). Blamed most: no answer to a bad match-up (20), grinding (18), a thin early team
+  (17). The mentor's advice and guardian quests were liked; nobody mentioned the exchange (three had nothing to
+  trade yet).
+- First tries won: Route 103 rival 18 of 20, Roxanne 16, Rustboro rival 13 of 19, Brawly 17, Route 110 rival 17,
+  **Wally in Mauville 7**, Wattson 14, Tabitha 19, Maxie 18, **Flannery 6**, Norman 17.
+- Play time 3.75 to 6.4 hours to five Badges (median 4.6). Slowest: Electric and Dark.
+
+The balance points (6 to 9) are better decided after the simulations at the players' levels, which is the order you
+chose; the numbers will be added here. The guidance points (10 to 14) need only your pick.
+
+6. **Wally at Mauville's Gym door: 7 of 20 won the first try** (18 wins in 49 tries; the most-lost fight).
+   Players arrive about 3 levels under his ace. For seven of the ten types the table of his levels raises him 1 to 3
+   more (Fighting, Poison, Bug, Fire, Ice, Dark, Fairy: 3 of 14 won; the others 4 of 6). He mirrors the player's
+   type, teams were short (Poison and Fighting had 3 or 4 Pokémon), and the mentor says nothing after a loss to
+   him (your choice of Dec 27). One player lost three times on auto and won by hand with Super Potions.
+   - Usual practice: take away his extra levels for those types (his ace 21 instead of 22 to 24). One table, a
+     test, a simulation first. The balance analyst's pick.
+   - Best fit: keep the fight, and let the mentor speak after a loss to Wally as after a loss to the rival (his
+     strongest, what felled you, one answer). The experience analyst's pick; it reverses the Dec 27 choice.
+   - Other: Wally names his types before "will you battle me?", or leave it as it is (an AI on auto loses more
+     than a person would).
+
+7. **Flannery: 6 of 20 won the first try** (none needed the five-loss help; median 33 minutes from first loss to
+   the win, against the design's "about 20"). Players arrive about 4 levels under her ace, and her four other
+   Pokémon were raised 2 levels since the last round (then 14 of 30 for the same ten types, at the same player
+   levels). By gap: 1 to 2 levels under, 3 of 4 won; 3 to 4 under, 3 of 12; 5 or more under, 0 of 4. Camerupt's
+   Magnitude and Torkoal's sun did the damage; Bug, Electric, Ice, Dragon and Dark lost both first tries.
+   - Usual practice and best fit (heavily recommended, after simulating it): take back the 2 levels on her four
+     other Pokémon. The risk: the simulator already has her at 89% for players at her level, above your band.
+   - Other: keep her, and make the answer visible before the door (see point 11).
+   - Other: leave it: a wall on the first try, never for good.
+
+8. **Steel against the rival in Rustboro: lost both first tries** (Cubone, Charmeleon), as all three Steel games
+   did in the last round. The rematch is optional.
+   - Usual practice: lower him a level or two against Steel.
+   - Best fit: first check that Steel can catch an answer by then, and add one to the wild lists if not.
+   - Other: leave it.
+
+9. **Fairy's very first fight: lost in both games** (Togepi against Bulbasaur), as in the last round; the win came
+   7 to 9 minutes later. It is the first impression of a Fairy run.
+   - Usual practice: give the starter a move that works in that fight.
+   - Best fit: change what the rival brings against Fairy.
+   - Other: leave it.
+
+10. **The step from Rustboro to Dewford: 8 of the 17 hints asked.** The quest log says "walk by ROXANNE's GYM",
+    but the scene starts only on a short strip of street west of the door; four more asked where Mr. Briney is.
+    - Usual practice and best fit (heavily recommended): the scene starts as you leave the Gym (a small map
+      change).
+    - Other: the Next Step names the spot ("the street just west of the GYM").
+    - Other: leave it (a person may cross that strip by chance; the AI's paths avoided it).
+
+11. **The mentor's advice goes unfound: 9 games asked for a hint before a boss.** The Next Step never mentions
+    the mentor; Lavaridge's Gym guide still gives Emerald's line ("Hose her down with water").
+    - Usual practice: the Gym guide names a counter for your type.
+    - Best fit: until the advice is heard, the Next Step and the guide send you to the mentor in the Center.
+    - Other: the mentor waits at the Gym's door.
+
+12. **Blocked roads and the LETTER are not explained where the player stands** (Route 110's grunts say only "We
+    can't talk about them yet."; the Next Step names STEVEN one chapter after the letter is given).
+    - Usual practice and best fit (heavily recommended): the grunt hints at CAPT. STERN, and the step after the
+      second Badge adds "your LETTER: STEVEN, GRANITE CAVE". Two lines.
+    - Other: change the quest log only.
+    - Other: leave it.
+
+13. **The DexNav is not found: 3 games.** It opens with R inside the Pokédex; the line that hands it over does not
+    say so.
+    - Usual practice and best fit (heavily recommended): one sentence when it is given ("Press R in the POKéDEX").
+    - Other: a quest log entry.
+    - Other: put it back into the Start menu (against its eight-line limit).
+
+14. **Wally's catching lesson reads as a stolen catch: 3 games** ("the one Fighting-type Makuhita I met there was
+    lost to me"). It is intended: he catches your type.
+    - Usual practice: leave it.
+    - Best fit: one line from him or the mentor saying where more of them live.
+    - Other: he catches a kind outside your type (his team loses its link to yours).
+
+**Asked again, already decided by you** (no action unless you changed your mind): the Bag's pocket names (UI-018),
+move type and effect in battle (UI-020), the next goal on the map (UI-021, UI-024), the "Weak to" line (UI-026),
+the NEW tags (UI-012).
+
+**Looked at and found in order:** five pictures the players flagged (the TM pocket, the Pokédex page of a species
+seen and not caught, the region map, the Trainer Card); one showed nothing of its report.
 
 ## 6. Still open from before
 
