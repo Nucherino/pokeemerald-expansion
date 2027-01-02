@@ -51,3 +51,5 @@ None of the four texts speaks of a stat; every changed line fits the box (34 cha
 - 2027-01-02, text.reviewer-14: verdict accept for commit 33d2280af51e01cfb83208cfb8b10243a7023d5e: Accept, no fix round. Open notes: Roxanne's next box ('It also enables them to use CUT') can now read as the traded ones only; proposed wording 'With the STONE BADGE, POKéMON obey / you up to LV 20, even traded ones.'; Wattson gives no level; no text check exists for a map's script (TXT-036).
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, text.inspector: An inspector looked at Wattson's box from QA's run (the other three boxes were rewritten by TXT-052 since): it fits, no fault, in his voice.
+- 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: no stat promised, levels match the code, boxes fit. Inspector still to look. Superseded by TXT-052.

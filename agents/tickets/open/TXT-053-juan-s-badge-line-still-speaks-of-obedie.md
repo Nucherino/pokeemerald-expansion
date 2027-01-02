@@ -3,7 +3,7 @@ id: TXT-053
 team: text
 owner_team: player-experience
 title: Juan's Badge line still speaks of obedience, and the boss text script would write Norman's old line back
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/builds/TXT-052.from-f9242020.json, the summary's first 
 depends_on: -
 paths: app/data/maps/SootopolisCity_Gym_1F/scripts.inc, app/data/maps/PetalburgCity_Gym/scripts.inc, app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/boss_text.h
 assignee: coder-57
-reviewer: -
+reviewer: text.reviewer-17
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
 ---
@@ -47,3 +47,8 @@ No Gym's script says 'obey' or 'obedience' in its Badge-giving text. A run of ap
 - 2027-01-02, orchestrator: proposed to approved. Juan's line falls under the owner's words of Jan 2, 2027 ('do the same for all gyms as well'), which TXT-052's ticket missed by my fault; the script's entry is a fault of a generated file changed by hand (rule 3).
 - 2027-01-02, the orchestrator: assignee set to 'coder-57' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: reviewer set to 'text.reviewer-17' (it was '-').
+- 2027-01-02, coder-57: Built on a builder machine (slot 2) in 17 minutes: Juan's obedience box is gone and 'also' is gone from the box after it; monotype_boss_text.py holds Norman's text as the map's file does, and a run of the script on the last commit changes nothing (on the start commit it wrote Norman's old line back). The script writes three Gym texts; only Norman's is a Badge text; Juan's is written by hand. Monotype tests 188 of 188, smoke 55 of 55, Juan's boxes looked at as Fire. Report: agents/results/builds/TXT-053.from-55d6639e.json.
+- 2027-01-02, text.reviewer-17: verdict accept for commit 2c43b5a52b294b89726d9c809b3da6346e096d4a: Accept, no fix round. Open: a townsperson in Rustboro City still says a Pokémon may not obey without certain Badges (not a Gym's text).
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.

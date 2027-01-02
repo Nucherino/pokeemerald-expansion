@@ -3,7 +3,7 @@ id: TXT-054
 team: text
 owner_team: player-experience
 title: Winona says one true sentence about her Badge
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: text.lead
 evidence: agents/work/ideas-1/ledger.md, Jan 2, 2027: Winona's sentence
 depends_on: -
 paths: app/data/maps/FortreeCity_Gym/scripts.inc, app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/boss_text.h
-assignee: -
+assignee: coder-58
 reviewer: -
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
@@ -49,3 +49,5 @@ The box was looked at in the game, whole and inside its frame, with the boxes be
 - 2027-01-02, orchestrator: proposed to approved. The owner, Jan 2, 2027: 'Option 2' to 'Should Winona say something about her Badge?' (one short sentence that is true in this game), then 'Option B' to the three candidates shown.
 - 2027-01-02, the orchestrator: depends_on set to '-' (it was 'TXT-053').
 - 2027-01-02, orchestrator: Built after TXT-053 is merged (both change the boss text script); kept in order by hand, not by depends_on, which would ask for TXT-053 to be complete.
+- 2027-01-02, the orchestrator: assignee set to 'coder-58' (it was '-').
+- 2027-01-02, orchestrator: approved to implementing.

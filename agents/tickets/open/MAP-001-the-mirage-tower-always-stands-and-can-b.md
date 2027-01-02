@@ -47,3 +47,4 @@ A unit test asks 20 times: the tower stands each time, and is gone after the fal
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
 - 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: test fails on the old code, tower walk clean for 18 types. Match Call still says comes and goes.
+- 2027-01-02, maps.inspector: An inspector looked at the hiker's three boxes and floor 2 from QA's run: the boxes fit and read as one speech; the floor shows no seam or wrong tile (the ladders are outside the picture; the walk is QA's story check).
