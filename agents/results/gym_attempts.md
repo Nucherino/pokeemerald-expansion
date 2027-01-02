@@ -9,7 +9,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 6 | 5 | 1.2 | 2.0 | 10.5 |
 | BRAWLY | 6 | 6 | 1.0 | 1.5 | 8.2 |
-| WATTSON | 4 | 4 | 1.0 | 1.0 | 9.0 |
+| WATTSON | 6 | 5 | 1.2 | 0.7 | 11.5 |
 | FLANNERY | 4 | 2 | 1.8 | 1.0 | 27.0 |
 | NORMAN | 4 | 3 | 1.2 | 1.0 | 10.8 |
 
@@ -21,6 +21,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 5 wild, 15 trainers, 36 min)
   - JOLTIK:16 ELECTRIKE:13 PIKACHU:16 ELECTRIKE:13
   - against MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (-2 above; before: 11 wild, 26 trainers, 67 min)
+  - MORPEKO_FULL_BELLY:19 PAWMO:19 PIKACHU:21 ELECTRIKE:20 ELECTRIKE:19 JOLTIK:23
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## electric-average-0-p20b
 
@@ -30,6 +33,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+1 above; before: 13 wild, 16 trainers, 42 min)
   - PIKACHU:15 JOLTIK:15 ELECTRIKE:13 KLINK:17
   - against MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: lost** (+0 above; before: 15 wild, 29 trainers, 69 min)
+  - PIKACHU:23 JOLTIK:23 DEDENNE:21 TADBULB:21 ELECTRIKE:20 KLINK:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: won** (+2 above; before: 7 wild, 0 trainers, 12 min)
+  - JOLTIK:24 KLINK:27 DEDENNE:22 PIKACHU:24 ELECTRIKE:21 TADBULB:22
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## fire-average-0-p20
 
