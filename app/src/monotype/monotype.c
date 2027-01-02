@@ -320,14 +320,15 @@ static u32 CountBadges(void)
     return badges;
 }
 
-// Wild levels follow the team: a wild Pokémon is never more than 4 levels under the party's
-// strongest, up to 2 under the next number in sNextAces (after Badge 8 the League's), or 8 under it for the three
-// Leaders raised later (Winona, Tate and Liza, Juan; Juan's number is already 2 under his ace, so 10 in all).
-// A catch joins near the team, and after a loss there is somewhere to train. It only raises. (Agents' logs:
-// Roxanne was met with a Lv16 starter and Lv10 catches, and lost 46 times in 62.)
+// Wild levels follow the team: a wild Pokémon is never more than 2 levels a Badge under the party's
+// strongest (2 before the first Badge too; the owner, Jan 2, 2027), up to 2 under the next number in sNextAces
+// (after Badge 8 the League's), or 8 under it for the three Leaders raised later (Winona, Tate and Liza, Juan;
+// Juan's number is already 2 under his ace, so 10 in all). A catch joins not too far behind the team, and after a
+// loss there is somewhere to train. It only raises. (Agents' logs: Roxanne was met with a Lv16 starter and Lv10
+// catches, and lost 46 times in 62.)
 static u32 GetTeamWildLevel(u32 level)
 {
-    u32 best = 0, badges = CountBadges();
+    u32 best = 0, badges = CountBadges(), gap = 2 * max(badges, 1u);
 
     if (GetMonotype() == TYPE_NONE)
         return level;
@@ -338,9 +339,9 @@ static u32 GetTeamWildLevel(u32 level)
         if (species != SPECIES_NONE && species != SPECIES_EGG)
             best = max(best, GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL));
     }
-    if (best <= 4)
+    if (best <= gap)
         return level;
-    return max(level, min(best - 4, sNextAces[badges] - (badges >= 5 && badges < NUM_BADGES ? 8u : 2u)));
+    return max(level, min(best - gap, sNextAces[badges] - (badges >= 5 && badges < NUM_BADGES ? 8u : 2u)));
 }
 
 // The level a wild Pokémon appears at: the team's rule, but not raised past the level before its own

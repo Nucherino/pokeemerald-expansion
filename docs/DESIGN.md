@@ -48,12 +48,14 @@ the game still waits for the owner's yes.
   Surf 5, Dive 7, Waterfall 8 (with eight, Dig too; Secret Power needs only its gift on Route 111). The HMs are handed
   over where Emerald has them, to teach the move for battle.
 - Mega Evolution is the only battle gimmick. The type chart is the official one.
-- **Wild levels follow the team**: a wild Pokémon is never more than 4 levels under the party's
-  strongest, up to a level per Badge (`sNextAces`): 11 before Badge 1, 16 before Badge 2, then 2 under the next Gym's ace
-  (61 after Badge 8); 8 under it for Winona and Tate & Liza and 10 under it for Juan (34, 42, 49: their aces went up).
+- **Wild levels follow the team**: a wild Pokémon is never more than 2 levels a Badge under the party's
+  strongest (2 under before the first Badge and with one, 4 with two, 16 with eight; owner, Jan 2, 2027: the later wild
+  ones need not be near the team). The rule raises no higher than a ceiling for the Badges held (`sNextAces`): 11
+  before Badge 1, 16 before Badge 2, then 2 under the next Gym's ace (61 after Badge 8); 8 under it for Winona and
+  Tate & Liza and 10 under it for Juan (34, 42, 49: their aces went up).
   It only raises, and not past the level before the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks
   evolve instead, as they already did.
-  So a catch joins near the team and there is somewhere to train after a loss.
+  So a catch joins not too far behind the team and there is somewhere to train after a loss.
 - No level caps (a cap would hurt players who like to grind): scaled experience is
   the brake, with no early boost (owner, Dec 28: the opening felt too easy). The Exp. Share is a key item, on from the
   Pokédex scene.

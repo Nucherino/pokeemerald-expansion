@@ -43,22 +43,22 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     EXPECT_EQ(WildLevel(), 3); // no team yet
     CreatePartyMon(0, SPECIES_QUILAVA); // Lv20
     CreateWildMon(SPECIES_ZIGZAGOON, 3);
-    EXPECT_EQ(WildLevel(), 11); // 16, but 2 under Roxanne's ace
+    EXPECT_EQ(WildLevel(), 11); // 18, but 2 under Roxanne's ace
     CreateWildMon(SPECIES_WURMPLE, 3);
     EXPECT_EQ(WildLevel(), 6); // it evolves at 7
     CreateWildMon(SPECIES_ZIGZAGOON, 15);
     EXPECT_EQ(WildLevel(), 15); // only raised
     FlagSet(FLAG_BADGE01_GET);
     CreateWildMon(SPECIES_ZIGZAGOON, 3);
-    EXPECT_EQ(WildLevel(), 16); // 4 under the team
+    EXPECT_EQ(WildLevel(), 16); // 18, but 2 under Brawly's ace
     CreateMonotypeWildMon(SPECIES_VULPIX, 3); // an early catch of the type, on its first route
     EXPECT_EQ(WildLevel(), 16);
     CreatePartyMon(0, SPECIES_CHARIZARD);
-    SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL, &(u32){60});
+    SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL, &(u32){80}); // strong enough to meet every cap below
     for (u32 i = 0; i < NUM_BADGES; i++)
         FlagSet(FLAG_BADGE01_GET + i);
     CreateWildMon(SPECIES_TAUROS, 3);
-    EXPECT_EQ(WildLevel(), 56); // 4 under the team; the cap is 59
+    EXPECT_EQ(WildLevel(), 61); // 64, but 2 under the 63 the rule counts for the League
     FlagClear(FLAG_BADGE08_GET);
     CreateWildMon(SPECIES_TAUROS, 3);
     EXPECT_EQ(WildLevel(), 49); // 8 under the 57 the rule counts for Juan
@@ -74,6 +74,36 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     CreateWildMon(SPECIES_ZIGZAGOON, 3);
     EXPECT_EQ(WildLevel(), 3); // no type, no rule
+    ZeroPlayerPartyMons();
+}
+
+// The owner, Jan 2, 2027: the gap to the team grows 2 levels a Badge (BAL-051).
+TEST("Monotype: wild levels stay within 2 levels a Badge of the party's strongest")
+{
+    u32 badges = 0, best = 0, expected = 0;
+    PARAMETRIZE { badges = 0; best = 10; expected = 8; }  // 2 under before the first Badge
+    PARAMETRIZE { badges = 1; best = 15; expected = 13; } // and with one
+    PARAMETRIZE { badges = 2; best = 20; expected = 16; } // 4 under
+    PARAMETRIZE { badges = 8; best = 60; expected = 44; } // 16 under
+    PARAMETRIZE { badges = 8; best = 10; expected = 3; }  // a team not 16 levels up raises nothing
+
+    ZeroPlayerPartyMons();
+    for (u32 i = 0; i < NUM_BADGES; i++)
+    {
+        if (i < badges)
+            FlagSet(FLAG_BADGE01_GET + i);
+        else
+            FlagClear(FLAG_BADGE01_GET + i);
+    }
+    SetMap(MAP_ROUTE101);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    CreatePartyMon(0, SPECIES_CHARIZARD);
+    SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL, &best);
+    CreateWildMon(SPECIES_TAUROS, 3);
+    EXPECT_EQ(WildLevel(), expected);
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
     ZeroPlayerPartyMons();
 }
 
