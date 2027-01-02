@@ -3,7 +3,7 @@ id: TXT-054
 team: text
 owner_team: player-experience
 title: Winona says one true sentence about her Badge
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/work/ideas-1/ledger.md, Jan 2, 2027: Winona's sentence
 depends_on: -
 paths: app/data/maps/FortreeCity_Gym/scripts.inc, app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/boss_text.h
 assignee: coder-58
-reviewer: -
+reviewer: text.reviewer-18
 tests: make -j4; make check -j4 TESTS="Monotype"; uv run tests/play/smoke.py -j 4
 tokens: 0
 ---
@@ -51,3 +51,8 @@ The box was looked at in the game, whole and inside its frame, with the boxes be
 - 2027-01-02, orchestrator: Built after TXT-053 is merged (both change the boss text script); kept in order by hand, not by depends_on, which would ask for TXT-053 to be complete.
 - 2027-01-02, the orchestrator: assignee set to 'coder-58' (it was '-').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: reviewer set to 'text.reviewer-18' (it was '-').
+- 2027-01-02, coder-58: Built on a builder machine (slot 2) in 14 minutes: one box added by hand to Winona's Badge text, the owner's words letter for letter; widths 186 and 147 pixels, both fit; the boss text script does not write this text and a run of it changes nothing. Monotype tests 188 of 188, smoke 55 of 55, the box looked at as Fire with the boxes beside it. Report: agents/results/builds/TXT-054.from-cca7a033.json.
+- 2027-01-02, text.reviewer-18: verdict accept for commit 93a28929e89c959c50866536d9f7234a0263b4ae: Accept, no fix round. No test reads the text; the picture is the proof.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
