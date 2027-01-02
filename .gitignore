@@ -19,6 +19,11 @@ Pokemon Emerald Monotype.html
 *.gba
 *.elf
 
+# what agents/mcp/setup.sh works in (the emulator's own folder is listed in agents/.gitignore)
+agents/mcp/mgba.new
+agents/mcp/mgba.old
+agents/mcp/mgba.appimage
+
 # git worktrees of coders working on this machine
 .claude/worktrees/
 

@@ -6,7 +6,7 @@
 | `play_tools.py` | registers the tools a player uses for a whole game (state, look, go, battle, catch, buy, heal, bug...) on the server |
 | `play/` | those tools and what they stand on, one module by job (below), and each run's books |
 | `harness.lua` | the script inside mGBA: takes text commands on a socket, reads memory, presses buttons |
-| `setup.sh` | downloads mGBA into `mgba/` (once per machine): the release 0.11.0 from the project's GitHub, pinned by its sha256, both written in the script; `cloud_setup.sh` is a copy of the cloud environment's setup script |
+| `setup.sh` | downloads mGBA into `mgba/` (once per machine): the release 0.11.0 from the project's GitHub, pinned by its sha256, both written in the script. `cat agents/mcp/mgba/.build` shows which build is installed: the script's `MGBA_SHA256` line is the pinned one. Without that file, or with another sum, the next run replaces the folder; `cloud_setup.sh` is a copy of the cloud environment's setup script |
 | `saves/` | the save every new game starts from (Route 101, before the type is picked), and four more for `check_play.py`: Mt. Chimney's cable car station (`cable-car`), Mauville at 2 Badges with the roads the story shuts (`wally`), Victory Road's boulders (`victory-road`) and the League's door (`league`) |
 
 ## play/: the player tools by job
