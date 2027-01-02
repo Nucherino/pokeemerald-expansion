@@ -507,7 +507,7 @@ class Collect(Case):
         (again / first.name).write_text(first.read_text())
         entry = self.fails_with("2 agents' descriptions name this seat")
         self.assertEqual(entry["weighted"], 3 * 150)  # not the 2 * 150 and 3 * 150 of the two transcripts
-        self.assertIn(f"as `agent_cost.py` weighs them: {24 * 300 + 450:,}", (self.out / "README.md").read_text())
+        self.assertIn(f"as `agent_cost.py` weighs them: {25 * 300 + 450:,}", (self.out / "README.md").read_text())
 
     def test_every_hand_back_counts_not_only_the_last(self):
         clean = {"callable": ["Bash"], "loadable": [], "search_found": []}
