@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "023063e8b3ea490b8a6941774b88a76f69ce3dc8",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Compared origin/dev 47e5b63f with the head: only the five story parts of 05c5ea14 change, from waiting to assigned on slots 6 to 10 (state, slot, assigned time, history line), with no new job, no other queue change, no change to agents/config or authorized_jobs.json, and five committed check records for 023063e8 all passed.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T10:56:06Z"
+}
