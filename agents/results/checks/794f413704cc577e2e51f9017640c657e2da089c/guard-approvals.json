@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "794f413704cc577e2e51f9017640c657e2da089c",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read the queue.json diff against origin/dev (15 jobs: ticket builds under the owner's Jan 1 standing yes and five story parts of a485ccd1 on slots 6-10 under the Dec 30 splitting words, every digest fitting, no simulation or player job) and reran the five checks of 794f4137, all passing.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-02T05:22:33Z"
+}
