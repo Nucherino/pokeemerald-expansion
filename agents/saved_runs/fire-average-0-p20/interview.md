@@ -1,0 +1,1 @@
+- [3:24, 4 badges] Q:  | A: Team Magma's leader Maxie has a plan to drain Mt. Chimney's meteorite power to make more land for Hoenn, and we stopped him at the crater top after beating Tabitha and the grunts. Now we go down to Lavaridge, where Flannery just gave us the Heat Badge, and on toward Winona and the rest of the gyms.

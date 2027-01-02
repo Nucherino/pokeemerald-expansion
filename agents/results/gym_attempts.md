@@ -9,7 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 4 | 3 | 1.2 | 2.2 | 8.8 |
 | BRAWLY | 4 | 4 | 1.0 | 2.0 | 7.8 |
-| WATTSON | 3 | 3 | 1.0 | 0.3 | 7.3 |
+| WATTSON | 4 | 4 | 1.0 | 1.0 | 9.0 |
+| FLANNERY | 4 | 2 | 1.8 | 1.0 | 27.0 |
+| NORMAN | 3 | 2 | 1.0 | 1.0 | 1.0 |
 
 ## fire-average-0-p20
 
@@ -22,6 +24,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 11 wild, 34 trainers, 66 min)
   - HEATMOR:23 GROWLITHE:22 GRANBULL:25 TORKOAL:24 CHARMELEON:27 NUMEL:22
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 14 wild, 43 trainers, 68 min)
+  - CHARMELEON:34 GROWLITHE:28 GRANBULL:32 NUMEL:29 TALONFLAME:30 TORKOAL:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 2 wild, 11 trainers, 16 min)
+  - TORKOAL:33 GROWLITHE:30 GRANBULL:34 NUMEL:31 TALONFLAME:32 CHARMELEON:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
 
 ## fire-average-0-p20b
 
@@ -37,6 +45,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 6 wild, 25 trainers, 55 min)
   - GROWLITHE:20 BRAIXEN:23 CHARMELEON:25 SIZZLIPEDE:19 NUMEL:22 GROWLITHE:19
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 2 wild, 44 trainers, 61 min)
+  - CHARMELEON:31 BRAIXEN:30 NUMEL:29 SIZZLIPEDE:27 GROWLITHE:26 GROWLITHE:26
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: won** (+1 above; before: 34 wild, 4 trainers, 37 min)
+  - NUMEL:32 GROWLITHE:29 CHARMELEON:34 BRAIXEN:34 GROWLITHE:30 CENTISKORCH:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: lost** (+1 above; before: 0 wild, 3 trainers, 4 min)
+  - CENTISKORCH:33 GROWLITHE:31 CHARMELEON:35 BRAIXEN:35 GROWLITHE:30 NUMEL:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34
 
 ## steel-average-0-p20
 
@@ -46,6 +63,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+2 above; before: 13 wild, 16 trainers, 41 min)
   - ARON:15 SKARMORY:14 KLINK:17 MEOWTH_GALAR:15 BRONZOR:15 TINKATINK:18
   - against SCRAGGY:14 CROAGUNK:14 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (+3 above; before: 14 wild, 38 trainers, 102 min)
+  - BRONZOR:23 SKARMORY:23 KLINK:25 MEOWTH_GALAR:23 ARON:22 TINKATUFF:28
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 7 wild, 39 trainers, 65 min)
+  - KLANG:31 SKARMORY:29 ARON:27 BRONZOR:28 PERRSERKER:29 TINKATUFF:32
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
 
 ## steel-average-0-p20b
 
@@ -58,3 +81,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (-1 above; before: 5 wild, 23 trainers, 53 min)
   - PAWNIARD:21 TINKATUFF:24 KLINK:23 SKARMORY:19 DIGLETT_ALOLA:20 MEOWTH_GALAR:18
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 10 wild, 51 trainers, 72 min)
+  - MEOWTH_GALAR:27 TINKATUFF:31 DUGTRIO_ALOLA:29 PAWNIARD:28 SKARMORY:28 KLANG:30
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 2: lost** (+3 above; before: 41 wild, 0 trainers, 30 min)
+  - DUGTRIO_ALOLA:35 TINKATUFF:36 PERRSERKER:32 PAWNIARD:33 SKARMORY:31 KLANG:34
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **FLANNERY, try 3: won** (+3 above; before: 0 wild, 0 trainers, 6 min)
+  - DUGTRIO_ALOLA:35 TINKATUFF:36 PERRSERKER:32 PAWNIARD:33 SKARMORY:32 KLANG:35
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 4 trainers, 7 min)
+  - KLANG:35 TINKATUFF:36 PERRSERKER:33 PAWNIARD:34 SKARMORY:32 DUGTRIO_ALOLA:36
+  - against GIRAFARIG:33 BIBAREL:33 KECLEON:33 LINOONE:34 SLAKING:35

@@ -33,3 +33,14 @@
 - [2:26, 3 badges, FieryPath] (auto) Caught: TALONFLAME:26. Party: CHARMELEON:29 GROWLITHE:24 GRANBULL:26 TORKOAL:26 NUMEL:23 HEATMOR:25.
 - [2:27, 3 badges, FieryPath] Fiery Path guardian Talonflame caught (in PC box1, party full) — trial 1 of 3 passed; reward Flame Plate + Master Ball. Slugma also in PC box1, Pansear in PC box1. Plan: at next PC swap Heatmor/Numel for Talonflame. Granbull/Torkoal did the work.
 - [2:29, 3 badges, FieryPath] (auto) Caught: HOUNDOUR:23. Party: CHARMELEON:29 GROWLITHE:24 GRANBULL:27 TORKOAL:26 NUMEL:24 TALONFLAME:26.
+- [2:45, 3 badges, Route113] (auto) Caught: HOUNDOOM:25. Party: NUMEL:26 GROWLITHE:26 GRANBULL:29 TORKOAL:28 TALONFLAME:28 CHARMELEON:31.
+- [3:00, 3 badges, MeteorFalls_1F_1R] (auto) Caught: VULPIX:26. Party: CHARMELEON:32 GROWLITHE:27 GRANBULL:30 NUMEL:27 TALONFLAME:29 TORKOAL:29.
+- [3:02, 3 badges, FallarborTown_PokemonCenter_1F] [3:02, 3 badges, MeteorFalls] Took over run. Party: CHARMELEON L32, GROWLITHE L27, GRANBULL L30, NUMEL L27, TALONFLAME L29, TORKOAL L29. Next: Team Magma on Mt. Chimney via Route 112 cable car, then Lavaridge (Winona route / Flannery gym).
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CHARMELEON:34 GROWLITHE:28 GRANBULL:32 NUMEL:29 TALONFLAME:30 TORKOAL:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CHARMELEON:34 GROWLITHE:29 GRANBULL:32 NUMEL:29 TALONFLAME:30 TORKOAL:32.
+- [3:25, 4 badges, LavaridgeTown_PokemonCenter_1F] [~3:30, 4 badges, Lavaridge PC] Badge 4 (Heat, Flannery) won. Maxie beaten at Mt Chimney top. Healed. Got Go-Goggles, TM99 Overheat. Next: Route 112 -> Fortree / Winona (Fortree gym) or Mossdeep/Sootopolis route as story leads. Check state Next.
+- [3:33, 4 badges, Route111] (auto) Caught: GROWLITHE_HISUI:27. Party: TORKOAL:32 GROWLITHE:30 GRANBULL:33 NUMEL:30 TALONFLAME:31 CHARMELEON:35.
+- [3:40, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TORKOAL:33 GROWLITHE:30 GRANBULL:34 NUMEL:31 TALONFLAME:32 CHARMELEON:35. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:34.
+- [3:43, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TORKOAL:33 GROWLITHE:31 GRANBULL:35 NUMEL:32 TALONFLAME:33 CHARIZARD:36.

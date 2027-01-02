@@ -1,0 +1,6 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to TIANA: ZIGZAGOON:4 SHROOMISH:4. Party: PIKACHU:7.
+- [0:12, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to TIANA: ZIGZAGOON:4 SHROOMISH:4. Party: PIKACHU:7.
+- [0:14, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to TIANA: ZIGZAGOON:4 SHROOMISH:4. Party: PIKACHU:7.
+- [0:15, 0 badges, Route101] (auto) Caught: RALTS:5. Party: PIKACHU:7.
+- [0:16, 0 badges, Route101] (auto) Caught: JOLTIK:5. Party: PIKACHU:8 JOLTIK:5.

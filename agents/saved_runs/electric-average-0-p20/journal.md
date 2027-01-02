@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: Pikachu L5 (electric monotype). Beat rival MAY on Route 103 (Drilbur, Ground: use Quick Attack, Thunder Shock does nothing). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Next: Petalburg Gym (father Norman) via Route 102. Catch electric types only.
+- [0:15, 0 badges, Route104] (auto) Caught: ELECTRIKE:6. Party: PIKACHU:8 ELECTRIKE:6.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to KAREN_1: SHROOMISH:9. Party: PIKACHU:10 ELECTRIKE:7.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to KAREN_1: SHROOMISH:9. Party: PIKACHU:10 ELECTRIKE:7.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to KAREN_1: SHROOMISH:9. Party: PIKACHU:10 ELECTRIKE:7.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] Lost to KAREN_1's Shroomish (Leech Seed + Absorb drain; Electric is resisted by Grass, no potions left). Healed at Rustboro Center. Plan: train Pikachu/Electrike on wild Pokemon in Route 116 before re-trying Karen; need more Electric-type catches (Voltorb, Magnemite, Shinx, Pichu). Buy Potions in Rustboro Mart.
+- [0:38, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to CLARK: GEODUDE:8. Party: ELECTRIKE:7 PIKACHU:11.
+- [0:43, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:9. Party: PIKACHU:11 ELECTRIKE:8.
+- [0:44, 0 badges, Route116] (auto) Caught: ELECTRIKE:9. Party: PIKACHU:11 ELECTRIKE:8 ELECTRIKE:9.

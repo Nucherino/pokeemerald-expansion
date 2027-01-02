@@ -19,3 +19,22 @@
 - [1:17, 2 badges, DewfordTown_PokemonCenter_1F] [Granite Cave/Dewford] Delivered Stone's letter to Steven (got TM27 Fire Fang). Caught wild BRAIXEN L16 (fire). Party: Growlithe x2 L15, Charmeleon L20, Numel L17, Braixen L16. Healed at Dewford. Next: Wattson in Mauville (badge 3). Balls: 6 Poke, 0 Great.
 - [1:41, 2 badges, Route110] (auto) Caught: SIZZLIPEDE:18. Party: GROWLITHE:18 GROWLITHE:18 CHARMELEON:22 BRAIXEN:20 NUMEL:19 SIZZLIPEDE:18.
 - [1:46, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SIZZLIPEDE:20 ARCANINE:20 NINETALES:22. Party: GROWLITHE:18 GROWLITHE:18 CHARMELEON:23 BRAIXEN:21 NUMEL:20 SIZZLIPEDE:18.
+- [1:57, 2 badges, MauvilleCity_PokemonCenter_1F] [1:46, 2 badges, Mauville] Resumed from notes. Party: Growlithe x2 L19, Charmeleon L24, Braixen L21, Numel L20, Sizzlipede L19. Healing at Mauville PC, then Wattson (badge 3).
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GROWLITHE:20 BRAIXEN:23 CHARMELEON:25 SIZZLIPEDE:19 NUMEL:22 GROWLITHE:19. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:09, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:09, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GROWLITHE:20 BRAIXEN:24 CHARMELEON:25 SIZZLIPEDE:20 NUMEL:23 GROWLITHE:20.
+- [2:10, 3 badges, MauvilleCity_PokemonCenter_1F] [Mauville] Badge 3 (Dynamo, Wattson) earned. Got TM41 Volt Switch. Team: Growlithe x2 L20, Braixen L24, Charmeleon L25, Numel L23, Sizzlipede L20. Next: Fiery Path guardian Talonflame on Route 112 (Blaine quest), Totem Den on Route 118 (3 badges now), then Fortree/Lavaridge gyms (Flannery/Norman) route.
+- [2:19, 3 badges, FieryPath] (auto) Caught: TURTONATOR:20. Party: NUMEL:24 BRAIXEN:25 CHARMELEON:26 SIZZLIPEDE:22 GROWLITHE:21 GROWLITHE:21.
+- [2:32, 3 badges, FallarborTown] [2:32, 3 badges, Fallarbor] Caught Turtonator (Fire/Dragon) into PC box1 (party was full). Team: Growlithe x2 L23, Braixen L27, Numel L26 (Earth Power), Sizzlipede L24, Charmeleon L28. Next: follow Team Magma to Meteor Falls via Route 114; then Lavaridge (Norman/Flannery?) and Fortree.
+- [3:06, 3 badges, LavaridgeTown_PokemonCenter_1F] [~3:05, 3 badges, Lavaridge] Beat Maxie on Mt Chimney (auto, 24 turns, heavy). Team Magma road open. Party: Charmeleon L31, Braixen L30, Numel L28, Sizzlipede L27, Growlithe x2 L25-26. Turtonator in PC Box1. Next: Lavaridge Gym (Flannery).
+- [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CHARMELEON:31 BRAIXEN:30 NUMEL:29 SIZZLIPEDE:27 GROWLITHE:26 GROWLITHE:26. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [3:14, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33. Party: CHARMELEON:31 BRAIXEN:30 NUMEL:29 SIZZLIPEDE:27 GROWLITHE:26 GROWLITHE:26.
+- [3:17, 3 badges, Route112] (auto) Caught: TORKOAL:25. Party: CHARMELEON:31 BRAIXEN:30 NUMEL:29 SIZZLIPEDE:27 GROWLITHE:27 GROWLITHE:27.
+- [3:23, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:20, 3 badges, Lavaridge PC] Lost to Flannery (all-fire team: Ponyta, Camerupt, Numel, Slugma, Torkoal L31-33). Plan: train to ~L35, Numel now Earth Power/Bulldoze/Rock Slide/Rock Tomb (TM37, TM06). Bought 10 Great Balls, 6 Super Potions. Caught Torkoal (in PC Box1, used the Premier Ball). Poke Balls not sold in Lavaridge mart. Next: train on Route 112, then Flannery again.
+- [3:24, 3 badges, Route112] (auto) Caught: PANSEAR:25. Party: GROWLITHE:27 BRAIXEN:30 NUMEL:29 SIZZLIPEDE:27 GROWLITHE:27 CHARMELEON:32.
+- [3:36, 3 badges, Route112] (auto) Caught: LITLEO:27. Party: CHARMELEON:33 GROWLITHE:28 NUMEL:30 CENTISKORCH:29 GROWLITHE:28 BRAIXEN:32.
+- [3:39, 3 badges, Route112] (auto) Caught: SLUGMA:27. Party: CENTISKORCH:30 GROWLITHE:28 NUMEL:31 CHARMELEON:33 GROWLITHE:28 BRAIXEN:32.
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: NUMEL:32 GROWLITHE:29 CHARMELEON:34 BRAIXEN:34 GROWLITHE:30 CENTISKORCH:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: NUMEL:32 GROWLITHE:29 CHARMELEON:34 BRAIXEN:34 GROWLITHE:30 CENTISKORCH:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:33.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:32 GROWLITHE:30 CHARMELEON:35 BRAIXEN:34 GROWLITHE:30 CENTISKORCH:32.
