@@ -139,10 +139,8 @@ static const struct SpriteTemplate sSpriteTemplate_Aura =
 
 enum MonotypeAuraStage GetMonotypeAuraStage(void)
 {
-    u32 i, badges = 0;
+    u32 badges = CountBadges();
 
-    for (i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
     return badges >= 6 ? MONOTYPE_AURA_MASTER : badges >= 3 ? MONOTYPE_AURA_EXPERT : MONOTYPE_AURA_ROOKIE;
 }
 

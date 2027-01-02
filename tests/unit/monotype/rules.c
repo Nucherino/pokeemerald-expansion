@@ -1,5 +1,6 @@
 // Monotype tests, the type rule: starters, wild picks and their lines, what joins the party, field moves.
 #include "monotype_test.h"
+#include "menu.h"
 
 // The first Pokémon in the evolution line that lacks the type, or SPECIES_NONE.
 static enum Species FindSpeciesWithoutType(enum Species species, enum Type type)
@@ -637,4 +638,139 @@ TEST("Monotype: a caught Low Key Toxtricity stays Low Key after the battle")
     EXPECT_EQ(GetMonData(mon, MON_DATA_SPECIES), species);
     TryBoxMonFormChange(&mon->box, FORM_CHANGE_FAINT);
     EXPECT_EQ(GetMonData(mon, MON_DATA_SPECIES), species);
+}
+
+static u32 WildLevelAt(u32 level)
+{
+    CreateWildMon(SPECIES_ZIGZAGOON, level);
+    return GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL);
+}
+
+// BUG-025: every counter reads gBadgeFlags, so a Badge whose flag lies elsewhere counts like the others.
+TEST("Monotype: each Badge of the list alone counts as one, wherever Badges are counted")
+{
+    u8 text[32];
+
+    SetMap(MAP_ROUTE101);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    VarSet(VAR_MONOTYPE_EXCHANGES, 0);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    VarSet(VAR_MONOTYPE_MENTOR, 1); // the first visit is made, the second asks for one Badge
+    gSpecialVar_0x8004 = 1;         // at Rustboro's Center
+    FlagClear(FLAG_DAILY_TOTEM_DEN);
+    FlagClear(FLAG_SYS_GAME_CLEAR);
+    ZeroPlayerPartyMons();
+    CreatePartyMon(0, SPECIES_QUILAVA); // Lv20
+    SetBadges(0);
+    EXPECT_EQ(CountBadges(), 0);
+    EXPECT(!IsItemShopCriteriaFulfilled(ITEM_LINKING_CORD));
+    EXPECT_EQ(WildLevelAt(3), 11);
+    EXPECT_EQ(GetMonotypeExchangesLeft(), 1);
+    EXPECT(!SetUpMonotypeMentor());
+    for (u32 i = 0; i < NUM_BADGES; i++)
+    {
+        SetBadges(0);
+        FlagSet(gBadgeFlags[i]);
+        EXPECT_EQ(CountBadges(), 1);
+        EXPECT(IsItemShopCriteriaFulfilled(ITEM_LINKING_CORD));    // sold from one Badge
+        EXPECT(!IsItemShopCriteriaFulfilled(ITEM_ICE_STONE));      // from two
+        EXPECT_EQ(WildLevelAt(3), 16);                             // 2 under the 18 of one Badge
+        EXPECT_EQ(GetMonotypeExchangesLeft(), 2);                  // one from the start, one a Badge
+        EXPECT(SetUpMonotypeMentor());
+        EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_MENTOR), 1);
+        EXPECT(TextContains(gStringVar4, COMPOUND_STRING("is waiting for you"))); // the quest log counts for itself
+        BufferSaveMenuText(SAVE_MENU_BADGES, text, TEXT_COLOR_RED);
+        EXPECT_EQ(text[StringLength(text) - 1], CHAR_0 + 1);
+
+        // What starts at three Badges: with the two after this one it is three, without this one two.
+        FlagSet(gBadgeFlags[(i + 1) % NUM_BADGES]);
+        FlagSet(gBadgeFlags[(i + 2) % NUM_BADGES]);
+        SetMap(MAP_FIERY_PATH); // Fire's first trial
+        EXPECT_EQ(GetMonotypeAuraStage(), MONOTYPE_AURA_EXPERT);
+        EXPECT(SetUpMonotypeTrial());
+        EXPECT_EQ(GetMonotypeDenState(), 1);
+        FlagClear(gBadgeFlags[i]);
+        EXPECT_EQ(GetMonotypeAuraStage(), MONOTYPE_AURA_ROOKIE);
+        EXPECT(!SetUpMonotypeTrial());
+        EXPECT_EQ(GetMonotypeDenState(), 0);
+        SetMap(MAP_ROUTE101);
+    }
+    SetBadges(0);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    ZeroPlayerPartyMons();
+}
+
+TEST("Monotype: with Badges 1 and 3 the count is two and the first missing is Badge 2")
+{
+    u8 text[400];
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    FlagClear(FLAG_SYS_GAME_CLEAR);
+    SetBadges(0);
+    EXPECT_EQ(GetFirstMissingBadge(), 0);
+    SetBadges(1);
+    EXPECT_EQ(GetFirstMissingBadge(), 1);
+    BufferMonotypeQuestEntry(QUEST_STORY);
+    StringCopy(text, gStringVar4);
+    FlagSet(gBadgeFlags[2]);
+    EXPECT_EQ(CountBadges(), 2);
+    EXPECT_EQ(GetFirstMissingBadge(), 1);
+    BufferMonotypeQuestEntry(QUEST_STORY); // the story goes on from the Badge that is missing
+    EXPECT_EQ(StringCompare(gStringVar4, text), 0);
+    SetBadges(2);
+    BufferMonotypeQuestEntry(QUEST_STORY);
+    EXPECT_NE(StringCompare(gStringVar4, text), 0);
+    SetBadges(NUM_BADGES);
+    EXPECT_EQ(CountBadges(), NUM_BADGES);
+    EXPECT_EQ(GetFirstMissingBadge(), NUM_BADGES);
+    SetBadges(0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: each field move works with its own Badge alone and with none of the others")
+{
+    static const struct { u8 move; u16 flag; } sMoves[] =
+    {
+        {FIELD_MOVE_CUT, FLAG_BADGE01_GET}, {FIELD_MOVE_FLASH, FLAG_BADGE02_GET}, {FIELD_MOVE_ROCK_SMASH, FLAG_BADGE03_GET},
+        {FIELD_MOVE_FLY, FLAG_BADGE03_GET}, {FIELD_MOVE_STRENGTH, FLAG_BADGE04_GET}, {FIELD_MOVE_SURF, FLAG_BADGE05_GET},
+        {FIELD_MOVE_DIVE, FLAG_BADGE07_GET}, {FIELD_MOVE_WATERFALL, FLAG_BADGE08_GET},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(sMoves); i++)
+    {
+        u32 place = gFieldMoveInfo[sMoves[i].move].arg; // the quest log shows it, from 1, as the Badge's number
+
+        SetBadges(0);
+        EXPECT(!IsFieldMoveUnlocked(sMoves[i].move));
+        EXPECT_LT(place, NUM_BADGES);
+        EXPECT_EQ(gBadgeFlags[place], sMoves[i].flag);
+        for (u32 j = 0; j < NUM_BADGES; j++)
+        {
+            SetBadges(0);
+            FlagSet(gBadgeFlags[j]);
+            EXPECT_EQ(IsFieldMoveUnlocked(sMoves[i].move), gBadgeFlags[j] == sMoves[i].flag);
+        }
+    }
+    SetBadges(0);
+}
+
+// The tables that stop the build for a missing row check themselves; these go by type first, or are read by a script.
+TEST("Monotype: every Badge has its flag and its row in the tables by type, and the TMs for sale never get fewer")
+{
+    for (u32 i = 0; i < NUM_BADGES; i++)
+    {
+        EXPECT_NE(gBadgeFlags[i], 0);
+        for (u32 j = 0; j < i; j++)
+            EXPECT_NE(gBadgeFlags[i], gBadgeFlags[j]);
+        EXPECT_GE(gTMsForSaleByBadges[i + 1], gTMsForSaleByBadges[i]);
+        for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+        {
+            if (!IsValidMonotype(type))
+                continue;
+            EXPECT_NE(gMonotypeSegmentMons[type][i][0].species, SPECIES_NONE);
+            EXPECT_NE(GetMonotypeGymTmChoice(type, i, 0), ITEM_NONE);
+            EXPECT_NE(GetMonotypeGymAdvice(type, i)[0].species, SPECIES_NONE);
+        }
+    }
 }

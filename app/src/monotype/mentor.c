@@ -106,11 +106,8 @@ static u32 GetNextMentorScene(u32 badges)
 // The scene the mentor has for the player in Center `site` right now, or MENTOR_SCENES if none.
 static u32 GetMentorScene(u32 site)
 {
-    u32 type = VarGet(VAR_MONOTYPE), badges = 0, scene;
+    u32 type = VarGet(VAR_MONOTYPE), badges = CountBadges(), scene = GetNextMentorScene(badges);
 
-    for (u32 i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
-    scene = GetNextMentorScene(badges);
     if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL || scene != site || scene >= MENTOR_SCENES
      || badges < sSceneBadges[scene])
         return MENTOR_SCENES;
@@ -211,12 +208,14 @@ void BufferMonotypeMentorScene(void)
 // What the mentor advises before a Gym, by dev_scripts/monotype_gym_advice.py.
 #include "data/gym_advice.h"
 
-const u8 gMonotypeGymTypes[NUM_BADGES] = {TYPE_ROCK, TYPE_FIGHTING, TYPE_ELECTRIC, TYPE_FIRE, TYPE_NORMAL, TYPE_FLYING, TYPE_PSYCHIC, TYPE_WATER};
-static const u8 *const sGymLeaders[NUM_BADGES] =
+const u8 gMonotypeGymTypes[] = {TYPE_ROCK, TYPE_FIGHTING, TYPE_ELECTRIC, TYPE_FIRE, TYPE_NORMAL, TYPE_FLYING, TYPE_PSYCHIC, TYPE_WATER};
+STATIC_ASSERT(ARRAY_COUNT(gMonotypeGymTypes) == NUM_BADGES, EveryGymHasAType);
+static const u8 *const sGymLeaders[] =
 {
     COMPOUND_STRING("ROXANNE"), COMPOUND_STRING("BRAWLY"), COMPOUND_STRING("WATTSON"), COMPOUND_STRING("FLANNERY"),
     COMPOUND_STRING("NORMAN"), COMPOUND_STRING("WINONA"), COMPOUND_STRING("TATE AND LIZA"), COMPOUND_STRING("JUAN"),
 };
+STATIC_ASSERT(ARRAY_COUNT(sGymLeaders) == NUM_BADGES, EveryGymHasALeader);
 
 // For the mentor's corner after a loss (loss.c).
 const u8 *GetMonotypeGymLeaderName(u32 gym)
@@ -273,19 +272,10 @@ const struct MonotypeGymAdvice *GetMonotypeGymAdvice(u32 type, u32 gym)
 
 #define ADVICE_HEARD(gym) (1 << (8 + (gym))) // in VAR_MONOTYPE_GYM_TIPS
 
-static u32 GetNextGym(void)
-{
-    u32 gym = 0;
-
-    while (gym < NUM_BADGES && FlagGet(FLAG_BADGE01_GET + gym))
-        gym++;
-    return gym;
-}
-
 // The advice for the next Gym that the player has yet to hear, or NUM_BADGES. Roxanne's is part of Oldale's scene.
 static u32 GetWaitingGymAdvice(void)
 {
-    u32 gym = GetNextGym();
+    u32 gym = GetFirstMissingBadge();
 
     if (gym == 0 || gym >= NUM_BADGES || (VarGet(VAR_MONOTYPE_GYM_TIPS) & ADVICE_HEARD(gym)))
         return NUM_BADGES;
@@ -588,11 +578,12 @@ static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state)
         COMPOUND_STRING("Your rival is on ROUTE 110: advice\land a gift."), COMPOUND_STRING("Your rival is on ROUTE 119: advice\land a gift."),
         COMPOUND_STRING("Your rival is in town: advice and a\lgift."), COMPOUND_STRING("A send-off before the LEAGUE, and a\lgift."),
     };
-    static const u8 *const sGymTowns[NUM_BADGES] =
+    static const u8 *const sGymTowns[] =
     {
         COMPOUND_STRING("RUSTBORO CITY"), COMPOUND_STRING("DEWFORD TOWN"), COMPOUND_STRING("MAUVILLE CITY"), COMPOUND_STRING("LAVARIDGE TOWN"),
         COMPOUND_STRING("PETALBURG CITY"), COMPOUND_STRING("FORTREE CITY"), COMPOUND_STRING("MOSSDEEP CITY"), COMPOUND_STRING("SOOTOPOLIS CITY"),
     };
+    _Static_assert(ARRAY_COUNT(sGymTowns) == NUM_BADGES, "a row for every Gym"); // in a function STATIC_ASSERT warns
     u32 scene = GetNextMentorScene(badges), gym = GetWaitingGymAdvice(), trials = VarGet(VAR_MONOTYPE_TRIALS);
 
     *state = QUEST_OPEN;
@@ -629,7 +620,7 @@ static const u8 *GetMentorMeeting(u32 type, u32 badges, u32 *state)
     // What the next Badge brings.
     if (badges < NUM_BADGES && scene < MENTOR_SCENES)
     {
-        StringCopy(gStringVar3, sGymLeaders[GetNextGym()]); // not by the count: WATTSON can fall before BRAWLY
+        StringCopy(gStringVar3, sGymLeaders[GetFirstMissingBadge()]); // not by the count: WATTSON can fall before BRAWLY
         if (badges == 2 || badges == 4 || badges == 6) // GetMonotypeTrialBadges: 3, 5, 7
             return COMPOUND_STRING("{STR_VAR_1} will phone you once you\nhave {STR_VAR_3}'s BADGE,\lto say where your next trial waits.");
         if (badges == 3)
@@ -740,8 +731,9 @@ static bool32 BufferGateStep(void)
         end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2}. That is enough."));
     if (CountMonotypeGymRematches() < MONOTYPE_LEAGUE_REMATCHES)
     {
-        static const u8 *const sLeaders[NUM_BADGES] = {COMPOUND_STRING("ROXANNE"), COMPOUND_STRING("BRAWLY"), COMPOUND_STRING("WATTSON"), COMPOUND_STRING("FLANNERY"),
-                                                       COMPOUND_STRING("NORMAN"), COMPOUND_STRING("WINONA"), COMPOUND_STRING("TATE and LIZA"), COMPOUND_STRING("JUAN")};
+        static const u8 *const sLeaders[] = {COMPOUND_STRING("ROXANNE"), COMPOUND_STRING("BRAWLY"), COMPOUND_STRING("WATTSON"), COMPOUND_STRING("FLANNERY"),
+                                             COMPOUND_STRING("NORMAN"), COMPOUND_STRING("WINONA"), COMPOUND_STRING("TATE and LIZA"), COMPOUND_STRING("JUAN")};
+        _Static_assert(ARRAY_COUNT(sLeaders) == NUM_BADGES, "a row for every Gym"); // in a function STATIC_ASSERT warns
         u32 named = 0;
 
         end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLEADERS beaten again: {STR_VAR_3} of 4.\lThey wait in their GYMS. Still to\lface:"));
@@ -811,7 +803,7 @@ static u32 BufferStoryStep(u32 badges)
 
 enum { MOVE_WORKS, MOVE_NEXT, MOVE_LATER };
 
-// Which Badge unlocks a field move, 1 to 8.
+// Which Badge unlocks a field move, from 1: its number on the road.
 static u32 FieldMoveBadge(u32 i)
 {
     return gFieldMoveInfo[sFieldMoveHms[i].fieldMove].arg + 1;
@@ -890,20 +882,17 @@ static u32 BufferFieldMovesEntry(void)
 // The entry's title goes to gStringVar1 and what to do next to gStringVar4.
 u32 BufferMonotypeQuestEntry(u32 quest)
 {
-    u32 type = VarGet(VAR_MONOTYPE), badges = 0, state = QUEST_OPEN;
+    u32 type = VarGet(VAR_MONOTYPE), badges = CountBadges(), state = QUEST_OPEN;
     u32 trials = VarGet(VAR_MONOTYPE_TRIALS), map, species;
     const struct SideQuest *side;
     const u8 *text;
     u8 *end;
 
-    for (u32 i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
     switch (quest)
     {
     case QUEST_STORY:
         // The first Badge missing, not the count: a player can beat WATTSON before BRAWLY.
-        for (badges = 0; badges < NUM_BADGES && FlagGet(FLAG_BADGE01_GET + badges); badges++)
-            ;
+        badges = GetFirstMissingBadge();
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
             badges = STEP_AFTER_CREDITS;
         // The LEAGUE's rooms, and before VICTORY ROAD the three legendary spots and four rematches, write their own text.

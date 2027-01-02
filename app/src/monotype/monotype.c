@@ -309,16 +309,8 @@ static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species spec
 
 // By Badges, the rule's own numbers for the fight ahead (a Gym, after Badge 8 the League): set near the aces, not always the aces.
 // Roxanne's and Brawly's own went down two (11 and 16) and stay 13 and 18 here, so that a team arrives as strong as before.
-static const u8 sNextAces[NUM_BADGES + 1] = {13, 18, 25, 33, 34, 42, 50, 57, 63};
-
-static u32 CountBadges(void)
-{
-    u32 badges = 0;
-
-    for (u32 i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
-    return badges;
-}
+static const u8 sNextAces[] = {13, 18, 25, 33, 34, 42, 50, 57, 63};
+STATIC_ASSERT(ARRAY_COUNT(sNextAces) == NUM_BADGES + 1, EveryBadgeCountHasANextAce);
 
 // Wild levels follow the team: a wild Pokémon is never more than 2 levels a Badge under the party's
 // strongest (2 before the first Badge too; the owner, Jan 2, 2027), up to 2 under the next number in sNextAces

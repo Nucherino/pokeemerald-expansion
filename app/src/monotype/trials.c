@@ -62,12 +62,10 @@ static const struct Trial sTrials[NUMBER_OF_MON_TYPES][MONOTYPE_TRIALS] =
 
 static const struct Trial *GetOpenTrial(void)
 {
-    u32 type = VarGet(VAR_MONOTYPE), stage = VarGet(VAR_MONOTYPE_TRIALS), badges = 0;
+    u32 type = VarGet(VAR_MONOTYPE), stage = VarGet(VAR_MONOTYPE_TRIALS);
 
-    for (u32 i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
     if (type >= NUMBER_OF_MON_TYPES || stage >= MONOTYPE_TRIALS || sTrials[type][stage].species == SPECIES_NONE
-     || badges < sTrialBadges[stage])
+     || CountBadges() < sTrialBadges[stage])
         return NULL;
     return &sTrials[type][stage];
 }
@@ -255,17 +253,9 @@ static bool32 LineReaches(u32 species, u32 target)
 }
 
 #define DEN_BADGES 3
-static const u8 sDenLevels[NUM_BADGES + 1] = {0, 15, 19, 24, 29, 31, 33, 42, 46}; // by badges: the den's own, not the Gym aces
+static const u8 sDenLevels[] = {0, 15, 19, 24, 29, 31, 33, 42, 46}; // by badges: the den's own, not the Gym aces
+STATIC_ASSERT(ARRAY_COUNT(sDenLevels) == NUM_BADGES + 1, EveryBadgeCountHasADenLevel);
 #define DEN_CHAMPION_LEVEL 66 // after the League: the den's own, under Wallace's ace
-
-static u32 CountBadges(void)
-{
-    u32 badges = 0;
-
-    for (u32 i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
-    return badges;
-}
 
 // For a player with these badges on this day: the pick the totem is (0), its level (1), the item it leaves (2),
 // how far its aura goes (3: 0-2, as the trials'). The pick is SPECIES_NONE while the den is closed.
@@ -372,11 +362,12 @@ bool32 BuildMonotypeHyperTrainList(void)
     return TRUE;
 }
 
-static const u16 sGymRematches[NUM_BADGES] =
+static const u16 sGymRematches[] =
 {
     TRAINER_ROXANNE_5, TRAINER_BRAWLY_5, TRAINER_WATTSON_5, TRAINER_FLANNERY_5,
     TRAINER_NORMAN_5, TRAINER_WINONA_5, TRAINER_TATE_AND_LIZA_5, TRAINER_JUAN_5,
 };
+STATIC_ASSERT(ARRAY_COUNT(sGymRematches) == NUM_BADGES, EveryGymHasARematch);
 
 // How many Gym Leaders have lost a rematch (ever, not today), for the quest log.
 u32 CountMonotypeGymRematches(void)

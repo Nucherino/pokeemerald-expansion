@@ -36,7 +36,7 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
 {
     ZeroPlayerPartyMons();
     for (u32 i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     SetMap(MAP_ROUTE101);
     VarSet(VAR_MONOTYPE, TYPE_FIRE);
     CreateWildMon(SPECIES_ZIGZAGOON, 3);
@@ -56,7 +56,7 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     CreatePartyMon(0, SPECIES_CHARIZARD);
     SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL, &(u32){80}); // strong enough to meet every cap below
     for (u32 i = 0; i < NUM_BADGES; i++)
-        FlagSet(FLAG_BADGE01_GET + i);
+        FlagSet(gBadgeFlags[i]);
     CreateWildMon(SPECIES_TAUROS, 3);
     EXPECT_EQ(WildLevel(), 61); // 64, but 2 under the 63 the rule counts for the League
     FlagClear(FLAG_BADGE08_GET);
@@ -70,7 +70,7 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     CreateWildMon(SPECIES_TAUROS, 3);
     EXPECT_EQ(WildLevel(), 32); // 2 under Norman's
     for (u32 i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     CreateWildMon(SPECIES_ZIGZAGOON, 3);
     EXPECT_EQ(WildLevel(), 3); // no type, no rule
@@ -91,9 +91,9 @@ TEST("Monotype: wild levels stay within 2 levels a Badge of the party's stronges
     for (u32 i = 0; i < NUM_BADGES; i++)
     {
         if (i < badges)
-            FlagSet(FLAG_BADGE01_GET + i);
+            FlagSet(gBadgeFlags[i]);
         else
-            FlagClear(FLAG_BADGE01_GET + i);
+            FlagClear(gBadgeFlags[i]);
     }
     SetMap(MAP_ROUTE101);
     VarSet(VAR_MONOTYPE, TYPE_FIRE);
@@ -102,7 +102,7 @@ TEST("Monotype: wild levels stay within 2 levels a Badge of the party's stronges
     CreateWildMon(SPECIES_TAUROS, 3);
     EXPECT_EQ(WildLevel(), expected);
     for (u32 i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     ZeroPlayerPartyMons();
 }
@@ -114,7 +114,7 @@ TEST("Monotype: a Pokémon below the next Gym's ace with no Badge gets no extra 
     s32 without = 100, with = 100;
 
     for (u32 i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     ZeroPlayerPartyMons();
     CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_TORCHIC, 5, 0, OTID_STRUCT_PLAYER_ID);
     gBattleMons[B_BATTLER_1].level = 5;
@@ -422,7 +422,7 @@ TEST("Monotype: a Repel judges a walking wild Pokemon by the map's level, as in 
 
     ZeroPlayerPartyMons();
     for (u32 i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     VarSet(VAR_MONOTYPE, TYPE_FIRE);
     // Route 101 is Lv2-3, but with a Lv20 in the party its wild ones walk about at Lv6 and more: the Lv5 lead's level is between.
     CreatePartyMon(0, SPECIES_CHARMANDER);

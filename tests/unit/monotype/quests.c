@@ -16,9 +16,9 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
             for (i = 0; i < NUM_BADGES; i++)
             {
                 if (i < badges)
-                    FlagSet(FLAG_BADGE01_GET + i);
+                    FlagSet(gBadgeFlags[i]);
                 else
-                    FlagClear(FLAG_BADGE01_GET + i);
+                    FlagClear(gBadgeFlags[i]);
             }
             // i: everything at its start, then halfway (what these badges allow), then finished.
             for (i = 0; i < 3; i++)
@@ -271,7 +271,7 @@ TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once
     ZeroPlayerPartyMons(); // wild levels follow the team, and the test before this one may leave one
     VarSet(VAR_STARTER_MON, 0);
     for (i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     FlagClear(FLAG_DAILY_TOTEM_DEN);
     FlagClear(FLAG_SYS_GAME_CLEAR);
     for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
@@ -333,7 +333,7 @@ TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once
     EXPECT_EQ(GetMonotypeDenState(), 0);
     EXPECT(!SetUpMonotypeDen());
     for (i = 0; i < 3; i++)
-        FlagSet(FLAG_BADGE01_GET + i);
+        FlagSet(gBadgeFlags[i]);
     EXPECT_EQ(GetMonotypeDenState(), 1);
     EXPECT(SetUpMonotypeDen());
     EXPECT_GT(VarGet(VAR_OBJ_GFX_ID_6), OBJ_EVENT_MON);

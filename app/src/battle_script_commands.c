@@ -315,7 +315,8 @@ static const s32 sExperienceScalingFactors[] =
     159767,
 };
 
-static const u16 sWhiteOutBadgeMoney[9] = { 8, 16, 24, 36, 48, 64, 80, 100, 120 };
+static const u16 sWhiteOutBadgeMoney[] = { 8, 16, 24, 36, 48, 64, 80, 100, 120 };
+STATIC_ASSERT(ARRAY_COUNT(sWhiteOutBadgeMoney) == NUM_BADGES + 1, EveryBadgeCountHasWhiteOutMoney);
 
 enum GiveCaughtMonStates
 {
@@ -3621,7 +3622,7 @@ static void Cmd_getmoneyreward(void)
         }
         else
         {
-            s32 i, count;
+            s32 i;
             for (i = 0; i < PARTY_SIZE; i++)
             {
                 if (IsMonValidForBattle(&gParties[B_TRAINER_PLAYER][i]))
@@ -3630,12 +3631,7 @@ static void Cmd_getmoneyreward(void)
                         sPartyLevel = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL);
                 }
             }
-            for (count = 0, i = 0; i < ARRAY_COUNT(gBadgeFlags); i++)
-            {
-                if (FlagGet(gBadgeFlags[i]) == TRUE)
-                    ++count;
-            }
-            money = sWhiteOutBadgeMoney[count] * sPartyLevel;
+            money = sWhiteOutBadgeMoney[CountBadges()] * sPartyLevel;
         }
         if (!IsEnoughMoney(&gSaveBlock1Ptr->money, money))
             money = GetMoney(&gSaveBlock1Ptr->money);
@@ -5717,6 +5713,7 @@ static const u8 sBadgeLevel[] = {
     60,
     100,
 };
+STATIC_ASSERT(ARRAY_COUNT(sBadgeLevel) == NUM_BADGES + 1, EveryBadgeCountHasACatchLevel);
 
 static u32 GetBattleMonCatchRate(struct BattlePokemon *battleMon)
 {
@@ -5755,12 +5752,7 @@ static u32 ComputeCaptureOdds(u32 wildMonBattler, u32 playerBattler)
     if (GetSafariZoneFlag())
         odds = odds * GetSafariZoneBallMultiplier() / 100;
 
-    u8 badgeCount = 0;
-    for (u32 i = FLAG_BADGE01_GET; i < FLAG_BADGE01_GET + NUM_BADGES; i++)
-    {
-        if (FlagGet(i))
-            badgeCount++;
-    }
+    u32 badgeCount = CountBadges();
     if (GetConfig(B_MISSING_BADGE_CATCH_MALUS) == GEN_8 && badgeCount < NUM_BADGES && gBattleMons[playerBattler].level < battleMon->level)
         odds = odds * 410 / 4096;
     if (GetConfig(B_MISSING_BADGE_CATCH_MALUS) == GEN_9 && badgeCount < NUM_BADGES)

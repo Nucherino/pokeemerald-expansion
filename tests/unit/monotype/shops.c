@@ -14,13 +14,7 @@ TEST("Monotype: TM shops unlock TMs by badge count, and prices follow the tier")
 
     for (u32 badges = 0; badges <= NUM_BADGES; badges++)
     {
-        for (u32 flag = FLAG_BADGE01_GET; flag < FLAG_BADGE01_GET + NUM_BADGES; flag++)
-        {
-            if (flag < FLAG_BADGE01_GET + badges)
-                FlagSet(flag);
-            else
-                FlagClear(flag);
-        }
+        SetBadges(badges);
         for (u32 i = 1; i <= NUM_TECHNICAL_MACHINES; i++)
             EXPECT_EQ(IsItemShopCriteriaFulfilled(GetTMHMItemId(i)), i <= gTMsForSaleByBadges[badges]);
     }
@@ -33,13 +27,7 @@ TEST("Monotype: the TM counter sells evolution items from the badge that first n
     static const u8 sBadges[] = {0, 1, 2, 2, 2, 4, 7};
     for (u32 badges = 0; badges <= NUM_BADGES; badges++)
     {
-        for (u32 flag = FLAG_BADGE01_GET; flag < FLAG_BADGE01_GET + NUM_BADGES; flag++)
-        {
-            if (flag < FLAG_BADGE01_GET + badges)
-                FlagSet(flag);
-            else
-                FlagClear(flag);
-        }
+        SetBadges(badges);
         for (u32 i = 0; i < ARRAY_COUNT(sItems); i++)
         {
             EXPECT_EQ(GetEvoItemShopBadges(sItems[i]), sBadges[i]);

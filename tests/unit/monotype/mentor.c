@@ -67,7 +67,7 @@ TEST("Monotype: the quest log says who the mentor is until they are met, and lis
     VarSet(VAR_MONOTYPE_MENTOR, 0);
     VarSet(VAR_MONOTYPE_TRIALS, 0);
     for (i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_MENTOR), 1);
     EXPECT_EQ(StringCompareN(gStringVar4, COMPOUND_STRING("BLAINE has trained FIRE"), 23), 0);
     EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_TRIALS), 0);
@@ -82,7 +82,7 @@ TEST("Monotype: the quest log says who the mentor is until they are met, and lis
     VarSet(VAR_MONOTYPE_TRIALS, 1); // passed: the entry stays while the next one waits for its Badges
     EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_TRIALS), 1);
     for (i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     VarSet(VAR_MONOTYPE_MENTOR, 0);
     VarSet(VAR_MONOTYPE_TRIALS, 0);
 }
@@ -96,7 +96,7 @@ TEST("Monotype: the mentor skips the visits the player walked past and still owe
     VarSet(VAR_MONOTYPE, TYPE_FIRE);
     VarSet(VAR_MONOTYPE_MENTOR, 0);
     for (i = 0; i < NUM_BADGES; i++)
-        FlagSet(FLAG_BADGE01_GET + i);
+        FlagSet(gBadgeFlags[i]);
     for (i = 0; i < 5; i++) // Ever Grande's is the only one left
     {
         gSpecialVar_0x8004 = i;
@@ -113,7 +113,7 @@ TEST("Monotype: the mentor skips the visits the player walked past and still owe
     }
     EXPECT(!BufferMonotypeMentorOwedGift());
     for (i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     VarSet(VAR_MONOTYPE_MENTOR, 0);
 }
 
@@ -141,9 +141,9 @@ TEST("Monotype: the mentor doesn't send the player to a rival they have beaten")
         for (i = 0; i < NUM_BADGES; i++)
         {
             if (i < sBadges[scene])
-                FlagSet(FLAG_BADGE01_GET + i);
+                FlagSet(gBadgeFlags[i]);
             else
-                FlagClear(FLAG_BADGE01_GET + i);
+                FlagClear(gBadgeFlags[i]);
         }
         for (type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
         {
@@ -169,7 +169,7 @@ TEST("Monotype: the mentor doesn't send the player to a rival they have beaten")
         }
     }
     for (i = 0; i < NUM_BADGES; i++)
-        FlagClear(FLAG_BADGE01_GET + i);
+        FlagClear(gBadgeFlags[i]);
     FlagClear(FLAG_DEFEATED_RIVAL_ROUTE103);
     VarSet(VAR_ROUTE110_STATE, 0);
     VarSet(VAR_ROUTE119_STATE, 0);
