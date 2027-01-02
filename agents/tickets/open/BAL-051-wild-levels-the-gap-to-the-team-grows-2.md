@@ -3,7 +3,7 @@ id: BAL-051
 team: balance
 owner_team: balance
 title: Wild levels: the gap to the team grows 2 levels a Badge
-status: discovered
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
@@ -42,3 +42,7 @@ make check -j4 TESTS="Monotype" passes with the new tests, which fail on the old
 - 2027-01-02, the orchestrator: paths set to 'app/src/monotype/monotype.c, tests/unit/monotype/, docs/DESIGN.md' (it was '-').
 - 2027-01-02, the orchestrator: tests set to 'make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py -j 4 GROUND WATER BUG' (it was '-').
 - 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Your rule as written: the gap grows 2 levels per Badge. It is simple to explain, but late training gets slower. End game meeting only level 96 wild Pokémon would be insane, make up the exp difference in the story/trajner fights or by modifying exp gain itself later on if needed. [The owner's own words, Jan 2, 2027, 00:25 UTC; the rule as told back to the owner: never more than 2 levels a Badge under the party's strongest, the ceiling under the next Gym's ace stays.]"
+- 2027-01-02, the orchestrator: discovered to analyzed.
+- 2027-01-02, the orchestrator: analyzed to proposed.
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "Your rule as written: the gap grows 2 levels per Badge. It is simple to explain, but late training gets slower. End game meeting only level 96 wild Pokémon would be insane, make up the exp difference in the story/trajner fights or by modifying exp gain itself later on if needed. [The owner's own words, Jan 2, 2027, 00:25 UTC; the rule as told back to the owner: never more than 2 levels a Badge under the party's strongest, the ceiling under the next Gym's ace stays.]"
+- 2027-01-02, the orchestrator: proposed to approved.

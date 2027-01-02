@@ -3,7 +3,7 @@ id: TXT-047
 team: text
 owner_team: player-experience
 title: Fairy's mentor suggests Snubbull against Roxanne, which now takes double from Rock
-status: discovered
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -41,3 +41,6 @@ The mentor script's own assertions pass for all 18 types; a unit test in tests/u
 - 2027-01-02, the orchestrator: section 'Accepted when' written.
 - 2027-01-02, the orchestrator: paths set to 'app/dev_scripts/monotype_gym_advice.py, app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/' (it was '-').
 - 2027-01-02, the orchestrator: tests set to 'make check -j4 TESTS="Monotype"; uv run tests/play/story_check.py FAIRY' (it was '-').
+- 2027-01-02, the orchestrator: discovered to analyzed.
+- 2027-01-02, the orchestrator: analyzed to proposed.
+- 2027-01-02, the orchestrator: proposed to approved. A text fault left by a retype; no rule changes (CLAUDE.md: text faults are built without asking); the owner is shown the box
