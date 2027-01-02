@@ -52,3 +52,4 @@ The box was looked at in the game, whole and inside its frame, with the box afte
 - 2027-01-02, text.reviewer-15: verdict accept for commit bbe09a7e023716829bab35f2ba64f46ea732ce5d: Accept, no fix round. Open, for the owner: 'POKéMON obey you up to LV 20, even traded ones' can be read as saying your own catches above Lv. 20 will not obey; in this build they always obey. No test reads the string.
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: lines 184 and 176 of 208 px, seen in game. Superseded by TXT-052.

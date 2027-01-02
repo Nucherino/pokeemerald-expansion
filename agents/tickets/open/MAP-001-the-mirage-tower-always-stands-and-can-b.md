@@ -46,3 +46,4 @@ A unit test asks 20 times: the tower stands each time, and is gone after the fal
 - 2027-01-02, maps.reviewer-9: verdict accept for commit 085af8c7c87713545a92c59c6c26d97f5ee2350e: Accept after one fix round (docs/STORY.md said nothing of the change; fixed). The reviewer ran the whole unit suite and scenes x and s for all 18 types on the first commit. Open notes: the hiker's line is now practically never seen; the unread flag; the showcase's data after dev.
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: test fails on the old code, tower walk clean for 18 types. Match Call still says comes and goes.

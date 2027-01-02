@@ -54,3 +54,4 @@ A unit test in tests/unit/monotype/wild.c creates the first battle's Pokémon wi
 - 2027-01-02, bugs.reviewer-33: verdict accept for commit 9862a0ce7355cd820cfa4d4425e6ec99a41cd7f8: Accept, no fix round. Open notes: CreateScriptedWildMon differs from CreateWildMon beyond the level (no Pokéblock feeder nature check, the static-encounter origin for Synchronize and Cute Charm; with today's settings nature and gender are spread the same); the test stands in first_battle.c, as the Log says.
 - 2027-01-02, orchestrator: implementing to testing.
 - 2027-01-02, orchestrator: testing to review.
+- 2027-01-02, qa-release: verdict ready for commit 2d27e97b6c35a44ab8bf160eac2f5182f54d5941: QA: Lv 2 read for 4 types, smoke 55/55 four times, test fails on the old code.
