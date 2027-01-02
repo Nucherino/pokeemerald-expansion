@@ -1,0 +1,78 @@
+{
+ "ticket": "TXT-052",
+ "slot": 2,
+ "from": "f92420205c3c8370e8e9e5297955e593de3271e7",
+ "commit": "e8edbd9ebe32fec3b70bc30c390e0efa665e1b23",
+ "summary": "READ FIRST: six of the seven Leaders who spoke of obedience no longer do. JUAN STILL DOES: the ticket says his line does not, which is wrong, and his file is not in the paths. And monotype_boss_text.py still holds an older Norman text that its next run would write back. Both need one step before 'no Leader speaks of obedience' is true and stays true.\nIn each of the six Badge texts the obedience sentence is gone. Where a box then opened on 'It also' or 'And', it names the Badge instead. Winona's obedience box was a whole box and is simply gone; her text never named a field move and none was added (the Feather Badge unlocks none in this game), so she now says nothing of what her Badge does. In Tate and Liza's text LIZA now speaks first, then TATE. No new fact.\nOLD BESIDE NEW (' / ' is a line break, '||' the next box):\nROXANNE\n  old: [1] With the STONE BADGE, POK\u00e9MON obey / you up to LV 20, even traded ones.  ||  [2] It also enables them to use the HM move / CUT outside of battle.  ||  [3] Please take this with you, too.\n  new: [1] The STONE BADGE enables POK\u00e9MON to / use the HM move CUT outside of battle.  ||  [2] Please take this with you, too.\nBRAWLY\n  old: [1] The KNUCKLE BADGE makes all POK\u00e9MON / up to Level 30, even those you get in / trades, obey without question.  ||  [2] And, you'll be able to use the HM move / FLASH outside of battle.  ||  [3] If you'd like, use this TECHNICAL / MACHINE, too.\n  new: [1] The KNUCKLE BADGE lets you use the / HM move FLASH outside of battle.  ||  [2] If you'd like, use this TECHNICAL / MACHINE, too.\nFLANNERY\n  old: [1] If you have a HEAT BADGE, all POK\u00e9MON / up to Level 50, even those you get in / trades from other people, will obey / you completely.  ||  [2] And, it lets POK\u00e9MON use the HM move / STRENGTH outside of battle.  ||  [3] This is a token of my appreciation. / Don't be shy about taking it!\n  new: [1] The HEAT BADGE lets POK\u00e9MON use the / HM move STRENGTH outside of battle.  ||  [2] This is a token of my appreciation. / Don't be shy about taking it!\nNORMAN\n  old: [1] DAD: With that BADGE, traded / POK\u00e9MON obey you up to LV 60.  ||  [2] It also lets your POK\u00e9MON carry / you over water. The BADGE is all / they need: they don't have to / learn SURF.  ||  [3] This is my gift to you. {PLAYER}, / I'm sure you can use it correctly.\n  new: [1] DAD: That BADGE lets your POK\u00e9MON / carry you over water. The BADGE is / all they need: they don't have to / learn SURF.  ||  [2] This is my gift to you. {PLAYER}, / I'm sure you can use it correctly.\nWINONA\n  old: [1] With the FEATHER BADGE, all POK\u00e9MON up / to LV 70, even those received through / trades, will obey your every command.  ||  [2] And this\u2026 / This is a gift from me.\n  new: [1] And this\u2026 / This is a gift from me.\nTATE AND LIZA\n  old: [1] TATE: With the MIND BADGE, traded / POK\u00e9MON obey you up to LV 80.  ||  [2] LIZA: It also lets you use the HM move / DIVE outside of battle.  ||  [3] TATE: You should also take this, too.\n  new: [1] LIZA: The MIND BADGE lets you use the / HM move DIVE outside of battle.  ||  [2] TATE: You should also take this, too.\nJUAN, not changed (app/data/maps/SootopolisCity_Gym_1F/scripts.inc, SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis). Suggested, not built or measured:\n  old: [1] Having the RAIN BADGE shall assure you / the full obedience of all your POK\u00e9MON / to your every command.  ||  [2] The RAIN BADGE also allows the use / of the HM move WATERFALL to scale / walls of cascading water.  ||  [3] And, so that you never forget the / battle we shared, take this\u2026\n  new: [1] The RAIN BADGE allows the use / of the HM move WATERFALL to scale / walls of cascading water.  ||  [2] unchanged\nTHE SCRIPT (app/dev_scripts/monotype_boss_text.py, SCENES PetalburgCity_Gym ExplainBalanceBadgeTakeThis) still says 'the DEFENSE of all your POK\u00e9MON will increase' (TXT-049 edited the map's file by hand only; seen by running the script). Entry to put there:\n  \"DAD: That BADGE lets your POK\u00e9MON carry you over water. The BADGE is all they need: they don't have to learn SURF.|This is my gift to you. {PLAYER}, I'm sure you can use it correctly.\"\nWith that entry the reviewer's run of the script on a copy gave files identical to this commit's.\nSAME PROMISE ELSEWHERE (listed, not changed): a person in Rustboro City, RustboroCity_Text_TradePokemonGrowFast: 'But if you don't have certain GYM / BADGES, it may not obey you\u2026'. No other text tied to a Badge found (searched app/data and app/src for 'obey' and 'obedien'; Wattson's line speaks of none).",
+ "checks": [
+  {
+   "command": "make -j4 (start commit, before the change)",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make -j4 (last commit)",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\" (last commit)",
+   "exit_code": 0,
+   "result": "Tests PASSED: 188, TOTAL: 188"
+  },
+  {
+   "command": "uv run tests/play/smoke.py -j 4 (last commit)",
+   "exit_code": 0,
+   "result": "55/55 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"TMPWIDTH\" (a temporary test, not committed: TextFits, the game's 208-pixel measure, on the six whole texts of the last commit, and one line too long that must be caught)",
+   "exit_code": 0,
+   "result": "Tests PASSED: 1, TOTAL: 1"
+  },
+  {
+   "command": "a scratch script on story_check.py: as FIRE, beat the six Leaders and screenshot every box after each win (Norman again on the last commit)",
+   "exit_code": 0,
+   "result": "problems: [] ; each changed box looked at, whole and inside its frame, with the boxes before and after"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "e8edbd9ebe32fec3b70bc30c390e0efa665e1b23",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "Juan's Badge line still says 'the full obedience of all your POK\u00e9MON' (SootopolisCity_Gym_1F/scripts.inc). Outside the ticket's paths. The reviewer said fix for it on the first commit, then gave accept with this as a merge note: the ticket should not be closed as done without this edit or a follow-up ticket.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "monotype_boss_text.py still holds Norman's DEFENSE sentence and its next run writes it over this change. Outside the ticket's paths. A merge note, not to be dropped.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Norman's lines broke elsewhere than the script's wrapping would break them; the second commit puts that right.",
+    "must_fix": false,
+    "fixed": true
+   },
+   {
+    "finding": "Winona now says nothing of what her Badge does; right under 'add no new fact', but the owner should know.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "A person in Rustboro City still says a traded Pok\u00e9mon may not obey without certain Badges.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "No test reads these strings, so the ticket's tests cannot tell the old text from the new. The pictures are the proof.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Juan's line and the entry in monotype_boss_text.py (outside the paths; see the summary). No test added (tests/ is outside the paths). The full make check and the full story check were not run. Only FIRE (builder) and WATER (reviewer) were played; no rematch. The pictures are not on the branch; no separate inspector. docs/HANDOFF.md still quotes the Roxanne wording of TXT-051 in its note on TXT-049.",
+ "minutes": 25
+}
