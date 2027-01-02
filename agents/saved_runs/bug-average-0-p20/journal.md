@@ -11,3 +11,18 @@
 - [0:41, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to DEVAN: GEODUDE:8 GEODUDE:8. Party: VENIPEDE:14 SURSKIT:11 NINCADA:11.
 - [0:47, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JANICE: MARILL:9. Party: NINCADA:11 SURSKIT:11 VENIPEDE:14.
 - [0:51, 1 badges, Route116] (auto) Caught: BUTTERFREE:13. Party: VENIPEDE:15 SURSKIT:13 NINCADA:11 BUTTERFREE:13.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUTTERFREE:15 SURSKIT:14 NINCADA:12 VENIPEDE:17. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:16 SURSKIT:14 NINCADA:12 VENIPEDE:17.
+- [1:20, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won from Brawly, Dewford. Team: Butterfree Lv16 (Psybeam learned, Poison Powder forgotten; Confusion/Psybeam for Fighting), Nincada Lv12, Surskit Lv14, Venipede Lv17. Team is weak vs Dark/Fighting/Rock. Next: Mauville / Slateport route to Wattson or Fortree via Route 104 area; heal at Dewford Center first. Supplies: 3 Super Potion-ish left (check state).
+- [1:24, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:13. Party: BUTTERFREE:17 SURSKIT:15 NINCADA:13 VENIPEDE:17 CUTIEFLY:13.
+- [1:51, 2 badges, Route110] (auto) Caught: SNOM:17. Party: BUTTERFREE:21 SURSKIT:19 CUTIEFLY:16 VENIPEDE:21 NINCADA:14 SNOM:17.
+- [1:54, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: ILLUMISE:21 CUTIEFLY:21 MASQUERAIN:23. Party: BUTTERFREE:21 SURSKIT:19 CUTIEFLY:16 VENIPEDE:21 NINCADA:14 SNOM:17.
+- [1:57, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: ILLUMISE:21 CUTIEFLY:21 MASQUERAIN:23. Party: BUTTERFREE:21 SURSKIT:19 CUTIEFLY:16 VENIPEDE:21 NINCADA:14 SNOM:17.
+- [2:06, 2 badges, Route117] [1:57, 2 badges, Route117] Lost to Wally (Illumise/Cutiefly/Masquerain Lv21-23, Bug/Fairy + Bug/Flying). Taught Venipede Rock Tomb (TM06) and trained on Route 117; Venipede evolved to WHIRLIPEDE Lv23. Plan: rematch Wally at Mauville gym door, then Wattson.
+- [2:09, 2 badges, VerdanturfTown_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: ILLUMISE:21 CUTIEFLY:21 MASQUERAIN:23. Party: BUTTERFREE:22 SURSKIT:20 CUTIEFLY:19 NINCADA:16 SNOM:18 WHIRLIPEDE:23.
+- [2:13, 2 badges, VerdanturfTown_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: ILLUMISE:21 CUTIEFLY:21 MASQUERAIN:23. Party: WHIRLIPEDE:24 SURSKIT:21 CUTIEFLY:19 NINCADA:16 SNOM:18 BUTTERFREE:22.
+- [2:14, 2 badges, VerdanturfTown_PokemonCenter_1F] [2:10, 2 badges, VerdanturfTown PC] Lost 2nd time to Wally at Mauville gym door. MASQUERAIN (Bug/Water here, Lv23) one-shots everything: Water Pulse KO'd Whirlipede 18hp, Cutiefly 45hp, Snom 43hp; Signal Beam KO'd Surskit 50hp, Nincada. Team Lv16-24 is too low. Plan: train on Route 117 to ~Lv27, then rematch Wally (lead with Whirlipede, Rock Tomb). Play turn by turn, do not auto.
+- [2:15, 2 badges, Route117] (auto) Caught: ILLUMISE:20. Party: WHIRLIPEDE:24 SURSKIT:21 CUTIEFLY:19 NINCADA:16 SNOM:19 BUTTERFREE:22.
+- [2:22, 2 badges, VerdanturfTown_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: ILLUMISE:21 CUTIEFLY:21 MASQUERAIN:23. Party: WHIRLIPEDE:25 SURSKIT:21 CUTIEFLY:20 NINCADA:17 SNOM:19 BUTTERFREE:23.
+- [2:30, 2 badges, Route117] (auto) Caught: SPIDOPS:22. Party: WHIRLIPEDE:26 MASQUERAIN:23 CUTIEFLY:22 NINCADA:18 SNOM:21 BUTTERFREE:24.

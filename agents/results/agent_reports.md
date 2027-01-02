@@ -1,4 +1,4 @@
-# Agent reports, Jan 2 14:08
+# Agent reports, Jan 2 14:23
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -23,14 +23,19 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (28)
 
-### bug-average-0-p20 (1 badges, playing)
+### bug-average-0-p20 (3 badges, playing)
 - **0:32 RustboroCity_Gym**: 8/10. The stretch from Littleroot to Rustboro was fun: the rival fight, catching Surskit, and the Exp Share made early levels come fast. Roxanne's fight was tense: Bug is neutral to Rock and Amaura (Rock/Ice) resisted my Poison Tail, so Rollout was the real finisher. It dragged a little that my Surskit fainted to one Rock Throw, so the team felt thin against a strong boss. Bug monotype makes early type choices narrow, and I need more moves to answer Rock and Ground gyms.
+- **1:20 DewfordTown_Gym**: 6/10. Beating Brawly was a real fight: Venipede, Surskit and Nincada all went down to Scraggy's Rock Tomb and Headbutt, and Butterfree won only because Poison Powder finished Scraggy and Psybeam then came in. The bug team has very few good damage moves against Dark and Fighting types, so it feels like luck and item use rather than a team built to beat the boss. Fun parts were learning Psybeam and the Sleep Powder / Poison Powder tricks; it dragged on the Nincada and Surskit cycle of Super Potions. Fighting-type bosses are strong and a bug monotype needs more bug-move options (or earlier access to a Flying or Psychic move) to feel powerful here.
+- **1:20 DewfordTown_Gym**: [text] The hardest line was the one from Brawly: "One left! Let's see your BUG types ride this out!" It was clear enough in meaning (one Pokémon left), but "ride this out" was odd, since nothing needed riding out. The rest of the text read clearly.
+- **2:50 MauvilleCity_Gym**: [maps] 6/10. Bug-type runs feel fun in the wild, with Cutiefly, Snom and Whirlipede growing well, but Wally's Illumise/Cutiefly/Masquerain team and Wattson's electric team (Manectric, Emolga, Electrike) were hard: my Bug/Flying/Psychic team has weak spots to Electric and Flying, and it felt like a lot of retries. Whirlipede (Rock Tomb, Poison Tail, Venoshock) and Masquerain (Bubble Beam, which is super effective on Electric) were the real heroes; Masquerain's Intimidate was a nice surprise. Mauville's gym trainers were a good puzzle-and-trainer mix. Still, the team felt thin against Electric leaders without Rock or Ice coverage, and the game gave few clear hints about what type to bring.
 
-### bug-average-0-p20b (1 badges, playing)
+### bug-average-0-p20b (3 badges, playing)
 - **1:11 RustboroCity_Gym**: 8/10. Losing twice to Roxanne taught me to train up, and the Exp Share spread XP nicely across the team; then one Psybeam from Butterfree won it, which felt earned. Route 116 and the trainers around Rustboro are fun, and the Bug types (Cascoon, Dustox, Nincada, Venipede) feel distinct. The Rock gym is a real constraint for a bug-only team: Surskit's Water Gun was the only clean answer, so the team feels strong but narrow. Dragging parts were the long walks between healing spots and the small early trainers who give little XP.
 - **1:12 RustboroCity_Gym**: [text] The hardest line was Roxanne's "You reviewed your loss and found the answer. Full marks!" It reads as a compliment, but I took it to mean she noticed I had come back prepared after losing to her twice; it was clear enough in context. Otherwise the lines were clear, and "ROCK keeps the advantage" and "ROCK beats BUG" were plain hints about the type match-up.
+- **1:36 DewfordTown_Gym**: 8/10 after two Badges: the Monotype Bug idea is fun and forces real team building, with Butterfree's Psybeam and Gust carrying well past Brawly. Roxanne was a hard wall at first (Rock types shrug off most bug moves, so we lost twice before a Water Gun Surskit and level grinding got through), which felt tight but fair once the answer was clear. Brawly's team went down fast to a levelled team, and the sea trip from Rustboro to Dewford with Mr. Briney is a nice touch. Bug is thin against Fighting, Dark and Rock, so the later gyms will test the team more.
+- **2:59 MauvilleCity_Gym**: 8/10 for the run so far: an all-Bug team feels distinct, and the Mauville gym's rigged doors are a fun gimmick that Wattson's joke set up well. Wally's repeat fights were tough but fair, and the Totem Den and Vespiquen hints give a clear next goal. Leaning on auto got most fights done, and Wattson's Electric team was beatable with a Bug lineup that had been trained up a bit first. The Wally double loss was the frustrating part: I had to grind on Route 117 before I could beat him.
 
 ### fighting-average-0-p20 (5 badges, done)
 - **0:30 RustboroCity_Gym**: 6/10. The Roxanne stretch was quick and readable: Geodude, Amaura, Nosepass, and Fighting moves hit hard, so the first Badge felt earned but not tense. Roxanne's gym is short, and the trainers on the way (Josh, Tommy) were over in a turn or two, so the early game drags a little between fights. The team felt strong enough for this boss; the real test is whether a single-type Fighting team has enough coverage once Rock/Ground/Steel/Psychic bosses come up, with Machop and Riolu the only options so far. Machop learning Low Sweep and Low Kick carried the fight, and Exp Share kept Riolu in step.
@@ -60,14 +65,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:53 MauvilleCity_Gym**: 6/10. Wattson's gym was a fun, readable fight, and the Volt Switch TM reward is a nice touch. But the Wally rematches at Mauville were punishing: his Arbok (Poison/Dragon) resists our Poison moves and Breaking Swipe one-shot our weakened mons, so monotype Poison felt fragile until we found Dragon Tail and Psychic answers. Team felt only moderately powerful against bosses that are strong too.
 - **4:45 PetalburgCity_WallysHouse**: 8/10 for the part played (Badges 5 of 8: Stone, Knuckle, Dynamo, Heat, Balance). The best part: a poison-only team really works here, with Arbok, Venusaur, Nidorina and Grafaiai carrying Wattson, Flannery and Norman, and the story beats (Wally's thanks, Surf from Norman, Dad's badge) land well. The worst part: a single `go` trip through Petalburg burned through many trainers and healed automatically, which is convenient but hides how much the trainers cost the party, and Flannery's first try was lost to Camerupt and Torkoal's heat pressure before the team was rebuilt. Against the bosses the team felt strong but fragile: every big boss fight left two or three Pokémon fainted, so the party needed a full heal and an extra tier of levelling between gyms. Norman's Delcatty-Slaking team went down in 29 turns with four fainted, which felt more like a grind than a test.
 
-## Screens and menus (11)
+## Screens and menus (13)
 
-### bug-average-0-p20 (1 badges, playing)
+### bug-average-0-p20 (3 badges, playing)
 - **0:32 RustboroCity_Gym**: Bag screen: I have not yet opened the bag this session, so I'll check it with keys next; no issue noted yet.
 - **0:32 RustboroCity_Gym**: Bag screen: the pocket tabs across the top are small unlabelled icons, so you only learn which pocket you are in from the name shown above them when it changes. The key-item and TM pockets are hard to tell apart at a glance. The change I'd want: put the pocket name in a larger label under or beside the tabs, and show the item count and a short description on the same card. Otherwise the white-card style with the type colour reads clearly.
+- **1:20 DewfordTown_Gym**: The battle FIGHT menu shows only move names and PP in a tiny box, and no type or power, so when a foe switches I have to guess which move hits. I would like each move's type and power shown beside its name (the move info panel), and the PP shown as a clear number. Otherwise the screen is clear.
 
-### bug-average-0-p20b (1 badges, playing)
+### bug-average-0-p20b (3 badges, playing)
 - **1:12 RustboroCity_Gym**: Party screen, Pokémon action menu: the menu opens on the wrong option, with the move name "Sweet Scent" highlighted in blue in the middle of SUMMARY / SWITCH / ITEM / CANCEL, which looks like a selected option rather than a move. The menu also has no clear label for "Field move" or what the blue text means. Change: keep the cursor on SUMMARY by default and show field-move entries (like Sweet Scent, Cut) in a separate, labelled row or in a distinct colour with a small tag, and show the Pokémon's HP and status clearly on the card (the fainted Surskit shows FNT 0/39 in the same box as the others, which is easy to miss).
+- **2:59 MauvilleCity_Gym**: The `lead` tool rejected party number 1 with "Give a party number from 2 to 6", though the party has six members numbered 1-6 in state. It is unclear whether that is a tool message problem or a real numbering quirk; it should say the valid range is 1 to 6 (or say the Pokémon is already leading).
 
 ### fighting-average-0-p20 (5 badges, done)
 - **0:30 RustboroCity_Gym**: Could not find the DexNav from the menus: START shows POKéDEX, POKéMON, BAG, QUESTS, CARD, SAVE, OPTION, and the Key Items pocket only lists Exp. Share. The DexNav the notes mention is not reachable from there, and SELECT just says items can be registered to it. Change: show the DexNav as a named entry in the START menu or in Key Items, and say in the Quests log how to open it.

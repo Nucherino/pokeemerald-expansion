@@ -8,8 +8,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 6 | 4 | 1.5 | 3.2 | 15.7 |
-| BRAWLY | 4 | 3 | 1.2 | 3.5 | 2.5 |
-| WATTSON | 4 | 2 | 2.0 | 3.2 | 24.2 |
+| BRAWLY | 6 | 5 | 1.2 | 2.7 | 3.8 |
+| WATTSON | 6 | 4 | 1.7 | 3.0 | 20.7 |
 | FLANNERY | 4 | 2 | 1.5 | 1.5 | 14.5 |
 | NORMAN | 4 | 4 | 1.0 | 1.8 | 1.2 |
 
@@ -18,6 +18,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (+0 above; before: 4 wild, 15 trainers, 30 min)
   - SURSKIT:10 VENIPEDE:12
   - against GEODUDE:9 AMAURA:10 NOSEPASS:12
+- **BRAWLY, try 1: won** (+0 above; before: 8 wild, 18 trainers, 44 min)
+  - BUTTERFREE:15 SURSKIT:14 NINCADA:12 VENIPEDE:17
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+3 above; before: 17 wild, 38 trainers, 86 min)
+  - BUTTERFREE:25 MASQUERAIN:24 CUTIEFLY:23 NINJASK:20 SNOM:23 WHIRLIPEDE:28
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## bug-average-0-p20b
 
@@ -30,6 +36,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 3: won** (+5 above; before: 5 wild, 6 trainers, 15 min)
   - SURSKIT:14 BUTTERFREE:15 CASCOON:9 NINCADA:13 VENIPEDE:17
   - against GEODUDE:9 AMAURA:10 NOSEPASS:12
+- **BRAWLY, try 1: won** (+2 above; before: 5 wild, 10 trainers, 22 min)
+  - VENIPEDE:19 BUTTERFREE:17 DUSTOX:13 NINCADA:14 SURSKIT:16 BEAUTIFLY:10
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+2 above; before: 10 wild, 40 trainers, 78 min)
+  - MASQUERAIN:23 BEAUTIFLY:21 DUSTOX:23 BUTTERFREE:25 SPIDOPS:21 WHIRLIPEDE:27
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## fighting-average-0-p20
 
