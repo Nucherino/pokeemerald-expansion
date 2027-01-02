@@ -595,3 +595,17 @@ The owner's words, whole: "Option 2".
 
 - Winona gets one short sentence that is true in this game. The exact words are shown to the owner before they are
   built; the text lead writes three candidates.
+
+## Jan 2, 2027, 03:45 UTC: Winona's sentence
+
+Shown: what her Badge does in this game (no field move, no stat; needed for the League's door and the Trick House's
+fifth puzzle; as a sixth Badge eight more TMs, one more exchange, the type's effect) and three candidates by the
+text lead: A "With it, new TMs alight on the / shelves of every POKéMON MART." (untrue if her Badge is taken last);
+B "This BADGE is proof that you soared / higher than my bird POKéMON."; C "No wing carries a TRAINER into the /
+POKéMON LEAGUE without this BADGE." Asked: "Which sentence does Winona say? 1. B, the plain one (the usual
+practice). 2. C, the League's door (recommended; the text lead's pick). 3. A, the new TMs, or words you name."
+
+The owner's words, whole: "Option B".
+
+- Winona says, in one box before "And this… / This is a gift from me.": "This BADGE is proof that you soared /
+  higher than my bird POKéMON." Ticket TXT-054.
