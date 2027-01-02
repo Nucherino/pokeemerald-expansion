@@ -65,9 +65,8 @@ static const u16 sNoShopEvoItems[] =
     ITEM_POKE_BALL,         // Nincada leaves a Shedinja: every Poké Mart sells the Ball
     ITEM_SCROLL_OF_DARKNESS, // Kubfu holds it at its legendary spot
     ITEM_SCROLL_OF_WATERS,  // Kubfu's other form: the Scroll is given in the Desert Ruins
-    // NOT another way: no Sweet can be had, so Milcery (Fairy) stays as it is. Open, to be decided.
-    ITEM_STRAWBERRY_SWEET, ITEM_LOVE_SWEET, ITEM_BERRY_SWEET, ITEM_CLOVER_SWEET, ITEM_FLOWER_SWEET, ITEM_STAR_SWEET,
-    ITEM_RIBBON_SWEET,
+    // The other Sweets, each for another look of Alcremie: Milcery gets there with the clerk's Strawberry Sweet.
+    ITEM_LOVE_SWEET, ITEM_BERRY_SWEET, ITEM_CLOVER_SWEET, ITEM_FLOWER_SWEET, ITEM_STAR_SWEET, ITEM_RIBBON_SWEET,
 };
 static const u16 sEvoPartners[] =
 {

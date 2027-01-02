@@ -120,6 +120,7 @@ Common_TMShop_AllTMs:: @ global for tests/unit/monotype/shops.c
 	.2byte ITEM_SHINY_STONE
 	.2byte ITEM_DAWN_STONE
 	.2byte ITEM_CRACKED_POT
+	.2byte ITEM_STRAWBERRY_SWEET
 	.2byte ITEM_DUSK_STONE
 	.2byte ITEM_SWEET_APPLE
 	.2byte ITEM_SYRUPY_APPLE
