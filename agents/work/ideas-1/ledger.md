@@ -539,3 +539,19 @@ What follows from them:
 - Not answered, and still open: how many places the card shows in part 1. Not asked yet: the teams of the eighteen
   other new trainers and Tabitha (in the table, three Pokémon each), and what lies in Seafloor Cavern where the
   Earthquake TM lies today.
+
+## Jan 2, 2027, 02:19 UTC: the other new trainers, the Seafloor Cavern's TM, the card's places
+
+Three questions were open: "May the other nineteen new trainers have the teams in the table
+(`part-1-balance-tables.md`, 'The other trainers')?" (yes as in the table, heavily recommended; two Pokémon each
+with everyone from Brandon on two levels lower; changes the owner names); "What lies in the Seafloor Cavern, where
+an Earthquake TM lies today?" (leave the second Earthquake; Stone Edge, recommended; another); "How many places does
+the Trainer Card show in part 1, while only nine Badges can be won?" (nine, recommended; fourteen from the start;
+nine with a hint that more follow).
+
+The owner's words, whole: "Go with recommended options for all those questions".
+
+- The other nineteen new trainers have the table's teams, three Pokémon each.
+- The Seafloor Cavern's TM becomes Stone Edge.
+- The Trainer Card shows nine places in part 1 and grows to fourteen with part 2.
+- Still owed to the owner: card B3 drawn with the seals' word, before UI-034 is approved.

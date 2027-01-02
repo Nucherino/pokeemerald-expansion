@@ -27,7 +27,7 @@ Eight Badges fill the card's row. A ninth has no place, and a count of ten break
 The card shows as many places as the game has Gyms, from eight to fourteen, in drawing B3 of agents/work/ideas-1/trainer-card/ with a word for the seals added (the owner, Jan 2, 2027: 'Option B3 for the badges, but add text for the seals'): eight places above and the rest below, the title in the header, the ID number off the front. Counts read right at ten and more.
 
 ## Proposed change
-Redraw the card's two sides by their script. The best-times side has one ink colour a Gym: nine fit, fourteen need shared inks (app/src/monotype/trainer_card.c). Widen the count on the Continue screen, in the save window and in the quest log. The layout, and whether part 1 shows nine places or fourteen with five empty, are the owner's pick.
+Redraw the card's two sides by their script. The best-times side has one ink colour a Gym: nine fit, fourteen need shared inks (app/src/monotype/trainer_card.c). Widen the count on the Continue screen, in the save window and in the quest log. The layout is drawing B3 with the seals' word. Part 1 shows nine places; the card grows to fourteen with part 2 (the owner, Jan 2, 2027).
 
 ## Accepted when
 A test in tests/unit/monotype/screens.c finds a place on the card for 8, 9 and 14 Badges, none outside the screen and none on another. A second writes counts of 9, 10 and 14. Both fail today. Pictures of the card at 8, 9 and 14 were looked at by an inspector. The owner picked the layout.
@@ -41,3 +41,5 @@ A test in tests/unit/monotype/screens.c finds a place on the card for 8, 9 and 1
 - 2027-01-02, art.art-director: Three roomier drawings of option B in agents/work/ideas-1/trainer-card/ (b1-, b2-, b3-, each at nine, partly, fourteen and with a long name): B1 fills the screen's height and keeps every word; B2 drops the words and the count; B3 moves the title into the header and takes the ID number off the front. An inspector found no overlap, cut text or crooked row in the twelve pictures and ranks B3, B1, B2. Known and not yet fixed: at nine Badges the single seal mark of B2 and B3 stands far from its Badge; B1's title sits 3 px over MONEY. Nothing was built or run.
 - 2027-01-02, the orchestrator: section 'Expected outcome' written.
 - 2027-01-02, orchestrator: The owner, Jan 2, 2027: 'Option B makes the most sense but give me 3 new art choices for option B currently it's too cramped', then 'Option B3 for the badges, but add text for the seals'. Still open: whether part 1 shows nine places or fourteen. B3 is drawn once more with the word and shown before this is approved.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, orchestrator: The owner, Jan 2, 2027, to 'How many places does the Trainer Card show in part 1?': 'Go with recommended options for all those questions' (nine; it grows to fourteen with part 2).

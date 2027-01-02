@@ -48,7 +48,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [MAP-001](open/MAP-001-the-mirage-tower-always-stands-and-can-b.md) | maps | art | The Mirage Tower always stands, and can be climbed on foot | normal | 1 | normal | **yes** 2027-01-01 | coder-52 |  |
 | [TXT-049](open/TXT-049-four-leaders-promise-that-their-badge-ma.md) | text | player-experience | Four Leaders promise that their Badge makes Pokémon stronger, and it does not | normal | 1 | small |  | coder-53 |  |
 
-## Approved (32)
+## Approved (34)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -60,6 +60,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-052](open/BAL-052-the-mentor-gives-a-battle-item-or-a-mega.md) | balance | balance | The mentor gives a Mega Stone after the eighth and the fourteenth Badge | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [BAL-053](open/BAL-053-the-mart-sells-battle-items-from-the-sev.md) | balance | balance | The Mart sells battle items from the seventh Badge on, one of each | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [BAL-054](open/BAL-054-everyone-after-gym-5-is-raised.md) | balance | balance | Everyone after Gym 5 is raised | normal | 1 | normal | **yes** 2027-01-02 |  |  |
+| [BAL-055](open/BAL-055-room-for-the-new-trainers-and-their-team.md) | balance | balance | Room for the new trainers, and their teams | normal | 1 | normal | **yes** 2027-01-02 |  |  |
+| [BAL-056](open/BAL-056-the-seafloor-cavern-s-tm-is-stone-edge.md) | balance | balance | The Seafloor Cavern's TM is Stone Edge | normal | 1 | small | **yes** 2027-01-02 |  |  |
 | [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
 | [BUG-026](open/BUG-026-what-follows-a-leader-today-keeps-follow.md) | bugs | engineering | What follows a Leader today keeps following that Leader when a Gym is added | normal | 1 | hard | **yes** 2027-01-01 |  |  |
 | [BUG-029](open/BUG-029-the-fifth-badge-counts.md) | bugs | engineering | The fifth Badge counts | normal | 1 | hard | **yes** 2027-01-02 |  |  |
@@ -85,7 +87,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-317](open/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  |  |  |
 
-## Proposed (53)
+## Proposed (52)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -98,7 +100,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-034](open/ANI-034-three-moves-strike-with-a-fist-that-does.md) | animation | art | Three moves strike with a fist that does not read as one | normal | 4 | small | **yes** |  |  |
 | [SPR-013](open/SPR-013-water-s-mentor-stands-on-dry-floors-as-a.md) | sprites | art | Water's mentor stands on dry floors as a swimmer in the water | normal | 3 | normal | **yes** |  |  |
 | [TLS-277](open/TLS-277-a-run-of-the-push-gate-that-is-asked-to.md) | tools | engineering | A run of the push gate that is asked to stop ends, and starts no further check | normal | 2 | small | **yes** |  |  |
-| [BAL-055](open/BAL-055-room-for-the-new-trainers-and-their-team.md) | balance | balance | Room for the new trainers, and their teams | normal | 1 | normal | **yes** |  |  |
 | [DOC-044](open/DOC-044-what-becomes-of-a-proposal-that-its-revi.md) | docs | engineering | What becomes of a proposal that its review rejected or QA found not ready | normal | 1 | small | **yes** |  |  |
 | [DOC-052](open/DOC-052-a-brief-for-the-player-experience-team-w.md) | docs | documentation | A brief for the player-experience team: what its seats read after a play test and what they hand in | normal | 1 | normal |  |  |  |
 | [DOC-063](open/DOC-063-what-a-player-finds-beside-the-next-vers.md) | docs | documentation | What a player finds beside the next version: a word on saves, what is new, pictures, and how much reference | normal | 1 | normal | **yes** |  |  |

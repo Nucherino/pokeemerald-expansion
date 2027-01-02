@@ -3,11 +3,11 @@ id: BAL-055
 team: balance
 owner_team: balance
 title: Room for the new trainers, and their teams
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-02: The same five with swaps by your type (recommended), Cofagrigus and Sigilyph against Electric included. / Go with recommended options for all those questions
 size: normal
 seen: 1
 found_by: The engineering lead, campaign piece 1, final
@@ -29,7 +29,7 @@ All 864 trainer places are taken. Part 1 needs 20, the whole road 107 (the plan,
 ## Proposed change
 Raise the limit once, for the whole campaign (a save from before does not load rightly after it; docs/DESIGN.md allows that). The teams are those of agents/work/ideas-1/part-1-balance-tables.md, line for line.
 - Brandon (the owner, Jan 2, 2027: 'The same five with swaps by your type (recommended), Cofagrigus and Sigilyph against Electric included'): a new entry TRAINER_BRANDON_1 with the class of a Leader (the one he has is the Battle Frontier's); five Pokémon, Hippowdon 40, Krookodile 40, Runerigus 38, Vibrava 38, ace Claydol 41 with a Sitrus Berry and Earthquake; one Hyper Potion, AI and IVs as Norman's; the four pairs and the spare of the table in bosses.h, level shifts at zero.
-- The other nineteen (four on the tower's floors and five in the Underpass at 37, four of the Gym at 39, five grunts of the Dig at 38, Tabitha 41 with ace Camerupt 42): three Pokémon each as in the table, none with Self-Destruct. These teams wait for the owner's yes.
+- The other nineteen (four on the tower's floors and five in the Underpass at 37, four of the Gym at 39, five grunts of the Dig at 38, Tabitha 41 with ace Camerupt 42): three Pokémon each as in the table, none with Self-Destruct. The owner's yes of Jan 2, 2027: 'Go with recommended options for all those questions' (yes, as in the table).
 
 ## Accepted when
 A test in tests/unit/monotype/bosses.c finds all 20 with legal teams and the table's levels, and Brandon with the class of a Leader, the five of the table and the swap each of the 18 types meets. It fails without them. check_sets.py finds every team legal at its level (no Golurk or Flygon at 41).
@@ -42,3 +42,6 @@ A test in tests/unit/monotype/bosses.c finds all 20 with legal teams and the tab
 - 2027-01-02, the orchestrator: section 'Proposed change' written.
 - 2027-01-02, the orchestrator: section 'Accepted when' written.
 - 2027-01-02, orchestrator: The owner, Jan 2, 2027: 'The same five with swaps by your type (recommended), Cofagrigus and Sigilyph against Electric included.' That settles Brandon's team. The other nineteen teams of the table are asked next.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: the owner's yes of 2027-01-02 recorded: "The same five with swaps by your type (recommended), Cofagrigus and Sigilyph against Electric included. / Go with recommended options for all those questions"
+- 2027-01-02, orchestrator: proposed to approved. The owner, Jan 2, 2027: Brandon's team by name, and the recommended option to 'May the other nineteen new trainers have the teams in the table?' (yes, as in the table of agents/work/ideas-1/part-1-balance-tables.md, which the owner was sent).
