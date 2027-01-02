@@ -8,6 +8,24 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 2, 2027, 08:30 UTC. **The seventeenth landing is being put together; the play test starts on its build.**
+  The sixteenth landing's sixteen tickets are closed, its queue records and round are on `dev`, and the showcase's
+  data is updated. The owner decided the play test (ledger, Jan 2, 07:15 to 07:40; TLS-331): twenty games of the
+  cheap player model at high effort, two of each of Fighting, Poison, Bug, Steel, Fire, Electric, Ice, Dragon, Dark
+  and Fairy, first starter, to the 5th Badge, 3.5M tokens a game at most, three cloud machines with a caretaker
+  each, over within 24 hours of the start, no replacement and no second try without a new yes. Players come before
+  the simulations, which are then read at the levels the players reached; the late game gets a second play test
+  after part 1 is built, on its own yes. In the landing (all on the session branch, reviewed unless said): BAL-047
+  (the Strawberry Sweet at the TM clerk), TXT-055 (its text says how Milcery evolves: the owner kept the spin),
+  TLS-322 (the smoke test passes a first battle the wild Pokémon flees at 20% HP or less), TLS-325 (a yes only on a
+  proposed ticket), TLS-326 (closed), TLS-331 (the round `play20` under `spending.rounds` with its pins; with its
+  reviewer), TLS-328 (two emulator starts never take one port; being built). Then one QA, the landing, and on its
+  candidate, after the build and before the gate, the six authorize lines of TLS-331's Log (`tests/tools_check.py`
+  fails in one test until they are there; STOP_AT at most 24 hours after the start and before the entry's
+  `until`). Then three caretaker sessions from `dev` on `claude/p20-m1` to `m3` (first message in TLS-331's Log).
+  While players play nothing is built and no simulation runs. Afterwards: `backup.py restore`, `bosses.py
+  p20,p20b`, `levels_from_games.py`, and the jobs, the entry and the pins come out again. TLS-329 waits for
+  TLS-325 to close (after QA).
 - Jan 2, 2027, 07:22 UTC. **The sixteenth landing is on `dev`** (second candidate, merge commit b805498b: 13 of 13
   checks here, five story parts on check machines, three guards' words from a second party). On `dev` now: BUG-027,
   BUG-028, TXT-048, BAL-051, BUG-030, MAP-001, TXT-049, TXT-051 to TXT-054, BUG-025, BUG-032, TLS-316, TLS-324,
