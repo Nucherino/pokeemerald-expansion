@@ -126,3 +126,98 @@ about 1.3 hours on each of ten machines; again as each later Badge lands.
 - `VAR_UNUSED_0x40E5`, the variable proposed for the count, is also listed as free for the campaign
   (`agents/work/ideas-1/answers/places-ready.md`, line 106).
 - Not yet seen by the owner: the mentor as giver, the four items, and the four Megas of 700 at Badge 12.
+
+## Second version, Jan 2, 2027, 01:15 UTC: the calendar (this replaces the timing above)
+
+The owner's answer to the table (`ledger.md`, "the late gifts' table, and how they are spread"): the picks stand as
+tabled, the Mart is another lever, and "everything is spread out so the player isn't receiving things after every
+gym but they still feel like they continue progressing", with "room built in for the 4th evolution idea". The lead's
+second report, by reply, read only. **The 54 stones and the four items stand; only when and how they come changes.
+From Badge 7 on the mentor hands over two things, not seven.** Where this part and the parts above differ ("Who
+gives it", "The items", "The two tickets"), this part holds.
+
+### The calendar
+
+T = in today's game, P = in the plan of The Fourteen, N = new here.
+
+| Badge | Field move | Trial, sleeper, legendary | TMs on sale | Other new goods | Exchange | Aura | Mentor, Den | Room for a fourth stage |
+|-|-|-|-|-|-|-|-|-|
+| 1 | Cut T | | 33 T | evolution items T | +1 T | | gift T | |
+| 2 | Flash T | | 50 T | evolution items T | +1 T | | gift T | |
+| 3 | Rock Smash, Fly T | trial 1: guardian, Plate T | 77 T | King's Rock T | +1 T | Expert T | Den opens T | |
+| 4 | Strength T | | 85 T | Peat Block T | +1 T | | | |
+| 5 | | mark 1, sleeper P | 85 N | evolution items T | +1 T | | | |
+| 6 | Surf P | trial 2: guardian, Mega Ring, stone P | 90 N | evolution items T | +1 T | | TM P | |
+| 7 | | mark 2, sleeper P | 90 N | last evolution items T; **Focus Sash N** | none N | | | |
+| 8 | | none | 98 N | | +1 T | Master P | **stone 1 N**; TM P | |
+| 9 | | mark 3, sleeper P | 98 N | **Assault Vest N** | none N | | | |
+| 10 | | mark 4, sleeper P | 98 N | **left empty N** | +1 N | | **stone 2, won in the Den N** | **yes: the shelf** |
+| 11 | Dive P | trial 3: guardian, Flute; mark 5, sleeper P | 98 N | **Life Orb N** | none N | | | |
+| 12 | | the type's legendary P | 100 N | | +1 N | | | spare shelf |
+| 13 | Waterfall, Dig P | mark 6, sleeper P | 100 N | **Choice Scarf N** | none N | | | |
+| 14 | | none | 100 N | **Choice Band, Specs N** | none N | | **stone 3 N**; Full Restores P | |
+| League | | | | | | | nothing new | |
+
+- **TMs:** 22 before Badge 1, then as above. Every one of today's Leaders meets the same shelf as today; in the
+  fourteen-Badge game the strong TMs come at Badges 8 and 12 in place of 6 and 7. This column is for the part of the
+  story that adds Badges; nothing of it changes today's game.
+- **Evolution items** keep today's counts, because the team's levels at Badges 5 to 7 stay close to today's.
+- **Exchanges:** ten with the one at the start. A placeholder; the owner sets it with the variety work.
+
+### The spreading rule
+
+1. From Badge 7 on, the mentor gives a power-up only where the plan has no sleeper, trial or legendary. That leaves
+   8 and 14.
+2. Everything else new is bought or won, never handed over.
+3. No Badge from 7 on is without news.
+
+The plan itself fills 5, 7, 9, 10, 11 (twice), 12 and 13.
+
+### The Mart
+
+- **All four items are sold, none is given**, at the Badge counts the owner saw: Focus Sash 7, Assault Vest 9, Life
+  Orb 11, Choice Scarf 13. Added: Choice Band and Choice Specs at 14.
+- Left out: Expert Belt (Life Orb does more), Rocky Helmet and Weakness Policy (no need yet), Eviolite (it clashes
+  with a fourth stage).
+- **Prices:** the game's own. Sash, Vest and Orb 50,000 each; Scarf, Band and Specs 100,000 each.
+- **Money:** read from the saves of 126 stored games of round 4, each save's Badge count worked out from its flags.
+  Median money at 5, 6, 7 and 8 Badges: 96,000, 154,000, 223,000 and 311,000. Those players bought little, so
+  people will have less. Past Badge 8 any figure is a guess.
+- **One copy each:** an item the player owns (Bag, PC, or held by a Pokémon in the party or a box) is sold out.
+  Otherwise six Sashes would be within reach at the League.
+- **How the player learns of it:** the mentor's advice before the next Gym names the new item; the clerk's welcome
+  says battle items arrive too.
+- In code: a criterion beside `ShopCriteria_EvoItemUnlocked` (`app/src/shop_criteria.c`).
+
+### The stones' timing
+
+- **Stone 1, Badge 8:** the mentor, at the next talk.
+- **Stone 2, from Badge 10:** the next totem beaten or caught in the Totem Den leaves it in place of the day's item.
+  It is earned, at a time the player picks.
+- **Stone 3, Badge 14:** the mentor. It is the strongest and serves the ship, the rematches and the League. The four
+  Megas of 700 therefore touch no Gym.
+- Not Badge 12: the type's legendary stands alone there. The later side places stay free.
+
+### Room for a fourth stage
+
+- **Badge 10's shelf**, as an item the player buys. Lines are finished by about level 45 (Badge 6), and the team is
+  near 68 here. Four Gyms, the ship and the League remain to enjoy it.
+- Spare: Badge 12's shelf, and the Safari Zone's east (after Badge 9).
+- Condition: the new stage must use its line's stone. The Mart's items fit any stage.
+
+### Today's eight-Badge game
+
+A player meets exactly two new things: **the Focus Sash for sale from Badge 7, and the first stone from the mentor
+after Badge 8** (Ever Grande, or the Den). TMs and exchanges do not change. The Den's stone is built with the part
+that brings the tenth Badge.
+
+### The tickets now
+
+- **BAL-052**, retitled: the mentor gives a Mega Stone after the eighth and the fourteenth Badge (the table also
+  holds the stone of Badge 10 for the Den). The mentor gives no battle item.
+- **A new ticket:** the Mart sells battle items from the seventh Badge on, one of each. Built after BAL-052,
+  because both change `mentor.c`.
+- **TLS-320:** its switch gives the stones due, plus the Mart's items the team could afford.
+
+Not checked: what people really spend, and how any fight moves. The lead still expects Juan to get easier today,
+because a Sash can be bought before him.

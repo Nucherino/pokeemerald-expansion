@@ -1,0 +1,47 @@
+---
+id: BAL-053
+team: balance
+owner_team: balance
+title: The Mart sells battle items from the seventh Badge on, one of each
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: balance.lead
+evidence: agents/work/ideas-1/late-game-gifts-table.md
+depends_on: BAL-052
+paths: app/src/shop_criteria.c, app/include/shop_criteria.h, app/src/shop.c, app/src/data/items.h, app/data/scripts/tm_shop.inc, app/src/monotype/mentor.c, tests/unit/monotype/shops.c, tests/unit/monotype/mentor.c, docs/DESIGN.md, docs/STORY.md
+assignee: -
+reviewer: -
+tests: make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+Focus Sash, Assault Vest, Life Orb and the Choice items cannot be had before the League, and the Mart has nothing new after the seventh Badge. The owner named the Mart as a lever (agents/work/ideas-1/ledger.md, Jan 2, 2027, 'the late gifts' table, and how they are spread'). The Badge counts, the prices and 'one of each' are the Balance lead's and wait for the owner's yes.
+
+## Expected outcome
+The TM clerk in every Mart sells Focus Sash from 7 Badges, Assault Vest from 9, Life Orb from 11, Choice Scarf from 13, Choice Band and Choice Specs from 14, at the items' present prices (50,000 for the first three, 100,000 for the Choice items). A player can own one of each. Today's game sells the Focus Sash only.
+
+## Proposed change
+app/src/shop_criteria.c: GetBattleItemShopBadges and ShopCriteria_BattleItemUnlocked, on the pattern of the evolution items; the criterion is set on the six items (app/src/data/items.h) and they are added to Common_TMShop_AllTMs (app/data/scripts/tm_shop.inc). app/src/shop.c: these six are bought one at a time, and 'sold out' while the player has one in the Bag, the PC, or held by a Pokémon in the party or a box (not the item's importance field: it does not see held items). The clerk's welcome names battle items. The mentor's advice before a Gym (BufferMonotypeGymTip) gets one box naming the item that is new at this Badge count. docs/DESIGN.md and docs/STORY.md say it.
+
+## Accepted when
+Tests in tests/unit/monotype/shops.c fail without the change: each item's Badge count; at 6 Badges none is sold, at 7 and 8 the Focus Sash alone; one that is owned cannot be bought again, wherever it is. A test in tests/unit/monotype/mentor.c shows the new box at 7 Badges and not at 6, and that it fits the message box. A picture of the Mart's card for the Focus Sash was looked at by an inspector. make check -j4, the smoke test and the story check pass.
+
+## Decided
+
+
+## Log
+- 2027-01-02, the orchestrator: section 'What' written.
+- 2027-01-02, the orchestrator: section 'Expected outcome' written.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: section 'Accepted when' written.
+- 2027-01-02, the orchestrator: paths set to 'app/src/shop_criteria.c, app/include/shop_criteria.h, app/src/shop.c, app/src/data/items.h, app/data/scripts/tm_shop.inc, app/src/monotype/mentor.c, tests/unit/monotype/shops.c, tests/unit/monotype/mentor.c, docs/DESIGN.md, docs/STORY.md' (it was '-').
+- 2027-01-02, the orchestrator: tests set to 'make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4' (it was '-').
+- 2027-01-02, the orchestrator: depends_on set to 'BAL-052' (it was '-').
+- 2027-01-02, the orchestrator: discovered to analyzed.
+- 2027-01-02, the orchestrator: analyzed to proposed.

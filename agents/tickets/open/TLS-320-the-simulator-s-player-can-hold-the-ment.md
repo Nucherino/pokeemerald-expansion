@@ -12,7 +12,7 @@ size: normal
 seen: 1
 found_by: balance.lead
 evidence: agents/work/ideas-1/late-game-gifts-table.md
-depends_on: BAL-052
+depends_on: BAL-052, BAL-053
 paths: agents/sim/sim.py, agents/sim/README.md, app/src/monotype/sim.c, app/src/monotype/teams.c, app/include/monotype.h, tests/unit/monotype/sim_levers.c
 assignee: -
 reviewer: -
@@ -27,7 +27,7 @@ The simulator gives its player the second guardian's stone and no later gift (ap
 
 
 ## Proposed change
-A switch power_ups (0, as today and the default, or 1) gives the simulator's team the items due at its Badges. With 1, a stone goes to a team member of its family, and only one Pokémon holds a stone. agents/sim/README.md says it. The simulator is changed, never started: every run is a job of the queue.
+A switch power_ups (0, as today and the default, or 1) gives the simulator's team what a player could hold at its Badges: the mentor's and the Den's stones that are due (BAL-052), and the Mart's battle items the team could afford (BAL-053). With 1, a stone goes to a team member of its family, and only one Pokémon holds a stone. agents/sim/README.md says it. The simulator is changed, never started: every run is a job of the queue.
 
 ## Accepted when
 A test in tests/unit/monotype/sim_levers.c shows both settings; 0 gives the same team as before. plan.py --lever power_ups=1 prints lines that the simulator accepts (checked without starting a run).
@@ -44,3 +44,5 @@ A test in tests/unit/monotype/sim_levers.c shows both settings; 0 gives the same
 - 2027-01-02, the orchestrator: depends_on set to 'BAL-052' (it was '-').
 - 2027-01-02, the orchestrator: discovered to analyzed.
 - 2027-01-02, the orchestrator: analyzed to proposed.
+- 2027-01-02, the orchestrator: section 'Proposed change' written.
+- 2027-01-02, the orchestrator: depends_on set to 'BAL-052, BAL-053' (it was 'BAL-052').
