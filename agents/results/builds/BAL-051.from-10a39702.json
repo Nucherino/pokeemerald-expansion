@@ -1,0 +1,58 @@
+{
+ "ticket": "BAL-051",
+ "slot": 1,
+ "from": "10a39702fea1abcdab4d8a7fce61c55e5fb79b81",
+ "commit": "f260fca24a294cbf58600aa48f244b322f81710c",
+ "summary": "GetTeamWildLevel: the gap under the party's strongest is 2 x max(Badges, 1) in place of 4; a party not above the gap raises nothing (without that guard the subtraction would wrap). Ceiling (sNextAces and the 8-under exception) and evolution limit unchanged. New unit test for the gap at 0, 1, 2 and 8 Badges and for the guard; the older test now meets the ceilings with a Lv80. DESIGN.md says the new rule. quests.c needed no change.\nLowest wild level, party's strongest at the next ace's level (before a route's own higher level and the evolution limit):\nBadges | strongest | old | new\n0 | 11 | 7 | 9\n1 | 16 | 12 | 14\n2 | 25 | 21 | 21\n4 | 34 | 30 | 26\n6 | 50 | 42 (ceiling) | 38\n8 | 67 (Sidney, before the per-type shift) | 61 (ceiling) | 51\nWith no or one Badge the floor is 2 higher than before, as the ticket's rule says.\nSeen, not touched (outside the paths): CAPS in app/dev_scripts/monotype_exchange.py says it holds GetTeamWildLevel's ceilings by Badge and does not match them, before this change as after it.",
+ "checks": [
+  {
+   "command": "make check -j4 TESTS=\"Monotype: wild levels\" (new test, old monotype.c, before the commit)",
+   "exit_code": 2,
+   "result": "expected failure: EXPECT_EQ(6, 8) in the new test; 1 failed, 1 passed"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 185, TOTAL: 185"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4 GROUND WATER BUG",
+   "exit_code": 0,
+   "result": "3/3 types clean in 861s"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "f260fca24a294cbf58600aa48f244b322f81710c",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "The third 'Accepted when' line is not shown by a story check: story_check.py records no wild levels and walks under a Repel. Read literally it is also too strong: the evolution limit can hold a wild one below the strongest less 16, and a route's own level can put it above the ceiling, both as before.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "'28 with fourteen' does not happen yet: NUM_BADGES is 8, so the largest gap today is 16; six new Badges would have to be counted and sNextAces extended.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "tests/unit/monotype/wild.c: the older wild-level test now checks only the ceilings and passes on both rules; the new test covers the gap.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "A worktree under /tmp cannot run the story check as it stands (mGBA warns about a temporary directory); another TMPDIR got round it. Not about this change.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The wild levels met in a story check run at eight Badges were not checked: the story check records none (unit tests cover the rule instead), and no wild Pok\u00e9mon was met in the running ROM. How much slower training gets was not judged (left to the ten-player test and the simulations). The whole of make check and the full story check were not run.",
+ "minutes": 52
+}
