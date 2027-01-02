@@ -36,6 +36,9 @@ static const struct
     {TRAINER_MAXIE_TERRA_CAVE, TRAINER_NONE, {0}}, // the weather caves: no pairs, only sMonotypeSwaps
     {TRAINER_ARCHIE_MARINE_CAVE, TRAINER_NONE, {0}},
     {TRAINER_WALLACE, TRAINER_NONE, {T(DRAGON), T(FAIRY) | T(GROUND) | T(ROCK) | T(STEEL), T(FIRE)}}, // Fire's own pair has no Rock moves and one Water move
+    // Brandon (Ground) stands last until the road has a ninth Gym: the first NUM_BADGES rows are the Gyms that have level
+    // shifts. His own pairs: Water, the types he walls, Grass and Ice, and Electric (two Pokémon that are not Ground).
+    {TRAINER_BRANDON_1, TRAINER_NONE, {T(WATER), T(FIRE) | T(ROCK) | T(STEEL) | T(POISON) | T(GHOST) | T(PSYCHIC), T(GRASS) | T(ICE), T(ELECTRIC)}},
 };
 
 // More swaps: a boss that would have to be five or more levels down against a type instead trades
@@ -65,6 +68,7 @@ static const struct
     {TRAINER_MAXIE_TERRA_CAVE, 5, 0, T(GRASS) | T(ELECTRIC) | T(FIRE) | T(POISON) | T(FLYING)}, // Camerupt without Fire, Ground and Rock Slide
     {TRAINER_ARCHIE_MARINE_CAVE, 0, 1, T(GHOST) | T(PSYCHIC) | T(FIRE) | T(FLYING) | T(GRASS) | T(DARK) | T(GROUND)}, // Mightyena -> Grimer
     {TRAINER_ARCHIE_MARINE_CAVE, 5, 0, T(GHOST) | T(PSYCHIC) | T(FIRE) | T(FLYING) | T(GRASS) | T(DARK) | T(GROUND)}, // Sharpedo without Waterfall, Crunch and Ice Fang
+    {TRAINER_BRANDON_1, 4, 0, T(FIRE) | T(ROCK) | T(STEEL) | T(POISON) | T(ELECTRIC)},          // Claydol without Earthquake or Ancient Power
 };
 #undef T
 

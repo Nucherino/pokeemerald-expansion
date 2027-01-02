@@ -866,18 +866,40 @@
 #define TRAINER_MAXIE_TERRA_CAVE            857
 #define TRAINER_ARCHIE_MARINE_CAVE          858
 
-// NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 5 additional trainers before trainer flag space overflows
-//       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
-//       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
+// Monotype: each trainer has a flag (TRAINER_FLAGS_START + id, constants/flags.h) that says they are beaten. The 864 of
+// Emerald's places were all taken. MAX_TRAINERS_COUNT was raised once to 1000, room for the whole new campaign (BAL-055),
+// so that it does not have to move again: it moves every later flag, the Badges among them, and makes the save block
+// longer, so a save from a build before it does not load rightly (docs/DESIGN.md allows that). TRAINERS_COUNT is one
+// past the last id: a new trainer raises only that, up to MAX_TRAINERS_COUNT.
 
 #define TRAINER_GRUNT_SPOT_8 859
 #define TRAINER_GRUNT_SPOT_9 860
 #define TRAINER_GRUNT_SPOT_10 861
 #define TRAINER_GRUNT_SPOT_11 862
 #define TRAINER_GRUNT_SPOT_12 863
+#define TRAINER_BRANDON_1                   864
+#define TRAINER_IDRIS                       865
+#define TRAINER_ROWAN                       866
+#define TRAINER_TANSY                       867
+#define TRAINER_NADIR                       868
+#define TRAINER_PELHAM                      869
+#define TRAINER_HOLT                        870
+#define TRAINER_EMIL                        871
+#define TRAINER_SABLE                       872
+#define TRAINER_PIERS                       873
+#define TRAINER_LAZAR                       874
+#define TRAINER_GIDEON                      875
+#define TRAINER_THEO                        876
+#define TRAINER_AMARA                       877
+#define TRAINER_GRUNT_EMBER_DIG_1           878
+#define TRAINER_GRUNT_EMBER_DIG_2           879
+#define TRAINER_GRUNT_EMBER_DIG_3           880
+#define TRAINER_GRUNT_EMBER_DIG_4           881
+#define TRAINER_GRUNT_EMBER_DIG_5           882
+#define TRAINER_TABITHA_EMBER_DIG           883
 
-#define TRAINERS_COUNT_EMERALD     864
-#define MAX_TRAINERS_COUNT_EMERALD 864
+#define TRAINERS_COUNT_EMERALD     884
+#define MAX_TRAINERS_COUNT_EMERALD 1000
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

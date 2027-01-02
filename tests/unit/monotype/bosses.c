@@ -569,3 +569,220 @@ TEST("Monotype: a trainer's team is rolled the same wherever the team lies in th
     EXPECT(memcmp(&a, &b, sizeof(a)) == 0);
     EXPECT(memcmp(&a, &c, sizeof(a)) != 0);
 }
+
+// A move the species, or a stage before it, can come by: by level, as an egg move or taught.
+static bool32 CanKnow(enum Species species, enum Move move)
+{
+    for (; species != SPECIES_NONE; species = GetSpeciesPreEvolution(species))
+    {
+        const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
+        const u16 *eggMoves = GetSpeciesEggMoves(species);
+
+        for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+        {
+            if (learnset[i].move == move)
+                return TRUE;
+        }
+        for (u32 i = 0; eggMoves[i] != MOVE_UNAVAILABLE; i++)
+        {
+            if (eggMoves[i] == move)
+                return TRUE;
+        }
+        if (CanLearnTeachableMove(species, move))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// The level from which the species can stand in a team: the highest level an evolution on the way to it asks for.
+static u32 LeastLevel(enum Species species)
+{
+    u32 least = 1;
+
+    for (enum Species before = GetSpeciesPreEvolution(species); before != SPECIES_NONE; species = before, before = GetSpeciesPreEvolution(species))
+    {
+        const struct Evolution *evolutions = GetSpeciesEvolutions(before);
+
+        for (u32 i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
+        {
+            if (evolutions[i].targetSpecies == species && evolutions[i].method == EVO_LEVEL)
+                least = max(least, evolutions[i].param);
+        }
+    }
+    return least;
+}
+
+// Brandon and the nineteen trainers around him (BAL-055): the teams of the owner's table, not yet placed on a map.
+TEST("Monotype: Brandon's Gym, the tower, the Underpass and the Ember Dig have their trainers, legal at the table's levels")
+{
+    static const struct { u16 trainer; u8 trainerClass, level, aceLevel; u16 species[5]; } teams[] = // the ace: a fifth
+    {
+        // the tower's floors
+        {TRAINER_IDRIS, TRAINER_CLASS_RUIN_MANIAC, 37, 0, {SPECIES_SANDSLASH, SPECIES_DONPHAN, SPECIES_SOLROCK}},
+        {TRAINER_ROWAN, TRAINER_CLASS_CAMPER, 37, 0, {SPECIES_CACTURNE, SPECIES_FEAROW, SPECIES_DUGTRIO}},
+        {TRAINER_TANSY, TRAINER_CLASS_PICNICKER, 37, 0, {SPECIES_LUNATONE, SPECIES_ROSELIA, SPECIES_SWELLOW}},
+        {TRAINER_NADIR, TRAINER_CLASS_BLACK_BELT, 37, 0, {SPECIES_HARIYAMA, SPECIES_MEDICHAM, SPECIES_BRELOOM}},
+        // the Desert Underpass
+        {TRAINER_PELHAM, TRAINER_CLASS_RUIN_MANIAC, 37, 0, {SPECIES_MAROWAK, SPECIES_LAIRON, SPECIES_NOSEPASS}},
+        {TRAINER_HOLT, TRAINER_CLASS_HIKER, 37, 0, {SPECIES_ONIX, SPECIES_DONPHAN, SPECIES_TORKOAL}},
+        {TRAINER_EMIL, TRAINER_CLASS_POKEMANIAC, 37, 0, {SPECIES_LILEEP, SPECIES_ANORITH, SPECIES_KABUTO}},
+        {TRAINER_SABLE, TRAINER_CLASS_HEX_MANIAC, 37, 0, {SPECIES_DUSCLOPS, SPECIES_BANETTE, SPECIES_SABLEYE}},
+        {TRAINER_PIERS, TRAINER_CLASS_COLLECTOR, 37, 0, {SPECIES_SEVIPER, SPECIES_ZANGOOSE, SPECIES_MAWILE}},
+        // Brandon's Gym
+        {TRAINER_LAZAR, TRAINER_CLASS_RUIN_MANIAC, 39, 0, {SPECIES_SANDSLASH, SPECIES_DONPHAN, SPECIES_SIGILYPH}},
+        {TRAINER_GIDEON, TRAINER_CLASS_HIKER, 39, 0, {SPECIES_GOLEM, SPECIES_QUAGSIRE, SPECIES_SKARMORY}},
+        {TRAINER_THEO, TRAINER_CLASS_COOLTRAINER, 39, 0, {SPECIES_CAMERUPT, SPECIES_GABITE, SPECIES_CACTURNE}},
+        {TRAINER_AMARA, TRAINER_CLASS_COOLTRAINER, 39, 0, {SPECIES_WHISCASH, SPECIES_NIDOQUEEN, SPECIES_SOLROCK}},
+        // the Ember Dig
+        {TRAINER_GRUNT_EMBER_DIG_1, TRAINER_CLASS_TEAM_MAGMA, 38, 0, {SPECIES_MIGHTYENA, SPECIES_CAMERUPT, SPECIES_GOLBAT}},
+        {TRAINER_GRUNT_EMBER_DIG_2, TRAINER_CLASS_TEAM_MAGMA, 38, 0, {SPECIES_HOUNDOOM, SPECIES_SANDSLASH, SPECIES_WEEZING}},
+        {TRAINER_GRUNT_EMBER_DIG_3, TRAINER_CLASS_TEAM_MAGMA, 38, 0, {SPECIES_TORKOAL, SPECIES_GOLBAT, SPECIES_MIGHTYENA}},
+        {TRAINER_GRUNT_EMBER_DIG_4, TRAINER_CLASS_TEAM_MAGMA, 38, 0, {SPECIES_MAGCARGO, SPECIES_WEEZING, SPECIES_HOUNDOOM}},
+        {TRAINER_GRUNT_EMBER_DIG_5, TRAINER_CLASS_TEAM_MAGMA, 38, 0, {SPECIES_CAMERUPT, SPECIES_TORKOAL, SPECIES_MIGHTYENA}},
+        {TRAINER_TABITHA_EMBER_DIG, TRAINER_CLASS_MAGMA_ADMIN, 41, 42,
+         {SPECIES_MIGHTYENA, SPECIES_GOLBAT, SPECIES_WEEZING, SPECIES_CACTURNE, SPECIES_CAMERUPT}},
+    };
+    struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
+    const struct Trainer *brandon = &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_BRANDON_1];
+
+    EXPECT_GE(MAX_TRAINERS_COUNT, 864 + 107); // room for the whole campaign's trainers, not these alone
+    EXPECT_EQ(ARRAY_COUNT(teams) + 1, 20);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    for (u32 i = 0; i < ARRAY_COUNT(teams); i++)
+    {
+        const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][teams[i].trainer];
+        u32 size = teams[i].aceLevel != 0 ? 5 : 3;
+
+        EXPECT_EQ(trainer->trainerClass, teams[i].trainerClass);
+        EXPECT(trainer->partySize == size); // a bit-field
+        CreateNPCTrainerPartyFromTrainer(party, trainer);
+        for (u32 j = 0; j < size; j++)
+        {
+            enum Species species = GetMonData(&party[j], MON_DATA_SPECIES);
+            u32 level = GetMonData(&party[j], MON_DATA_LEVEL);
+
+            EXPECT_EQ(species, teams[i].species[j]);
+            EXPECT_EQ(level, teams[i].aceLevel != 0 && j == size - 1 ? teams[i].aceLevel : teams[i].level);
+            if (level < LeastLevel(species))
+                EXPECT_EQ(species, SPECIES_NONE); // prints the species
+            EXPECT_NE(GetMonData(&party[j], MON_DATA_MOVE1), MOVE_NONE);
+            for (u32 k = 0; k < MAX_MON_MOVES; k++)
+            {
+                enum Move move = GetMonData(&party[j], MON_DATA_MOVE1 + k);
+
+                EXPECT_NE(move, MOVE_SELF_DESTRUCT);
+                // Needle Arm, from Tabitha's Hideout team, was Cacturne's in earlier games: check_sets.py counts those.
+                if (species == SPECIES_CACTURNE && move == MOVE_NEEDLE_ARM)
+                    continue;
+                if (move != MOVE_NONE && !CanKnow(species, move))
+                    EXPECT_EQ(move, MOVE_NONE); // prints the move
+            }
+        }
+    }
+    EXPECT_EQ(sGameTrainers[DIFFICULTY_NORMAL][TRAINER_TABITHA_EMBER_DIG].items[0], ITEM_SUPER_POTION);
+    EXPECT_EQ(sGameTrainers[DIFFICULTY_NORMAL][TRAINER_TABITHA_EMBER_DIG].party[4].heldItem, ITEM_SITRUS_BERRY);
+
+    // Brandon: every Pokémon of his list, the swaps too.
+    for (u32 j = 0; j < brandon->poolSize; j++)
+    {
+        const struct TrainerMon *mon = &brandon->party[j];
+
+        if (mon->lvl < LeastLevel(mon->species))
+            EXPECT_EQ(mon->species, SPECIES_NONE); // prints the species
+        for (u32 k = 0; k < MAX_MON_MOVES; k++)
+        {
+            EXPECT_NE(mon->moves[k], MOVE_NONE);
+            EXPECT_NE(mon->moves[k], MOVE_SELF_DESTRUCT);
+            if (!CanKnow(mon->species, mon->moves[k]))
+                EXPECT_EQ(mon->moves[k], MOVE_NONE); // prints the move
+        }
+    }
+}
+
+TEST("Monotype: Brandon is a Leader with the table's five, and the swap each type meets")
+{
+    static const struct { u16 species; u8 level; u16 item; u16 moves[MAX_MON_MOVES]; } list[] =
+    {
+        {SPECIES_HIPPOWDON, 40, ITEM_NONE, {MOVE_DIG, MOVE_CRUNCH, MOVE_ROCK_SLIDE, MOVE_YAWN}},
+        {SPECIES_KROOKODILE, 40, ITEM_NONE, {MOVE_DIG, MOVE_CRUNCH, MOVE_BRICK_BREAK, MOVE_SCARY_FACE}},
+        {SPECIES_RUNERIGUS, 38, ITEM_NONE, {MOVE_SHADOW_CLAW, MOVE_WILL_O_WISP, MOVE_ROCK_TOMB, MOVE_PROTECT}},
+        {SPECIES_VIBRAVA, 38, ITEM_NONE, {MOVE_EARTH_POWER, MOVE_DRAGON_BREATH, MOVE_BUG_BUZZ, MOVE_SCREECH}},
+        {SPECIES_CLAYDOL, 41, ITEM_SITRUS_BERRY, {MOVE_EARTHQUAKE, MOVE_EXTRASENSORY, MOVE_ANCIENT_POWER, MOVE_COSMIC_POWER}},
+        // pair 1: Water
+        {SPECIES_TOEDSCRUEL, 40, ITEM_MIRACLE_SEED, {MOVE_ENERGY_BALL, MOVE_MUD_SHOT, MOVE_HEX, MOVE_STUN_SPORE}},
+        {SPECIES_TORTERRA, 40, ITEM_NONE, {MOVE_SEED_BOMB, MOVE_CRUNCH, MOVE_ROCK_SLIDE, MOVE_SYNTHESIS}},
+        // pair 2: the types he walls
+        {SPECIES_KROKOROK, 37, ITEM_NONE, {MOVE_CRUNCH, MOVE_FOUL_PLAY, MOVE_SAND_TOMB, MOVE_SCARY_FACE}},
+        {SPECIES_GOLETT, 37, ITEM_NONE, {MOVE_SHADOW_PUNCH, MOVE_MEGA_PUNCH, MOVE_NIGHT_SHADE, MOVE_DEFENSE_CURL}},
+        // pair 3: Grass and Ice
+        {SPECIES_CAMERUPT, 40, ITEM_CHARCOAL, {MOVE_LAVA_PLUME, MOVE_EARTH_POWER, MOVE_ROCK_SLIDE, MOVE_YAWN}},
+        {SPECIES_EXCADRILL, 40, ITEM_NONE, {MOVE_IRON_HEAD, MOVE_DIG, MOVE_ROCK_SLIDE, MOVE_HONE_CLAWS}},
+        // pair 4: Electric
+        {SPECIES_COFAGRIGUS, 38, ITEM_NONE, {MOVE_HEX, MOVE_WILL_O_WISP, MOVE_PROTECT, MOVE_SHADOW_CLAW}},
+        {SPECIES_SIGILYPH, 38, ITEM_NONE, {MOVE_AIR_SLASH, MOVE_PSYBEAM, MOVE_COSMIC_POWER, MOVE_WHIRLWIND}},
+        // the spare: the ace without a Ground move
+        {SPECIES_CLAYDOL, 41, ITEM_SITRUS_BERRY, {MOVE_EXTRASENSORY, MOVE_ICE_BEAM, MOVE_SHADOW_BALL, MOVE_COSMIC_POWER}},
+    };
+    static const struct { u8 type; u16 first, second; bool8 spare; } byType[] =
+    {
+        {TYPE_NORMAL, SPECIES_HIPPOWDON, SPECIES_KROOKODILE, FALSE},
+        {TYPE_FIGHTING, SPECIES_HIPPOWDON, SPECIES_KROOKODILE, FALSE},
+        {TYPE_FLYING, SPECIES_HIPPOWDON, SPECIES_KROOKODILE, FALSE},
+        {TYPE_POISON, SPECIES_KROKOROK, SPECIES_GOLETT, TRUE},
+        {TYPE_GROUND, SPECIES_HIPPOWDON, SPECIES_KROOKODILE, FALSE},
+        {TYPE_ROCK, SPECIES_KROKOROK, SPECIES_GOLETT, TRUE},
+        {TYPE_BUG, SPECIES_HIPPOWDON, SPECIES_KROOKODILE, FALSE},
+        {TYPE_GHOST, SPECIES_KROKOROK, SPECIES_GOLETT, FALSE},
+        {TYPE_STEEL, SPECIES_KROKOROK, SPECIES_GOLETT, TRUE},
+        {TYPE_FIRE, SPECIES_KROKOROK, SPECIES_GOLETT, TRUE},
+        {TYPE_WATER, SPECIES_TOEDSCRUEL, SPECIES_TORTERRA, FALSE},
+        {TYPE_GRASS, SPECIES_CAMERUPT, SPECIES_EXCADRILL, FALSE},
+        {TYPE_ELECTRIC, SPECIES_COFAGRIGUS, SPECIES_SIGILYPH, TRUE},
+        {TYPE_PSYCHIC, SPECIES_KROKOROK, SPECIES_GOLETT, FALSE},
+        {TYPE_ICE, SPECIES_CAMERUPT, SPECIES_EXCADRILL, FALSE},
+        {TYPE_DRAGON, SPECIES_HIPPOWDON, SPECIES_KROOKODILE, FALSE},
+        {TYPE_DARK, SPECIES_HIPPOWDON, SPECIES_KROOKODILE, FALSE},
+        {TYPE_FAIRY, SPECIES_HIPPOWDON, SPECIES_KROOKODILE, FALSE},
+    };
+    const struct Trainer *brandon = &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_BRANDON_1];
+    const struct Trainer *norman = &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_NORMAN_1];
+    u32 picks[PARTY_SIZE];
+
+    EXPECT_EQ(brandon->trainerClass, TRAINER_CLASS_LEADER);
+    EXPECT_EQ(brandon->items[0], ITEM_HYPER_POTION);
+    EXPECT_EQ(brandon->items[1], ITEM_NONE);
+    EXPECT(brandon->aiFlags == norman->aiFlags);
+    EXPECT(brandon->partySize == 5);
+    EXPECT_EQ(brandon->poolSize, ARRAY_COUNT(list));
+    for (u32 i = 0; i < ARRAY_COUNT(list); i++)
+    {
+        const struct TrainerMon *mon = &brandon->party[i];
+
+        EXPECT_EQ(mon->species, list[i].species);
+        EXPECT_EQ(mon->lvl, list[i].level);
+        EXPECT_EQ(mon->heldItem, list[i].item);
+        EXPECT_EQ(mon->iv, norman->party[0].iv);
+        for (u32 j = 0; j < MAX_MON_MOVES; j++)
+            EXPECT_EQ(mon->moves[j], list[i].moves[j]);
+    }
+    EXPECT_EQ(brandon->party[0].ability, ABILITY_SAND_STREAM);
+
+    EXPECT_EQ(ARRAY_COUNT(byType), NUMBER_OF_MON_TYPES - 3); // every type of Pokémon: not none, Mystery or Stellar
+    for (u32 i = 0; i < ARRAY_COUNT(byType); i++)
+    {
+        const struct TrainerMon *ace;
+
+        VarSet(VAR_MONOTYPE, byType[i].type);
+        EXPECT(GetMonotypeBossParty(GetTrainerStructFromId(TRAINER_BRANDON_1), picks, 5)); // he is a tailored boss
+        EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_BRANDON_1)), 0);
+        PickMonotypeBossParty(15, brandon, FALSE, byType[i].type, picks, brandon->partySize); // his row of sMonotypeBosses
+        ace = &brandon->party[picks[4]];
+        EXPECT_EQ(brandon->party[picks[0]].species, byType[i].first);
+        EXPECT_EQ(brandon->party[picks[1]].species, byType[i].second);
+        EXPECT_EQ(brandon->party[picks[2]].species, SPECIES_RUNERIGUS);
+        EXPECT_EQ(brandon->party[picks[3]].species, SPECIES_VIBRAVA);
+        EXPECT_EQ(ace->species, SPECIES_CLAYDOL);
+        EXPECT_EQ(ace->moves[0], byType[i].spare ? MOVE_EXTRASENSORY : MOVE_EARTHQUAKE);
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
