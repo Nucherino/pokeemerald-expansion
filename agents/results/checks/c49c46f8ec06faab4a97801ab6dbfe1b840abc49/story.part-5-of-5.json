@@ -1,0 +1,49 @@
+{
+ "check": "story",
+ "commit": "c49c46f8ec06faab4a97801ab6dbfe1b840abc49",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/story_check.py",
+  "-j",
+  "4",
+  "FAIRY",
+  "GRASS",
+  "PSYCHIC"
+ ],
+ "kind": "story-check",
+ "exit_code": 0,
+ "started": "2027-01-02T05:25:44Z",
+ "ended": "2027-01-02T05:38:40Z",
+ "seconds": 776.0,
+ "tree_clean": true,
+ "rom_sha1": "b765529689ef15ae22edfbaff0ce499afe1851b5",
+ "judged_on": [
+  "3/3 types clean in 773s; sheets in tests/play/results/story/"
+ ],
+ "last_lines": [
+  "warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.",
+  "Installed 29 packages in 10ms",
+  "GRASS credits: 168s to THE END watched, 5.7s with START",
+  "FAIRY credits: 168s to THE END watched, 5.7s with START",
+  "PSYCHIC credits: 168s to THE END watched, 5.7s with START",
+  "FAIRY played, 767s: ['party: XERNEAS_NEUTRAL Lv95 HP 386/386 FAIRY; DACHSBUN Lv56 HP 151/151 FAIRY; RAPIDASH_GALAR Lv60 HP 172/172 PSYCHIC/FAIRY; GARDEVOIR Lv58 HP 170/170 PSYCHIC/FAIRY; PRIMARINA Lv60 HP 190/190 WATER/FAIRY; (egg) MAWILE']",
+  "GRASS played, 767s: ['party: ZARUDE Lv95 HP 364/364 DARK/GRASS; THWACKEY Lv56 HP 157/157 GRASS; BRELOOM Lv57 HP 159/159 GRASS/FIGHTING; VENUSAUR Lv59 HP 188/188 GRASS/POISON; SERPERIOR Lv59 HP 182/182 GRASS/DRAGON; (egg) CAPSAKID']",
+  "PSYCHIC played, 773s: ['party: MEWTWO Lv95 HP 346/346 PSYCHIC; DUOSION Lv56 HP 150/150 PSYCHIC; ESPEON Lv60 HP 172/172 PSYCHIC; CHIMECHO Lv62 HP 190/190 PSYCHIC; WYRDEER Lv58 HP 211/211 NORMAL/PSYCHIC; (egg) FLITTLE']",
+  "FAIRY     ok   party: XERNEAS_NEUTRAL Lv95 HP 386/386 FAIRY; DACHSBUN Lv56 HP 151/151 FAIRY; RAPIDASH_GALAR Lv60 HP 172/172 PSYCHIC/FAIRY; GARDEVOIR Lv58 HP 170/170 PSYCHIC/FAIRY; PRIMARINA Lv60 HP 190/190 WATER/FAIRY; (egg) MAWILE",
+  "GRASS     ok   party: ZARUDE Lv95 HP 364/364 DARK/GRASS; THWACKEY Lv56 HP 157/157 GRASS; BRELOOM Lv57 HP 159/159 GRASS/FIGHTING; VENUSAUR Lv59 HP 188/188 GRASS/POISON; SERPERIOR Lv59 HP 182/182 GRASS/DRAGON; (egg) CAPSAKID",
+  "PSYCHIC   ok   party: MEWTWO Lv95 HP 346/346 PSYCHIC; DUOSION Lv56 HP 150/150 PSYCHIC; ESPEON Lv60 HP 172/172 PSYCHIC; CHIMECHO Lv62 HP 190/190 PSYCHIC; WYRDEER Lv58 HP 211/211 NORMAL/PSYCHIC; (egg) FLITTLE",
+  "3/3 types clean in 773s; sheets in tests/play/results/story/"
+ ],
+ "part": {
+  "k": 5,
+  "n": 5,
+  "words": [
+   "FAIRY",
+   "GRASS",
+   "PSYCHIC"
+  ]
+ }
+}
