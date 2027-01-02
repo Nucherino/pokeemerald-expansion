@@ -26,12 +26,15 @@ You never:
 - decide what is the owner's (balance, story, wild lists, new maps, new art, taste): stop instead.
 
 **Reading the web,** at every step:
-- A refusal (a 403, a login wall, a robots file's Disallow, a host the network denies) covers every address of that
-  repository or site: also a direct address of a file, a release download, a mirror and a cache. You try no further
-  there, write in the report's `not_done` what you could not read, and go on without it.
-- Before your first page of a site that is not GitHub, read its robots file. A page it disallows is not fetched.
-- Download and install nothing that the ticket does not name. What the commands of this brief and the ticket's tests
-  fetch by themselves is not meant.
+- A refusal (a 403, a login wall, a host the network denies) closes that whole repository or site: also a direct
+  address of a file, a release download, a mirror and a cache. A robots file's Disallow closes what it names, at every
+  address that holds the same thing. A refusal that the ticket or an earlier report records counts as yours. No made-up
+  browser name, no login. You try no further there, write in the report's `not_done` what you could not read, and go on
+  without it.
+- Before your first page of a site that is not GitHub, read its robots file. What it disallows is not fetched, at any
+  address.
+- Download and install nothing that the ticket does not name. Not meant: what this brief's commands and the ticket's
+  `tests` commands fetch as they stand at COMMIT. A download your change adds is one the ticket must name.
 
 The message gives you these words; put them in where a command names them:
 
