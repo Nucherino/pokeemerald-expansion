@@ -1,0 +1,103 @@
+{
+ "ticket": "TLS-329",
+ "slot": 5,
+ "from": "f9f921d87ffe8e61a1b8b43b6832045e6b4bc6c7",
+ "commit": "72a00f661767cb70687f20691a79b091e3b526ef",
+ "summary": "ticket.py: `set ID paths`, `propose` and `check` print a warning line (on stderr) for a ticket that is not closed whose paths cover a file tests/evidence_check.py watches; a move to approved is refused for it without needs_owner. The lists are read from that script's text (ast), never run. BUILDER.md step 6: every builder runs the evidence check, a failure is a must-fix. README and tests with it.\nChoices to check: a folder or pattern that covers a watched file counts, not only a path that names it; `propose` warns too; ALLOWED names that the table unpacks (audit-dec30) count as watched; the refusal sits in refuse_new_faults because reference.py (outside the paths) fingerprints move() and set_field(); the brief lets a builder go on where the check's failure names no file of its own commits.\nThe ticket says BUG-031 has needs_owner yes; at COMMIT it is no, with a recorded yes, so it would need `set BUG-031 needs_owner yes` to go back to approved. The tests use a made-up ticket with needs_owner yes. On the real tickets: 0 faults, 9 warnings.",
+ "checks": [
+  {
+   "command": "python3 -m unittest agents.orchestrator.tests.test_tickets agents.orchestrator.tests.test_build_parts",
+   "exit_code": 0,
+   "result": "Ran 121 tests: OK"
+  },
+  {
+   "command": "python3 agents/tickets/ticket.py check",
+   "exit_code": 0,
+   "result": "656 tickets, 0 faults (9 warning lines)"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "262 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 tests/evidence_check.py",
+   "exit_code": 0,
+   "result": "0 changed or missing, against the audit's commit and origin/dev"
+  },
+  {
+   "command": "python3 -m unittest agents.orchestrator.tests.test_reference",
+   "exit_code": 0,
+   "result": "Ran 48 tests: OK"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "every line ends 0 faults"
+  },
+  {
+   "command": "python3 tests/tools_check.py",
+   "exit_code": 0,
+   "result": "Ran 275 tests: OK (skipped=3)"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 0,
+   "result": "6 reference pages checked, 0 differ"
+  },
+  {
+   "command": "the class Watched of test_tickets, run against ticket.py as at COMMIT",
+   "exit_code": 1,
+   "result": "as wanted: FAILED (failures=6, errors=13); only 'other paths get no warning' passes"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "72a00f661767cb70687f20691a79b091e3b526ef",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "ticket.py evidence_lists: a missing or renamed tests/evidence_check.py passes silently, while the README says that unreadable lists let no ticket without needs_owner be approved; say so, or refuse",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "BUILDER.md step 6: exit code 3 (not run) names no file of the builder's, so the exception lets a builder go on after an unrun check; the brief should say it does not count",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "ticket.py watched(): the docstring overstates; audit-dec30/ledger.md is flagged although ALLOWED lets it differ (the README says so)",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "patterns over-warn: app/src/monotype/*.h is flagged for sim.c, as overlap() reads patterns",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "for the orchestrator: the refusal is only at approved, as the ticket asks; paths set after approval are warned of and the move to implementing goes through. A follow-up could refuse there too",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "for the orchestrator: a flagged ticket with needs_owner no (BUG-031) is now refused on the way back to approved until needs_owner is set to yes",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "for the orchestrator: BAL-050, TLS-320, TLS-321 and BUG-029 cover sim.c but not tests/evidence_check.py; under the new step 6 a builder who changes sim.c must put it back or stop. Check each before it is launched, and whether its yes covers the check's table",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/ops/how-to/02-create-a-ticket.md (outside the paths) does not mention the new condition for approved",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Not run: the rest of the orchestrator's tests (only test_tickets, test_build_parts, test_reference and what tools_check runs), make check, and every test that plays the ROM (no game file changed). Outside the paths and left as it is: docs/ops/how-to/02-create-a-ticket.md, 'the move to `approved` needs `Accepted when`', now also needs needs_owner where the paths cover a watched file. The reviewer's findings are not worked on.",
+ "minutes": 13
+}
