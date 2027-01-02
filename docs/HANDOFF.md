@@ -8,6 +8,34 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 2, 2027, 04:05 UTC. **The sixteenth batch is whole on the session branch (head 71477640) and with QA for
+  its third look; the landing follows on its word.** `dev` is at 5f99ad66 (queue records only since the fifteenth
+  landing); `/home/user/wt/dev` holds five unpushed queue commits, which go with the landing's queue commit (run
+  the gate on a tree nobody edits: a record made while queue.json changed was refused). **In the batch, merged and
+  not on `dev`:** BUG-027, BUG-028, TXT-048, BAL-051 with BUG-030 (the first battle stays Lv. 2; QA's first look
+  found it at Lv. 3 and the smoke test losing), MAP-001 (the tower always stands), TXT-049 and TXT-051 to TXT-054
+  (no Leader's Badge line promises a stat or speaks of obedience: the owner's "Option 3, do the same for all gyms
+  as well"; Winona says "This BADGE is proof that you soared / higher than my bird POKéMON."), BUG-025 (every
+  count of Badges reads one list). QA's words: second look ready at 2d27e97b for BAL-051, BUG-030, MAP-001,
+  TXT-049, TXT-051; the third look (BUG-025, TXT-052 to TXT-054; pictures of all eight Badge scenes into
+  `/home/user/wt/qa16/agents/runs/qa16c-boxes/` for an inspector) is running. **After QA:** log its lines; close
+  what the tool lets close; candidate build; plan with `gate_parts.py plan story 5 --first-slot 6`; five check
+  machines; guards' words with `--base origin/dev`; push; then the showcase's data, the simulations, the ten Haiku
+  players, and part 1's second wave on builder machines: BUG-026 (hard) and TLS-313, both waiting for BUG-025 to
+  be complete, then BAL-055, BAL-052, BAL-053 (`campaign-piece-1-final.md`, "Waves"). **Every ticket of part 1 has
+  the owner's yes** (ledger, Jan 2): also UI-034 (Trainer Card drawing B3 with SEALS over the marks,
+  `trainer-card/b3a-*`, nine places in part 1), BAL-055 (all twenty teams of `part-1-balance-tables.md`), BAL-056
+  (Stone Edge in the Seafloor Cavern). **Waiting for the owner:** TLS-322 (the smoke test counts a first battle
+  the wild Pokémon flees as a fault; accepting it would let something pass that fails today). **A merge reviewer
+  is reading** nine tool tickets of the fifteenth landing (TLS-315, TLS-161, TLS-231, TLS-238, TLS-253, TLS-254,
+  TLS-306, TLS-311, TLS-314): the tool closes them only with an accept at QA's commit f8ba2de1, because other
+  merged work touched their files; TLS-316 waits for TLS-315. **Follow-ups not yet filed:** Misty's box in Oldale
+  (Lileep); `CAPS` in `monotype_exchange.py`; mGBA in a worktree under the system's temporary folder; May's and
+  Brendan's phone lines about the tower (noted on BUG-029); a person in Rustboro City who speaks of obedience;
+  `monotype_gym_advice.py` rewrites 21 lines of `gym_advice.h` (the drifted rows, BAL-048). **Lessons:** grep for
+  every form of a word before writing a ticket's "Expected outcome" (Juan's "obedience" was missed by a search
+  for "obey"); a builder's branch is merged before its slot is given out again; `depends_on` asks for the
+  dependency to be complete, so order two text tickets by hand.
 - Jan 2, 2027, 02:21 UTC. **Part 1 of the story is decided and approved as tickets; its first three are on
   builder machines; the sixteenth batch is with QA.** `dev` is still at 0ad2c06d; `/home/user/wt/dev` holds
   unpushed queue commits (wave 17 done, waves 18 and 19 started, TXT-049 done) whose `pre_push` run and
