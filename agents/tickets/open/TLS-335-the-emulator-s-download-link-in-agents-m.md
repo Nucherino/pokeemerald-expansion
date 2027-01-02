@@ -15,7 +15,7 @@ evidence: Jan 2, 2027, the play test play20: on two of three fresh machines setu
 depends_on: -
 paths: agents/mcp/setup.sh, agents/mcp/README.md
 assignee: coder-73
-reviewer: -
+reviewer: tools.reviewer-37
 tests: bash agents/mcp/setup.sh on a checkout without the emulator; uv run tests/play/check_harness.py; uv run tests/play/check_server.py; uv run tests/play/smoke.py
 tokens: 0
 ---
@@ -49,3 +49,5 @@ On a machine without agents/mcp/mgba, setup.sh ends with 0 and the harness check
 - 2027-01-02, coder-73: Built in the main checkout (92d10148). setup.sh takes the release 0.11.0 from the project's GitHub, with link and sha256 in two variables; after the download the sum is compared, and a mismatch or a failed download ends with a message naming the link (and both sums) and a code other than 0; an emulator already there is left alone. Shown on a scratch copy: a fresh run ends with 0 and leaves the emulator; a second run downloads nothing; a wrong sum ends with 1 and leaves nothing behind; a wrong link ends with 1 and names it. The harness check passes with the scratch install; docs check, evidence check clean; tools_check 275. The sum was confirmed by the builder's own download. agents/mcp/README.md and tests/README.md name the build. Before the build the orchestrator ran the harness check, the server check and the whole smoke test (55 of 55) on that release.
 - 2027-01-02, the orchestrator: paths set to 'agents/mcp/setup.sh, agents/mcp/README.md' (it was 'agents/mcp/setup.sh, agents/mcp/README.md, tests/README.md').
 - 2027-01-02, orchestrator: approved to implementing.
+- 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-37' (it was '-').
+- 2027-01-02, tools.reviewer-37: verdict accept for commit 236032b31b89546539a048bd661731b589439eaf: Accept at 236032b3, no must-fix. Held: the project's downloads page links that release; the reviewer's own download matches the pinned sha256; a fresh run, a second run and a run from another directory end with 0; a failed download or a wrong sum ends with 1, names the link and leaves nothing; a stale partial file is overwritten; without sha256sum nothing is unpacked; nothing from the download runs; the offset code is unchanged; no document names the old link; the cloud setup is no worse. Should fix, for a follow-up: the comment says every machine plays on the same emulator, but the guard keeps any older build (true for new installs only); a failing unsquashfs leaves a half-unpacked mgba/ that the next run takes for ready (old behaviour): unpack beside it and move; record the installed build and reinstall on a mismatch. Notes: the tests' guide does not name the build (left to TLS-313's file on purpose); mgba.appimage from a killed run is not git-ignored.

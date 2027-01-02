@@ -30,7 +30,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [BUG-026](open/BUG-026-what-follows-a-leader-today-keeps-follow.md) | bugs | engineering | What follows a Leader today keeps following that Leader when a Gym is added | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-8 |  |
 | [TLS-313](open/TLS-313-the-players-tools-and-the-play-checks-re.md) | tools | engineering | The players' tools and the play checks read the Badges from the built game | normal | 1 | normal | **yes** 2027-01-01 | coder-72 |  |
-| [TLS-335](open/TLS-335-the-emulator-s-download-link-in-agents-m.md) | tools | engineering | The emulator's download link in agents/mcp/setup.sh is dead: the mGBA project moved its builds | normal | 1 | small |  | coder-73 |  |
+| [TLS-335](open/TLS-335-the-emulator-s-download-link-in-agents-m.md) | tools | engineering | The emulator's download link in agents/mcp/setup.sh is dead: the mGBA project moved its builds | normal | 1 | small |  | coder-73 | tools.reviewer-37 |
 | [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** 2027-01-02 | senior-coder-9 |  |
 
 ## Approved (36)
@@ -126,7 +126,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (9)
+## Discovered (10)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -139,6 +139,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-332](open/TLS-332-after-the-play-test-play20-take-out-its.md) | tools | engineering | After the play test play20: take out its entry under spending.rounds, its six jobs and the pins on them | normal | 1 | small |  |  |  |
 | [TLS-333](open/TLS-333-the-emulator-s-start-a-failed-write-of-p.md) | tools | engineering | The emulator's start: a failed write of ports.log must not fail the start, and the server checks whom it talks to | normal | 1 | small |  |  |  |
 | [TLS-334](open/TLS-334-mgba-qt-sometimes-crashes-when-it-is-sto.md) | tools | engineering | mgba-qt sometimes crashes when it is stopped (its painter thread): does the saved game survive? | normal | 1 | small |  |  |  |
+| [TLS-336](open/TLS-336-setup-sh-a-half-unpacked-emulator-is-tak.md) | tools | engineering | setup.sh: a half-unpacked emulator is taken for ready, and an older build is kept without a word | normal | 1 | small |  |  |  |
 
 ## Closed
 
