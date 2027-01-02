@@ -1,4 +1,197 @@
 {
  "about": "Jobs that may start paid players. `agents/players/fleet.sh play JOB=ID` starts one only as the branch dev has it here (agents/orchestrator/job_auth.py says what is checked). Written only by the orchestrator, on the owner's dated yes. An empty list: nothing may start.",
- "jobs": []
+ "jobs": [
+  {
+   "id": "play20-m1a",
+   "kind": "play",
+   "state": "authorized",
+   "owner_yes": {
+    "date": "2027-01-02",
+    "words": "To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]",
+    "digest": "4970068f9686c29697c0604e6158cf647747b771fe40919946dad075b78147a3"
+   },
+   "expires": "2027-01-03",
+   "branch": "claude/p20-m1",
+   "commit": "527c11b3887b91eea3d32849eee107f38bbf2519",
+   "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3",
+   "settings": {
+    "TYPES": "FIGHTING POISON BUG",
+    "TAG": "p20",
+    "MODEL": "haiku",
+    "EFFORT": "high",
+    "LEVELS": "average",
+    "STARTERS": "0",
+    "J": "2",
+    "STOP_AT": "1798969748",
+    "END_BADGE": "5",
+    "GAME_KTOKENS": "3500",
+    "HOLD_FIVE": "0.85",
+    "HOLD_WEEK": "1.0",
+    "TRAVEL": "explorer",
+    "INTERVIEW": "0"
+   },
+   "round": "play20",
+   "games": 3
+  },
+  {
+   "id": "play20-m1b",
+   "kind": "play",
+   "state": "authorized",
+   "owner_yes": {
+    "date": "2027-01-02",
+    "words": "To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]",
+    "digest": "3c77548923abcd9a711f86f9aec16d1fabd3766d42b2c9f620dd736e71057781"
+   },
+   "expires": "2027-01-03",
+   "branch": "claude/p20-m1",
+   "commit": "527c11b3887b91eea3d32849eee107f38bbf2519",
+   "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3",
+   "settings": {
+    "TYPES": "FIGHTING POISON BUG",
+    "TAG": "p20b",
+    "MODEL": "haiku",
+    "EFFORT": "high",
+    "LEVELS": "average",
+    "STARTERS": "0",
+    "J": "2",
+    "STOP_AT": "1798969748",
+    "END_BADGE": "5",
+    "GAME_KTOKENS": "3500",
+    "HOLD_FIVE": "0.85",
+    "HOLD_WEEK": "1.0",
+    "TRAVEL": "explorer",
+    "INTERVIEW": "0"
+   },
+   "round": "play20",
+   "games": 3
+  },
+  {
+   "id": "play20-m2a",
+   "kind": "play",
+   "state": "authorized",
+   "owner_yes": {
+    "date": "2027-01-02",
+    "words": "To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]",
+    "digest": "27263a470cc362595dd91e658fdf57a806264c17c47c92b311b307104e387601"
+   },
+   "expires": "2027-01-03",
+   "branch": "claude/p20-m2",
+   "commit": "527c11b3887b91eea3d32849eee107f38bbf2519",
+   "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3",
+   "settings": {
+    "TYPES": "STEEL FIRE ELECTRIC",
+    "TAG": "p20",
+    "MODEL": "haiku",
+    "EFFORT": "high",
+    "LEVELS": "average",
+    "STARTERS": "0",
+    "J": "2",
+    "STOP_AT": "1798969748",
+    "END_BADGE": "5",
+    "GAME_KTOKENS": "3500",
+    "HOLD_FIVE": "0.85",
+    "HOLD_WEEK": "1.0",
+    "TRAVEL": "explorer",
+    "INTERVIEW": "0"
+   },
+   "round": "play20",
+   "games": 3
+  },
+  {
+   "id": "play20-m2b",
+   "kind": "play",
+   "state": "authorized",
+   "owner_yes": {
+    "date": "2027-01-02",
+    "words": "To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]",
+    "digest": "98439bb84fc33a6e2b6f79eeafa28e62e70a0d401b7505a2f5a7a6fb77fe16a7"
+   },
+   "expires": "2027-01-03",
+   "branch": "claude/p20-m2",
+   "commit": "527c11b3887b91eea3d32849eee107f38bbf2519",
+   "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3",
+   "settings": {
+    "TYPES": "STEEL FIRE ELECTRIC",
+    "TAG": "p20b",
+    "MODEL": "haiku",
+    "EFFORT": "high",
+    "LEVELS": "average",
+    "STARTERS": "0",
+    "J": "2",
+    "STOP_AT": "1798969748",
+    "END_BADGE": "5",
+    "GAME_KTOKENS": "3500",
+    "HOLD_FIVE": "0.85",
+    "HOLD_WEEK": "1.0",
+    "TRAVEL": "explorer",
+    "INTERVIEW": "0"
+   },
+   "round": "play20",
+   "games": 3
+  },
+  {
+   "id": "play20-m3a",
+   "kind": "play",
+   "state": "authorized",
+   "owner_yes": {
+    "date": "2027-01-02",
+    "words": "To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]",
+    "digest": "a899c58e2e3fb3164d39493ebb04824fa74ac0ed513f1948233349162be85aaa"
+   },
+   "expires": "2027-01-03",
+   "branch": "claude/p20-m3",
+   "commit": "527c11b3887b91eea3d32849eee107f38bbf2519",
+   "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3",
+   "settings": {
+    "TYPES": "ICE DRAGON DARK FAIRY",
+    "TAG": "p20",
+    "MODEL": "haiku",
+    "EFFORT": "high",
+    "LEVELS": "average",
+    "STARTERS": "0",
+    "J": "2",
+    "STOP_AT": "1798969748",
+    "END_BADGE": "5",
+    "GAME_KTOKENS": "3500",
+    "HOLD_FIVE": "0.85",
+    "HOLD_WEEK": "1.0",
+    "TRAVEL": "explorer",
+    "INTERVIEW": "0"
+   },
+   "round": "play20",
+   "games": 4
+  },
+  {
+   "id": "play20-m3b",
+   "kind": "play",
+   "state": "authorized",
+   "owner_yes": {
+    "date": "2027-01-02",
+    "words": "To the 5th Badge (Norman) now; the late game is measured after part 1 is built / Two a type, twenty games / The rest is right [three answers of Jan 2, 2027, whole, to the questions in agents/work/ideas-1/ledger.md: how far, how many games, and the rest of the settings as listed there]",
+    "digest": "522a2c778e4f46ec77ae076085c9707c8716c17402ebb6b6241378921a4f74ce"
+   },
+   "expires": "2027-01-03",
+   "branch": "claude/p20-m3",
+   "commit": "527c11b3887b91eea3d32849eee107f38bbf2519",
+   "rom_sha1": "db86752205f772d87e458d9a2ab7699b6c8407b3",
+   "settings": {
+    "TYPES": "ICE DRAGON DARK FAIRY",
+    "TAG": "p20b",
+    "MODEL": "haiku",
+    "EFFORT": "high",
+    "LEVELS": "average",
+    "STARTERS": "0",
+    "J": "2",
+    "STOP_AT": "1798969748",
+    "END_BADGE": "5",
+    "GAME_KTOKENS": "3500",
+    "HOLD_FIVE": "0.85",
+    "HOLD_WEEK": "1.0",
+    "TRAVEL": "explorer",
+    "INTERVIEW": "0"
+   },
+   "round": "play20",
+   "games": 4
+  }
+ ]
 }
