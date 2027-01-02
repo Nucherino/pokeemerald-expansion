@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (22)
+## Review (23)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -25,15 +25,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-319](open/TLS-319-the-seat-probe-passes-a-seat-that-has-no.md) | tools | engineering | The seat probe passes a seat that has no tool search, and says so | normal | 1 | small | **yes** 2027-01-01 | coder-47 | tools.reviewer-28 |
 | [TLS-322](open/TLS-322-the-smoke-test-counts-a-first-battle-tha.md) | tools | engineering | The smoke test counts a first battle that the wild Pokémon flees as a fault | normal | 1 | small | **yes** 2027-01-02 | coder-65 | tools.reviewer-34 |
 | [TLS-325](open/TLS-325-the-ticket-tool-records-a-yes-on-a-ticke.md) | tools | engineering | The ticket tool records a yes on a ticket it then cannot move, change or take the yes from | normal | 1 | small |  | coder-66 | tools.reviewer-32 |
+| [TLS-328](open/TLS-328-two-play-runs-started-together-can-take.md) | tools | engineering | Two play runs started together can take the same port: one smoke run of four ended with 'address in use' | normal | 1 | normal |  | coder-69 | tools.reviewer-36 |
 | [TLS-331](open/TLS-331-the-play-test-of-jan-2-twenty-haiku-game.md) | tools | engineering | The play test of Jan 2: twenty Haiku games to the 5th Badge, two a changed type (round play20) | normal | 1 | normal | **yes** 2027-01-02 | coder-68 | tools.reviewer-35 |
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 | [TXT-055](open/TXT-055-nothing-in-the-game-says-how-milcery-evo.md) | text | player-experience | Nothing in the game says how Milcery evolves: the Sweet held and a spin in place, and not in the morning | normal | 1 | small | **yes** 2027-01-02 | coder-70 | text.reviewer-17 |
-
-## Implementing (1)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-328](open/TLS-328-two-play-runs-started-together-can-take.md) | tools | engineering | Two play runs started together can take the same port: one smoke run of four ended with 'address in use' | normal | 1 | normal |  | coder-69 | tools.reviewer-36 |
 
 ## Approved (39)
 
@@ -131,7 +126,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (7)
+## Discovered (9)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -142,6 +137,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-308](open/TLS-308-a-check-machine-gave-its-job-a-ten-minut.md) | tools | engineering | A check machine gave its job a ten-minute limit and the part was lost; the briefs give the limit as a number | normal | 1 | small |  |  |  |
 | [TLS-318](open/TLS-318-a-lock-test-counts-a-shell-s-child-befor.md) | tools | engineering | A lock test counts a shell's child before it has become sleep | normal | 1 | small | **yes** |  |  |
 | [TLS-332](open/TLS-332-after-the-play-test-play20-take-out-its.md) | tools | engineering | After the play test play20: take out its entry under spending.rounds, its six jobs and the pins on them | normal | 1 | small |  |  |  |
+| [TLS-333](open/TLS-333-the-emulator-s-start-a-failed-write-of-p.md) | tools | engineering | The emulator's start: a failed write of ports.log must not fail the start, and the server checks whom it talks to | normal | 1 | small |  |  |  |
+| [TLS-334](open/TLS-334-mgba-qt-sometimes-crashes-when-it-is-sto.md) | tools | engineering | mgba-qt sometimes crashes when it is stopped (its painter thread): does the saved game survive? | normal | 1 | small |  |  |  |
 
 ## Closed
 

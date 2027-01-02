@@ -3,7 +3,7 @@ id: TLS-328
 team: tools
 owner_team: engineering
 title: Two play runs started together can take the same port: one smoke run of four ended with 'address in use'
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -52,3 +52,6 @@ tests/play/check_server.py gets a case in which two starts are handed the same p
 - 2027-01-02, the orchestrator: reviewer set to 'tools.reviewer-36' (it was '-').
 - 2027-01-02, tools.reviewer-36: verdict fix for commit cc36ad2a7bd5b3063b2130b748015b47d557276e: First read at cc36ad2a: accept, no must-fix; should fix: a listener behind a wrapper that does not exec was not counted, so such a start failed after 30 s; cases where /proc cannot tell failed the start instead of falling back; a retry left no trace. Held by reading: the lock covers only the taking of a port, so parallel starts stay parallel; ports leave the set on every path; the log is per run folder and cut before each launch; the final failure is still ToolError with the ports; nothing else changed; harness.lua, agents/sim and agents/results unchanged. The reviewer's own run of check_server.py in a scratch worktree failed at the first start (no emulator answered there at all, also without mcp_server.py); the orchestrator's run in the main checkout at cc36ad2a passed whole.
 - 2027-01-02, coder-69: Second round (ccf9051a, built in the main checkout): a listener held by the started process or any running descendant counts; every cannot-tell case connects as before the ticket, and another's listener is still refused; each clash adds a line to ports.log in the run folder. New cases: a start through two shells, a cannot-tell case, and the ports.log line; with cc36ad2a's mcp_server.py the wrapper case alone fails after 30 s ('harness.lua never answered'). check_server, check_play, check_harness pass; smoke 55 of 55 twice, 0 of 54 fled; tools_check 275 with the one expected failure (the six play jobs); evidence 0 changed; docs clean. Not run: story check, double-KO check, make check. Unchanged: of a wrapped emulator that hangs only the wrapper is stopped, as before the ticket.
+- 2027-01-02, tools.reviewer-36: verdict accept for commit ccf9051a46b94f3a61d54227c2f0d1c565c28825: Second read at ccf9051a: accept, no must-fix. Held: the parent's id is parsed after the last ')'; vanishing processes are tolerated; /proc is walked only when the started process itself lacks the socket; the wrapper case is fixed; ports.log is in the run folder, one line a clash; only the two files changed; the new cases stop what they start. Should fix (a follow-up): the write of ports.log has no guard, so a failed write fails the start. Notes: there is no check of whom the server talks to (ping and the layout check pass on another game of the same ROM), so a cannot-tell that coincides with a clash could reach another's emulator: very unlikely; a listener appearing between the look and the connect has a tiny window.
+- 2027-01-02, orchestrator: implementing to testing.
+- 2027-01-02, orchestrator: testing to review.
