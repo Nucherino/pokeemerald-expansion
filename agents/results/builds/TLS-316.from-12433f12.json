@@ -1,0 +1,68 @@
+{
+ "ticket": "TLS-316",
+ "slot": 1,
+ "from": "12433f12a4ae92f2aebe9eb256569f71fb677694",
+ "commit": "41c58529b5c60650012a29485c179500ba218637",
+ "summary": "New seat art.style-reviewer in models.yaml, served by the inspector role file (unchanged) and started with its own setting. New page agents/teams/art-style.md: the brief, the ten rules, three rounds, what is not covered, and what the reviewer gets where the kit cannot run. One step in A round and in A proposal round (added inside steps 4 and 6, so no step number that other documents name has moved), one line in each of the four Art briefs, the guide's rows, the two test files, the generated seats page, and seven art seats in docs/ops/reference/teams.md.\nFor the orchestrator: rule 3's 'about a quarter to a third' of the frame is kept as the ticket words it, but by art-measures.csv Roxanne fills 20 in 100, Phoebe 21 and Tate and Liza 36. The stored seat probe of Dec 30 does not hold the new seat (its check already failed on two leads before this ticket). No style reviewer was started, so the brief is untried.",
+ "checks": [
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "six lines, each ending in 0 faults"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_check_config.py agents/orchestrator/tests/test_seat_probe.py",
+   "exit_code": 0,
+   "result": "Ran 170 tests, OK"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 0,
+   "result": "6 reference pages checked, 0 differ"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "256 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py (tried fault: another model for art.style-reviewer in the guide's table alone, then undone)",
+   "exit_code": 1,
+   "result": "agents/teams/README.md: under The seats, art.style-reviewer is named with another model than models.yaml gives it: 1 faults, as the ticket wants"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "41c58529b5c60650012a29485c179500ba218637",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "maps.md, ui.md, animation.md, art-style.md and the two steps in the guide ordered the style kit for tiles, maps, screens and animations, which it cannot take",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "Pokemon sprites: the rules are for people, 'Not covered yet' does not name Pokemon, while sprites.md sends every new picture to the kit and the reviewer and art-style.md, A round, step 1 says 'Not covered yet' tells what the reviewer gets for the rest; the kit measures a Pokemon against the people's ranges. The ticket's own list leaves Pokemon out",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, the brief: does not say whether the reviewer may open the pictures the rules name; the inspector role file says to open nothing it was not given",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, Not covered yet: pictures are to be made with the scripts of the team's brief, but ui.md says a new option has no script and needs a drawing of its own",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "art-style.md, the brief: asks for a person's description and a rule's number on each fault line, which maps, animations and screens do not have",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No ROM test, story check or whole folder of the orchestrator's tests was run (no game code changed; the ticket names two test files). docs/NEXT_SESSION.md, outside the paths, says pictures go to art.visual-qa and does not name the new seat.",
+ "minutes": 10
+}
