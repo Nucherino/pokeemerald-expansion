@@ -1,0 +1,16 @@
+{
+ "guard": "check-scripts",
+ "commit": "a621e72104afeecbbf51172db99c3202a6ca7391",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read all six diffs: check_config.py, tools_check.py, check_harness.py and the new gfx_check.py only add checks, docs_check.py changes only the --since listing, and story_check.py changes only how the fight driver plays through a faint, with every stop, expectation and pass condition of a run as before.",
+ "paths": [
+  "agents/orchestrator/check_config.py",
+  "tests/docs_check.py",
+  "tests/gfx_check.py",
+  "tests/play/check_harness.py",
+  "tests/play/story_check.py",
+  "tests/tools_check.py"
+ ],
+ "recorded": "2027-01-02T00:25:05Z"
+}

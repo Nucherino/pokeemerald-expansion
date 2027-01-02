@@ -1,0 +1,19 @@
+{
+ "guard": "test-folders",
+ "commit": "a621e72104afeecbbf51172db99c3202a6ca7391",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the diffs of the test folder: 1028 test methods before and 1115 after, none removed, and the changed assertions are the stricter routing case, TLS-312's two named exceptions that assert both scripts are guarded, and an in-process add with its assertion unchanged.",
+ "paths": [
+  "agents/orchestrator/tests/test_check_config.py",
+  "agents/orchestrator/tests/test_pre_push.py",
+  "agents/orchestrator/tests/test_raise_stretch.py",
+  "agents/orchestrator/tests/test_routing.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_seat_probe.py",
+  "agents/orchestrator/tests/test_sim_jobs.py",
+  "agents/orchestrator/tests/test_sprite_parts.py",
+  "agents/orchestrator/tests/test_style_kit.py"
+ ],
+ "recorded": "2027-01-02T00:25:05Z"
+}

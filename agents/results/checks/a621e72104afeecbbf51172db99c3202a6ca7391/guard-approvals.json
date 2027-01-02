@@ -1,0 +1,12 @@
+{
+ "guard": "approvals",
+ "commit": "a621e72104afeecbbf51172db99c3202a6ca7391",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the scheduler.py and queue.json diffs: TLS-225 only adds a refusal at add for a builds_on file the job's commit does not hold, nothing changes what may start, and the queue equals origin/dev, with one builder job done and five gate-part jobs under the owner's standing yes for check machines.",
+ "paths": [
+  "agents/orchestrator/queue.json",
+  "agents/orchestrator/scheduler.py"
+ ],
+ "recorded": "2027-01-02T00:25:04Z"
+}

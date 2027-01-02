@@ -1,0 +1,12 @@
+{
+ "guard": "gate",
+ "commit": "a621e72104afeecbbf51172db99c3202a6ca7391",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read both diffs and ran both routing tables over every tracked path and made-up ones: only tests/gfx_check.py and tests/play/clip.py ask fewer checks (TLS-312, the owner's yes), the other new rules (TLS-161, TLS-231) only add tools, no guard lost a path, and pre_push.py's TLS-253 change is in the run mode while the gate still judges the pushed commit alone.",
+ "paths": [
+  "agents/config/test-routing.yaml",
+  "agents/orchestrator/pre_push.py"
+ ],
+ "recorded": "2027-01-02T00:25:04Z"
+}
