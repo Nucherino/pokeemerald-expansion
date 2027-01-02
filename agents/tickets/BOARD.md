@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (37)
+## Review (38)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -41,6 +41,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-048](open/TXT-048-the-first-advice-after-the-retypes-clay.md) | text | player-experience | The first advice after the retypes: Clay's box says what helps, and Valerie's drops Snubbull | normal | 1 | normal |  | coder-51 | text.reviewer-13 |
 | [TXT-049](open/TXT-049-four-leaders-promise-that-their-badge-ma.md) | text | player-experience | Four Leaders promise that their Badge makes Pokémon stronger, and it does not | normal | 1 | small |  | coder-53 | text.reviewer-14 |
 | [TXT-051](open/TXT-051-roxanne-s-badge-line-reads-as-meaning-al.md) | text | player-experience | Roxanne's Badge line reads as meaning all Pokémon, not only traded ones | normal | 1 | small |  | coder-55 | text.reviewer-15 |
+| [TXT-052](open/TXT-052-no-leader-s-badge-line-speaks-of-obedien.md) | text | player-experience | No Leader's Badge line speaks of obedience | normal | 1 | small | **yes** 2027-01-02 | coder-56 | text.reviewer-16 |
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  | coder-41 | tools.reviewer-24 |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 | tools.reviewer-22 |
 
@@ -49,7 +50,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BUG-025](open/BUG-025-every-count-of-badges-reads-one-list-in.md) | bugs | engineering | Every count of Badges reads one list, in road order | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-7 |  |
-| [TXT-052](open/TXT-052-no-leader-s-badge-line-speaks-of-obedien.md) | text | player-experience | No Leader's Badge line speaks of obedience | normal | 1 | small | **yes** 2027-01-02 | coder-56 |  |
+| [TXT-053](open/TXT-053-juan-s-badge-line-still-speaks-of-obedie.md) | text | player-experience | Juan's Badge line still speaks of obedience, and the boss text script would write Norman's old line back | normal | 1 | small |  | coder-57 |  |
 
 ## Approved (39)
 
