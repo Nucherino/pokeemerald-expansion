@@ -49,7 +49,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-030](open/BUG-030-the-first-battle-s-wild-pok-mon-stays-at.md) | bugs | engineering | The first battle's wild Pokémon stays at Lv. 2 under the new wild level rule | normal | 1 | small |  | coder-54 |  |
 | [MAP-001](open/MAP-001-the-mirage-tower-always-stands-and-can-b.md) | maps | art | The Mirage Tower always stands, and can be climbed on foot | normal | 1 | normal | **yes** 2027-01-01 | coder-52 |  |
 
-## Approved (38)
+## Approved (39)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -82,6 +82,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-320](open/TLS-320-the-simulator-s-player-can-hold-the-ment.md) | tools | engineering | The simulator's player can hold the mentor's late gifts | normal | 1 | normal | **yes** 2027-01-02 |  |  |
 | [TLS-321](open/TLS-321-the-simulator-knows-nine-badges-brandon.md) | tools | engineering | The simulator knows nine Badges, Brandon, Tabitha and the first sleeper | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TXT-050](open/TXT-050-the-mentor-at-gym-5.md) | text | player-experience | The mentor at Gym 5 | normal | 1 | normal | **yes** 2027-01-01 |  |  |
+| [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** 2027-01-02 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-221](open/TLS-221-the-settings-check-a-binary-tag-written.md) | tools | engineering | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph | low | 1 | small |  |  |  |
@@ -92,7 +93,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-317](open/TLS-317-a-trial-of-drawing-programs-that-run-wit.md) | tools | engineering | A trial of drawing programs that run without a window, with a paper that recommends or rejects each | low | 1 | small |  |  |  |
 
-## Proposed (48)
+## Proposed (47)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -117,7 +118,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-295](open/TLS-295-the-animation-sheets-go-on-after-a-move.md) | tools | engineering | The animation sheets go on after a move whose turn never ends | normal | 1 | small |  |  |  |
 | [TXT-040](open/TXT-040-the-first-trial-s-call-says-what-the-thr.md) | text | player-experience | The first trial's call says what the three trials are for, and a later demand before a door is told when its first piece opens | normal | 1 | small | **yes** |  |  |
 | [TXT-041](open/TXT-041-outside-the-written-scenes-each-mentor-o.md) | text | player-experience | Outside the written scenes each mentor opens in their own voice: one own first line for the Gym advice, the talk after a loss and the trial call | normal | 1 | normal | **yes** |  |  |
-| [UI-034](open/UI-034-the-trainer-card-and-the-counters-for-fo.md) | ui | art | The Trainer Card and the counters for fourteen Badges | normal | 1 | hard | **yes** |  |  |
 | [TLS-298](open/TLS-298-the-tool-that-films-a-move-never-presses.md) | tools | engineering | The tool that films a move never presses a button, and crashes when a message waits for one | low | 4 | small |  |  |  |
 | [BUG-019](open/BUG-019-catch-names-the-pok-mon-it-caught-when-i.md) | bugs | player-experience | `catch` names the Pokémon it caught when it is asked during the evolution after a catch | low | 2 | small |  |  |  |
 | [BUG-023](open/BUG-023-the-inner-rooms-of-terra-cave-and-marine.md) | bugs | engineering | The inner rooms of Terra Cave and Marine Cave are washed out: walls and floor are hard to tell apart | low | 2 | small | **yes** |  |  |

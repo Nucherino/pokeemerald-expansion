@@ -555,3 +555,15 @@ The owner's words, whole: "Go with recommended options for all those questions".
 - The Seafloor Cavern's TM becomes Stone Edge.
 - The Trainer Card shows nine places in part 1 and grows to fourteen with part 2.
 - Still owed to the owner: card B3 drawn with the seals' word, before UI-034 is approved.
+
+## Jan 2, 2027, 02:26 UTC: the Trainer Card as drawn
+
+Asked, with three pictures (`trainer-card/b3a-9-3x.png`, `b3a-partly-3x.png`, `b3a-14-3x.png`): "May the Trainer
+Card be built as this drawing (B3 with SEALS over the marks, nine places in part 1)? 1. Yes, as drawn (recommended).
+2. Yes, but with a count beside SEALS: the word would be shortened or the marks moved to make room, and I show it
+again. 3. Changes you name." The owner was told what it lacks: no count beside SEALS, and the trainer's circle
+trimmed by 5 pixels.
+
+The owner's words, whole: "Yes, as drawn (recommended)."
+
+- UI-034 is approved: drawing B3 with SEALS over the marks (`b3a-*`), nine places in part 1, fourteen with part 2.
